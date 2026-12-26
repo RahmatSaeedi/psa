@@ -49,12 +49,12 @@ git push
 
 ## ۲. خروجی‌های ساخت
 
-همه‌چیز در `_book/` قرار می‌گیرد که گیت آن را نادیده می‌گیرد. نامِ فایل‌ها از `title:` در
+همه‌چیز در `_book/` قرار می‌گیرد که در این کتاب commit می‌شود (جز `.kpf`). نامِ فایل‌ها از `title:` در
 `_quarto.yml` می‌آید؛ پس PDF و EPUBِ یک عنوانِ فارسی نامِ فارسی دارند.
 
 | فایل در `_book/` | چیست | کجا می‌رود |
 |---|---|---|
-| `index.html` و `chapters/`، `site_libs/`، … | وب‌سایت | GitHub Pages (CI در هر push به `main` منتشرش می‌کند) |
+| `index.html` و `chapters/`، `site_libs/`، … | وب‌سایت | GitHub Pages و GitLab Pages (در هر push به `main`، همان `_book/`ِ commitشده منتشر می‌شود) |
 | `<عنوان>.pdf` | نسخهٔ PDF/چاپی، با متنِ فارسیِ قابلِ کپی و جست‌وجو | خوانندگان، چاپ |
 | `<عنوان>.epub` | EPUB 3 با معادله‌های MathML و شکل‌های برداری | **Apple Books**، Google Play Books، Kobo، … |
 | `<ascii>-kindle.epub` | نسخهٔ کیندل (معادله به متن/PNG، شکل به PNG، کدِ شکسته‌شونده) | **فقط Amazon KDP** |
@@ -124,9 +124,7 @@ git push
 
 ### ۳٫۳ لینوکس و مک
 
-همان گام‌ها به‌صورتِ دستی. گردشِ کارِ CI
-([`.github/workflows/build.yml`](../.github/workflows/build.yml)) نسخهٔ لینوکسیِ همین دستور
-است.
+همان گام‌ها به‌صورتِ دستی.
 
 ```bash
 # Quarto: https://quarto.org/docs/get-started/  (macOS: brew install --cask quarto)
@@ -183,7 +181,7 @@ epubcheck و `kindle_audit.py` بررسی می‌شود.
 | `pdf_to_png.py` | رِستر کردنِ صفحه‌های PDF برای دیدن |
 | `update_examples.py` | خروجی‌های کتابِ نمونه را از `_book/` به پوشهٔ commitشدهٔ `examples/` کپی می‌کند (فقط برای نگه‌داریِ خودِ قالب) |
 | `source-fixes/*.py` | اختیاری: اصلاحِ خطاهای رایجِ نشانه‌گذاری در منبع‌های `.qmd` (بخشِ ۴٫۳) |
-| `tex-packages.txt` | فهرستِ بسته‌های TeX، مشترک میانِ نصب، `check_env.py` و CI |
+| `tex-packages.txt` | فهرستِ بسته‌های TeX، مشترک میانِ نصب و `check_env.py` |
 
 ---
 
@@ -417,7 +415,7 @@ SVG پشتیبانی نمی‌کند (بندِ ۱۱٫۴٫۱۱). پس `build_kind
 
 | مسیر | دوباره ساخته می‌شود با |
 |---|---|
-| `_book/`، `_site/` | `build_all.py`. هرگز این‌ها را از نادیده‌گرفتن خارج نکنید: برای کتابِ بزرگ روی‌هم حدودِ ۴۰۰ مگابایت‌اند و یک `.kpf` به‌تنهایی می‌تواند از سقفِ ۱۰۰ مگابایتیِ هر فایل در گیت‌هاب بزرگ‌تر شود، پس push رد می‌شود |
+| `_site/`، `_book/**/*.kpf` | `build_all.py`. بقیهٔ `_book/` commit می‌شود، چون وب‌سایت از روی آن منتشر می‌شود؛ یک `.kpf` می‌تواند از سقفِ ۱۰۰ مگابایتیِ هر فایل در گیت‌هاب بزرگ‌تر شود |
 | `.quarto/` | Quarto |
 | `_app/`، `app/shell/bin/`، `app/shell/obj/` | `build_app.py` |
 | `.kindle-build/` | `build_kindle_epub.py` |
@@ -439,9 +437,13 @@ SVG پشتیبانی نمی‌کند (بندِ ۱۱٫۴٫۱۱). پس `build_kind
 1. `python tools/build_all.py` را اجرا کنید. گامِ پایانیِ آن گزارش می‌دهد «the build left the
    git working tree as it found it».
 2. `git status` فقط فایل‌های منبعی را نشان می‌دهد که قصدِ تغییرشان را داشتید.
-3. commit و push کنید. CI نمودارها را می‌سازد، وب‌سایت و PDF و EPUB را رِندر می‌کند، EPUBِ
-   کیندل را می‌سازد، epubcheck را به‌عنوانِ دروازه اجرا می‌کند و وب‌سایت را منتشر می‌کند. این را
-   یک بار در *Settings → Pages → Source: GitHub Actions* فعال کنید.
+3. منبع‌ها را همراهِ `_book/`ِ تازه‌ساخته commit و push کنید.
+   [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) پوشهٔ `_book/` و
+   `site/privacy.html` را در GitHub Pages منتشر می‌کند. چیزی رِندر نمی‌شود: تغییری که در `_book/`
+   نباشد به وب‌سایت نمی‌رسد. این را یک بار در *Settings → Pages → Source: GitHub Actions* فعال کنید.
+4. GitLab: اگر رازهای `GITLAB_REPO_URL`، `GITLAB_USERNAME` و `GITLAB_TOKEN` (با دسترسیِ
+   `write_repository`) در مخزن باشند، همان گردشِ کار `main` را به GitLab کپی می‌کند و
+   `.gitlab-ci.yml` همان وب‌سایت را آنجا منتشر می‌کند.
 
 ---
 

@@ -1,0 +1,18 @@
+# Publishes the built book that is committed in _book/ on GitLab Pages: the same website as
+# .github/workflows/pages.yml, which also mirrors this repository to GitLab. Nothing is rendered here.
+stages:
+  - deploy
+
+pages:
+  stage: deploy
+  image: alpine:3
+  variables:
+    GIT_DEPTH: "1"
+  script:
+    - sh site/assemble.sh public
+  artifacts:
+    paths:
+      - public
+    expire_in: 1 day
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

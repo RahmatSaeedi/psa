@@ -52,13 +52,13 @@ come out as the sentence you see (§5).
 
 ## 2. What the build produces
 
-Everything lands in `_book/`, which git ignores. File names come from the
+Everything lands in `_book/`, which this book commits (except `.kpf`). File names come from the
 `title:` in `_quarto.yml`, so the PDF and the EPUB of a Persian title have
 Persian names.
 
 | File in `_book/` | What it is | Where it goes |
 |---|---|---|
-| `index.html` + `chapters/`, `site_libs/`, … | the website | GitHub Pages (deployed by CI on every push to `main`) |
+| `index.html` + `chapters/`, `site_libs/`, … | the website | GitHub Pages and GitLab Pages (the committed `_book/` is published on every push to `main`) |
 | `<title>.pdf` | print / PDF edition, with copyable and searchable Persian text | readers, print |
 | `<title>.epub` | the EPUB 3: MathML equations, vector figures | **Apple Books**, Google Play Books, Kobo, … |
 | `<ascii>-kindle.epub` | Kindle edition (equations as text/PNG, figures as PNG, wrapping code) | **Amazon KDP only** |
@@ -133,9 +133,7 @@ already done.
 
 ### 3.3 Linux and macOS
 
-The same steps by hand. The CI workflow
-([`.github/workflows/build.yml`](../.github/workflows/build.yml)) is the
-Linux version of this recipe.
+The same steps by hand.
 
 ```bash
 # Quarto: https://quarto.org/docs/get-started/  (macOS: brew install --cask quarto)
@@ -194,7 +192,7 @@ edition is still built and checked with epubcheck and `kindle_audit.py`.
 | `pdf_to_png.py` | rasterise PDF pages to look at them |
 | `update_examples.py` | copies the sample book's outputs from `_book/` into the committed `examples/` folder (template maintenance only) |
 | `source-fixes/*.py` | optional repairs for common markup mistakes in `.qmd` sources (§4.3) |
-| `tex-packages.txt` | the TeX package list shared by setup, `check_env.py` and CI |
+| `tex-packages.txt` | the TeX package list shared by setup and `check_env.py` |
 
 ---
 
@@ -454,7 +452,7 @@ Windows, terminology, build times) are collected in
 
 | Path | Recreated by |
 |---|---|
-| `_book/`, `_site/` | `build_all.py`. Never un-ignore these: for a large book they total ~400 MB, and a `.kpf` alone can exceed GitHub's 100 MB per-file limit, so the push would be rejected |
+| `_site/`, `_book/**/*.kpf` | `build_all.py`. The rest of `_book/` is committed, because the website is published from it; a `.kpf` can exceed GitHub's 100 MB per-file limit |
 | `_draft/`, `_drafts/`, `_volumes/` | `draft.py`, `build_volume.py` |
 | `.quarto/` | Quarto |
 | `_app/`, `app/shell/bin/`, `app/shell/obj/` | `build_app.py` |
@@ -477,9 +475,14 @@ Windows, terminology, build times) are collected in
 1. `python tools/build_all.py`. Its last step reports "the build left the git
    working tree as it found it".
 2. `git status` shows only the source files you meant to change.
-3. Commit and push. CI builds the figures, renders HTML + PDF + EPUB, builds
-   the Kindle EPUB, runs epubcheck as a gate and deploys the website. Turn
-   this on once under *Settings → Pages → Source: GitHub Actions*.
+3. Commit the sources together with the rebuilt `_book/`, and push.
+   [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) publishes `_book/`
+   and `site/privacy.html` on GitHub Pages. It renders nothing: a change that is not
+   in `_book/` does not reach the website. Turn it on once under
+   *Settings → Pages → Source: GitHub Actions*.
+4. GitLab: the same workflow copies `main` to GitLab when the repository secrets
+   `GITLAB_REPO_URL`, `GITLAB_USERNAME` and `GITLAB_TOKEN` (scope `write_repository`)
+   exist; `.gitlab-ci.yml` then publishes the same website there.
 
 ---
 

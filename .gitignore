@@ -34,6 +34,7 @@ CLAUDE.local.md
 *.html
 !_extensions/**/*.html
 !/_book/**/*.html
+!/site/*.html
 # theme/*.html are source includes (e.g. mathjax-config.html), not rendered output:
 !theme/*.html
 

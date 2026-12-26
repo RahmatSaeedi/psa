@@ -1,0 +1,71 @@
+name: publish
+
+# Publishes the built book that is committed in _book/ as the website. Nothing is rendered here:
+# readers get exactly the files that tools/build_all.py built and checked. After changing the text,
+# rebuild _book/ and commit it, or the website stays as it was.
+#
+#   mirror   copies main to GitLab, where .gitlab-ci.yml publishes the same website.
+#            Skipped until the secrets GITLAB_REPO_URL, GITLAB_USERNAME, GITLAB_TOKEN exist.
+#   deploy   GitHub Pages. Turn it on once: Settings > Pages > Source: GitHub Actions.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Mirror repository to GitLab
+        env:
+          GITLAB_REPO_URL: ${{ secrets.GITLAB_REPO_URL }}
+          GITLAB_USERNAME: ${{ secrets.GITLAB_USERNAME }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$GITLAB_REPO_URL" ] || [ -z "$GITLAB_USERNAME" ] || [ -z "$GITLAB_TOKEN" ]; then
+            echo "::notice::GitLab mirror skipped: its three secrets are not set."
+            exit 0
+          fi
+          git remote add gitlab "$GITLAB_REPO_URL"
+          BASIC_AUTH="$(printf '%s:%s' "$GITLAB_USERNAME" "$GITLAB_TOKEN" | base64 | tr -d '\n')"
+          echo "::add-mask::$BASIC_AUTH"
+          git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force gitlab "HEAD:refs/heads/main"
+          git -c "http.extraHeader=AUTHORIZATION: Basic ${BASIC_AUTH}" push --force --tags gitlab
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Assemble the website
+        run: sh site/assemble.sh _site
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
