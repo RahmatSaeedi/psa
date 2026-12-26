@@ -1,0 +1,11 @@
+2: energy of water and wall 453 J; added 0.704 L; air instead 1.097 MJ
+1: n1 234.065 n2 234.056 share 0.004 % rate 0.025 NL/h; gauge fell 4.67 %;
+    tight gauge 5.720
+   us 0.261 %
+2: PT 12.87 bar, head 2.5 m 0.245, stress 65.58 MPa; share 0.279
+   volume .6 m3 water 0.354 L shell 0.349 L
+3: 80 joints: n for 8 bad 24, for 4 bad 42; with n = 8 miss 8 bad 0.4129
+   bad 8, n 23: 0.0570
+   bad 8, n 24: 0.0490
+   bad 4, n 41: 0.0520
+   bad 4, n 42: 0.0467

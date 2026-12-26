@@ -1,0 +1,9 @@
+hoop stress 62.50 MPa at 10 bar
+dD  2.0 mm: rigid 0.3750, chi 4.2318, ratio 0.0717, bending 4.5, outer 67.0
+    MPa
+dD  5.0 mm: rigid 0.9375, chi 4.2318, ratio 0.1792, bending 11.2, outer 73.7
+    MPa
+dD 10.0 mm: rigid 1.8750, chi 4.2318, ratio 0.3584, bending 22.4, outer 84.9
+    MPa
+wall 16 mm, dD 5: hoop 31.25, rigid 0.4688, chi 0.5290, bending 9.6 MPa
+published pipe: chi 1.0460, bending 70.10 MPa (page: 70.11)

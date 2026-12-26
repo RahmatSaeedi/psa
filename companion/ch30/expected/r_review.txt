@@ -1,0 +1,37 @@
+ward, beds, a, flow, mean, variance
+  emergency        10 0.3315  10  33.15 221.61
+  intensive care   10 0.8500  15 127.50 286.88
+  high dependency  10 0.6800  10  68.00 217.60
+  neonatal         15 0.2291   1   3.44   2.65
+  children         35 0.1543   2  10.80  18.27
+  medicine         50 0.2210   5  55.25 215.20
+  surgery          45 0.0850   5  19.12  87.50
+  maternity        25 0.0425   5   5.31  25.43
+recovery 28 instead of 24: main 980.6 L/min, 54.8 Nm3/h, bore with 25 %
+    32.44 mm
+4.20 at the interface: bed, ring whole 4.153, worst cut 4.120, losses 0.047
+    and 0.080
+set 4.20: bed, ring whole 4.002, worst cut 3.967, losses 0.048 and 0.083
+set 3.98: bed, ring whole 3.780, worst cut 3.743, losses 0.050 and 0.087
+set 2 for the bed 3.930, for 3.80 in the network 3.95; losses x 1.15:
+    0.0925, set 2 3.942
+valve that opens at no difference: gap 0.05 at 4.00 and 0.07 at 3.98
+main at 1221 L/min in 35 mm: 50.5 Pa per m of equivalent length
+main at 1221 L/min in 42 mm: 19.9 Pa per m of equivalent length
+Colebrook from 0.02 at Re 6.769e+04: 0.01984, 0.01986, 0.01986
+local exponent of f in Re: 30000: -0.229, 45000: -0.218, 68000: -0.207
+by hand, exponent 1.8: offer 0.658; reserve 1.66; split 320; quarter 0.287
+ring by hand: F(425) -0.36e6, F(430) 0.64e6, root 427
+visible leak, 378 L, 2 h, u(T) 0.5 K: 9.8 L/h; example 3: 2.1 kPa
+molar mass over air 1.11: 0.040 bar -> 0.044 bar
+tank 9.57 Nm3 at 54.6 Nm3/h: 10.5 min; pipes from 4.05: 8.0 s
+set 2 at 3.98: largest loss 0.13 bar, 16.6 years
+ICU branch 35 instead of 28: saves 0.0087 bar; outbreak main 1191 + 316 -
+    65 = 1442
+example 1, five beds with 60: 15 mm loses 25.4 kPa; with the exponent 1.8
+    26.4 kPa
+tank by hand, 315 K: gas 9.58 Nm3 (design 9.57); after the event 6.59 bar;
+    cylinders 29.0 h
+ex 6: largest loss for three sources and 4.3 bar 0.05; with 3.80 in the
+    network 4.35 bar
+example 2, the two ways to b: 5.033e+06 and 5.018e+06

@@ -1,0 +1,9 @@
+n at start 123.08 mol; at 40 min 59.36 mol; left the vessel 63.73
+valve: flow = 0.3740 mol/(min bar) x P; at start 2.2441 mol/min = 0.03740 
+    mol/s = 3.018 Nm3/h
+area under P, 0 to 40 min: left 186.389, right 155.324, trapezoid 170.856, 
+    exact 170.385 bar min
+trapezoid error +0.472 (+0.28 %); estimate h^2/12 (P'(40)-P'(0)) = +0.472; 
+    with 5 min +0.118
+gas from the area: 63.90 mol; mean pressure 4.260 bar; plain mean of the ends 
+    4.447

@@ -1,0 +1,23 @@
+% Chapter 38, lesson a: six stages and what enters the plant at each of them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=23mm, minimum height=14mm}]
+  \node[blk]  (a) at (135mm,0) {پیش‌\\راه‌اندازی};
+  \node[blkB] (b) at (108mm,0) {نخستین\\راه‌اندازی};
+  \node[blkB] (c) at (81mm,0)  {وارسی\\کارکرد};
+  \node[blkA] (d) at (54mm,0)  {رسیدن به\\حالت پایا};
+  \node[blkA] (e) at (27mm,0)  {آزمون عملکرد\\و یکپارچه};
+  \node[blkWarn] (f) at (0,0)  {آزادسازی\\برای سرویس};
+  \foreach \p/\q in {a/b,b/c,c/d,d/e,e/f} \draw[flow] (\p)--(\q);
+  \node[note] (na) at (135mm,19mm) {کنترل و ابزار\\با ولتاژ کم};
+  \node[note] (nb) at (108mm,19mm) {برق اصلی،\\حرکت و فشار};
+  \node[note] (nc) at (81mm,19mm)  {اکسیژن،\\خطای ساختگی};
+  \node[note] (nd) at (54mm,19mm)  {کار\\پیوسته};
+  \node[note] (ne) at (27mm,19mm)  {بار کامل};
+  \node[note] (nf) at (0,19mm)     {بیمار};
+  \foreach \p in {a,b,c,d,e,f} \draw[flowinfo] (n\p)--(\p);
+  \draw[c5, line width=1.4pt] (13.5mm,-14mm)--(13.5mm,13mm);
+  \node[note, text=cInk, anchor=north] at (13.5mm,-15mm) {شیر رو به بخش‌های دارای بیمار، بسته و قفل؛\\فقط با امضای شخص مجاز باز می‌شود};
+  \node[note, anchor=north] at (94mm,-10mm) {میان هر دو مرحله: مدرک نوشته‌شده};
+\end{tikzpicture}}
+\end{document}

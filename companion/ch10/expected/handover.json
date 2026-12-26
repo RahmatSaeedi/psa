@@ -1,0 +1,66 @@
+{
+  "shared_sites_m1": {
+    "value": 2.78001,
+    "unit": "mmol/g",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "number of strong sites; laboratory sample of fully lithium-exchanged LSX, 303 K, fitted to the pure isotherms in NIST ISODB (Zanota et al. 2011)",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "shared_sites_m2": {
+    "value": 2.18171,
+    "unit": "mmol/g",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "number of ordinary sites; laboratory sample of fully lithium-exchanged LSX, 303 K, fitted to the pure isotherms in NIST ISODB (Zanota et al. 2011)",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "shared_sites_n2_b1": {
+    "value": 0.52229,
+    "unit": "1/bar",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "N2 on strong sites; laboratory sample of fully lithium-exchanged LSX, 303 K, fitted to the pure isotherms in NIST ISODB (Zanota et al. 2011)",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "shared_sites_n2_b2": {
+    "value": 0.0341,
+    "unit": "1/bar",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "N2 on ordinary sites; laboratory sample of fully lithium-exchanged LSX, 303 K, fitted to the pure isotherms in NIST ISODB (Zanota et al. 2011)",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "shared_sites_o2_b": {
+    "value": 0.03659,
+    "unit": "1/bar",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "O2 on both kinds of sites; laboratory sample of fully lithium-exchanged LSX, 303 K, fitted to the pure isotherms in NIST ISODB (Zanota et al. 2011)",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "selectivity_measured_near_air_4bar": {
+    "value": 5.0812,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "81.8 % N2, 4 bar, 303 K, measured mixture; same sample",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "selectivity_shared_sites_near_air_4bar": {
+    "value": 5.55439,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same state, predicted from pure isotherms",
+    "source": "companion/ch10/mixture_thermo.py"
+  },
+  "oxygen_lost_from_surface_isothermal": {
+    "value": 25.2732,
+    "unit": "%",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "of the O2 fed; cycle of ch09 (A-001, A-004) at 303 K, one temperature",
+    "source": "companion/ch10/mixture_thermo.py"
+  }
+}

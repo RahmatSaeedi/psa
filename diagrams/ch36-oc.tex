@@ -1,0 +1,17 @@
+% Chapter 36, lesson h: chance of an all-clean sample against the share of bad welds, N = 40.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=51, ymin=0, ymax=105, xtick={0,10,20,30,40,50},
+      ytick={0,5,25,50,64.45,75,100}, yticklabels={0,5,25,50,64.5,75,100}, xlabel={سهم جوش‌های معیوب از ۴۰ جوش (درصد)}, ylabel={احتمال دیده نشدن عیب (درصد)}]
+    \addplot[s1] table[col sep=comma, x=p, y=n4] {data/ch36-oc.csv};
+    \addplot[s2] table[col sep=comma, x=p, y=n12] {data/ch36-oc.csv};
+    \addplot[s3] table[col sep=comma, x=p, y=n28] {data/ch36-oc.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(10,64.45)};
+    \draw[sLimit] (axis cs:0,64.45)--(axis cs:10,64.45); \draw[sLimit] (axis cs:10,0)--(axis cs:10,64.45);
+    \node[anchor=west] at (axis cs:14,55) {۴ جوش بازرسی‌شده};
+    \node[anchor=west] at (axis cs:12.3,22) {۱۲ جوش};
+    \draw[cInkB, line width=0.4pt] (axis cs:4.2,12)--(axis cs:20,14) node[anchor=west] {۲۸ جوش};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 44, lesson h: probability of enough capacity against the bed diameter.
+\input{_preamble}
+\input{data/ch44-marks}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=68mm, xmin=0.45, xmax=1.0, ymin=0, ymax=104,
+      xlabel={قطر هر بستر (متر)}, ylabel={احتمال رسیدن به تقاضا (درصد)}, x tick label style={/pgf/number format/fixed},
+      ytick={0,20,40,60,80,95}]
+    \addplot[s1] table[col sep=comma, x=d, y=now] {data/ch44-diameter.csv};
+    \addplot[s2] table[col sep=comma, x=d, y=both] {data/ch44-diameter.csv};
+    \legend{دانسته‌های امروز, پس از آزمون ظرفیت و ثبت تقاضا}
+    \draw[sLimit] (axis cs:0.45,95)--(axis cs:1.0,95);
+    \fill[cInk] (axis cs:0.5,\YP) circle (1.8pt);
+    \draw[cInkB, line width=0.5pt] (axis cs:0.5,\YP)--(axis cs:0.5,44) node[anchor=south, text=cInk] {طرح نخست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

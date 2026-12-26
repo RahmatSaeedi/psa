@@ -1,0 +1,16 @@
+% Chapter 33: lesson h: strain of the outer surface in the guided bend test.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1mm, y=1mm]
+  \fill[cFill] (0,0) circle[radius=16]; \draw[cInkB, line width=0.7pt] (0,0) circle[radius=16];
+  \fill[c1!18] (-24,30)--(-24,0) arc[start angle=180, end angle=360, radius=24]--(24,30)--(16,30)--(16,0) arc[start angle=360, end angle=180, radius=16]--(-16,30)--cycle;
+  \draw[cInkB, line width=0.7pt] (-24,30)--(-24,0) arc[start angle=180, end angle=360, radius=24]--(24,30)--(16,30)--(16,0) arc[start angle=360, end angle=180, radius=16]--(-16,30)--cycle;
+  \draw[c5, line width=1.8pt] (0,-24) +(230:0) arc[start angle=270, end angle=315, radius=24]; \draw[c5, line width=1.8pt] (0,-24) arc[start angle=270, end angle=225, radius=24];
+  \draw[sLimit] (-20,30)--(-20,0) arc[start angle=180, end angle=360, radius=20]--(20,30);
+  \draw[dimline] (-16,0)--(16,0) node[midway, above] {$D_f$};
+  \draw[dimline] (16,22)--(24,22); \node[anchor=west] at (25,22) {$d_b$};
+  \draw[cInkB, line width=0.4pt] (15.5,-18.3)--(34,-20) node[anchor=west, align=right] {سطح بیرونی: کشیده می‌شود};
+  \draw[cInkB, line width=0.4pt] (19.8,2)--(34,6) node[anchor=west, align=right] {صفحه میانی: طول ثابت};
+  \node at (0,8) {قالب};
+\end{tikzpicture}}
+\end{document}

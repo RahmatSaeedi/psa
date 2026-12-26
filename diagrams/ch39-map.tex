@@ -1,0 +1,16 @@
+% Chapter 39, map: the eight questions between a reading and a decision.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=13mm}]
+  \node[blk]  (a) at (114mm,0) {مشخصات محصول:\\کدام حدها؟};
+  \node[blkA] (b) at (76mm,0)  {ناخالصی از ورودی\\تا محصول};
+  \node[blkA] (c) at (38mm,0)  {آب و\\نقطه برفک};
+  \node[blkC] (d) at (0,0)     {نمونه‌برداری};
+  \node[blkD] (e) at (0,-25mm)    {حاشیه محافظ};
+  \node[blkD] (f) at (38mm,-25mm) {پذیرش و رد\\نادرست};
+  \node[blkD] (g) at (76mm,-25mm) {فاصله زمانی\\آزمون‌ها};
+  \node[blkB] (h) at (114mm,-25mm){تصمیم آزادسازی};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+\end{tikzpicture}}
+\end{document}

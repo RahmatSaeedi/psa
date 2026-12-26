@@ -1,0 +1,7 @@
+8^(2/7) = 1.81145;  T2 = 558.2 K = 285.0 C
+T2 with cp from tables: 553.8 K = 280.6 C
+mean cp of the tables from T1 to T2 (R ln r / ln(T2/T1)): 29.50
+volume ratio V1/V2 = 4.416 (isothermal 8)
+pressure if V falls to 1/8 adiabatically: 18.4 P1
+doubling the pressure: T x 1.2190; 35 C -> 102 C
+expansion 8 -> 1 bar from 35 C: 170.1 K = -103 C

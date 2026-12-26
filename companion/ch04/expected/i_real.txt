@@ -1,0 +1,10 @@
+van der Waals O2: a 0.1382 Pa m6/mol2, b 31.86 cm3/mol; RT at 20 C 2437.4 
+    J/mol; a/RT 56.70 cm3/mol; b - a/RT -24.84
+first-order Z at 6 bar 0.9939; at 150 bar 0.847
+van der Waals Z: 6 bar 0.9939, 150 bar 0.891
+NIST Z of O2: 6 bar 0.9959, 150 bar 0.9362, 200 bar 0.9391; N2 150 bar 1.0205,
+     200 bar 1.0518
+smallest Z of O2: 0.9357 at 164 bar; of N2: 0.9940 at 48 bar
+40 L at 150 bar absolute, 20 C: ideal 246.2 mol = 5.52 Nm3; real 262.9 mol = 
+    5.89 Nm3; 6.8 % more; mass 8.41 kg
+molar volume at 150 bar, ideal: 162 cm3/mol

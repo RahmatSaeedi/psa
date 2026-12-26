@@ -1,0 +1,22 @@
+% Chapter 6, lesson h: pressure gradient of the bed against velocity, and the weight of the beads.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=76mm, xmin=0, xmax=0.36, ymin=0, ymax=9,
+      xtick={0,0.05,0.1,0.15,0.2,0.24,0.3}, xticklabels={0,0.05,0.1,0.15,0.2,0.24,0.3}, ytick={0,2,4,6,8},
+      restrict y to domain=0:9,
+      xlabel={سرعت ظاهری (متر بر ثانیه)}, ylabel={گرادیان فشار (کیلوپاسکال بر متر)}]
+    \addplot[s3, restrict x to domain=0:0.35] table[col sep=comma, x=u, y=visc] {data/ch06-ergun.csv};
+    \addplot[s1] table[col sep=comma, x=u, y=sum] {data/ch06-ergun.csv};
+    \draw[sLimit] (axis cs:0,6.15)--(axis cs:0.36,6.15);
+    \draw[cRule, line width=0.6pt, densely dashed] (axis cs:0.24,0)--(axis cs:0.24,6.15);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c5] coordinates {(0.2402,6.15)};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c1] coordinates {(0.147,2.69)};
+    \node[anchor=south west] at (axis cs:0.005,6.2) {وزن دانه‌ها در هر متر مکعب بستر};
+    \node[anchor=west] at (axis cs:0.156,2.6) {قطر ۶۰ سانتی‌متر};
+    \node[anchor=west] at (axis cs:0.252,5.55) {آغاز سیال‌شدن بستر};
+    \node[anchor=north west] at (axis cs:0.27,1.8) {جمله گران‌رو};
+    \node[anchor=south east] at (axis cs:0.268,7.6) {رابطه ارگون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

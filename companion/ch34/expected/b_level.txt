@@ -1,0 +1,10 @@
+inner surface 8.72 m2, straight length 2.086 m; cylinder 6.55
+oil at the limit on the whole vessel: 1.92 g
+patch 0.25 m2: 138.0 mg/m2 (capture 0.8); without capture 110.4
+2u with balance 0.3 mg: 8.5 mg/m2; patch 0.01 m2: 212 mg/m2
+with u(capture) 0.08: 2u = 29; upper end 167 mg/m2
+mean of 8.7 m2 at 60 and 0.02 m2 at 3000: 66.7 mg/m2
+mesh wire 0.5 pitch 1.0 mm: 3.14 m2 per m2; two sheets on 0.785 m2: 4.93 m2
+mesh wire 0.4 pitch 1.1: 2.285
+oxygen partial pressure: product 0.93 x 6 = 5.58; air 0.2095 x 6 = 1.26 bar;
+    delivery tank 0.93 x 8 = 7.44 bar

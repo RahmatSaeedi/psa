@@ -1,0 +1,14 @@
+dry air 10 mol/s, one stage: ideal 72.77 kW, with eta 0.75: 97.02 kW
+outlet temperature with eta: 641.5 K = 368 C
+T rise ideal 250.0, real 333.4 K
+volume flow at inlet: 0.25621 m3/s = 922 m3/h = 807 Nm3/h
+from volume: P1 V 3.5 (r^2/7 - 1) = 72.77 kW
+CPI 75: V = 0.16174 m3/s = 582 m3/h, P1 = 99.97 kPa, P2 = 961.8 kPa, r = 9.621
+  r^(2/7) = 1.9095; ideal power 51.47 kW; efficiency 81.06 %
+  the same with 14.7 psi at the inlet: 81.57 %
+  isothermal power 36.61 kW = 57.6 % of the input
+  at 20 C: 6.634 mol/s, 9.57 kJ/mol; ideal 7.76
+  specific power 6.54 kW per m3/min; 0.1091 kWh/m3
+inlet filter -3 kPa: flow -3.0 %, work per mol +2.0 %, power -1.1 %
+outlet +0.5 bar: flow +0.0 %, work per mol +3.9 %, power +3.9 %
+inlet +10 K: flow -3.1 %, work per mol +3.2 %, power -0.0 %

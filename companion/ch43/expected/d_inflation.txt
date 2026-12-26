@@ -1,0 +1,9 @@
+20 years of prices: factor 2.653, mean 5.00 %; min -6.811, max 26.419
+2023 and 2024 together 0.8906; 1/that 1.1228
+real 8 %, inflation 5 %: nominal 13.40 %
+year 10: 1000 of today = 1628.9 nominal; back 463.2; real 463.2
+1000 at year 10 with the nominal rate by mistake: 284.4; a(real) 8.5595;
+    a(nominal) 6.3311; mixed / right 0.740
+electricity of offer 2: right 327667, nominal route 327667, mixed 242361
+growth 3 %: ratio x 0.95370, effective rate 4.854 %, a_g 10.4826, ratio 1.225
+electricity difference 42739 -> 52342, change 9602

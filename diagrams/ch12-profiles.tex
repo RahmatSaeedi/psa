@@ -1,0 +1,21 @@
+% Chapter 12, lesson g: loading along the bed at five times (numerical bed).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=0, xmax=1.0, ymin=0, ymax=1.18,
+      xtick={0,0.2,0.4,0.6,0.8,1}, ytick={0,0.25,0.5,0.75,1}, yticklabel style={/pgf/number format/fixed}, xticklabel style={/pgf/number format/fixed},
+      xlabel={فاصله از ورودی (متر)}, ylabel={نسبت بارگذاری نیتروژن، $\xi$}]
+    \addplot[s1] table[col sep=comma, x=z, y=t5] {data/ch12-profiles.csv};
+    \addplot[s1] table[col sep=comma, x=z, y=t10] {data/ch12-profiles.csv};
+    \addplot[s1] table[col sep=comma, x=z, y=t15] {data/ch12-profiles.csv};
+    \addplot[s1] table[col sep=comma, x=z, y=t20] {data/ch12-profiles.csv};
+    \addplot[s1] table[col sep=comma, x=z, y=t25] {data/ch12-profiles.csv};
+    \node[anchor=south] at (axis cs:0.15,1.02) {$5\ \mathrm{s}$};
+    \node[anchor=south] at (axis cs:0.32,1.02) {$10\ \mathrm{s}$};
+    \node[anchor=south] at (axis cs:0.48,1.02) {$15\ \mathrm{s}$};
+    \node[anchor=south] at (axis cs:0.65,1.02) {$20\ \mathrm{s}$};
+    \node[anchor=south] at (axis cs:0.81,1.02) {$25\ \mathrm{s}$};
+    \draw[cRule] (axis cs:0,0.5)--(axis cs:1,0.5);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

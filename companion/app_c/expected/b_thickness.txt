@@ -1,0 +1,8 @@
+S = min(2/3 x 235, 5/12 x 360) = 150.0 MPa
+required: shell E 0.85: 3.937 mm; seamless head: 3.344 mm
+needed plate: shell 5.34, head 5.11 mm; bought 8
+least delivered 7.6, formed head 6.8; end of life 6.6 and 5.8
+static pressure at end of life: shell 16.72, head 17.30 bar
+head membrane stress x/a, meridional, hoop: 0.0 63.0 63.0; 0.5 56.8 43.7;
+    0.8 45.4 3.5; 1.0 31.5 -63.0
+hoop zero at x/a = 0.8165

@@ -1,0 +1,8 @@
+1: Kabul, meter for 5.0 bar gauge at 91 kPa (5.91 abs), 25 C, now 5.0 gauge at
+     81.5 kPa (5.815), 10 C: 1.0179, 30.0 -> 30.54
+2: nitrogen reads 0.8, gas of 99.5 reads 98.2: slope 0.97889; raw 93.0 -> 
+    94.188
+   u: gas 0.10, readings 0.15: 0.2314
+3: ultrasonic 95.0 -> 87.15; handheld in gas saturated 10 C at 91 kPa: y_w 
+    0.01347
+   89.6 wet -> dry 90.82

@@ -1,0 +1,13 @@
+% Chapter 18. Data: companion/ch18/better.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=3000, ymin=0.98, ymax=1.3, xtick={0,980,1790,3000}, xticklabels={دریا,هرات\\$980$,کابل\\$1790$,$3000$},
+      xticklabel style={align=center, text=cInkB}, ytick={1,1.05,1.1,1.15,1.2,1.25,1.3}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={ارتفاع (متر)}, ylabel={انرژی ویژه نسبت به سطح دریا}]
+    \addplot[s1] table[col sep=comma, x=h, y=psa] {data/ch18-altitude.csv};
+    \addplot[s4] table[col sep=comma, x=h, y=vpsa] {data/ch18-altitude.csv};
+    \node[anchor=south east] at (axis cs:1900,1.18) {واحد فشاری}; \node[anchor=south west] at (axis cs:2100,1.03) {واحد خلأ};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

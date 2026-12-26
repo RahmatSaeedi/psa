@@ -1,0 +1,12 @@
+% Chapter 21: lesson d: share of each input in the variance of the compressor flow
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y/\s/\lab/\num in {30/69.1/{مصرف اکسیژن}/{۶۹ درصد}, 20/30.7/{بازیابی}/{۳۱ درصد}, 10/0.4/{دمای هوا}/{حدود ۰٫۱ درصد}, 0/0.4/{فشار هوا}/{حدود ۰٫۱ درصد}}{
+    \fill[c1!65] (0,\y mm) rectangle (\s mm*1.2,\y mm+6mm);
+    \node[anchor=east] at (-2mm,\y mm+3mm) {\lab};
+    \node[anchor=west] at (\s mm*1.2+1.5mm,\y mm+3mm) {\num};
+  }
+  \draw[cInkB, line width=0.6pt] (0,-2mm)--(0,38mm);
+\end{tikzpicture}}
+\end{document}

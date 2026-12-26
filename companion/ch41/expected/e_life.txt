@@ -1,0 +1,13 @@
+mean life 1000000 cycles of 60 s = 694.4 days = 22.82 months
+Gamma(1 + 1/3) = 0.8930; t0 = 25.55 months
+failed at the mean life: Weibull 0.5094, exponential 0.6321
+F( 3.0) = 0.0016  hazard 0.0016/month  exponential F 0.1232
+F( 6.0) = 0.0129  hazard 0.0065/month  exponential F 0.2312
+F(12.0) = 0.0984  hazard 0.0259/month  exponential F 0.4090
+F(18.0) = 0.2951  hazard 0.0583/month  exponential F 0.5457
+F(22.8) = 0.5094  hazard 0.0936/month  exponential F 0.6321
+one in ten failed at 12.07 months
+next month, given 3 / 18 months survived: Weibull 0.0022 / 0.0597, exponential
+    0.0429
+4 valves: mean first failure 14.37 months; 4^(1/3) = 1.5874
+at least one of 4 in 12 months: 0.3393

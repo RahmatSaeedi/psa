@@ -1,0 +1,9 @@
+1.08^15 = 3.1722; 1.08^-15 = 0.3152; a = 8.5595
+r 0.03: half value after 23.45 yr; a(15) 11.9379; a(inf) 33.33
+r 0.08: half value after 9.01 yr; a(15) 8.5595; a(inf) 12.50
+r 0.15: half value after 4.96 yr; a(15) 5.8474; a(inf) 6.67
+purchase -75000, upkeep -51357, electricity 42739; sum -83618
+payments through the year: factor 1.0395
+  sum with that factor -83958
+NIST Handbook 135: a(3 %, 25) 17.413, a(3 %, 15) 11.938; ours 17.413, 11.938
+108 next year -> 100.00; 1000 in 15 yr -> 315.2

@@ -1,0 +1,17 @@
+molar volume at 1 atm: 0 C 22.4140, 15 C 23.6448, 20 C 24.0551, 25 C 24.4654 
+    L/mol
+1 Nm3/h = 0.012393 mol/s = 44.615 mol/h; O2 1.4276 kg/h
+1 Nm3/h = 16.667 L/min at 0 C, 17.887 L/min at 20 C, 1 atm
+10 L/min at 20 C, 1 atm = 0.5591 Nm3/h = 0.006929 mol/s
+1 ft3/min = 1.6990 m3/h (same T and P); ft3/min at 60 F, 1 atm = 1.6075 Nm3/h
+pressure         bar        kPa        atm        psi       mmHg      cmH2O
+1 bar              1        100    0.98692     14.504     750.06     1019.7
+1 kPa           0.01          1  0.0098692    0.14504     7.5006     10.197
+1 atm         1.0132     101.33          1     14.696        760     1033.2
+1 psi       0.068948     6.8948   0.068046          1     51.715     70.307
+1 mmHg     0.0013332    0.13332  0.0013158   0.019337          1     1.3595
+1 cmH2O   0.00098067   0.098067 0.00096784   0.014223    0.73556          1
+4 bar gauge at 0.805 atm outside: 4.816 bar absolute; at 1 atm 5.013
+b = 1 1/atm = 0.009869 1/kPa = 0.98692 1/bar
+1 kWh = 3.6 MJ = 3412.1 Btu; 1 hp = 0.7457 kW; 1 lb = 0.4536 kg
+0.5 kWh/Nm3 = 40.3 kJ/mol

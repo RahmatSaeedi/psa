@@ -1,0 +1,26 @@
+% Chapter 30, lesson d: the ring in normal service and with one section closed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \ox/\t in {0/حالت عادی,72/قطعه گره‌های ۱ و ۲ بسته است}{
+    \begin{scope}[xshift=\ox mm]
+      \node[font=\small\bfseries] at (26mm,18mm) {\t};
+      \foreach \x/\y/\n in {8/0/1,8/-28/2,46/-28/3,46/0/4}{
+        \node[circle, draw=cInk, fill=white, inner sep=1.6pt] (n\ox\n) at (\x mm,\y mm) {\footnotesize $\n$};}
+      \draw[flow, line width=1.6pt] (-9mm,0)--(n\ox1);
+      \draw[flow] (n\ox2)--++(0,-9mm) node[below] {$35$};
+      \draw[flow] (n\ox3)--++(0,-9mm) node[below] {$115$};
+      \draw[flow, c2] (n\ox4)--++(0,9mm) node[above, text=c2] {$700$};
+    \end{scope}}
+  \draw[flow, c1, line width=1.3pt] (n01)--node[left] {$424$} (n02);
+  \draw[flow, c1, line width=1.3pt] (n02)--node[above] {$388$} (n03);
+  \draw[flow, c1, line width=1.3pt] (n03)--node[right] {$273$} (n04);
+  \draw[flow, c1, line width=1.3pt] (n01)--node[above] {$427$} (n04);
+  \draw[c5, line width=1.3pt, dash pattern=on 3pt off 2pt] (n721)--node[font=\large, text=c5] {$\times$} (n722);
+  \draw[flow, c1, line width=0.8pt] (n723)--node[above] {$35$} (n722);
+  \draw[flow, c1, line width=1.0pt] (n724)--node[right] {$150$} (n723);
+  \draw[flow, c1, line width=2.0pt] (n721)--node[above] {$850$} (n724);
+  \node[note] at (26mm,-49mm) {فشار آخرین تخت: $4.15$ بار};
+  \node[note] at (98mm,-49mm) {فشار آخرین تخت: $4.13$ بار};
+\end{tikzpicture}}
+\end{document}

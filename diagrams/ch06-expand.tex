@@ -1,0 +1,18 @@
+% Chapter 6, lesson d: pressure along the 32 mm line, constant density against expanding gas.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=70mm, xmin=0, xmax=1.25, ymin=3, ymax=6.2,
+      xtick={0,0.25,0.5,0.75,1}, xticklabels={0,0.25,0.5,0.75,1}, ytick={3,4,5,6},
+      xlabel={کسر طی‌شده از مجموع ضریب‌های افت خط}, ylabel={فشار مطلق (بار)}]
+    \addplot[s2] table[col sep=comma, x=s, y=lin] {data/ch06-expand.csv};
+    \addplot[s1] table[col sep=comma, x=s, y=p] {data/ch06-expand.csv};
+    \node[anchor=west] at (axis cs:1.01,4.21) {چگالی ثابت};
+    \node[anchor=west] at (axis cs:1.01,3.66) {گاز منبسط‌شونده};
+    \node[anchor=south west, note] at (axis cs:0.03,4.75) {سرعت: $52\ \mathrm{m/s}$};
+    \draw[cRule, line width=0.4pt] (axis cs:0.09,5.02)--(axis cs:0.02,5.93);
+    \node[anchor=north east, note] at (axis cs:0.86,3.7) {سرعت: $85\ \mathrm{m/s}$};
+    \draw[cRule, line width=0.4pt] (axis cs:0.86,3.55)--(axis cs:0.985,3.66);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

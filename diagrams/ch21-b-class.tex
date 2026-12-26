@@ -1,0 +1,16 @@
+% Chapter 21: lesson b: which class is this input?
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=43mm, minimum height=12mm}]
+  \node[blk] (q1) at (0,0)      {آیا طبیعت یا محل\\آن را تعیین می‌کند؟};
+  \node[blk] (q2) at (0,-19mm)  {آیا سندی الزام‌آور\\آن را خواسته است؟};
+  \node[blk] (q3) at (0,-38mm)  {آیا گروه آن را آگاهانه\\از میان چند گزینه برگزیده؟};
+  \node[blkC] (c) at (-68mm,0)     {محدودیت\\طراحی با آن سازگار می‌شود};
+  \node[blkA] (r) at (-68mm,-19mm) {الزام\\فقط صاحب سند تغییرش می‌دهد};
+  \node[blkD] (d) at (-68mm,-38mm) {تصمیم\\با ثبت دلیل تغییر می‌کند};
+  \node[blkB] (a) at (0,-57mm)     {فرض\\باید سنجیده یا جایگزین شود};
+  \foreach \u/\v in {q1/c,q2/r,q3/d}{\draw[flow] (\u)--(\v) node[midway,above=0.5mm] {بله};}
+  \draw[flow] (q1)--(q2) node[midway,right=1mm] {نه}; \draw[flow] (q2)--(q3) node[midway,right=1mm] {نه};
+  \draw[flow] (q3)--(a) node[midway,right=1mm] {نه};
+\end{tikzpicture}}
+\end{document}

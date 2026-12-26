@@ -1,0 +1,15 @@
+conductivity hidden in 6700-5 T0 at 20 C: 24.1 W/(m K)
+rho c hidden in the thin-plate coefficient: 7.83 MJ/(m3 K); a = 3.08 mm2/s
+thick plate, Q = 950 J/mm, centre line, 20 C start:
+  t =  4.0 s  T =  1588.1 C
+  t =  8.0 s  T =   804.0 C
+  t = 12.0 s  T =   542.7 C
+  t = 20.0 s  T =   333.6 C
+  t(800) = 8.04 s
+  t(500) = 13.07 s
+cooling rate at 650 C: 63.3 K/s
+spread sqrt(4 a t) at 8 s: 9.9 mm; at 13.1 s: 12.7 mm
+energy to heat and melt 1 mm3: 7.81e-6 (700 x 1480 + 270000) = 10.2 J
+peak 1500 C and 720 C, line source: 4.38, 6.37 mm;
+  moving source: 4.00, 6.07 mm; v r/4a = 1.03, 1.50
+  line source with rho c = 4.98 MJ/(m3 K): 5.50, 7.99 mm

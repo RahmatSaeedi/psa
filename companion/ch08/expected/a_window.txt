@@ -1,0 +1,6 @@
+O-O distance 0.2629 nm
+ring of  4: centres 0.372, free 0.102 nm
+ring of  6: centres 0.526, free 0.256 nm
+ring of  8: centres 0.687, free 0.417 nm
+ring of 12: centres 1.016, free 0.746 nm
+N2 / O2 diameter 1.052

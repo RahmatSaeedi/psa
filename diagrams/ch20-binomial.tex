@@ -1,0 +1,17 @@
+% Chapter 20, lesson c: number of beds of 28 that use oxygen at one moment, each with probability 1/4.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=68mm, xmin=-0.7, xmax=17.7, ymin=0, ymax=0.215,
+      xtick={0,2,...,16}, ytick={0,0.05,0.1,0.15,0.2}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={تعداد تخت‌هایی که هم‌زمان اکسیژن می‌گیرند}, ylabel={احتمال}]
+    \addplot[ybar, bar width=4.2mm, bar shift=0pt, fill=c1!45, draw=c1] table[col sep=comma, x=j, y=p] {data/ch20-binomial.csv};
+    \draw[s2] (axis cs:7,0) -- (axis cs:7,0.187);
+    \node[anchor=south] at (axis cs:7,0.187) {میانگین: $7$};
+    \draw[sLimit] (axis cs:8.417,0) -- (axis cs:8.417,0.15);
+    \node[anchor=south west] at (axis cs:8.4,0.15) {قاعده بخش: $50.5$ لیتر بر دقیقه};
+    \draw[s5] (axis cs:13.5,0) -- (axis cs:13.5,0.075);
+    \node[anchor=south, align=center] at (axis cs:14,0.075) {بیش از $13$ تخت:\\در $0.4$ درصد لحظه‌ها};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

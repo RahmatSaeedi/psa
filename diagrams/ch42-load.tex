@@ -1,0 +1,19 @@
+% Chapter 42, lesson b: purity of the healthy plant against product flow.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=108mm, height=70mm, xmin=0, xmax=16, ymin=83, ymax=95,
+      xtick={0,4,8,12,16}, xlabel={افزایش دبی محصول (درصد دبی مبنا)}, ylabel={خلوص (درصد)}]
+    \addplot[s1, mark=*, mark size=1.5pt] table[col sep=comma, x=x, y=y] {data/ch42-load.csv};
+    \addplot[sLimit] table[col sep=comma, x=x, y=y] {data/ch42-floor.csv};
+    \draw[c2, line width=1.1pt, <->] (axis cs:1,91.45) -- (axis cs:1,93.6);
+    \fill[c2] (axis cs:1,91.3) circle (1.5mm);
+    \fill[c3] (axis cs:8,91.18) circle (1.5mm);
+    \node[note, text=cInk, anchor=south west] at (axis cs:8.2,91.3) {الف};
+    \node[note, text=cInk, anchor=north] at (axis cs:1,91.0) {ب};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.25,90.75) {باقی‌مانده};
+    \node[note, text=cInk, anchor=west] at (axis cs:16.3,87.3) {واحد سالم};
+    \node[note, anchor=west] at (axis cs:16.3,83.9) {کمترین\\مقدار ممکن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

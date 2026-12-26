@@ -1,0 +1,18 @@
+shift (s)  p(3s)   mean wait   p(2s)  mean wait
+   0   0.00270    370.4   0.04550    22.0
+   1   0.02278     43.9   0.16001     6.2
+   2   0.15866      6.3   0.50003     2.0
+   3   0.50000      2.0   0.84135     1.2
+limits from 12 readings, 3 s: false alarm per reading 0.0149 (drawn 0.0150);
+   at least one in 36 months 0.28 (known mean and s: 0.09)
+limits from 24 readings 0.0074, from 60 0.0042
+specific energy at 10 C against 40 C, same pressures, no vapour: 0.904
+mean 132.2, s 1.23, limits 128.5 and 135.9 Wh/Nm3
+first point over the control limit: month 26; first point over 140: month
+   41; true mean over 140: month 41
+months 13-48: 132.4 132.3 130.4 133.1 132.8 135.6 133.0 132.9 135.0 134.0
+   135.3 133.9 135.0 136.4 136.3 135.9 134.6 137.0 136.8 138.0 137.7 139.2
+   138.0 138.6 139.6 137.5 138.8 139.0 142.8 140.2 141.6 141.9 140.9 139.5
+   143.4 141.8
+first year: 134.1 134.3 132.5 131.4 131.0 132.4 131.0 130.5 132.7 132.6
+   133.1 131.2

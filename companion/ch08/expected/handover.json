@@ -1,0 +1,26 @@
+{
+  "outer_lithium_per_mass": {
+    "value": 2.6455,
+    "unit": "mmol/g",
+    "note": "lithium ions at sites III of dry Li-LSX (32 per cell), per gram of crystal",
+    "tag": "computed",
+    "source": "companion/ch08/zeolite_forces.py",
+    "retrieved": "2026-12-24"
+  },
+  "crystal_density_lilsx": {
+    "value": 1337.5,
+    "unit": "kg/m3",
+    "note": "density of a dry Li-LSX crystal, cell edge of Li-X",
+    "tag": "computed",
+    "source": "companion/ch08/zeolite_forces.py",
+    "retrieved": "2026-12-24"
+  },
+  "water_mass_fraction_at_outer_sites": {
+    "value": 0.04766,
+    "unit": "kg/kg",
+    "note": "one water molecule at each site III, mass of water per mass of dry crystal",
+    "tag": "computed",
+    "source": "companion/ch08/zeolite_forces.py",
+    "retrieved": "2026-12-24"
+  }
+}

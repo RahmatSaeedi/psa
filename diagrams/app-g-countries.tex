@@ -1,0 +1,24 @@
+% Appendix G, lesson g: how far the evidence reaches in each country.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{cell/.style={blk, minimum width=33mm, minimum height=14mm, font=\footnotesize},
+           yes/.style={cell, draw=c3, fill=c3!12}, part/.style={cell, draw=c2, fill=c2!12},
+           none/.style={cell, draw=cRule, fill=white, dash pattern=on 3pt off 2pt}}
+  \node at (106mm,14mm) {قانون چارچوب};
+  \node at (69mm,14mm) {استاندارد ملی موضوع};
+  \node at (32mm,14mm) {اجباری بودن آن};
+  \node[anchor=east] at (150mm,0) {ایران};
+  \node[anchor=east] at (150mm,-18mm) {تاجیکستان};
+  \node[anchor=east] at (150mm,-36mm) {افغانستان};
+  \node[yes]  at (106mm,0) {متن خوانده شد};
+  \node[part] at (69mm,0) {فقط جلد سه سند\\دیده شد};
+  \node[none] at (32mm,0) {وارسی نشده};
+  \node[yes]  at (106mm,-18mm) {متن تا ژوئن ۲۰۲۶\\خوانده شد};
+  \node[none] at (69mm,-18mm) {یافت نشد};
+  \node[none] at (32mm,-18mm) {وارسی نشده};
+  \node[part] at (106mm,-36mm) {فقط توضیح نهاد\\خوانده شد};
+  \node[none] at (69mm,-36mm) {یافت نشد};
+  \node[none] at (32mm,-36mm) {وارسی نشده};
+\end{tikzpicture}}
+\end{document}

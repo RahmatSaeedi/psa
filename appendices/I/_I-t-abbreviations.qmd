@@ -1,0 +1,98 @@
+<!-- Written by companion/app_i/glossary_i.py; do not edit. -->
+
+| کوته‌نوشت | انگلیسی | فارسی | فصل |
+|----------:|----------------------------------:|:------------------------------|:------:|
+| [ANSI]{.ltr} | [American National Standards Institute]{.ltr} | مؤسسه استاندارد ملی آمریکا | — |
+| [ARL]{.ltr} | [average run length]{.ltr} | میانگین زمان تا هشدار | ۴۱ |
+| [ASME]{.ltr} | [American Society of Mechanical Engineers]{.ltr} | انجمن مهندسان مکانیک آمریکا | — |
+| [ASQA]{.ltr} | [Afghanistan Standard and Quality Authority]{.ltr} | اداره ملی استاندارد و کیفیت افغانستان | — |
+| [ASTM]{.ltr} | [ASTM International]{.ltr} | سازمان استاندارد مواد و آزمون | — |
+| [ATS]{.ltr} | [automatic transfer switch]{.ltr} | کلید انتقال خودکار | ۲۳ |
+| [BOM]{.ltr} | [bill of material]{.ltr} | فهرست قطعات و مواد | ۳۲ |
+| [BPVC]{.ltr} | [Boiler and Pressure Vessel Code]{.ltr} | آیین‌نامه دیگ و مخزن تحت فشار | — |
+| [BSF]{.ltr} | [bed size factor]{.ltr} | ضریب اندازه بستر | ۱۵ |
+| [CCF]{.ltr} | [common-cause failure]{.ltr} | خرابی با علت مشترک | ۲۳ |
+| [CE]{.ltr} | [carbon equivalent]{.ltr} | کربن معادل | ۳۳ |
+| [CGA]{.ltr} | [Compressed Gas Association]{.ltr} | انجمن گاز فشرده آمریکا | — |
+| [Co]{.ltr} | [Courant number]{.ltr} | عدد کورانت | ۷ |
+| [CRF]{.ltr} | [capital recovery factor]{.ltr} | ضریب بازیافت سرمایه | ۲ |
+| [CSS]{.ltr} | [cyclic steady state]{.ltr} | حالت پایای چرخه‌ای | ۱۴ |
+| [CT]{.ltr} | [current transformer]{.ltr} | ترانسفورماتور جریان | ۳۸ |
+| [CUSUM]{.ltr} | [cumulative sum chart]{.ltr} | نمودار جمع انباشته | ۴۱ |
+| [DN]{.ltr} | [nominal size]{.ltr} | اندازه نامی | [E]{.ltr} |
+| [DU]{.ltr} | [dangerous undetected failure]{.ltr} | خرابی خطرناک پنهان | ۲۸ |
+| [EIGA]{.ltr} | [European Industrial Gases Association]{.ltr} | انجمن اروپایی گازهای صنعتی | — |
+| [EN]{.ltr} | [European Standard]{.ltr} | استاندارد اروپایی | — |
+| [EU]{.ltr} | [European Union]{.ltr} | اتحادیه اروپا | — |
+| [FAD]{.ltr} | [free air delivery]{.ltr} | هوای آزاد تحویلی | ۲۴ |
+| [FAT]{.ltr} | [factory acceptance test]{.ltr} | آزمون پذیرش در کارخانه | ۳۶ |
+| [FAU]{.ltr} | [faujasite]{.ltr} | فوجاسیت | ۸ |
+| [FEA]{.ltr} | [finite element analysis]{.ltr} | تحلیل اجزای محدود | ۳۱ |
+| [FiO2]{.ltr} | [fraction of inspired oxygen]{.ltr} | کسر اکسیژن هوای دمی | ۱ |
+| [FMEA]{.ltr} | [failure mode and effects analysis]{.ltr} | تحلیل حالت‌های خرابی و آثار آن‌ها | [F]{.ltr} |
+| [HAZ]{.ltr} | [heat-affected zone]{.ltr} | ناحیه متأثر از گرما | ۳۳ |
+| [HAZOP]{.ltr} | [hazard and operability study]{.ltr} | مطالعه خطر و قابلیت بهره‌برداری | ۴۰ |
+| [HTM]{.ltr} | [Health Technical Memorandum]{.ltr} | یادداشت فنی خدمات درمان بریتانیا | — |
+| [HV]{.ltr} | [Vickers hardness]{.ltr} | سختی ویکرز | — |
+| [IAST]{.ltr} | [ideal adsorbed solution theory]{.ltr} | نظریه محلول جذب‌شده ایدئال | ۱۰ |
+| [IEC]{.ltr} | [International Electrotechnical Commission]{.ltr} | کمیسیون بین‌المللی الکتروتکنیک | — |
+| [IRR]{.ltr} | [internal rate of return]{.ltr} | نرخ بازده داخلی | ۴۳ |
+| [ISA]{.ltr} | [International Society of Automation]{.ltr} | انجمن بین‌المللی خودکارسازی | — |
+| [ISO]{.ltr} | [International Organization for Standardization]{.ltr} | سازمان بین‌المللی استانداردسازی | — |
+| [ITP]{.ltr} | [inspection and test plan]{.ltr} | برنامه بازرسی و آزمون | ۳۶ |
+| [LCC]{.ltr} | [life-cycle cost]{.ltr} | هزینه چرخه عمر | ۴۳ |
+| [LDF]{.ltr} | [linear driving force]{.ltr} | نیروی محرک خطی | ۱۱ |
+| [LiLSX]{.ltr} | [lithium form of low-silica X zeolite]{.ltr} | زئولیت ایکس کم‌سیلیس با کاتیون لیتیم | — |
+| [LOI]{.ltr} | [loss on ignition]{.ltr} | افت سرخ شدن | ۱۹ |
+| [LOPA]{.ltr} | [layer of protection analysis]{.ltr} | تحلیل لایه‌های حفاظتی | ۴۰ |
+| [LOX]{.ltr} | [liquid oxygen]{.ltr} | اکسیژن مایع | ۲ |
+| [LSX]{.ltr} | [low-silica X zeolite]{.ltr} | زئولیت ایکس کم‌سیلیس | — |
+| [LTA]{.ltr} | [Linde type A framework]{.ltr} | چارچوب زئولیت نوع آ | — |
+| [LUB]{.ltr} | [length of unused bed]{.ltr} | طول بی‌استفاده بستر | ۱۲ |
+| [MAWP]{.ltr} | [maximum allowable working pressure]{.ltr} | بیشترین فشار کاری مجاز | ۳۱ |
+| [MDT]{.ltr} | [mean down time]{.ltr} | میانگین زمان توقف | ۲۳ |
+| [MGPS]{.ltr} | [medical gas pipeline system]{.ltr} | شبکه گاز پزشکی | ۱ |
+| [MPPS]{.ltr} | [most penetrating particle size]{.ltr} | پرنفوذترین اندازه | ۲۴ |
+| [MT]{.ltr} | [magnetic particle examination]{.ltr} | آزمون ذرات مغناطیسی | ۳۳ |
+| [MTBF]{.ltr} | [mean time between failures]{.ltr} | میانگین زمان کار میان دو خرابی | ۲۳ |
+| [MTTR]{.ltr} | [mean time to repair]{.ltr} | میانگین زمان تعمیر | ۲۳ |
+| [NC]{.ltr} | [normally closed]{.ltr} | بسته در حالت عادی | ۲۵ |
+| [NDE]{.ltr} | [nondestructive examination]{.ltr} | آزمون غیرمخرب | ۳۳ |
+| [NIST]{.ltr} | [National Institute of Standards and Technology]{.ltr} | مؤسسه ملی استاندارد و فناوری آمریکا | — |
+| [NO]{.ltr} | [normally open]{.ltr} | باز در حالت عادی | ۲۵ |
+| [NPV]{.ltr} | [net present value]{.ltr} | ارزش فعلی خالص | ۴۳ |
+| [NVR]{.ltr} | [non-volatile residue]{.ltr} | باقی‌مانده نافرار | ۳۴ |
+| [OC]{.ltr} | [operating characteristic curve]{.ltr} | منحنی مشخصه نمونه‌گیری | ۳۵ |
+| [ODE]{.ltr} | [ordinary differential equation]{.ltr} | معادله دیفرانسیل معمولی | ۷ |
+| [P&ID]{.ltr} | [piping and instrumentation diagram]{.ltr} | نمودار لوله‌کشی و ابزار دقیق | [E]{.ltr} |
+| [PDE]{.ltr} | [partial differential equation]{.ltr} | معادله دیفرانسیل جزئی | ۷ |
+| [PE]{.ltr} | [protective conductor]{.ltr} | هادی حفاظتی | ۲۹ |
+| [PFD]{.ltr} | [probability of failure on demand]{.ltr} | احتمال خرابی هنگام نیاز | ۲۳ |
+| [PI]{.ltr} | [proportional-integral controller]{.ltr} | کنترل‌کننده تناسبی-انتگرالی | ۲۸ |
+| [PLC]{.ltr} | [programmable logic controller]{.ltr} | کنترل‌کننده منطقی برنامه‌پذیر | ۲۸ |
+| [POD]{.ltr} | [probability of detection]{.ltr} | احتمال آشکارسازی | ۳۶ |
+| [PQR]{.ltr} | [procedure qualification record]{.ltr} | سابقه تأیید دستورالعمل | ۳۳ |
+| [PSA]{.ltr} | [pressure swing adsorption]{.ltr} | جذب سطحی با نوسان فشار | ۱۴ |
+| [PT]{.ltr} | [liquid penetrant examination]{.ltr} | آزمون مایع نافذ | ۳۳ |
+| [PWHT]{.ltr} | [post-weld heat treatment]{.ltr} | عملیات حرارتی پس از جوش | ۳۳ |
+| [RAST]{.ltr} | [real adsorbed solution theory]{.ltr} | نظریه محلول جذب‌شده واقعی | ۱۰ |
+| [RCD]{.ltr} | [residual-current device]{.ltr} | کلید جریان باقی‌مانده | ۲۹ |
+| [rms]{.ltr} | [root-mean-square value]{.ltr} | مقدار مؤثر | ۲۹ |
+| [RPN]{.ltr} | [risk priority number]{.ltr} | عدد اولویت خطر | [F]{.ltr} |
+| [RSS]{.ltr} | [root sum of squares]{.ltr} | ریشه مجموع مربع‌ها | ۳۲ |
+| [RT]{.ltr} | [radiographic examination]{.ltr} | پرتونگاری | ۳۳ |
+| [RTD]{.ltr} | [resistance thermometer]{.ltr} | دماسنج مقاومتی | ۲۷ |
+| [SI]{.ltr} | [International System of Units]{.ltr} | دستگاه بین‌المللی یکاها | — |
+| [SMAW]{.ltr} | [shielded metal arc welding]{.ltr} | جوشکاری قوس با الکترود روکش‌دار | ۳۳ |
+| [t8/5]{.ltr} | [cooling time]{.ltr} | زمان سرد شدن | ۳۳ |
+| [UNDP]{.ltr} | [United Nations Development Programme]{.ltr} | برنامه توسعه سازمان ملل | — |
+| [UPS]{.ltr} | [uninterruptible power supply]{.ltr} | منبع برق بی‌وقفه | ۲۹ |
+| [UT]{.ltr} | [ultrasonic examination]{.ltr} | آزمون فراصوتی | ۳۳ |
+| [VPSA]{.ltr} | [vacuum pressure swing adsorption]{.ltr} | جذب سطحی با نوسان فشار و خلأ | ۱۸ |
+| [VSA]{.ltr} | [vacuum swing adsorption]{.ltr} | جذب سطحی با نوسان خلأ | ۱۸ |
+| [VSD]{.ltr} | [variable-speed drive]{.ltr} | محرک دور متغیر | ۲۴ |
+| [WHO]{.ltr} | [World Health Organization]{.ltr} | سازمان جهانی بهداشت | — |
+| [WPQ]{.ltr} | [welder performance qualification]{.ltr} | تأیید صلاحیت جوشکار | ۳۳ |
+| [WPS]{.ltr} | [welding procedure specification]{.ltr} | دستورالعمل جوش | ۳۳ |
+
+: کوته‌نوشت‌ها به ترتیب الفبای لاتین {#tbl-app-i-abbr}

@@ -1,0 +1,9 @@
+0.24 bar at 110 % flow -> 0.1983 (n=2), 0.2182 (n=1)
+0.20 bar at 85 % flow  -> 0.2768 (n=2), 0.2353 (n=1)
+analyser: drift 0.15 %/month, allowed 1.0, uncertainty 0.4 -> 4.00 months
+power per bar at 8 bar abs: isentropic 8.01 %, isothermal 6.05 %
+DOE rule 1 % per 2 psi = 7.25 % per bar
+filter: 30 kW, 0.10 per kWh, 730.5 h/month: 175.5 per bar and month
+price 150, rise 0.05 bar/month: change after 5.85 months, at +0.292 bar
+cost per month then 51.31; at 12 months 65.16; at 3 months 63.17
+extra electricity in one interval 150.0

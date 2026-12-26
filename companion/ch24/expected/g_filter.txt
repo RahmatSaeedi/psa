@@ -1,0 +1,19 @@
+most penetrating drop 0.087 um, penetration 9.4805e-05
+d 0.01 um: diffusion 0.8407, interception 0.0005, both 0.0450, inertia 0.0000,
+     sum 0.8862; slip 3.640; penetration 2.266e-21
+d 0.03 um: diffusion 0.2517, interception 0.0045, both 0.0379, inertia 0.0000,
+     sum 0.2941; slip 1.789; penetration 1.407e-07
+d 0.10 um: diffusion 0.0876, interception 0.0461, both 0.0383, inertia 0.0022,
+     sum 0.1743; slip 1.225; penetration 8.714e-05
+d 0.13 um: diffusion 0.0715, interception 0.0753, both 0.0392, inertia 0.0053,
+     sum 0.1913; slip 1.173; penetration 3.504e-05
+d 0.30 um: diffusion 0.0386, interception 0.3376, both 0.0431, inertia 0.0456,
+     sum 0.4650; slip 1.075; penetration 1.471e-11
+d 1.00 um: diffusion 0.0167, interception 2.2946, both 0.0514, inertia 0.4821,
+     sum 2.8449; slip 1.023; penetration 5.357e-67
+4 c L / (pi d_f (1-c)) = 53.64; Ku 0.7158
+dry drop of the layer 2338 Pa = 23 mbar at 0.1 m/s
+U 0.05 m/s: most penetrating 0.105 um, penetration 2.544e-06
+U 0.1 m/s: most penetrating 0.087 um, penetration 9.481e-05
+U 0.2 m/s: most penetrating 0.076 um, penetration 1.252e-03
+ten layers that each stop half: 0.00098

@@ -1,0 +1,19 @@
+% Chapter 34, lesson d: water vapour in the vessel gas while it dries; the flow is stopped from 200 to 215 min.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, ymode=log, width=122mm, height=72mm, xmin=0, xmax=244, ymin=0.07, ymax=16,
+     xtick={0,30,60,90,120,150,180,210,240}, ytick={0.1,1,10}, yticklabels={$0.1$,$1$,$10$},
+     xlabel={زمان خشک کردن (دقیقه)}, ylabel={بخار آب در گاز مخزن (گرم بر متر مکعب)}]
+    \fill[cInk!12] (axis cs:200,0.07) rectangle (axis cs:215,16);
+    \node[anchor=north, align=center] at (axis cs:207,14) {گاز بسته،\\۱۵ دقیقه};
+    \addplot[s2] table[col sep=comma, x=t, y=pocket] {data/ch34-dry.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=good] {data/ch34-dry.csv};
+    \addplot[sLimit, domain=0:244] {0.377};
+    \node[anchor=south west] at (axis cs:2,0.41) {حد پذیرش: نقطه شبنم ۳۰ درجه زیر صفر};
+    \node[anchor=north] at (axis cs:62,6.2) {سطح هنوز خیس است};
+    \node[anchor=south east, align=center] at (axis cs:199,0.45) {آب پنهان\\در یک گوشه};
+    \node[anchor=north east] at (axis cs:199,0.135) {همه‌جا خشک است};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

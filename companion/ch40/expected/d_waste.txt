@@ -1,0 +1,16 @@
+feed 253.7, waste 233.7 m3/h, oxygen in waste 0.1478; feed O2 53.14, product 
+    O2 18.60, waste O2 34.54
+waste/product 11.68
+recovery 0.25: waste O2 0.1665, flow 335
+recovery 0.35: waste O2 0.1478, flow 234
+recovery 0.5: waste O2 0.1180, flow 158
+recovery 0.7: waste O2 0.0746, flow 107
+air needed for 0.195: 762 m3/h = 6.35 per h
+air 720: steady 0.1944, time to 0.195: 23.9 min, time constant 7.5 min
+air 60: steady 0.1604, time to 0.195: 8.6 min, time constant 24.5 min
+air 0: steady 0.1478, time to 0.195: 8.2 min, time constant 30.8 min
+partial pressure in Kabul of waste gas: 0.1190 atm = 0.119 of sea level air; 
+    19.5 % in Kabul: 0.1570; normal air in Kabul 0.1687
+compressor also draws from the room: O2 = 0.1889 at 720, -0.1508 at 60; limit 
+    needs 1015 m3/h
+exhaust outside, leak of the whole product: 0.2289

@@ -1,0 +1,9 @@
+parts: pressure 0.0893 %, temperature 0.2438 %; us = 0.2597 %
+= 46.7 NL; in 12 h 3.89 NL/h; doubled 7.8
+time for 15.0 NL/h at k = 2: 6.22 h
+temperature good to 0.1 K: us 0.1017 %, time 2.44 h
+retest 24 h: lost 0.415 %, fall 32.8 mbar, 3.10 NL/h; U 0.519 %; top 0.934 %
+smallest leak told from the errors: 1 h 93.3, 12 h 7.8, 24 h 3.9 NL/h
+time to accept a leak of 3.1 NL/h: 7.8 h
+one thermometer reading 1 K wrong: share 0.35 %, both: 0.014 %
+retest rate bound 7.0 NL/h

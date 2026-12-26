@@ -1,0 +1,6 @@
+permeability 3.425e-09 m2; D_P = 47.6 m2/s at 1 bar; L^2/D_P = 21.0 ms
+cell 2 cm: explicit limit dz^2/(2 D_P) = 4.20 microseconds
+cell 1 cm: 1.05 microseconds
+pressure difference for u = 0.04 m/s: 210 Pa
+three cells, w = 1: 1.3846 1.1538 1.0769
+gain 0.6154 = inflow 0.6154

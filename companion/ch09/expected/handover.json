@@ -1,0 +1,50 @@
+{
+  "langmuir_n2_qmax": {
+    "value": 2.5971,
+    "unit": "mmol/g",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "powder of US 5,258,058, 23 C",
+    "source": "companion/ch09/equilibrium.py"
+  },
+  "langmuir_n2_b": {
+    "value": 0.9869,
+    "unit": "1/atm",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "powder of US 5,258,058, 23 C",
+    "source": "companion/ch09/equilibrium.py"
+  },
+  "working_capacity_n2_isothermal": {
+    "value": 0.8628,
+    "unit": "mmol/g",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "LiLSX, air, 5 to 0.8 atm N2, 23 C (A-001, A-004)",
+    "source": "companion/ch09/equilibrium.py"
+  },
+  "working_capacity_n2_with_heat": {
+    "value": 0.6616,
+    "unit": "mmol/g",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same cycle, no heat loss (A-001, A-004)",
+    "source": "companion/ch09/equilibrium.py"
+  },
+  "bed_temperature_swing": {
+    "value": 13.6283,
+    "unit": "K",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same cycle, no heat loss, gas heat neglected (A-004)",
+    "source": "companion/ch09/equilibrium.py"
+  },
+  "selectivity_n2_o2_23C": {
+    "value": 11.2852,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "LiLSX granules, ratio of the two Langmuir constants",
+    "source": "companion/ch09/equilibrium.py"
+  }
+}

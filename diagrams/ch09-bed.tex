@@ -1,0 +1,26 @@
+% Chapter 9, lesson h: the bed at the end of adsorption: used, transfer zone, unused.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!55] (0,0) rectangle (62mm,16mm);
+  \shade[left color=c1!55, right color=c1!8] (62mm,0) rectangle (92mm,16mm);
+  \fill[c1!8] (92mm,0) rectangle (110mm,16mm);
+  \draw[cInkB, line width=0.8pt, rounded corners=1pt] (0,0) rectangle (110mm,16mm);
+  \draw[flow] (-14mm,8mm)--(-1mm,8mm); \draw[flow] (111mm,8mm)--(124mm,8mm);
+  \node[anchor=south] at (-8mm,9mm) {خوراک}; \node[anchor=south] at (118mm,9mm) {محصول};
+  \node[align=center] at (31mm,8mm) {در تعادل با خوراک};
+  \node[align=center, font=\footnotesize] at (77mm,8mm) {ناحیه\\انتقال جرم};
+  \node[align=center, font=\footnotesize] at (101mm,8mm) {بی‌استفاده};
+  \begin{scope}[shift={(0,-34mm)}]
+    \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(0,27mm);
+    \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(116mm,0);
+    \draw[s1] (0,22mm)--(62mm,22mm) .. controls (72mm,22mm) and (80mm,8mm) .. (92mm,8mm)--(110mm,8mm);
+    \draw[sLimit] (0,8mm)--(92mm,8mm);
+    \draw[dimline] (20mm,8.4mm)--(20mm,21.6mm);
+    \node[anchor=west] at (21mm,15mm) {ظرفیت کاری};
+    \node[anchor=north, text=cInkB] at (31mm,7.5mm) {بارگذاری پس از احیا};
+    \node[anchor=north, text=cInkB] at (56mm,-1mm) {فاصله از ورودی بستر};
+    \node[anchor=south, rotate=90, text=cInkB] at (-1mm,13mm) {بارگذاری نیتروژن};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

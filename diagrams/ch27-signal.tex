@@ -1,0 +1,23 @@
+% Chapter 27, lesson a: the 4 to 20 mA scale with its live zero.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=5.6mm, y=1mm, font=\small]
+  \fill[c5!14] (0,0) rectangle (3.6,8);
+  \fill[c5!14] (21,0) rectangle (23,8);
+  \fill[c3!16] (4,0) rectangle (20,8);
+  \draw[cInkB, line width=0.6pt] (0,0) rectangle (23,8);
+  \foreach \i in {0,4,8,12,16,20}{\draw[cInkB] (\i,0)--(\i,-2); \node[anchor=north] at (\i,-2.2) {$\i$};}
+  \node[anchor=west] at (23.4,-5) {جریان ($\mathrm{mA}$)};
+  \foreach \i/\p in {4/0,8/25,12/50,16/75,20/100}{\draw[cInkB] (\i,8)--(\i,10); \node[anchor=south] at (\i,10) {$\p$};}
+  \node[anchor=west] at (21.4,13) {اکسیژن ($\%$)};
+  \node at (12,4) {بازه اندازه‌گیری};
+  \node at (1.8,4) {خرابی};
+  \node[font=\footnotesize] at (22,4) {خرابی};
+  \draw[flowinfo] (0,22)--(0,9);
+  \node[anchor=south west, align=right] at (-1,22) {سیم پاره:\\$0\ \mathrm{mA}$};
+  \draw[flowinfo] (18.72,22)--(18.72,9);
+  \node[anchor=south, align=center] at (18.72,22) {$18.72\ \mathrm{mA}$\\یعنی $92\,\%$};
+  \draw[flowinfo] (4,22)--(4,16);
+  \node[anchor=south, align=center] at (5,22) {صفر زنده};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 45: air. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=30mm, minimum height=16mm] (c) at (108mm,0) {کمپرسور\\پلاک \mbox{$510\ \mathrm{m^3/h}$}};
+  \node[blkB, minimum width=30mm, minimum height=16mm] (d) at (62mm,0) {خنک‌کن، خشک‌کن\\و فیلتر};
+  \node[blkC, minimum width=30mm, minimum height=16mm] (b) at (0,0) {دو بستر};
+  \draw[flow, line width=2.6pt] (146mm,0) -- node[note, above=2mm] {هوای بیرون\\\mbox{$\geq476\ \mathrm{m^3/h}$}} (c);
+  \draw[flow, line width=2.6pt] (c) -- node[note, above=2mm] {} (d);
+  \draw[flow, line width=2.6pt] (d) -- node[note, above=2mm] {هوای خشک 345\\\mbox{($455\ \mathrm{m^3/h}$ بیرون)}} (b);
+  \draw[flow] (d.south) -- ++(0,-10mm) node[note, below] {آب جداشده، روز گرم: \mbox{$3.7\ \mathrm{kg/h}$}\\و هوای نشت و تخلیه};
+  \draw[flow, line width=2.3pt] (b.south) -- ++(0,-10mm) node[note, below] {پسماند 310؛ در آن 39.8 اکسیژن};
+  \draw[flow, line width=.8pt] (b.west) -- node[note, above=2mm] {محصول 35\\در آن 32.6 اکسیژن} ++(-34mm,0);
+  \node[note] at (70mm,-31mm) {همه دبی‌های بدون واحد به \mbox{$\mathrm{Nm^3/h}$} هستند. اکسیژن ورودی 72.3 است.};
+\end{tikzpicture}}
+\end{document}

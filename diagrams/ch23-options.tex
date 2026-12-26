@@ -1,0 +1,17 @@
+% Chapter 23: lesson d: hours per year without the design demand, six ways to divide the plant
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, ybar, bar width=12mm, xmin=0.4, xmax=6.6, ymin=0, ymax=1050,
+      xtick={1,...,6}, xticklabels={{$1\times100$},{$2\times50$},{$3\times33$},{$2\times100$},{$3\times50$},{$4\times33$}}, xticklabel style={font=\small, text=cInk},
+      ytick={0,200,400,600,800,1000}, xlabel={تعداد خط $\times$ ظرفیت هر خط (درصد نیاز)}, ylabel={ساعت کمبود در سال}]
+    \addplot[draw=c5, fill=c5!22, bar shift=0pt] coordinates {(1,305.3) (2,600.0) (3,884.4)};
+    \addplot[draw=c3, fill=c3!30, bar shift=0pt] coordinates {(4,10.6) (5,31.2) (6,60.9)};
+    \node[anchor=south] at (axis cs:1,310) {$305$}; \node[anchor=south] at (axis cs:2,605) {$600$};
+    \node[anchor=south] at (axis cs:3,889) {$884$}; \node[anchor=south] at (axis cs:4,16) {$11$};
+    \node[anchor=south] at (axis cs:5,37) {$31$}; \node[anchor=south] at (axis cs:6,66) {$61$};
+    \node[anchor=west] at (axis cs:0.5,980) {بدون افزونگی};
+    \node[anchor=center] at (axis cs:5,260) {یک خط اضافه ($N+1$)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

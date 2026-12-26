@@ -1,0 +1,3 @@
+example 2: recovery 0.3392; feed 776.78 Nm3/h; at 95 kW e 1.5833, per O2 
+    1.7210
+example 2 check: waste 716.78 Nm3/h, O2 out 162.718, in 162.718

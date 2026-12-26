@@ -1,0 +1,9 @@
+total pressure 6.403 atm; b_N 1.0023, b_O 0.0888 1/atm; c = 263.5, c_N = 205.8
+     mol/m3
+q_N 1.870, q_O 0.0465 mol/kg behind the front; pure O2 0.830 mol/kg
+N2 in 1 m3 of bed: gas 80.2 mol, zeolite 1178 mol, ratio 14.7
+velocity in the voids 0.513 m/s, gas alone crosses the bed in 1.95 s
+gas inside the pellets, left out: (1-eps_b) eps_p c_F = 41.4 mol per m3 of 
+    bed; t_st would grow by 1.01 s
+N2 fed per m2 and second: 41.15 mol
+at 5 atm and 0.79 atm of N2 (1 atm of air): c = 41.15 mol/m3

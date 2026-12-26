@@ -1,0 +1,7 @@
+28 x 0.9: area 76.6 mm2, I 7042 mm4, weight 6.72 N/m
+span 2 m: sag 1.70 mm, stress 6.7 MPa
+span 4 m: sag 27.13 mm, stress 26.7 MPa
+alpha 1.692e-05  40 m, 57 K: 38.6 mm; offset 3.03 m
+held at both ends 113 MPa; buckles at 26.6 MPa (2 m), reached after 13 K;
+    clamps closer than 0.97 m stop the wave, force on the ends 8.7 kN
+E 117.2 GPa, allowable 41.4 MPa

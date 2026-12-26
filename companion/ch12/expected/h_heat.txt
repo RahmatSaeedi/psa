@@ -1,0 +1,11 @@
+heat of N2 23.64, of O2 14.07 kJ/mol; zeolite 1172 J/(kg K); gas 29.2 J/(mol 
+    K)
+hand: rise 22.9 K; q_N 1.600, q_O 0.0526 mol/kg at 319.1 K; c 244.6 mol/m3
+  t_st 26.31 s, minus 2.57 s: 23.75 s
+  first round, loadings at 23 C: 28.3 K
+cells, no heat to the wall: rise 23.7 K; t(y=1%) 23.99 s; y at 26 s 0.490, at 
+    28 s 0.701; closure -8.7e-11
+  c_s 1000: t(y=1%) 23.40 s
+  c_s 1200: t(y=1%) 24.07 s
+  150 cells: 23.96 s
+same program without heat: 28.04 s (formula 28.02)

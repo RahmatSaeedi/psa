@@ -1,0 +1,17 @@
+% Chapter 20, summary: the flows that were called "the demand", each with its own meaning.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cRule, line width=0.6pt] (0,0)--(132mm,0);
+  \foreach \x/\q/\h/\c/\t in {
+     2/19.1/9.6/cInkB/{میانگین\\روز عادی},
+     28/33.5/16.8/c2/{تقاضای\\مبنا},
+     54/44.7/22.4/c1/{با رویداد\\۱۵دقیقه‌ای},
+     80/58.4/29.2/c4/{سناریوی\\همه‌گیری},
+     106/111.8/55.9/cMuted/{۲۰۰ تخت ضرب\\در ۱۰ لیتر بر دقیقه}}{
+    \fill[\c!75] (\x mm,0) rectangle (\x mm+22mm,\h mm);
+    \node[anchor=south, font=\small\bfseries] at (\x mm+11mm,\h mm) {$\q$};
+    \node[anchor=north, align=center] at (\x mm+11mm,-1.5mm) {\t};}
+  \node[anchor=west, text=cInkB] at (0,48mm) {جریان ($\mathrm{Nm^3/h}$)};
+\end{tikzpicture}}
+\end{document}

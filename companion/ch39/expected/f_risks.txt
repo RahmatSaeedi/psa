@@ -1,0 +1,19 @@
+  k     A      accepted out   rejected within
+ 0.0   5.00     0.680 %      2.74 %
+ 0.5   4.70     0.369 %      5.37 %
+ 1.0   4.40     0.167 %      9.45 %
+ 1.5   4.10     0.063 %     15.16 %
+ 2.0   3.80     0.019 %     22.51 %
+ 2.5   3.49     0.005 %     31.31 %
+ 3.0   3.19     0.001 %     41.13 %
+1.645 4.010   0.0453 %    17.12 %; all out 2.28 %
+no band: 68.0 and 273.6 of 10000; band: 4.5 and 1712.5; share of the out days 
+    0.299
+ratio of losses above which the band is cheaper: 22.7
+cell 5-5.25: share 1.053 %; k=0 0.4178 -> 0.440; k=1.645 0.0320 -> 0.0336
+cell 5.25-5.5: share 0.601 %; k=0 0.2667 -> 0.160; k=1.645 0.0117 -> 0.0070
+cell 5.5-6: share 0.486 %; k=0 0.1064 -> 0.052; k=1.645 0.0019 -> 0.0009
+cell 6-6.5: share 0.112 %; k=0 0.0189 -> 0.002; k=1.645 0.0001 -> 0.0000
+u 0.3: A 4.51; accepted out 0.027 %; rejected within 5.2 %
+u 0.6: A 4.01; accepted out 0.045 %; rejected within 17.0 %
+known days: posterior 3.88, sd 0.516, risk 0.0150

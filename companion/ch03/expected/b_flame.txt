@@ -1,0 +1,21 @@
+O2 share   equilibrium  complete combustion   simple   (C)   N2 per CH2
+(complete combustion: nan above 3500 K, the end of the gas data)
+ 0.1500       1629            1647            1610            8.50
+ 0.1750       1804            1854            1836            7.07
+ 0.2095       1992            2122            2132            5.66
+ 0.2350       2099            2307            2341            4.88
+ 0.3000       2291            2740            2838            3.50
+ 0.4000       2469             nan            3513            2.25
+ 0.6000       2659             nan            4616            1.00
+ 0.9300       2811             nan            5943            0.11
+ 1.0000       2834             nan            6169            0.00
+simple, air: N2 5.66 mol, heat capacity 99 + 190 J/K; rise 2107 K
+  share of N2 in the heat capacity 0.66
+simple, 23.5 %: N2 4.88 mol, heat capacity 164 + 99
+mean cp from 25 C to 2265 K: CO2 54.7, H2O 44.2, N2 33.4
+mean cp from 25 C to 3107 K: CO2 56.8, H2O 47.6, N2 34.4
+polyethylene in O2: 1 atm 3107 K, 3000 psia 3902 K
+  O2 at 151.3 bar 3577 C
+methane: air 2224 K, O2 3052 K
+burnt gas in pure O2 at 1 atm (mole fractions): H2O 0.264, CO 0.231, CO2 
+    0.155, O2 0.105, OH 0.091, O 0.052, H2 0.052, H 0.049

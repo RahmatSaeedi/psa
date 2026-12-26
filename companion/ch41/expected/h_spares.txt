@@ -1,0 +1,14 @@
+12 pilot valves, 1 per 120 months each, lead 4 months: nu = 0.40
+  taken 0: 0.6703   stock 1: a spare is there 0.6703
+  taken 1: 0.2681   stock 2: a spare is there 0.9384
+  taken 2: 0.0536   stock 3: a spare is there 0.9921
+  taken 3: 0.0072   stock 4: a spare is there 0.9992
+plant waits for the part, no new failures meanwhile: 1: 0.714, 2: 0.946, 3:
+    0.993
+seal kits: 4 valves replaced at 12 months, lead 3 months: nu = 0.1010
+  stock 1: 0.9040
+  stock 2: 0.9952
+  stock 3: 0.9998
+last 3 months before a common service: nu = 0.223: 0.800, 0.979, 0.998
+no plan, failures only: nu = 0.526: 0.591, 0.902, 0.984
+lead time doubled, nu 0.8: 0.4493, 0.8088, 0.9526, 0.9909

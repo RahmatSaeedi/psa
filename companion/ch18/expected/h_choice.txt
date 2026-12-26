@@ -1,0 +1,44 @@
+de 0.3745 (lobe), 0.4354 (isentropic) kWh/Nm3; worth 0.07116 USD/Nm3
+CRF 0.14903; extra capital 0.03062 USD/Nm3
+left before failures 0.04053
+longest mean repair time 60.0 h (lobe), 77.2 h (isentropic)
+repair 12 h: down 0.0060, cost 0.00810, net +0.03243 USD/Nm3, break-even flow
+      10.6 Nm3/h
+repair 24 h: down 0.0120, cost 0.01620, net +0.02433 USD/Nm3, break-even flow
+      14.1 Nm3/h
+repair 48 h: down 0.0240, cost 0.03240, net +0.00813 USD/Nm3, break-even flow
+      42.1 Nm3/h
+repair 240 h: down 0.1200, cost 0.16200, net -0.12147 USD/Nm3, break-even flow
+      inf Nm3/h
+mean flow 20: electricity saved per year 65613 kWh = 12466 USD; extra capital
+      5365 USD
+mean flow 200: electricity saved per year 656126 kWh = 124664 USD; extra
+      capital 53651 USD
+mean flow 20: service 0.01712, left 0.02341 USD/Nm3; longest repair 34.7 h
+  two trains, four machines: left 0.00629, longest repair 97 h, with a common
+      share of 0.1 62 h
+mean flow 200: service 0.00171, left 0.03882 USD/Nm3; longest repair 57.5 h
+  two trains, four machines: left 0.03711, longest repair 234 h, with a common
+      share of 0.1 206 h
+Herat: de 0.4411, worth 0.0838, left 0.0361, longest repair 53.4 h
+sea, VPSA 0.57: de 0.1835, worth 0.0349, left -0.0129, longest repair -19.1 h
+sea, VPSA 0.57, PSA 0.45: de 0.4610, worth 0.0876, left 0.0398, longest repair
+      59.0 h
+the hospital, two trains, Herat (USD/Nm3):
+simulator, design day: V 24.98, load 0.3569, e 0.9549 0.5137; power 0.0838,
+      capital 0.0429, service 0.0137, left 0.0272, failures 0.0045, gain
+      +0.0227 = +4971 USD/yr; longest repair 170 h
+simulator, first year: V 19.06, load 0.2723, e 0.9549 0.5137; power 0.0838,
+      capital 0.0562, service 0.0180, left 0.0096, failures 0.0045, gain
+      +0.0051 = +857 USD/yr; longest repair 85 h
+psi 0.60 and 0.57: V 24.98, load 0.3569, e 0.9549 0.6972; power 0.0490,
+      capital 0.0429, service 0.0137, left -0.0076, failures 0.0045, gain
+      -0.0121 = -2656 USD/yr; longest repair 0 h
+psi 0.45 and 0.57: V 24.98, load 0.3569, e 1.2683 0.6972; power 0.1085,
+      capital 0.0429, service 0.0137, left 0.0519, failures 0.0045, gain
+      +0.0474 = +10375 USD/yr; longest repair 253 h
+price 0.30, flow 20: left 0.06460, longest repair 95.7 h; price 0.10: left
+      -0.01030
+smallest price that pays at flow 20 without failures 0.1275 USD/kWh
+one machine, 24 h: A 0.99404; three in series 0.98221
+price of 0.12 USD/kWh: left 0.01432; of 0.30: longest repair 121 h

@@ -1,0 +1,18 @@
+{
+  "support_load": {
+    "value": 31.61107,
+    "unit": "kPa",
+    "note": "design load on the bed support of the example vessel",
+    "tag": "computed",
+    "source": "companion/ch32/numbers32.py",
+    "retrieved": "2026-12-25"
+  },
+  "support_plate_no_beams": {
+    "value": 14.35074,
+    "unit": "mm",
+    "note": "least thickness of its perforated plate without beams, corrosion not included",
+    "tag": "computed",
+    "source": "companion/ch32/numbers32.py",
+    "retrieved": "2026-12-25"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "product_flow_small_pair": {
+    "value": 33.57,
+    "unit": "Nm3/h",
+    "note": "base case of the simulator, two beds of 0.5 m, 93 % O2; NOT validated for this size",
+    "tag": "computed",
+    "source": "companion/ch17/base_cycle.py",
+    "retrieved": "2026-12-25"
+  }
+}

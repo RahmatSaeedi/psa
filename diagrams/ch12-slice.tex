@@ -1,0 +1,36 @@
+% Chapter 12, lesson a: balance over a slice of the bed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt] (-42mm,0) rectangle (72mm,34mm);
+  \fill[cFill] (0,0.3mm) rectangle (30mm,33.7mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (4mm,5mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (4mm,13mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (4mm,21mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (4mm,29mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (11.5mm,5mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (11.5mm,13mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (11.5mm,21mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (11.5mm,29mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (19mm,5mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (19mm,13mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (19mm,21mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (19mm,29mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (26.5mm,5mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (26.5mm,13mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (26.5mm,21mm) circle (2.6mm);
+    \fill[c1!45, draw=c1, line width=0.3pt] (26.5mm,29mm) circle (2.6mm);
+  \draw[boundary] (0,-3mm) rectangle (30mm,37mm);
+  \draw[flow, line width=1.3pt] (-26mm,17mm)--(-1mm,17mm);
+  \draw[flow, line width=1.3pt] (31mm,17mm)--(56mm,17mm);
+  \node[anchor=south] at (-20mm,19mm) {ورود نیتروژن};
+  \node[anchor=north] at (-20mm,15mm) {$J_{z}$};
+  \node[anchor=south] at (52mm,19mm) {خروج نیتروژن};
+  \node[anchor=north] at (52mm,15mm) {$J_{z+\Delta z}$};
+  \node[anchor=south, align=center] (g) at (-12mm,43mm) {گاز میان دانه‌ها:\\ \mbox{$\varepsilon_b\,c_N$}};
+  \node[anchor=south, align=center] (s) at (44mm,43mm) {روی زئولیت:\\ \mbox{$\rho_b\,q_N$}};
+  \draw[flowinfo] (g.south)--(7.6mm,25mm);
+  \draw[flowinfo] (s.south)--(26.8mm,29mm);
+  \draw[dimline] (0,-7mm)--(30mm,-7mm); \node[anchor=north] at (15mm,-8mm) {$\Delta z$};
+\end{tikzpicture}}
+\end{document}

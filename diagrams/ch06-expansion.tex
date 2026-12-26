@@ -1,0 +1,21 @@
+% Chapter 6, lesson c: sudden expansion, control volume and eddies.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \fill[c1!8] (0,-7mm) rectangle (40mm,7mm) (40mm,-16mm) rectangle (118mm,16mm);
+  \draw[cInkB, line width=0.9pt] (0,7mm)--(40mm,7mm)--(40mm,16mm)--(118mm,16mm) (0,-7mm)--(40mm,-7mm)--(40mm,-16mm)--(118mm,-16mm);
+  \draw[c1, line width=0.7pt, densely dashed] (40mm,7mm) .. controls (62mm,8mm) and (74mm,14mm) .. (88mm,16mm)
+     (40mm,-7mm) .. controls (62mm,-8mm) and (74mm,-14mm) .. (88mm,-16mm);
+  \foreach \y in {-4,0,4}{\draw[flow] (8mm,\y mm)--(30mm,\y mm);}
+  \foreach \y in {-11,-5.5,0,5.5,11}{\draw[flow] (99mm,\y mm)--(109mm,\y mm);}
+  \foreach \s in {1,-1}{
+    \draw[flow, draw=c2] (57mm,\s*11.2mm) arc[start angle=0, end angle={\s*300}, radius=2.6mm];
+    \draw[flow, draw=c2] (70mm,\s*13.6mm) arc[start angle=0, end angle={\s*300}, radius=1.5mm];}
+  \draw[boundary, draw=c4] (41mm,-17.5mm) rectangle (95mm,17.5mm);
+  \node[anchor=south] at (17mm,8mm) {$v_1,\ A_1,\ P_1$};
+  \node[anchor=south] at (107mm,17mm) {$v_2,\ A_2,\ P_2$};
+  \node[anchor=south, note] at (68mm,18mm) {حجم موازنه نیرو};
+  \node[anchor=north, note] at (68mm,-18.5mm) {گردابه‌ها: انرژی جنبشی به گرما تبدیل می‌شود};
+  \draw[cInkB, line width=0.4pt] (57mm,-19mm)--(55mm,-14.5mm);
+\end{tikzpicture}}
+\end{document}

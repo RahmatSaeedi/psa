@@ -1,0 +1,17 @@
+% Chapter 37, lesson f: oxygen on the axis of the waste jet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=10, ymin=10, ymax=22.6, ytick={10,12,14,16,18,19.5,21}, yticklabels={10,12,14,16,18,19.5,21},
+      xlabel={فاصله از دهانه روی محور (متر)}, ylabel={اکسیژن (درصد)}]
+    \addplot[s1] table[col sep=comma, x=x, y=d50] {data/ch37-exhaust.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=d100] {data/ch37-exhaust.csv};
+    \addplot[s3] table[col sep=comma, x=x, y=d200] {data/ch37-exhaust.csv};
+    \draw[sLimit] (axis cs:0,19.5)--(axis cs:10,19.5); \node[anchor=south east] at (axis cs:10,21.05) {خط افقی: مرز ۱۹٫۵ درصد};
+    \draw[cRule, line width=0.6pt] (axis cs:1.89,10)--(axis cs:1.89,19.5) (axis cs:3.78,10)--(axis cs:3.78,19.5) (axis cs:7.56,10)--(axis cs:7.56,19.5);
+    \draw[cInkB, line width=0.4pt] (axis cs:3,17.3)--(axis cs:4.6,17) node[anchor=west] {دهانه ۲۰۰ میلی‌متر}; \fill[c3] (axis cs:3,17.3) circle (1mm);
+    \draw[cInkB, line width=0.4pt] (axis cs:1.5,17.3)--(axis cs:4.6,15) node[anchor=west] {دهانه ۱۰۰ میلی‌متر}; \fill[c2] (axis cs:1.5,17.3) circle (1mm);
+    \draw[cInkB, line width=0.4pt] (axis cs:0.62,16.53)--(axis cs:4.6,12.5) node[anchor=west] {دهانه ۵۰ میلی‌متر}; \fill[c1] (axis cs:0.62,16.53) circle (1mm);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

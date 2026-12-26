@@ -1,0 +1,24 @@
+% Appendix C: what is taken from the plate, and what is left for pressure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=11.5mm, y=1mm]
+  % thickness in mm along x; values of companion/app_c/expected/b_wall.txt
+  \foreach \y/\name in {0/بدنه,-26/عدسی} \node[anchor=east, font=\small\bfseries] at (-0.2,\y+6) {\name};
+  \path[fill=c1!35, draw=c1] (0,0) rectangle (2.58,12);
+  \path[fill=c3!25, draw=c3] (2.58,0) rectangle (7,12);
+  \path[fill=c2!30, draw=c2] (7,0) rectangle (8,12);
+  \path[fill=c1!35, draw=c1] (0,-26) rectangle (2.57,-14);
+  \path[fill=c3!25, draw=c3] (2.57,-26) rectangle (7,-14);
+  \path[fill=c2!30, draw=c2] (7,-26) rectangle (8,-14);
+  \path[fill=cGridline, draw=cInkB] (8,-26) rectangle (10,-14);
+  \node[align=center] at (1.29,6) {لازم برای فشار\\ \mbox{$2.58$}};
+  \node[align=center] at (4.79,6) {اضافه برای خستگی\\ \mbox{$4.42$}};
+  \node[align=center, font=\scriptsize] at (7.5,6) {خوردگی\\ \mbox{$1$}};
+  \node[align=center] at (1.29,-20) {لازم برای فشار\\ \mbox{$2.57$}};
+  \node[align=center] at (4.79,-20) {اضافه برای خستگی\\ \mbox{$4.43$}};
+  \node[align=center, font=\scriptsize] at (7.5,-20) {خوردگی\\ \mbox{$1$}};
+  \node[align=center] at (9,-20) {شکل‌دهی\\ \mbox{$2$}};
+  \draw[dimline] (0,17)--(8,17) node[midway, fill=white] {ضخامت اسمی بدنه \mbox{$8\ \mathrm{mm}$}};
+  \draw[dimline] (0,-31)--(10,-31) node[midway, fill=white] {ورق پیش از شکل‌دهی \mbox{$10\ \mathrm{mm}$}};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 40, lesson c: balance on the plant room.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt, fill=c1!6] (0,0) rectangle (66mm,34mm);
+  \node at (33mm,26mm) {هوای آمیخته اتاق: حجم $V$، کسر اکسیژن $y$};
+  \node[blkC, minimum width=20mm, minimum height=9mm] (leak) at (33mm,8mm) {محل نشت};
+  \draw[flow, draw=c3, line width=1.2pt] (leak.north)--++(0,7mm);
+  \node[anchor=west] at (35mm,16.2mm) {$\dot V_l,\ y_l$};
+  \draw[flow] (92mm,17mm)--(67mm,17mm);
+  \node[anchor=south, align=center] at (81mm,18mm) {هوای تازه\\$\dot V_a,\ y_0$};
+  \draw[flow] (-1mm,17mm)--(-26mm,17mm);
+  \node[anchor=south, align=center] at (-14mm,18mm) {هوای خروجی\\$\dot V_a+\dot V_l,\ y$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,28 @@
+% Chapter 30, lesson e: the window for the set pressure of the second source.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, y=84mm, x=1mm]
+  \draw[->, cInkB] (0,3.62)--(0,4.30); 
+  \foreach \p in {3.7,3.8,3.9,4.0,4.1,4.2}{\draw[cInkB] (-1.2,\p)--(0,\p); \node[anchor=east] at (-1.5,\p) {$\p$};}
+  \node[note, anchor=south] at (0,4.31) {فشار نسبی (بار)};
+  \fill[c5!55] (14,3.7) rectangle (34,3.7804);
+  \fill[c4!45] (14,3.7804) rectangle (34,3.8304);
+  \fill[c2!45] (14,3.8304) rectangle (34,3.9304);
+  \fill[c2!45] (62,4.1) rectangle (82,4.2);
+  \fill[cMuted!45] (62,4.0) rectangle (82,4.1);
+  \fill[c3!35] (14,3.95) rectangle (82,4.0);
+  \draw[c3, line width=0.9pt] (14,3.95)--(82,3.95) (14,4.0)--(82,4.0);
+  \draw[sLimit, draw=c5] (0,3.7)--(100,3.7);
+  \draw[sInk] (56,4.2)--(100,4.2);
+  \node[anchor=west] at (36,3.74) {افت لوله در بدترین حالت: $0.08$};
+  \node[anchor=west] at (36,3.806) {افت شیر یک‌طرفه: $0.05$};
+  \node[anchor=west] at (36,3.868) {افت تنظیم‌کننده دوم: $0.10$};
+  \node[anchor=center, font=\small\bfseries] at (48,3.975) {بازه مجاز فشار تنظیم منبع دوم};
+  \node[anchor=west] at (84,3.945) {شرط $3.80$ بار در شبکه: $3.95$};
+  \node[anchor=west] at (36,3.925) {شرط تخت: $3.93$};
+  \node[anchor=west] at (84,4.05) {فاصله: $0.10$};
+  \node[anchor=west] at (84,4.15) {افت تنظیم‌کننده اول: $0.10$};
+  \node[anchor=south west] at (56,4.205) {فشار تنظیم منبع اول: $4.2$};
+  \node[anchor=north west] at (2,3.695) {کمترین فشار تخت: $3.7$};
+\end{tikzpicture}}
+\end{document}

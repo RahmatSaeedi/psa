@@ -1,0 +1,16 @@
+% Chapter 15, lesson h: the two offers on one basis, step by step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=72mm, xmin=-0.5, xmax=4.5, ymin=0.7, ymax=1.2,
+      xtick={0,1,2,3,4}, ytick={0.7,0.8,0.9,1,1.1,1.2}, yticklabel style={/pgf/number format/fixed},
+      xticklabels={{عدد چاپ‌شده},{برق موتور},{همه بارها},{شرایط مرجع},{اکسیژن خالص}}, xticklabel style={text=cInk},
+      ylabel={کیلووات‌ساعت بر متر مکعب}]
+    \addplot[s1, mark=*, mark size=2pt] table[col sep=comma, x=i, y=a] {data/ch15-compare.csv};
+    \addplot[s2, mark=square*, mark size=1.9pt, mark options={solid}] table[col sep=comma, x=i, y=b] {data/ch15-compare.csv};
+    \node[anchor=north] at (axis cs:0,0.79) {$0.80$}; \node[anchor=south] at (axis cs:0,0.96) {$0.95$};
+    \node[anchor=south] at (axis cs:4,1.107) {$1.10$}; \node[anchor=north] at (axis cs:4,1.01) {$1.02$};
+    \node[anchor=north west] at (axis cs:1.1,0.85) {پیشنهاد الف}; \node[anchor=south] at (axis cs:1.5,0.96) {پیشنهاد ب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

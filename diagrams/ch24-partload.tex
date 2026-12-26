@@ -1,0 +1,19 @@
+% Chapter 24, lesson b: power against flow for two ways of control.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=78mm, xmin=0, xmax=1.02, ymin=0, ymax=1.08,
+      xtick={0,0.2,0.4,0.6,0.8,1}, ytick={0,0.2,0.4,0.6,0.8,1},
+      xlabel={دبی میانگین تقسیم بر دبی کامل، $x$}, ylabel={توان میانگین / توان کامل}]
+    \addplot[s2] table[col sep=comma, x=x, y=lu] {data/ch24-partload.csv};
+    \addplot[s2, line width=0.6pt] coordinates {(0,0.2654) (0.18,0.3976)};
+    \addplot[s1] table[col sep=comma, x=x, y=vsd] {data/ch24-partload.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c1] table[col sep=comma, x=x, y=p] {data/ch24-vsdpoints.csv};
+    \addplot[sLimit] coordinates {(0,0) (1,1)};
+    \node[note, anchor=south east] at (axis cs:0.52,0.67) {کنترل زیر بار و بی‌بار};
+    \node[note, anchor=west] at (axis cs:0.30,0.245) {دور متغیر، با نقطه‌های سازنده};
+    \node[note, anchor=west] at (axis cs:0.12,0.07) {حالت آرمانی: توان متناسب با دبی};
+    \node[note, anchor=west] at (axis cs:0.005,0.32) {$x_0$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+% Chapter 45: bed. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xbar, width=105mm, height=62mm, xmin=0, xmax=1.12, ymin=.4, ymax=3.6,
+      ytick={1,2,3}, yticklabels={{نیتروژن در هر چرخه\\به مقدار نگه‌داشتنی},{سرعت هنگام باز شدن\\به سرعت مجاز},{قطر لازم به\\قطر انتخابی}},
+      yticklabel style={align=right, text=cInk}, xmajorgrids=true, ymajorgrids=false, bar width=9mm, xlabel={نسبت به حد}]
+    \addplot[draw=c1, fill=c1!30, bar shift=0pt] coordinates {(.992,3) (.913,2) (.724,1)};
+    \draw[sLimit] (axis cs:1,.4) -- (axis cs:1,3.6);
+    \node[anchor=east] at (axis cs:.97,3) {0.99};
+    \node[anchor=east] at (axis cs:.89,2) {0.91};
+    \node[anchor=east] at (axis cs:.70,1) {0.72};
+    \node[anchor=south, text=cInkB] at (axis cs:1,3.6) {حد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

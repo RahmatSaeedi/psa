@@ -1,0 +1,25 @@
+% Chapter 3, lesson f: oxygen that was in the tube is pushed to the closed end.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \foreach \y/\s in {0/before, -30/after}{
+    \draw[cInkB, line width=0.9pt] (30mm,\y mm+5mm)--(120mm,\y mm+5mm)--(120mm,\y mm-5mm)--(30mm,\y mm-5mm);
+    \fill[cInkB!60] (120mm,\y mm-5mm) rectangle (124mm,\y mm+5mm);
+    \fill[c2!80] (117.5mm,\y mm-5mm) rectangle (120mm,\y mm-3.4mm);}
+
+  \fill[c1!10] (30.4mm,-4.6mm) rectangle (119.7mm,4.6mm);
+  \fill[c2!80] (117.5mm,-5mm) rectangle (120mm,-3.4mm);
+  \draw[cInkB, line width=0.8pt, fill=cInkB] (22mm,-4mm)--(30mm,4mm)--(30mm,-4mm)--(22mm,4mm)--cycle;
+  \fill[c1!55] (30.4mm,-34.6mm) rectangle (113mm,-25.4mm);
+  \fill[c5!60] (113mm,-34.6mm) rectangle (119.7mm,-25.4mm);
+  \fill[c2!80] (117.5mm,-35mm) rectangle (120mm,-33.4mm);
+  \draw[cInkB, line width=0.8pt, fill=white] (22mm,-34mm)--(30mm,-26mm)--(30mm,-34mm)--(22mm,-26mm)--cycle;
+  \draw[flow, draw=c1] (4mm,-30mm)--(20mm,-30mm);
+  \node[anchor=south, font=\small\bfseries] at (72mm,6mm) {شیر بسته: اکسیژن با فشار $1$ اتمسفر و دمای $20$ درجه};
+  \node[anchor=south, font=\small\bfseries] at (72mm,-24mm) {شیر باز: همان اکسیژن در ته لوله، در $151$ بار مطلق};
+  \node[align=center, text=cInk] at (72mm,-30mm) {گاز تازه از سیلندر};
+  \draw[cInkB, line width=0.4pt] (116mm,-35mm)--(108mm,-41mm) node[anchor=north, align=center] {گاز محبوس، بسیار داغ};
+  \node[anchor=north, align=center] at (26mm,-37mm) {شیر سیلندر};
+  \draw[cInkB, line width=0.4pt] (118.7mm,-5mm)--(118.7mm,-9mm) node[anchor=north, align=center] {گریس کنار آب‌بند};
+\end{tikzpicture}}
+\end{document}

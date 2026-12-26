@@ -1,0 +1,29 @@
+mu 1.828e-05; rho 7.632; Sc 0.744
+d 0.5 mm: Re 31.3 Sh 9.87 kf 0.0635 m/s; pore 0.0749 film 0.0072 s (8.8 %); k 
+    12.184 1/s; t90 LDF 0.189, sphere with film 0.220 s
+d 1.0 mm: Re 62.6 Sh 13.93 kf 0.0448 m/s; pore 0.2995 film 0.0204 s (6.4 %); k
+     3.126 1/s; t90 LDF 0.737, sphere with film 0.864 s
+d 2.0 mm: Re 125.3 Sh 20.09 kf 0.0323 m/s; pore 1.1979 film 0.0567 s (4.5 %); 
+    k 0.797 1/s; t90 LDF 2.889, sphere with film 3.405 s
+1 mm, no film, real curvature, same De: t90 up 0.548 down 1.758 linear 0.822 
+    s; ratios 0.67 2.14
+down with De at 1 atm: 0.476 s
+feed air, step: P 6.40 De 3.059e-07 Lambda 5.50 k(1 mm) 3.13 pore only 3.34 
+    1/s
+air 1 atm, local: P 1.00 De 1.130e-06 Lambda 18.45 k(1 mm) 3.36 pore only 3.68
+     1/s
+air at feed pressure, local: P 6.40 De 3.059e-07 Lambda 2.05 k(1 mm) 8.39 pore
+     only 8.96 1/s
+after regeneration, local: P 1.00 De 1.130e-06 Lambda 18.08 k(1 mm) 3.43 pore 
+    only 3.75 1/s
+patent S-0: 15 eps_p (1-eps_b) Dp/rp^2 = 10.2 1/s per gas concentration; same 
+    quantity divided by (1-eps_b) Lambda = 2.89 1/s with our Lambda
+clean pellet filled by air at 1.5 bar: Lambda 26.7; k of a patent k' = 10 1/s 
+    with eps_b 0.39: 0.61, with our Lambda 2.98 1/s
+our material: diameter for k 3: 1.02 mm; 10: 0.55 mm; 100: 0.17 mm
+crystal radius 0.5 um: Dc for r2/15D = 1 % of the pore time of 0.5 mm 2.2e-11 
+    m2/s
+crystal radius 1.0 um: Dc for r2/15D = 1 % of the pore time of 0.5 mm 8.9e-11 
+    m2/s
+crystal radius 2.0 um: Dc for r2/15D = 1 % of the pore time of 0.5 mm 3.6e-10 
+    m2/s

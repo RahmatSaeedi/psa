@@ -1,0 +1,19 @@
+eps_t 0.5913, rho_b 631.35 kg/m3, dz 0.5 m, dt 0.5 s, k 0.7 1/s
+c_t 263.50 mol/m3, P 648820.5 Pa, RT 2462.33 J/mol, F 52.700 mol/(m2 s)
+q_max 2.29, b_N 9.8923e-06, b_O 8.7657e-07 1/Pa, 1 + b_O P 1.5687
+viscosity 1.8314e-05 Pa s, A 6731.1 Pa s/m2, C_v 0.004061 mol/(m2 s Pa), 
+    g_v/C_v 63.21
+share of the gas that leaves cell 1: 0.116
+capacity: gas 3283, zeolite 739942, adsorbed gas 16404 J/(m3 K)
+a_N 0.035557, a_O 0.003151 m3/kg; q_O start 0.8302 mol/kg
+f 0.2953; G_N 7.2208, G_O 1.1787
+w_N 341.01, w_O 2088.93 Pa m2 s/mol; g 0.07829, valve 0.25672 mol/(m2 s Pa)
+m 163.548; right sides 686983.1, 348598045.9 Pa
+P1 - P 301.96 Pa, P2 - P 70.47 Pa
+J 18.124, out 18.091 mol/(m2 s); feed velocity x dt / (eps dz) 0.338
+cell 1: c_N 5.699, c_O 257.923 mol/m3; q_N 0.05984, q_O 0.82504 mol/kg
+        N2 fraction 0.02162
+        N2 in gas 3.37, on zeolite 37.78, sum 41.15 mol/m3; fed 41.15
+heat released 846.94 kJ/m3, capacity 759.6 kJ/(m3 K), T rise 1.115 K
+Column.step: P1 - P 301.96 at the old T; c_N 5.699, c_O 257.923, q_N 0.05984, 
+    T rise 1.115, J 18.124

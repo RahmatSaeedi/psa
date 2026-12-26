@@ -1,0 +1,7 @@
+solid of the pellet 1545 kg/m3; crystal 1338
+bed density 631 kg/m3; void of the bed in all 0.591
+N2 at 5 atm in 1 m3 of bed: on the zeolite 1205, in the gas 122 mol, empty 
+    vessel 206
+binder from q_max: 13 %; from the density (binder 2600): 28 % (void 0.27: 12 
+    %)
+time ratio, lengths 1 mm and 1 um, same diffusivity: 1e+06

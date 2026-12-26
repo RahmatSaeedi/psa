@@ -1,0 +1,7 @@
+nu = 0.1 1/yr, 1 yr: nu T = 0.1, exact probability 0.09516
+nu = 0.1 1/yr, 10 yr: nu T = 1, exact probability 0.6321
+nu = 0.1 1/yr, 20 yr: nu T = 2, exact probability 0.8647
+nu = 0.0005 1/yr, 20 yr: nu T = 0.01, exact probability 0.00995
+nu = 1 1/yr, 1 yr: nu T = 1, exact probability 0.6321
+never in 10 yr at 0.1 1/yr: 0.3679; upper 95 % bound after 10 empty years: 
+    0.300 1/yr

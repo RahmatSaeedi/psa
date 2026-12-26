@@ -1,0 +1,18 @@
+% Appendix B: the way of a number: inputs, program, four checks, decision.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=30mm] (in) at (0,0) {ورودی‌ها\\زئولیت، بستر، چرخه};
+  \node[blk, minimum width=30mm] (pr) at (-46mm,0) {شبیه‌ساز\\حل چرخه};
+  \node[blkC, minimum width=30mm] (out) at (-92mm,0) {عدد برنامه\\محصول، خلوص، بازیابی};
+  \draw[flow] (in)--(pr); \draw[flow] (pr)--(out);
+  \node[blk, minimum width=34mm] (c1) at (0,-34mm) {حالت پایا؟\\محاسبه تمام شده است؟};
+  \node[blk, minimum width=30mm] (c2) at (-37mm,-34mm) {شبکه محاسبه؟\\سلول‌ها کافی‌اند؟};
+  \node[blk, minimum width=32mm] (c3) at (-73mm,-34mm) {ورودی‌ها؟\\چقدر می‌دانیم؟};
+  \node[blk, minimum width=32mm] (c4) at (-110mm,-34mm) {آزمایش؟\\مدل درست است؟};
+  \draw[flow] (out.south)-- ++(0,-6mm) -| (c1.north);
+  \draw[flow] (c1)--(c2); \draw[flow] (c2)--(c3); \draw[flow] (c3)--(c4);
+  \node[blkD, minimum width=52mm] (d) at (-55mm,-62mm) {تصمیم\\عدد، همراه با بازه و شرط‌های آن};
+  \draw[flow] (c4.south) |- (d.west);
+\end{tikzpicture}}
+\end{document}

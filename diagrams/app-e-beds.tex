@@ -1,0 +1,25 @@
+% Appendix E: P&ID sheet 2, beds
+\input{_preamble}
+\input{_app-e}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1mm, y=1mm]
+  \draw[pipe] (150,-30)--(52,-30); \draw[pipeflow] (150,-30)--(142,-30); \node[note, anchor=south] at (146,-29) {از برگه ۱}; \node[tagn, anchor=north] at (146,-31.5) {\tg{L-102}};
+  \draw[pipe] (88,-46)--(8,-46); \draw[pipeflow] (8,-46)--(-4,-46); \node[tagn, anchor=south] at (56,-45) {\tg{L-201}};
+  \draw[equip] (9,-49) rectangle (19,-43); \node[tagn] at (14,-52) {\tg{M-201}}; \node[note] at (14,-56) {صداگیر}; \node[note, anchor=south] at (0,-45) {به بیرون};
+  \draw[pipe] (100,74)--(8,74); \draw[pipeflow] (8,74)--(-4,74); \node[tagn, anchor=south] at (22,75) {\tg{L-202}}; \node[note, anchor=south] at (1,75) {به برگه ۳};
+  \foreach \x/\b in {100/A,40/B} {
+    \draw[equip, rounded corners=5mm] (\x-9,0) rectangle (\x+9,40); \fill[c1!18] (\x-8.6,7) rectangle (\x+8.6,33); \draw[cInkB, line width=0.5pt] (\x-9,7)--(\x+9,7) (\x-9,33)--(\x+9,33);
+    \node[align=center] at (\x,20) {بستر\\\tg{V-201\b}};
+    \draw[pipe] (\x,0)--(\x,-8) (\x-12,-8)--(\x+12,-8) (\x+12,-8)--(\x+12,-30);
+    \fill[white] (\x-13,-31.2) rectangle (\x-11,-28.8);
+    \draw[pipe] (\x-12,-8)--(\x-12,-46);
+    \xvalve[rotate=90]{\x+12,-19} \xvalve[rotate=90]{\x-12,-19}
+    \node[tagn, anchor=west] at (\x+14.5,-19) {\tg{XV-201\b}}; \node[tagn, anchor=west] at (\x-9.5,-19) {\tg{XV-202\b}};
+    \draw[pipe] (\x,40)--(\x,74); \xvalve[rotate=90]{\x,66} \node[tagn, anchor=west] at (\x+2.5,66) {\tg{XV-203\b}};
+    \draw[thin pipe] (\x+9,30)-|(\x+14,33); \psv{\x+14,36} \node[tagn, anchor=west] at (\x+17.5,36) {\tg{PSV-201\b}};
+    \node[inst] (p\b) at (\x+20,14) {\itag{PT}{201\b}}; \draw[thin pipe] (\x+9,14)--(p\b); }
+  \draw[pipe] (100,48)--(40,48); \xvalve{70,48} \node[tagn, anchor=north] at (70,45.8) {\tg{XV-204}}; \node[note, anchor=north] at (84,47.5) {هم‌فشارسازی};
+  \draw[thin pipe] (100,58)--(40,58); \xvalve{70,58} \node[tagn, anchor=south] at (70,63) {\tg{XV-205}}; \node[note, anchor=south] at (84,58.5) {شست‌وشو};
+  \fill[cInk] (100,48) circle (0.8) (40,48) circle (0.8) (100,58) circle (0.8) (40,58) circle (0.8) (100,-8) circle (0.8) (40,-8) circle (0.8) (40,74) circle (0.8) (112,-30) circle (0.8) (28,-46) circle (0.8);
+\end{tikzpicture}}
+\end{document}

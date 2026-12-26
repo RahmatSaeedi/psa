@@ -1,0 +1,13 @@
+% Appendix A, lesson f: a chain of three cells between two known temperatures.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i/\l in {0/$T_1$,1/$T_2$,2/$T_3$}{
+    \draw[cInkB, line width=0.8pt, fill=c1!10] (\i*30mm,0) rectangle +(22mm,18mm);
+    \node at (\i*30mm+11mm,9mm) {\l};}
+  \draw[cInkB, line width=0.8pt, fill=c2!25] (-30mm,0) rectangle +(22mm,18mm); \node[align=center] at (-19mm,9mm) {دیواره گرم\\$100$};
+  \draw[cInkB, line width=0.8pt, fill=cFill] (90mm,0) rectangle +(22mm,18mm); \node[align=center] at (101mm,9mm) {دیواره سرد\\$20$};
+  \foreach \x in {-8,22,52,82}{\draw[flow] (\x mm,9mm)--+(8mm,0);}
+  \node[note, anchor=north] at (41mm,-2mm) {دمای هر سلول فقط به دو سلول همسایه وابسته است};
+\end{tikzpicture}}
+\end{document}

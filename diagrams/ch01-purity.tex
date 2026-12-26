@@ -1,0 +1,18 @@
+% Chapter 1, lesson d: purity against product flow at a fixed nitrogen removal.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=74mm, xmin=360, xmax=640, ymin=50, ymax=100,
+      restrict x to domain=360:640,
+      xtick={400,450,500,550,600}, ytick={50,60,70,80,90,100},
+      xlabel={دبی محصول (لیتر در دقیقه)}, ylabel={خلوص اکسیژن (درصد)}]
+    \addplot[sLimit] coordinates {(360,90) (640,90)};
+    \node[anchor=south east, text=cInkB] at (axis cs:640,90.3) {کمترین خلوص پذیرفته: $90$};
+    \addplot[s1] table[col sep=comma, x=v, y=y] {data/ch01-purity.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(400,93) (480,80.99)};
+    \draw[cRule, line width=0.5pt] (axis cs:398.5,91.6)--(axis cs:392,78);
+    \node[anchor=north, align=center] at (axis cs:392,78) {ظرفیت اعلام‌شده:\\$400$ با خلوص $93$};
+    \node[anchor=west] at (axis cs:485,82) {$480$ با خلوص $81$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

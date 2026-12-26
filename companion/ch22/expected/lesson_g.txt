@@ -1,0 +1,33 @@
+C 5.0e-05 P 1.962: a 6753 b 25784 w 6178 rho 2.29; u 0.379 u_mf 0.376 ratio
+    1.009
+C 3.4e-05 P 1.962: a 6753 b 25784 w 6178 rho 2.29; u 0.258 u_mf 0.376 ratio
+    0.686
+C 5.0e-05 P 4.000: a 6753 b 52567 w 6163 rho 4.67; u 0.186 u_mf 0.284 ratio
+    0.654
+mu 1.837e-05; full size allowed above 3.57 bar
+Herat: start 1.81 bar, first step by hand, ratio 0.72
+Kabul: start 1.72 bar, first step by hand, ratio 0.75
+adsorption: flux 16.68, u 0.0697, a 6753, b 77943, dP 1020 Pa, u/u_mf 0.29
+steady flow 0.7 u_mf at P_H would allow D 0.386 m
+valve at 4.0 bar passes 0.943 of the choked flow; ratio then 0.617
+blowdown C_W R T: u 0.297, rho 4.64, a 6753, b 52212, dP over 1.2 m 7955 Pa;
+    flow from 0 at the closed end 3053 Pa
+blowdown, chosen waste path: u 0.646, rho 4.64, a 6753, b 52212, dP over 1.2
+    m 31393 Pa; flow from 0 at the closed end 11337 Pa
+receiving bed C_eq P_H R T / P_L: u 0.633, rho 1.22, a 6753, b 13733, dP over
+    1.2 m 11736 Pa; flow from 0 at the closed end 4767 Pa
+equalisation C 6e-05: u 0.149, u_mf at P_H 0.241, ratio 0.62
+equalisation C 5e-05: u 0.112, u_mf at P_H 0.241, ratio 0.46
+equalisation C 2e-05: u 0.050, u_mf at P_H 0.241, ratio 0.21
+design             psi 60.7 product 2.060 lift 0.61 0.58 0.61 down 5666 Pa,
+    blowdown 2622
+one stage          psi 60.5 product 2.086 lift 0.90 0.66 0.62 down 5667 Pa,
+    blowdown 2629
+base equalising    psi 59.5 product 2.036 lift 0.60 0.58 0.80 down 7907 Pa,
+    blowdown 2600
+eq valve small     psi 53.9 product 1.936 lift 0.71 0.58 0.27 down 2147 Pa,
+    blowdown 2910
+Herat              psi 61.7 product 2.203 lift 0.64 0.58 0.61 down 6279 Pa,
+    blowdown 2613
+Kabul              psi 62.2 product 2.294 lift 0.66 0.58 0.62 down 6763 Pa,
+    blowdown 2609

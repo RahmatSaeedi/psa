@@ -1,0 +1,8 @@
+chord q_F/c_F = 0.00909 m3/kg; rho_b x = 5.727
+shock speed 32.70 mm/s; 1 m in t_st = 30.58 s
+by the whole bed: N2 held 1259 mol/m2, fed 41.15 mol/(m2 s) -> 30.58 s
+void term left out: 28.63 s (6.4 % of the N2 is gas)
+order: 8.8 < 32.7 < 107.9 mm/s
+geometric mean of the end speeds 30.8 mm/s
+argon trace in O2 (as O2): speed 84 mm/s, 9.6 times N2
+chord = geometric mean of end slopes: sqrt = 0.00909

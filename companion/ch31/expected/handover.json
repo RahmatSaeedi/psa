@@ -1,0 +1,50 @@
+{
+  "wall_required_by_pressure": {
+    "value": 2.5793,
+    "unit": "mm",
+    "note": "shell, corroded, P R/(S E - 0.6 P)",
+    "tag": "computed",
+    "source": "companion/ch31/report31.py",
+    "retrieved": "2026-12-25"
+  },
+  "wall_chosen": {
+    "value": 8.0,
+    "unit": "mm",
+    "note": "shell and heads, nominal, chosen for fatigue",
+    "tag": "computed",
+    "source": "companion/ch31/report31.py",
+    "retrieved": "2026-12-25"
+  },
+  "side_port_plate": {
+    "value": 12.0,
+    "unit": "mm",
+    "note": "thicker shell plate around the side port, nominal",
+    "tag": "computed",
+    "source": "companion/ch31/report31.py",
+    "retrieved": "2026-12-25"
+  },
+  "mawp_shell": {
+    "value": 26.9037,
+    "unit": "bar",
+    "note": "gauge, corroded shell; the nameplate says 10",
+    "tag": "computed",
+    "source": "companion/ch31/report31.py",
+    "retrieved": "2026-12-25"
+  },
+  "stress_range_hoop": {
+    "value": 21.2541,
+    "unit": "MPa",
+    "note": "mean hoop stress range of one cycle, corroded wall",
+    "tag": "computed",
+    "source": "companion/ch31/report31.py",
+    "retrieved": "2026-12-25"
+  },
+  "allowed_stress_range": {
+    "value": 54.469,
+    "unit": "MPa",
+    "note": "class 90, factor 1.35, cycles of the design life",
+    "tag": "computed",
+    "source": "companion/ch31/report31.py",
+    "retrieved": "2026-12-25"
+  }
+}

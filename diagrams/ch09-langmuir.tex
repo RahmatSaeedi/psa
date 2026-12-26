@@ -1,0 +1,22 @@
+% Chapter 9, lesson c: isotherm of the LiLSX granules and the two pressure changes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=78mm, xmin=0, xmax=11.3, ymin=0, ymax=2.65,
+      xtick={0.4,2,5,10}, xticklabels={0.4,2,5,10}, ytick={0,0.5,1,1.5,2,2.5},
+      yticklabel style={/pgf/number format/fixed},
+      xlabel={فشار جزئی نیتروژن (اتمسفر)}, ylabel={بارگذاری تعادلی (میلی‌مول بر گرم)}]
+    \addplot[sLimit] coordinates {(0,2.29) (11,2.29)};
+    \node[anchor=south east, text=cInkB] at (axis cs:11,2.3) {$q_{\max}=2.29$};
+    \addplot[s1] table[col sep=comma, x=p, y=q] {data/ch09-isotherms.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(0.4,0.655) (0.8,1.019) (5,1.909) (10,2.082)};
+    \draw[cRule, line width=0.5pt] (axis cs:0.8,1.019)--(axis cs:2.5,1.019);
+    \draw[cRule, line width=0.5pt] (axis cs:0.4,0.655)--(axis cs:2.5,0.655);
+    \draw[dimline, draw=c2, line width=0.8pt] (axis cs:2.3,0.655)--(axis cs:2.3,1.019);
+    \node[anchor=west, align=right] at (axis cs:2.5,0.84) {فشار پایین نصف: ظرفیت کاری $0.36$ بیشتر};
+    \draw[cRule, line width=0.5pt] (axis cs:5,1.909)--(axis cs:10.4,1.909);
+    \draw[dimline, draw=c2, line width=0.8pt] (axis cs:10,1.909)--(axis cs:10,2.075);
+    \node[anchor=north, align=right] at (axis cs:8.6,1.87) {فشار بالا دو برابر: ظرفیت کاری $0.17$ بیشتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

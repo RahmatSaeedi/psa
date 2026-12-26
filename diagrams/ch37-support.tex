@@ -1,0 +1,23 @@
+% Chapter 37, lesson g: sag between supports and an offset for thermal growth.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[c1, line width=2pt] (0,0) .. controls (18mm,-9mm) and (42mm,-9mm) .. (60mm,0);
+  \draw[cRule, densely dashed] (0,0)--(60mm,0);
+  \foreach \x in {0,60mm} {\draw[cInkB, fill=cFill] (\x,-1mm)--++(-3mm,-6mm)--++(6mm,0)--cycle;}
+  \draw[dimline] (0,7mm)--(60mm,7mm); \node[anchor=south] at (30mm,7mm) {$L$};
+  \draw[dimline] (30mm,0)--(30mm,-6.4mm); \node[anchor=west] at (31mm,-3mm) {$\delta$};
+  \foreach \x in {9,15,21,39,45,51} {\draw[-{Stealth[length=1.4mm]}, line width=0.5pt] (\x mm,-9mm)--(\x mm,-15mm);} \node[anchor=north] at (30mm,-15.5mm) {وزن هر متر، $w$};
+  \node at (30mm,-26mm) {(الف) افتادگی میان دو تکیه‌گاه};
+  \begin{scope}[xshift=84mm]
+    \draw[cInkB, fill=cInkB] (0,14mm) rectangle (3mm,20mm); \node[anchor=south] at (4mm,20mm) {نقطه ثابت};
+    \draw[c1, line width=2pt] (3mm,17mm)--(50mm,17mm)--(50mm,-12mm)--(66mm,-12mm);
+    \draw[c5, line width=1.4pt, densely dashed] (50mm,17mm)--(57mm,17mm) .. controls (57mm,8mm) and (50mm,-3mm) .. (50mm,-12mm);
+    \draw[flow, draw=c5] (50mm,22mm)--(57mm,22mm); \node[anchor=south] at (54mm,22mm) {$\Delta L$};
+    \draw[dimline] (42mm,17mm)--(42mm,-12mm); \node[anchor=east] at (41mm,2mm) {$L_s$};
+    \draw[cInkB] (24mm,14.5mm) rectangle (30mm,19.5mm); \node[anchor=north] at (24mm,14mm) {هدایت‌کننده};
+    \draw[cInkB, fill=cInkB] (66mm,-15mm) rectangle (69mm,-9mm);
+    \node at (36mm,-26mm) {(ب) بازوی خم‌شونده};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

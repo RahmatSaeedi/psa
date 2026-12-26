@@ -1,0 +1,15 @@
+half diagonal 0.873 m
+hook 1.0 m: beta 41.1  four legs 3.91  two legs 7.81 kN  inward 5.14
+hook 0.5 m: beta 60.2  four legs 5.92  two legs 11.84 kN  inward 10.28
+beta 0: factor 1.00
+beta 30: factor 1.15
+beta 45: factor 1.41
+beta 60: factor 2.00
+beta 75: factor 3.86
+start of hoist 1 m/s in 0.5 s: factor 1.20; slack fall 0.1 m, stretch 0.02 m:
+    4.3
+crane at 2.7 m: 7941 kg
+crane at 6 m: 2700 kg
+crane at 9 m: 1688 kg
+crane at 12 m: 1227 kg
+largest radius for 1350 kg 11.0 m

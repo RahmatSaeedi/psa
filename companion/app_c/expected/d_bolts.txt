@@ -1,0 +1,2 @@
+DN 100: G <= 162 mm, per bolt at 14.3 bar 3684 N = 23.5 MPa, chord 68.9 mm
+DN 150: G <= 218 mm, per bolt at 14.3 bar 6672 N = 27.2 MPa, chord 91.8 mm

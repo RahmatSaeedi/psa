@@ -1,0 +1,17 @@
+% Appendix A, lesson c: the area under the pressure curve as strips.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=68mm, xmin=0, xmax=44, ymin=0, ymax=6.6,
+      xtick={0,10,20,30,40}, ytick={0,2,4,6}, xlabel={زمان (دقیقه)}, ylabel={فشار مطلق (بار)}, ymajorgrids=false]
+    \addplot[draw=cInkB, line width=0.5pt, fill=c1!18] coordinates {(0,0) (0,6) (10,5) (10,0)} \closedcycle;
+    \addplot[draw=cInkB, line width=0.5pt, fill=c1!10] coordinates {(10,0) (10,5) (20,4.1667) (20,0)} \closedcycle;
+    \addplot[draw=cInkB, line width=0.5pt, fill=c1!18] coordinates {(20,0) (20,4.1667) (30,3.4722) (30,0)} \closedcycle;
+    \addplot[draw=cInkB, line width=0.5pt, fill=c1!10] coordinates {(30,0) (30,3.4722) (40,2.8935) (40,0)} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=t, y=p, restrict x to domain=0:40] {data/app-a-vessel.csv};
+    \node at (axis cs:5,2.4) {$55.0$}; \node at (axis cs:15,2.1) {$45.8$};
+    \node at (axis cs:25,1.8) {$38.2$}; \node at (axis cs:35,1.5) {$31.8$};
+    \draw[dimline] (axis cs:10,0.45)--(axis cs:20,0.45); \node[anchor=south] at (axis cs:15,0.45) {$h$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

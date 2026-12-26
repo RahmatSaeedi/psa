@@ -1,0 +1,15 @@
+sink 100.0 mm = 1.5 (1 - 594.2/636.6); empty space 79 L; missing mass 50.0 kg
+gap left when the springs end: 70 mm
+spring rate 200 N/mm
+bed weight per area 9365 Pa = 0.0936 bar; 700 kg: 8740 Pa
+upward force 11781 N, weight 7355 N; need 4426 N; with 700 kg 4916 N
+allowed sink, 750 kg: 7.9 mm = 0.52 % of the height; 700 kg: 5.4 mm
+from 0.6163 to close packing: 56 mm; from 28 bags: 152 mm
+taps       0: solid 0.5750, sink 0.0 mm
+taps       1: solid 0.5804, sink 14.0 mm
+taps      10: solid 0.5969, sink 54.9 mm
+taps     100: solid 0.6105, sink 87.3 mm
+taps    1000: solid 0.6168, sink 101.8 mm
+taps   10000: solid 0.6201, sink 109.1 mm
+taps  100000: solid 0.6221, sink 113.5 mm
+example: 0.6 m bed, 1.2 m, 610 to 655: 82 mm

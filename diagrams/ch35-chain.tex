@@ -1,0 +1,21 @@
+% Chapter 35: calibration chain and the share of each link
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=25mm, minimum height=14mm}}
+  \node[blkC, b] (a) at (108mm,0) {مرجع ملی};
+  \node[blk, b] (b) at (72mm,0) {دبی‌سنج\\آزمایشگاه};
+  \node[blk, b] (c) at (36mm,0) {دبی‌سنج\\کارخانه};
+  \node[blkB, b] (d) at (0,0) {دبی کمپرسور\\در آزمون};
+  \draw[flow] (a)--node[above, note]{$0.3$}(b); \draw[flow] (b)--node[above, note]{$0.5$}(c); \draw[flow] (c)--node[above, note]{$1.5$}(d);
+  \node[note, anchor=south] at (54mm,10mm) {عدم قطعیت استاندارد هر پیوند (درصد)};
+  \draw[flowinfo] (0,-15mm)--node[pos=0, below, note]{پراکندگی قرائت: $0.5$}(d);
+  \draw[cRule, line width=0.6pt] (0,-60mm)--(120mm,-60mm);
+  % squares x 14 mm
+  \foreach \x/\q/\h/\t in {96/0.09/1.26/{مرجع ملی}, 65/0.25/3.5/{دبی‌سنج\\آزمایشگاه}, 34/2.25/31.5/{دبی‌سنج\\کارخانه}, 3/0.25/3.5/{پراکندگی\\قرائت}}{
+    \fill[c1!70] (\x mm,-60mm) rectangle ++(18mm,\h mm);
+    \node[anchor=south] at (\x mm+9mm,-60mm+\h mm) {$\q$};
+    \node[anchor=north, note] at (\x mm+9mm,-61mm) {\t};}
+  \node[anchor=east, note] at (120mm,-36mm) {مربع هر عدم قطعیت،\\مجموع: $2.84$};
+\end{tikzpicture}}
+\end{document}

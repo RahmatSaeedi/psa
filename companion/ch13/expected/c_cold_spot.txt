@@ -1,0 +1,11 @@
+Collins: feed 3.3 C, coldest -53.3 C, difference 56.7 K
+same bed: recovery 0.267 at 0.66: nB/nP = 10.80; needed delta - delta_0 = 5.25
+     K
+dried feed: fall 8.3 K, recovery 0.347 at 0.75: nB/nP = 9.32; 0.89 K
+fall T_P - T_F in K for delta = 5 K, product 0.93 O2
+recovery   nB/nP    fall
+  0.30    13.80    69.0
+  0.40    10.10    50.5
+  0.50     7.88    39.4
+  0.60     6.40    32.0
+  0.70     5.34    26.7

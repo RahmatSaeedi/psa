@@ -1,0 +1,16 @@
+% Chapter 38, lesson i: chance of acceptance against the true flow.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=120mm, height=72mm, xmin=40, xmax=48, ymin=0, ymax=104, xtick={40,42,43,44,46,48}, ytick={5,20,50,84,100},
+      xlabel={دبی واقعی در شرایط قرارداد ($\mathrm{Nm^3/h}$)}, ylabel={احتمال پذیرش (درصد)}]
+    \addplot[s1] table[col sep=comma, x=v, y=good] {data/ch38-oc.csv};
+    \addplot[s2] table[col sep=comma, x=v, y=poor] {data/ch38-oc.csv};
+    \draw[sLimit] (axis cs:42,0)--(axis cs:42,100);
+    \node[anchor=east] at (axis cs:41.9,92) {حد قرارداد};
+    \addplot[only marks, mark=*, mark size=1.9pt, color=cInk] coordinates {(43,84) (43,20)};
+    \node[anchor=west] at (axis cs:42.9,64) {آزمون دوم};
+    \node[anchor=west] at (axis cs:44.7,64) {آزمون نخست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

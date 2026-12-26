@@ -1,0 +1,31 @@
+case        recov.  air/prod  zeolite  product  kWh/Nm3 steady
+noeq_p1     0.2836    15.64    15.54    1.208    1.813    0  5.96 1.04
+noeq_p2     0.3872    11.46    10.44    1.800    1.329    1  5.86 1.09
+noeq_p3     0.3839    11.56    10.01    1.877    1.340    1  5.77 1.15
+noeq_p4     0.3372    13.16    11.03    1.702    1.526    1  5.69 1.21
+eq_0.25     0.4632     9.58    10.39    1.807    1.111    1  5.35 1.28
+eq_0.5      0.5269     8.42     9.47    1.983    0.976    1  4.85 1.52
+psa         0.5940     7.47     9.12    2.060    0.866    1  4.03 1.94
+eq_2        0.6623     6.70     9.48    1.980    0.777    1  3.07 2.59
+eq_4        0.6488     6.84    10.42    1.803    0.793    0  2.82 2.82
+eq_long     0.6497     6.83    11.15    1.685    0.792    0  2.83 2.83
+best without equalisation: noeq_p3
+recovery x 1.547, air x 0.646, zeolite x 0.911, energy x 0.646
+half cycle 40 -> 43 s: time x 1.0750, product per cycle x 1.1801, zeolite x
+      0.9109
+fourfold valve, purge valve 0.5: recovery 0.6452, zeolite 11.48, purge/feed
+      0.23
+fourfold valve, purge valve 0.75: recovery 0.6494, zeolite 10.84, purge/feed
+      0.33
+fourfold valve, purge valve 1: recovery 0.6488, zeolite 10.42, purge/feed 0.41
+u/u_mf largest: noeq_p3 pressurise 1.24 (u 0.55 at 1.24 bar), adsorb 0.85 (u
+      0.30 at 2.35 bar), equalise 0.00 (u 0.00 at 0.00 bar)
+u/u_mf largest: psa pressurise 0.89 (u 0.33 at 2.00 bar), adsorb 0.67 (u 0.20
+      at 3.48 bar), equalise 0.81 (u 0.23 at 4.04 bar)
+u/u_mf largest: eq_2 pressurise 0.77 (u 0.25 at 2.66 bar), adsorb 0.54 (u 0.15
+      at 4.30 bar), equalise 1.33 (u 0.41 at 3.54 bar)
+u/u_mf largest: eq_4 pressurise 0.75 (u 0.24 at 2.91 bar), adsorb 0.49 (u 0.13
+      at 4.58 bar), equalise 2.54 (u 0.63 at 5.48 bar)
+noeq_p3: air ratio by the balance 11.565; O2 in the waste 14.13 %
+psa: air ratio by the balance 7.474; O2 in the waste 9.82 %
+eq_2: air ratio by the balance 6.703; O2 in the waste 8.31 %

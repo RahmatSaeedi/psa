@@ -1,0 +1,23 @@
+% Chapter 40, lesson f: bed isolated by two closed valves on each side and an open vent between them.
+\input{_preamble}
+\begin{document}
+\newcommand{\Valve}[3]{% x mm, y mm, fill
+  \draw[cInk, line width=0.8pt, fill=#3] (#1mm-3mm,#2mm-2.4mm)--(#1mm+3mm,#2mm+2.4mm)--(#1mm+3mm,#2mm-2.4mm)--(#1mm-3mm,#2mm+2.4mm)--cycle;}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=1pt, fill=cFill, rounded corners=6pt] (42mm,-14mm) rectangle (66mm,26mm);
+  \node[align=center] at (54mm,6mm) {بستر\\زیر تعمیر};
+  \draw[cInk, line width=1pt] (134mm,6mm)--(66mm,6mm) (42mm,6mm)--(-26mm,6mm);
+  \draw[cInk, line width=1pt] (103mm,6mm)--(103mm,24mm) (5mm,6mm)--(5mm,24mm) (54mm,26mm)--(54mm,38mm);
+  \Valve{118}{6}{cInk} \Valve{84}{6}{cInk} \Valve{-12}{6}{cInk} \Valve{22}{6}{cInk}
+  \begin{scope}[rotate around={90:(103mm,16mm)}]\Valve{103}{16}{white}\end{scope}
+  \begin{scope}[rotate around={90:(5mm,16mm)}]\Valve{5}{16}{white}\end{scope}
+  \begin{scope}[rotate around={90:(54mm,32mm)}]\Valve{54}{32}{white}\end{scope}
+  \draw[flow] (103mm,24mm)--(103mm,30mm); \draw[flow] (5mm,24mm)--(5mm,30mm); \draw[flow] (54mm,38mm)--(54mm,45mm);
+  \node[anchor=south, align=center] at (103mm,30mm) {به بیرون ساختمان\\تخلیه میان دو شیر: باز};
+  \node[anchor=south, align=center] at (5mm,30mm) {به بیرون ساختمان\\تخلیه میان دو شیر: باز};
+  \node[anchor=west, align=center] at (57mm,38mm) {به بیرون ساختمان\\تخلیه بستر: باز\\تا پایان کار};
+  \node[anchor=north, align=center, note] at (101mm,1mm) {دو شیر بسته و قفل‌شده};
+  \node[anchor=north, align=center, note] at (5mm,1mm) {دو شیر بسته و قفل‌شده};
+  \node[anchor=west] at (126mm,11mm) {هوای فشرده}; \node[anchor=east] at (-18mm,11mm) {مخزن محصول};
+\end{tikzpicture}}
+\end{document}

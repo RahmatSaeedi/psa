@@ -1,0 +1,6 @@
+N1 in head: d 99.2, t_a 7.00, t_n 7.56, t_r 2.183, t_rn 0.422, f_r 0.855:
+    lost 221, wall 467, pipe 214, ratio 3.08
+N3 in 12 mm insert: d 148.4, t_a 11.00, t_n 9.97, t_r 2.191, t_rn 0.632, f_r
+    0.855: lost 331, wall 1281, pipe 398, ratio 5.07
+N3 in 8 mm shell: d 148.4, t_a 7.00, t_n 9.97, t_r 2.191, t_rn 0.632, f_r
+    0.855: lost 331, wall 700, pipe 279, ratio 2.95

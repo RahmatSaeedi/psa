@@ -1,0 +1,12 @@
+mean 93.050; sum of squares 0.2600; s = 0.1927; with n instead of n-1 0.1803; 
+    of the mean 0.0681
+normal, within 1 s: 68.27 %
+normal, within 1.96 s: 95.00 %
+normal, within 2 s: 95.45 %
+normal, within 3 s: 99.73 %
+s known from 8 readings only: within 2 s 91.4 %, within 2.365 s 95.0 %, that 
+    is 0.46
+one side beyond 2 s: 2.28 %
+mean of 1 uniform numbers, within 2 s: 100.00 %
+mean of 2 uniform numbers, within 2 s: 96.63 %
+mean of 4 uniform numbers, within 2 s: 95.75 %

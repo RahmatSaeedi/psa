@@ -1,0 +1,114 @@
+{
+  "bed_feed_per_cycle": {
+    "value": 651.6911,
+    "unit": "mol/m2",
+    "note": "feed per cycle and cross-section (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_bare_feed": {
+    "value": 679.2033,
+    "unit": "mol/m2",
+    "note": "feed per cycle, bed without guard layer (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_back_per_cycle": {
+    "value": 596.9437,
+    "unit": "mol/m2",
+    "note": "waste per cycle and cross-section (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_product_per_cycle": {
+    "value": 54.748,
+    "unit": "mol/m2",
+    "note": "net product per cycle and cross-section (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_feed_volume": {
+    "value": 2.7542,
+    "unit": "m3/m2",
+    "note": "actual volume of feed per cycle (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_back_volume": {
+    "value": 11.2525,
+    "unit": "m3/m2",
+    "note": "actual volume of waste per cycle (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_middle_temperature": {
+    "value": -11.4394,
+    "unit": "C",
+    "note": "forward gas 15 cm inside the zeolite (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_layer_delta": {
+    "value": 3.5036,
+    "unit": "K",
+    "note": "forward minus backward gas where the guard layer ends (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_layer_forward": {
+    "value": 261.123,
+    "unit": "K",
+    "note": "forward gas where the guard layer ends (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_working_nitrogen": {
+    "value": 0.5968,
+    "unit": "mol/kg",
+    "note": "nitrogen taken up per cycle, bed without layer (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "bed_cold_temperature": {
+    "value": -19.058,
+    "unit": "C",
+    "note": "coldest point, with guard layer (teaching bed of ch 13)",
+    "tag": "computed",
+    "source": "companion/ch13/swing_bed.py",
+    "retrieved": "2026-12-25"
+  },
+  "guard_decay_length": {
+    "value": 0.0075,
+    "unit": "m",
+    "note": "guard layer, alumina, k = 50 1/s, teaching bed of ch 13",
+    "tag": "computed",
+    "source": "companion/ch13/water.py",
+    "retrieved": "2026-12-25"
+  },
+  "water_front_days": {
+    "value": 7.4351,
+    "unit": "d",
+    "note": "front through 1.2 m of zeolite, no purge effect",
+    "tag": "computed",
+    "source": "companion/ch13/water.py",
+    "retrieved": "2026-12-25"
+  },
+  "project_guard_thickness": {
+    "value": 0.0735,
+    "unit": "m",
+    "note": "alumina layer of the project for 1 ppm of water, k = 30 1/s, theta 1.40",
+    "tag": "computed",
+    "source": "companion/ch13/water.py",
+    "retrieved": "2026-12-25"
+  }
+}

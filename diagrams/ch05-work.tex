@@ -1,0 +1,18 @@
+% Chapter 5, lesson d: work of one stage per mole against the pressure ratio.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=80mm, xmin=1, xmax=12.8, ymin=0, ymax=12.5,
+      xtick={1,2,4,6,8,10,12}, ytick={0,2,4,6,8,10,12},
+      xlabel={نسبت فشار، $P_2/P_1$}, ylabel={کار محور (کیلوژول بر مول)}]
+    \addplot[s2, restrict x to domain=1:11] table[col sep=comma, x=r, y=real] {data/ch05-work.csv};
+    \addplot[s1, restrict x to domain=1:11] table[col sep=comma, x=r, y=ideal] {data/ch05-work.csv};
+    \addplot[s3, restrict x to domain=1:11] table[col sep=comma, x=r, y=iso] {data/ch05-work.csv};
+    \addplot[only marks, mark=square*, mark size=2.4pt, color=cInk] coordinates {(9.62,9.57)};
+    \node[anchor=west] at (axis cs:11.05,11.2) {بازده $0.75$};
+    \node[anchor=west] at (axis cs:11.05,8.4) {آیزنتروپیک};
+    \node[anchor=west] at (axis cs:11.05,5.85) {هم‌دما};
+    \node[anchor=north, note] at (axis cs:9.55,9.35) {دستگاه واقعی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,7 @@
+R line 0.0376, R PE 0.0826, source .02: Z 0.1402 ohm, I 1641 A, touch 135 V
+with PE 35: Z 0.0952, I 2415, touch 91 V
+rod 20 ohm, source 2 ohm: I 10.5 A, touch 209 V; RCD 0.3 A: R below 167 ohm
+generator 150 kVA: In 217 A, 2.7 In 585 A; breaker 125 A x 10 = 1250 A; at 5
+    x = 625
+first cycles, reactance .17: 0.181 ohm, 1057 A; mean .12 of X''d, X2, X0:
+    1310 A

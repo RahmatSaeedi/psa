@@ -1,0 +1,20 @@
+process flow diagram       9 tags
+app-e-air                 16 tags
+app-e-beds                18 tags
+app-e-product             21 tags
+equipment                 14 tags
+lines                      5 tags
+valves                    16 tags
+hand valves                9 tags
+instruments               15 tags
+loads                      6 tags
+sequence                   8 tags
+matrix                    26 tags
+documents 12, tag mentions 163, different tags 57
+pairs of documents 66, comparisons with one register 12
+chance of at least one wrong mention at 1 % each 0.806
+XV-301 stands in 3 documents
+on the sheets but in no list: none
+in the lists but on no sheet: none
+points: AI 13, DI 28, DO 16, AO 1
+matrix 15 causes; combinations 32768

@@ -1,0 +1,17 @@
+% Chapter 40, lesson c: oxygen in the room after the leak starts, three ventilation rates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=60, ymin=20, ymax=34, xtick={0,10,20,30,40,50,60}, ytick={21,23.5,26,29,32},
+      xlabel={زمان پس از آغاز نشت (دقیقه)}, ylabel={اکسیژن هوای اتاق (درصد)}]
+    \addplot[s2] table[col sep=comma, x=t, y=none] {data/ch40-leak.csv};
+    \addplot[s3] table[col sep=comma, x=t, y=natural] {data/ch40-leak.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=fan] {data/ch40-leak.csv};
+    \addplot[sLimit] coordinates {(0,23.5) (60,23.5)};
+    \node[anchor=east] at (axis cs:45,32.4) {بدون تهویه};
+    \node[anchor=west, align=center] at (axis cs:47,27.6) {هوای درزها:\\$0.5$ تعویض در ساعت};
+    \node[anchor=north] at (axis cs:42,22.6) {هواکش روشن: $6$ تعویض در ساعت};
+    \node[anchor=south west, note] at (axis cs:26,23.5) {مرز هوای غنی: $23.5$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

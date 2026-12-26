@@ -1,0 +1,18 @@
+% Chapter 16, lesson f: order of one time step
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{blk/.append style={minimum width=46mm, minimum height=14mm}}
+  \node[blk] (a) at (104mm,0) {حالت در زمان $t$:\\ \mbox{$c_i,\ q_i,\ T$}};
+  \node[blkA] (b) at (52mm,0) {۱. ضریب‌ها از حالت آغاز گام:\\ \mbox{$a,\ k,\ D_{ax},\ g$}};
+  \node[blkA] (c) at (0,0) {۲. کسر مولی روی وجه‌ها};
+  \node[blkA] (d) at (0,-26mm) {۳. فشار تازه همه سلول‌ها،\\سپس شارها};
+  \node[blkB] (e) at (52mm,-26mm) {۴. آیا بیش از ۹۵ درصد گاز\\سلولی بیرون می‌رود؟};
+  \node[blkA] (f) at (104mm,-26mm) {۵. مول و بارگذاری تازه};
+  \node[blkA] (g) at (104mm,-58mm) {۶. انرژی و دمای تازه};
+  \node[blk] (h) at (52mm,-58mm) {حالت در زمان $t+\Delta t$\\و گام بعدی};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f) node[midway, above] {نه};
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \draw[flowinfo] (e.south) -- ++(0,-5mm) -| (d.south) node[pos=0.25, below] {بله: گام کوتاه‌تر};
+\end{tikzpicture}}
+\end{document}

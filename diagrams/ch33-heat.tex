@@ -1,0 +1,20 @@
+% Chapter 33: lesson a: where the arc power goes (3.2 mm electrode).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c2!55] (0,0) rectangle (120mm,14mm);
+  \node at (60mm,7mm) {توان قوس: \mbox{$UI=3445\ \mathrm{W}$}};
+  \fill[cRule!60] (0,-24mm) rectangle (24mm,-10mm);
+  \fill[c5!45] (24mm,-24mm) rectangle (38.6mm,-10mm);
+  \fill[c2!30] (38.6mm,-24mm) rectangle (120mm,-10mm);
+  \draw[cInkB, line width=0.6pt] (0,0) rectangle (120mm,14mm) (0,-24mm) rectangle (120mm,-10mm)
+     (24mm,-24mm)--(24mm,-10mm) (38.6mm,-24mm)--(38.6mm,-10mm);
+  \draw[flow] (12mm,0)--(12mm,-10mm); \draw[flow] (31.3mm,0)--(31.3mm,-10mm); \draw[flow] (79mm,0)--(79mm,-10mm);
+  \node at (12mm,-17mm) {$689\ \mathrm{W}$}; \node at (31.3mm,-17mm) {$420\ \mathrm{W}$}; \node at (79mm,-17mm) {$2336\ \mathrm{W}$};
+  \node[anchor=north, align=center] at (9mm,-26mm) {به هوا\\می‌رود};
+  \node[anchor=north, align=center] at (33mm,-26mm) {فلز پرکننده را\\ذوب می‌کند};
+  \node[anchor=north, align=center] at (82mm,-26mm) {فلز پایه را گرم می‌کند\\و بخشی از آن را ذوب می‌کند};
+  \draw[decorate, decoration={brace, mirror, amplitude=2mm}, cInkB] (24mm,-39mm)--(120mm,-39mm)
+     node[midway, below=2.5mm, text=cInk] {گرمایی که وارد قطعه می‌شود: \mbox{$\eta\,UI=2756\ \mathrm{W}$}};
+\end{tikzpicture}}
+\end{document}

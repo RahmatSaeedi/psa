@@ -1,0 +1,4 @@
+adsorption time: capacity test, cycles per year, fatigue calculation, front
+   position, line pressure swing, pressure test, product flow, purity,
+   purity test, recovery, service plan, valve service, vessel life
+analyser: alarm delay, alarm test

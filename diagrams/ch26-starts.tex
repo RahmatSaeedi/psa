@@ -1,0 +1,16 @@
+% Chapter 26, lesson b: starts per hour against demand.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=70mm, xmin=0, xmax=46, ymin=0, ymax=9.6,
+      xtick={0,10,20,22.5,30,40,45}, xticklabels={0,10,,22.5,30,40,45}, ytick={0,2,4,6,8},
+      xlabel={مصرف بیمارستان ($\mathrm{Nm^3/h}$)}, ylabel={تعداد روشن شدن در ساعت}]
+    \addplot[sLimit] coordinates {(0,4) (46,4)};
+    \addplot[s1] table[col sep=comma, x=q, y=v3] {data/ch26-starts.csv};
+    \addplot[s2] table[col sep=comma, x=q, y=v6] {data/ch26-starts.csv};
+    \node[anchor=south] at (axis cs:22.5,8.3) {$V=3\ \mathrm{m^3}$};
+    \node[anchor=north] at (axis cs:22.5,3.6) {$V=6.2\ \mathrm{m^3}$};
+    \node[anchor=south west, text=cInkB] at (axis cs:0.3,4.05) {حد مجاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

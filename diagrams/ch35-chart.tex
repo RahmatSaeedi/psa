@@ -1,0 +1,20 @@
+% Chapter 35: monthly specific energy with control limits and contract limit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=74mm, xmin=0, xmax=49, ymin=126, ymax=145,
+      xtick={0,12,24,36,48}, ytick={128,132,136,140,144},
+      xlabel={ماه پس از پذیرش}, ylabel={انرژی ویژه ($\mathrm{Wh/Nm^3}$)}]
+    \draw[sLimit] (axis cs:0,135.9)--(axis cs:49,135.9);
+    \draw[sLimit] (axis cs:0,128.5)--(axis cs:49,128.5);
+    \draw[cInkB, line width=0.6pt] (axis cs:0,132.2)--(axis cs:49,132.2);
+    \draw[s5] (axis cs:0,140)--(axis cs:49,140);
+    \addplot[color=c1, line width=0.6pt, mark=*, mark size=1.3pt] table[col sep=comma, x=month, y=e] {data/ch35-chart.csv};
+    \node[anchor=south west, note] at (axis cs:0.4,140) {حد قرارداد};
+    \node[anchor=south west, note] at (axis cs:0.4,136) {حد کنترل بالا};
+    \node[anchor=north west, note] at (axis cs:0.4,128.5) {حد کنترل پایین};
+    \draw[flowinfo] (axis cs:22,143)--(axis cs:25.6,136.9);
+    \node[note, anchor=south] at (axis cs:21,142.8) {نخستین هشدار: ماه $26$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

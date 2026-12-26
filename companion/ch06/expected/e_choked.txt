@@ -1,0 +1,13 @@
+speed of sound 300 K 347.2 m/s; 288.15 K 340.30 (standard atmosphere 340.29)
+isothermal formula at 288.15 K: 287.6 m/s
+critical ratio 0.5283; choked flow constant 0.6847
+outlet must be below 3.17 bar for 6 bar; upstream above 1.89 bar for 1 bar
+    outside
+mass flux at 6 bar 300 K 1400.0 kg/m2/s; = 48335 mol/m2/s
+throat for 10 mol/s: 206.9 mm2, diameter 16.23 mm
+throat temperature 250.0 K, speed 317.0 m/s
+hole 1 mm, coefficient 0.6: 0.660 g/s = 1.84 Nm3/h
+  same hole, coefficient 1: 3.06 Nm3/h
+flux at P2 = 4 bar / choked: 0.957; 5 bar 0.764
+5.8 bar 0.370
+isentropic flux from sqrt(2 rho dP) at 5.8 bar: 1.018

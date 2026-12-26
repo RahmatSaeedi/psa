@@ -1,0 +1,10 @@
+links [0.3, 0.5, 1.5, 0.5]: squares [0.09, 0.25, 2.25, 0.25], sum 2.84, u
+   1.685 %, 2u 3.37 %
+plain sum 2.8 %
+one-sided 5 %: 1.645 u 2.77 %; left of the margin 0.11 %; with the 0.7 %
+   meter 1.645 u 1.71 %, left 1.17 %
+normal distribution: Phi(1) = 0.84134, Phi(1.5) = 0.93319, Phi(1.645) =
+   0.95002, Phi(2) = 0.97725, Phi(3) = 0.99865
+factory meter halved: 1.074 %; first link halved: 1.665 %
+margin of C over the need: 2.88 %
+share of the factory meter in the sum of squares: 79 %

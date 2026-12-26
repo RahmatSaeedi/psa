@@ -1,0 +1,17 @@
+% Chapter 13: the wall shortens the cold zone of a narrow bed (swing_bed.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=-15, xmax=122, ymin=-30, ymax=85, unbounded coords=jump,
+      xlabel={فاصله از آغاز زئولیت (سانتی‌متر)}, ylabel={دما در پایان احیا (درجه سلسیوس)}, xtick={-15,0,30,60,90,120}, ytick={-20,0,20,40,60,80}]
+    \addplot[s1] table[col sep=comma, x=z, y=cold_layer] {data/ch13-profile.csv};
+    \addplot[s3] table[col sep=comma, x=z, y=cold_d100] {data/ch13-profile.csv};
+    \addplot[s4] table[col sep=comma, x=z, y=cold_d20] {data/ch13-profile.csv};
+    \draw[sLimit] (axis cs:-15,23)--(axis cs:122,23);
+    \node[note, anchor=south] at (axis cs:2,23) {دمای محیط};
+    \node[anchor=north west] at (axis cs:103,-9) {بی‌دررو};
+    \node[anchor=south east] at (axis cs:113,58) {قطر ۱ متر};
+    \node[anchor=south east] at (axis cs:57,42) {قطر ۰٫۲ متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

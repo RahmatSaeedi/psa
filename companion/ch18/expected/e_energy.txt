@@ -1,0 +1,43 @@
+RT 2479.0 J/mol; kWh/Nm3 per J/mol 1.23931e-05
+1.013 -> 6.500: r 6.4150, ln r 1.8586, isoth. 4607, isentr. 6080, lobe 13424
+1.013 -> 1.600: r 1.5791, ln r 0.4568, isoth. 1132, isentr. 1210, lobe 1436
+0.400 -> 1.013: r 2.5331, ln r 0.9295, isoth. 2304, isentr. 2639, lobe 3801
+1.013 -> 6.000: r 5.9215, ln r 1.7786, isoth. 4409, isentr. 5746, lobe 12200
+1.013 -> 1.500: r 1.4804, ln r 0.3923, isoth. 973, isentr. 1029, lobe 1191
+booster 1.4 -> 5.0: r 3.571, two stages 3461 J/mol
+PSA  air/product 7.471: 0.8660 kWh/Nm3
+VPSA air/product 5.581: feed 0.1287 pump 0.2305 booster 0.0715 sum 0.4307
+  without booster 0.3592; saving 0.5852, with booster 0.5027
+lobe: feed 0.1324 pump 0.2877 booster 0.0715 sum 0.4915; saving 0.4324
+pump follows the bed: pump 0.1605 sum 0.3607; saving 0.5835; share 0.6963
+  share of work of the lobe pump that follows 0.6513
+PSA with recovery of VPSA: 0.6469
+fine grid: recovery of the PSA base case 0.6115 instead of 0.5940: 0.8412
+PATH 2021: 1 - 0.39/1.2 = 0.6750; with our booster 0.6154
+pilot (Entropy 2018) 3211 MJ/t O2: 1.275 kWh per Nm3 O2, x 0.94 = 1.198
+sweeps: name, isentropic sum, lobe sum (with booster)
+vpsa             3.75 0.4307 0.4915 0
+vpsa_purge_half  3.75 0.4282 0.4886 1
+vpsa_purge_two   3.75 0.4705 0.5385 1
+vpsa_noeq        3.75 0.7013 0.8106 1
+vpsa_noeq_p0.5   3.75 1.3116 1.5302 0
+vpsa_noeq_p2     3.75 0.5678 0.6532 1
+vpsa_noeq_p3     3.75 0.6197 0.7144 0
+vpsa_noeq_p4     3.75 0.7299 0.8443 0
+vpsa_low_0.3     5.00 0.5040 0.6350 1
+vpsa_low_0.5     3.00 0.3823 0.4103 0
+vpsa_low_0.6     2.50 0.3534 0.3652 0
+vpsa_high_1.25   3.12 0.3992 0.4546 0
+vpsa_high_2.0    5.00 0.4959 0.5843 1
+VPSA with the published recovery 0.57, isentropic: air 7.79, 0.1796 + 0.3416 +
+      0.0715 = 0.5927; saving 0.3156
+VPSA with the published recovery 0.57, lobe: air 7.79, 0.1848 + 0.4263 +
+      0.0715 = 0.6826; saving 0.2118
+pump follows the bed, no equalisation: 0.4240 against 0.3607 with it
+PSA with the design recovery 0.45: air 9.87, 1.1436
+  both cautious, isentropic: 0.5927, saving 0.4817
+  suction loss 0.05 bar, isentropic: 0.4691, saving 0.4583
+  suction loss 0.1 bar, isentropic: 0.5154, saving 0.4049
+  both cautious, lobe: 0.6826, saving 0.4031
+  suction loss 0.05 bar, lobe: 0.5595, saving 0.3540
+  suction loss 0.1 bar, lobe: 0.6500, saving 0.2495

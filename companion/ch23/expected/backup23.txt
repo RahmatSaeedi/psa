@@ -1,0 +1,111 @@
+design demand 33.54, mean 24.98, s 2.13, outbreak 58.45, short event 44.72
+n = 2: 33.54 and 29.22; n = 3: 16.77 and 19.48
+line 35.0, load 0.958; two 70.0, outbreak load 0.835; event gas 2.43 Nm3
+share of design day above 35.0: 0.00081; demand sd 6.5: P(D>C) 0.41, P(D>2C)
+    1.0e-08
+outbreak, busy hour if it lies as far above the mean as on the design day:
+    67.00, load 0.957; half of it 33.50
+P(outbreak mean above both lines), relative uncertainty 0.217: 0.20
+recovery of the makers 0.404 in place of 0.45: one line 31.4, two 62.8 Nm3/h
+
+compressor and cooling      1.50/yr    72 h  up    5840 h  A 0.98782  108.00
+    h/yr
+dryer and filters           0.80/yr    30 h  up   10950 h  A 0.99727   24.00
+    h/yr
+cycle valves and control    2.00/yr    18 h  up    4380 h  A 0.99591   36.00
+    h/yr
+vessels and zeolite         0.08/yr   528 h  up  109500 h  A 0.99520   42.24
+    h/yr
+line: 4.38/yr, 210.24 h, mean repair 48.00 h; UP 2000, DOWN 48: U1 = 0.02344
+  product of the blocks 0.97638, 1 - U1 0.97656, sum of f t / 8760 = 0.02400
+  planned 100 h = 0.01142; A of one line 0.9651
+  claim 0.03^2: 7.88 h; one line 305 h
+  A(t): time constant 46.9 h; A(24) 0.9906, A(72) 0.9816, end 0.9766
+
+option   installed  P(enough)   h/yr k-of-n   gas Nm3/yr
+1 x 100 %    35.0     0.96515      305.3           7632
+2 x  50 %    35.0     0.93151      600.0           4685
+3 x  33 %    35.0     0.89904      884.4           2500
+2 x 100 %    70.0     0.99879       10.6            266
+3 x  50 %    52.5     0.99644       31.2            241
+4 x  33 %    46.7     0.99305       60.9            165
+
+two separate failures               0.1624/yr   24.00 h    3.90 h/yr
+failure during a service            0.3320/yr   14.12 h    4.69 h/yr
+common: compressor and cooling      0.1465/yr   72.00 h   10.55 h/yr
+common: dryer and filters           0.0781/yr   30.00 h    2.34 h/yr
+common: cycle valves and control    0.1953/yr   18.00 h    3.52 h/yr
+common: vessels and zeolite         0.0078/yr  528.00 h    4.12 h/yr
+grid and generator                  2.0000/yr    4.38 h    8.76 h/yr
+all: 2.92 stops/yr, 37.9 h/yr, A = 0.99568
+design term common      0.00234 =  20.53 h/yr
+design term double      0.00044 =   3.90 h/yr
+design term planned     0.00054 =   4.69 h/yr
+design term power       0.00100 =   8.76 h/yr
+service rule: 0.100/yr x 10 h = 1.0 h/yr
+Markov beta 0, crews 2: 0.953674  0.045776  0.000549   both down 4.81 h
+Markov beta 0, crews 1: 0.953151  0.045751  0.001098   both down 9.62 h
+Markov beta 0.1, crews 2: 0.954793  0.043539  0.001668   both down 14.61 h
+Markov beta 0.1, crews 1: 0.953203  0.043466  0.003331   both down 29.18 h
+  formula, beta 0: 4.81 h; beta 0.1: 3.90 + 20.53
+generator good: share 0.00393, 0.39 of 100/yr, 1.7 h/yr; cut of 24 h 0.0155
+generator poor: share 0.08239, 8.24 of 100/yr, 36.1 h/yr; cut of 24 h 0.2942
+
+longer than   0 h: 2.9222/yr = once in    0.3 yr
+longer than   8 h: 0.9506/yr = once in    1.1 yr
+longer than  12 h: 0.6539/yr = once in    1.5 yr
+longer than  24 h: 0.3278/yr = once in    3.1 yr
+longer than  48 h: 0.1448/yr = once in    6.9 yr
+longer than  72 h: 0.0815/yr = once in   12.3 yr
+longer than 168 h: 0.0203/yr = once in   49.2 yr
+backup of 24 h empty, late 0.05: 0.0164/yr = once in 61 yr
+backup of 24 h empty, late 0.025: 0.0082/yr = once in 122 yr
+backup of 48 h empty, late 0.05: 0.0072/yr = once in 138 yr
+at 24 h: 0.0597, 0.0607, 0.1050, 0.0351, 0.0515, 0.0075, 0.0083
+repairs twice as long, 24 h: 0.6040
+
+outbreak without the promised delivery: 58.45 x 24 = 1403 Nm3
+needs: day 24.98 x 24 = 600; outbreak 58.45 x 12 = 701; chosen 720 Nm3 = 107.3
+    cylinders of 6.712 Nm3
+day with the 5 % margin: 28.49 x 24 = 684 Nm3
+lasts: day 28.8 h, outbreak 12.3 h, outbreak with one line 30.7 h (gap 23.45);
+    mean repair needs 1126 Nm3
+outbreak in a grid cut, generator for one line: 16.8 h x 23.45 = 394 Nm3 in 14
+    d
+a line fails within 14 d: mean 0.319, P 0.273
+restart 15 min at the design demand: 8.38 Nm3; 100 cuts x 0.25 h = 25 h/yr, x
+    mean = 625 Nm3/yr = 93 cylinders
+hourly means of the design day 21.1 .. 30.0 Nm3/h: one restart uses 5.27 ..
+    7.51 Nm3
+tank of the design: 9.57 Nm3, 17.1 min at the peak, 23.0 min at the mean;
+    cylinders give 0.00 Nm3 a cut, 0 Nm3/yr = 0 cylinders; they open in 0.00
+    of the cuts, 2.9 times a year
+first design, only to compare: 4.1 Nm3, 7.3 min at the peak, 9.8 min at the
+    mean; cylinders give 2.15 Nm3 a cut, 215 Nm3/yr = 32 cylinders; they open
+    in 1.00 of the cuts, 102.9 times a year
+if the gas cools: 15.7 min at the peak; without heat from the wall 12.7 min
+one line wins the used gas back in 37 min at the mean, 5.7 h at the peak
+    (spare 1.46)
+outbreak, one restart: 14.6 Nm3, tank 9.8 min
+cut during the short event: 11.2 Nm3, tank 12.8 min
+hours without product, restarts included: 62.9 h/yr, A = 0.9928
+connected 40 cylinders: 10.7 h at the mean, 4.6 h in the outbreak (4.0 h in
+    its busy hours), 11.4 h with one line
+refill: one line 71.9 h, two lines 48.0 h; no compressor limit, two lines 16.0
+    h
+changeover 0.05/yr, 2.9 calls/yr, test every 1.000 yr: 0.0338/yr = once in 30
+    yr (short form 0.0731)
+changeover 0.05/yr, 2.9 calls/yr, test every 0.083 yr: 0.0056/yr = once in 178
+    yr (short form 0.0061)
+changeover 0.05/yr, 102.9 calls/yr, test every 1.000 yr: 0.0495/yr = once in
+    20 yr (short form 2.5731)
+changeover 0.05/yr, 102.9 calls/yr, test every 0.083 yr: 0.0442/yr = once in
+    23 yr (short form 0.2144)
+
+services 50-200 h      35.5 ..   42.6 h/yr
+grid .025-.10          33.5 ..   46.6 h/yr
+beta .05-.20           28.1 ..   57.6 h/yr
+generator good-poor    30.8 ..   65.2 h/yr
+repair x.5-2           22.5 ..   72.9 h/yr
+rate x.5-2             22.5 ..   72.9 h/yr
+highest case with the restarts: 97.9 h/yr, A = 0.9888

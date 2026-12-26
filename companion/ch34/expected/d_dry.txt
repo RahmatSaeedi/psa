@@ -1,0 +1,18 @@
+vapour density at 20 C saturated 17.25 g/m3; dew point -40: 0.140 g/m3
+wet bulb of 20 C air, dew point -40: 5.7 C, saturated 7.12 g/m3
+dry time, 1 kg, 60 m3/h: at 20 C 0.97 h; at the wet bulb 2.39 h
+heat for 1 kg 2.45 MJ; steel 548 kg, 246 kJ/K: cools 9.9 K if it gives all the
+    heat
+check of the wet bulb: gas gives 17.09 kJ/m3, vapour takes 17.09 kJ/m3
+gas density at 60 C 1.047 kg/m3
+air 60 C: wet bulb 20.1 C, 17.3 g/m3, 0.97 h
+gas change time V/q = 1.90 min; vapour ratio 123, ln = 4.81, time to twice the
+    inlet 9.1 min
+water in the gas of a saturated vessel at 20 C: 33 g
+dew point -30 C: 0.377 g/m3, 0.72 g in the vessel; time from saturated 8.1 min
+zeolite that 1 kg of water puts out of work: 0.12 per 1 % -> 12 kg; if
+    concentrated at 26.5 %: 3.8 kg
+hidden pocket 6.6 g/h: excess while flowing 0.110 g/m3, reading 0.25; after a
+    stop of 15 min reading 1.12 g/m3; gain 1 + q t/V = 8.9
+exercise 2.5 kg, 100 m3/h, wet bulb: 3.58 h
+example 0.6 m3, 0.4 kg, 25 m3/h, wet bulb 2.29 h; V/q 1.44 min

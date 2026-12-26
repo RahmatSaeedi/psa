@@ -1,0 +1,14 @@
+suction 454 m3/h: Herat 344.9, Kabul 319.8 Nm3/h dry, ratio 0.9271
+  pressure 0.9056, temperature 1.0227, dry share 1.0010
+recovery x 1.0089, beds could give x 1.0360
+product limited by the compressor 32.7 Nm3/h, by the beds 36.3; peak demand
+    33.5, mean 25.0
+suction volume needed for 35: 485 m3/h, x 1.069
+same discharge gauge 6.20 bar: ratio 7.88, 8.60; bracket 0.8038, 0.8492
+  power x 0.9568; work per mole x 1.0331; per product x 1.0230
+  power of the larger machine x 1.0230
+same absolute discharge 7.10 bar: power x 0.9640
+plate 510 m3/h gives 33.2 Nm3/h in Kabul; needed 538 (design 537)
+air to the beds 43.2 C in Herat, 36.2 C in Kabul: recovery 62.5, 61.5 % (dry
+    air, simulator), x 0.984; flow of the beds x 0.984; with the pressure:
+    recovery x 0.993

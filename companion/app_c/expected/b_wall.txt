@@ -1,0 +1,8 @@
+needed: shell 2.579, head 2.568 mm; corroded wall 7
+largest static pressure shell 26.9, head 27.2 bar
+pressure range 4.886 bar, hoop range 21.25 MPa, cycles a year 366698
+crown nozzle, life for the wall: 5 mm 4.0 years, 6 mm 7.7 years, 8 mm 28.0
+    years
+head membrane stress x/a, meridional, hoop: 0.0 38.0 38.0; 0.5 34.3 26.3;
+    0.8 27.4 2.1; 1.0 19.0 -38.0
+factor 3 needs hoop range below 49.1 / K

@@ -1,0 +1,27 @@
+% Appendix C: root faces of 2 mm with an offset of 1 mm and of 4 mm
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % paper: 3 mm for 1 mm; radius to the right (outside), axis upwards; root face 2, gap 2, wall 8
+  \newcommand{\joint}[1]{% offset e in mm
+    \path[fill=cInk!20, draw=cInk, line width=0.5pt] (0,-3mm)--(6mm,-3mm)--(24mm,-13.4mm)--(24mm,-26mm)--(0,-26mm)--cycle;
+    \path[fill=cInk!20, draw=cInk, line width=0.5pt] (#1*3mm,3mm)--(#1*3mm+6mm,3mm)--(#1*3mm+24mm,13.4mm)--(#1*3mm+24mm,26mm)--(#1*3mm,26mm)--cycle;
+    \draw[c2, line width=2pt] (0,-3mm)--(6mm,-3mm) (#1*3mm,3mm)--(#1*3mm+6mm,3mm);
+    \node at (12mm,-20mm) {بدنه}; \node at (#1*3mm+12mm,20mm) {عدسی};
+    \draw[cInkB, line width=0.3pt] (0,-26mm)--(0,-33mm) (#1*3mm,3mm)--(#1*3mm,-33mm);}
+  \begin{scope}
+    \joint{1}
+    \path[fill=c3!45] (3mm,-3mm) rectangle (6mm,3mm);
+    \node[anchor=north] at (3mm,-34mm) {$e=1$};
+    \node[anchor=south, align=center] at (14mm,29mm) {هم‌پوشانی $1\ \mathrm{mm}$};
+  \end{scope}
+  \begin{scope}[shift={(72mm,0)}]
+    \joint{4}
+    \draw[c5, line width=0.5pt] (6mm,-3mm)--(6mm,1mm) (12mm,3mm)--(12mm,-1mm);
+    \draw[dimline, draw=c5] (6mm,0)--(12mm,0);
+    \node[anchor=north] at (6mm,-34mm) {$e=4$};
+    \node[anchor=south, align=center] at (18mm,29mm) {بدون هم‌پوشانی؛ فاصله $2\ \mathrm{mm}$};
+  \end{scope}
+  \node[anchor=east, align=center] at (-4mm,0) {درون\\مخزن};
+\end{tikzpicture}}
+\end{document}

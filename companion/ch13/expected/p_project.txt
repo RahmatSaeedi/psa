@@ -1,0 +1,10 @@
+project bed, per m2 and cycle: feed 651, waste 585 mol; 39 s each; P 5.93 and 
+    1.045 bar
+dew point 3 C: 0.757 kPa, y = 1277 ppm, ln = 7.15; 0.87 of the pressure at 5 C
+same water at the dryer, 6.5 bar: 1165 ppm, ln = 7.06
+VH/VL at P_H and P_L 0.196, times 1.44 of the teaching bed 0.281; u_H 0.0777 
+    m/s (volume of feed times 1.11)
+theta 1.40: theta VH/VL 0.39; waste may be colder by 16.4 K at 25 C
+k = 30: decay length 1.03 cm, layer 7.3 cm; layer of the project 15 cm, enough
+     down to k = 15 1/s
+zeolite of the four beds: 857 kg

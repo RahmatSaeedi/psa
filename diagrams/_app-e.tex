@@ -1,0 +1,19 @@
+% Symbols of the process documents of appendix E (valve, instrument, vessel). Read after _preamble.
+\newcommand{\tg}[1]{{\fontsize{7.5}{8.5}\selectfont\mbox{#1}}}
+\tikzset{
+  pipe/.style={draw=cInk, line width=1.1pt}, thin pipe/.style={draw=cInk, line width=0.6pt},
+  pipeflow/.style={pipe, -{Stealth[length=2.4mm]}},
+  signal/.style={draw=c4, line width=0.7pt, densely dashed}, tagn/.style={inner sep=1pt, text=cInk},
+  equip/.style={draw=cInk, line width=0.8pt, fill=cFill},
+  inst/.style={circle, draw=cInk, line width=0.6pt, fill=white, minimum size=9.4mm, inner sep=0pt, align=center},
+  safeinst/.style={inst, draw=c5, line width=1pt}, stream/.style={circle, draw=c1, line width=0.8pt, fill=white, inner sep=0pt, minimum size=5.4mm, font=\footnotesize\bfseries}}
+\newcommand{\itag}[2]{\fontsize{7}{7.6}\selectfont\mbox{#1}\\\mbox{#2}}
+% #1 options (rotate=90 for a vertical pipe) #2 place
+\newcommand{\valve}[2][]{\begin{scope}[shift={(#2)},#1]\draw[draw=cInk, line width=0.7pt, fill=white] (-2.6mm,-1.7mm)--(2.6mm,1.7mm)--(2.6mm,-1.7mm)--(-2.6mm,1.7mm)--cycle;\end{scope}}
+% on/off valve with an actuator
+\newcommand{\xvalve}[2][]{\begin{scope}[shift={(#2)},#1]\draw[draw=cInk, line width=0.6pt] (0,0)--(0,2.4mm); \draw[draw=cInk, line width=0.6pt, fill=c1!25] (-1.5mm,2.4mm) rectangle (1.5mm,4.8mm);\end{scope}\valve[#1]{#2}}
+\newcommand{\cvalve}[2][]{\begin{scope}[shift={(#2)},#1]\draw[draw=cInk, line width=0.6pt] (0,0)--(0,2.6mm); \draw[draw=cInk, line width=0.6pt, fill=c4!25] (-2mm,2.6mm) arc[start angle=180, end angle=0, radius=2mm]--cycle;\end{scope}\valve[#1]{#2}}
+% relief valve: inlet from below, outlet to the right
+\newcommand{\psv}[1]{\begin{scope}[shift={(#1)}]\draw[draw=cInk, line width=0.7pt, fill=c5!15] (0,0)--(-1.6mm,-3mm)--(1.6mm,-3mm)--cycle (0,0)--(3mm,1.6mm)--(3mm,-1.6mm)--cycle; \draw[draw=cInk, line width=0.5pt] (0,0)--(0,3.6mm) (-1mm,1.3mm)--(1mm,2mm) (-1mm,2.3mm)--(1mm,3mm);\end{scope}}
+\newcommand{\checkv}[1]{\begin{scope}[shift={(#1)}]\fill[white] (-2.2mm,-1.8mm) rectangle (2.2mm,1.8mm); \draw[draw=cInk, line width=0.7pt] (-2.2mm,-1.7mm)--(-2.2mm,1.7mm) (2.2mm,-1.7mm)--(2.2mm,1.7mm); \draw[-{Stealth[length=1.6mm]}, draw=cInk, line width=0.7pt] (2.2mm,1.7mm)--(-2.2mm,-1.7mm);\end{scope}}
+\newcommand{\vessel}[4]{\draw[equip, rounded corners=#4] (#1-#3/2,#2) rectangle (#1+#3/2,#2+42);}

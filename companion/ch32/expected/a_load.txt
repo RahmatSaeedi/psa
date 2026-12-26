@@ -1,0 +1,19 @@
+area 0.7854 m2; masses alumina 102.5 zeolite 717.5 balls 110.0, total 930 kg
+weight per area: 1.28 + 8.96 + 1.37 = 11.61 kPa
+mu 1.8460e-05; bed depth for the gas 1.60 m
+feed: u 0.1482 m/s rho 6.967; terms 1006 + 1721 = 2727 Pa/m; drop 4.36 kPa
+   a 6785 b 78364; net on the support during feed 7.25 kPa
+blowdown: U 0.5774 rho 6.387; terms at outlet 3918, 23951; b 71833
+   halves and thirds 1959 + 7984 = 9943 Pa/m; drop 15.91 kPa; same flow all
+    the way 44.59 kPa
+   load 27.52 kPa = 2.37 x weight
+design load 31.61 kPa = 2.72 x weight; force 24.83 kN = weight of 2532 kg
+range in a cycle 7.25 to 27.52: 20.27 kPa
+Janssen: mean weight 6830 N/m3, length 0.667 m, depth 1.70 m, stress 4.20 kPa,
+    part 0.36; with 1-exp 0.922
+lift velocity at 6 bar 0.2402; ratio 0.62; jet of the nozzle, upper bound
+    0.115: 0.69
+project vessel, u/u_mf at the opening of the feed valve: relation 0.686;
+    simulator, two-stage valve, sea level 0.61, Herat 0.64, Kabul 0.66;
+    upwards in the bed that gives gas while equalising 0.61, 0.61, 0.62
+project cycle 86 s, 366698 cycles a year

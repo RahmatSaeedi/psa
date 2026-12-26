@@ -1,0 +1,30 @@
+% Chapter 6, lesson g: a bed of beads seen as winding channels, and its model of straight pipes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, >=Stealth]
+  \begin{scope}
+    \clip (0,0) rectangle (44mm,46mm);
+    \foreach \j in {0,...,7}{\foreach \i in {0,...,6}{
+      \pgfmathsetmacro{\x}{\i*7.6+3.8*mod(\j,2)+0.25*sin(137*\i+71*\j)}
+      \pgfmathsetmacro{\y}{\j*6.7+0.2*cos(97*\i+53*\j)}
+      \fill[cInkB!30] (\x mm,\y mm) circle (2.75mm); \draw[cInkB, line width=0.4pt] (\x mm,\y mm) circle (2.75mm);}}
+  \end{scope}
+  \draw[cInkB, line width=0.8pt] (0,0)--(0,46mm) (44mm,0)--(44mm,46mm);
+  \draw[flow, draw=c1, line width=1.3pt] plot[smooth, tension=0.55] coordinates {(19mm,-6mm) (19mm,0) (22.8mm,6.7mm) (19mm,13.4mm) (22.8mm,20.1mm) (19mm,26.8mm) (22.8mm,33.5mm) (19mm,40.2mm) (20.5mm,52mm)};
+  \node[anchor=west] at (24mm,-4mm) {$u$};
+  \draw[flow] (23mm,-7mm)--(23mm,-1.5mm);
+  \node[anchor=north] at (22mm,-9mm) {بستر: راه‌های پیچ‌درپیچ میان دانه‌ها};
+  \node[font=\Large] at (57mm,23mm) {$\approx$};
+  \begin{scope}[shift={(70mm,0)}]
+    \fill[cInkB!30] (0,0) rectangle (44mm,46mm);
+    \foreach \x in {5,13.5,22,30.5,39}{\fill[white] (\x mm-1.9mm,0) rectangle (\x mm+1.9mm,46mm);
+      \draw[cInkB, line width=0.4pt] (\x mm-1.9mm,0)--(\x mm-1.9mm,46mm) (\x mm+1.9mm,0)--(\x mm+1.9mm,46mm);
+      \draw[flow, draw=c1] (\x mm,12mm)--(\x mm,34mm);}
+    \draw[cInkB, line width=0.8pt] (0,0)--(0,46mm) (44mm,0)--(44mm,46mm);
+    \draw[dimline] (11.6mm,49mm)--(15.4mm,49mm); \node[anchor=south] at (13.5mm,49.5mm) {$D_h$};
+    \node[anchor=west] at (33mm,-4mm) {$v=u/\varepsilon_b$};
+    \draw[flow] (30.5mm,-7mm)--(30.5mm,-1.5mm);
+    \node[anchor=north] at (22mm,-9mm) {مدل: لوله‌هایی با قطر هیدرولیکی $D_h$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,27 @@
+% Chapter 1, lesson c: from source to bed; gas flows right to left, alarms above.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=27mm, minimum height=13mm}]
+  \node[blkA] (s) at (117mm,0) {واحد تولید\\اکسیژن};
+  \node[blkA] (t) at (78mm,0) {مخزن محصول};
+  \node[blk]  (r) at (39mm,0) {تنظیم‌کننده\\فشار};
+  \node[blkD] (x) at (0,0)    {انتخاب منبع};
+  \node[blkB] (b) at (39mm,-23mm) {منبع پشتیبان:\\منیفولد سیلندر};
+  \node[blk]  (p) at (0,-46mm) {لوله اصلی};
+  \node[blk]  (z) at (39mm,-46mm) {شیر قطع\\بخش};
+  \node[blk]  (u) at (78mm,-46mm) {خروجی\\دیواری};
+  \node[blkC] (c) at (117mm,-46mm) {فلومتر\\و بیمار};
+  \draw[flow] (s)--(t); \draw[flow] (t)--(r); \draw[flow] (r)--(x);
+  \draw[flow] (b.west)-|(3mm,-6.5mm);
+  \draw[flow] (-3mm,-6.5mm)--(-3mm,-39.5mm);
+  \draw[flow] (p)--(z); \draw[flow] (z)--(u); \draw[flow] (u)--(c);
+  \node[blkWarn, minimum width=24mm] (m) at (78mm,-23mm) {هشدار منبع};
+  \node[blkWarn, minimum width=24mm] (h) at (117mm,-23mm) {هشدار بخش};
+  \draw[flowinfo] (19.5mm,0)--(19.5mm,-11.5mm)--(78mm,-11.5mm)--(m.north);
+  \draw[flowinfo] (58.5mm,-46mm)--(58.5mm,-33.5mm)--(117mm,-33.5mm)--(h.south);
+  \node[note, anchor=south] at (97.5mm,7.5mm) {خلوص و دبی};
+  \node[note, anchor=south] at (19.5mm,7.5mm) {$4.2$ بار};
+  \node[note, anchor=north] at (19.5mm,-53.5mm) {فشار کم می‌شود};
+  \node[note, anchor=north] at (117mm,-53.5mm) {پس از فلومتر: نزدیک فشار جو};
+\end{tikzpicture}}
+\end{document}

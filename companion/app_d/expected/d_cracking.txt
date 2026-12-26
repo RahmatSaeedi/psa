@@ -1,0 +1,4 @@
+d 3: 800 C at 33.1 s, 500 C at 87.4 s, difference 54.3 s
+d 8: 800 C at 4.7 s, 500 C at 12.3 s, difference 7.6 s
+CE from the largest C and Mn alone 0.450; of the example certificate 0.408
+diffusion time ratio 16 mm to 8 mm: 4

@@ -1,0 +1,8 @@
+drain       12 events  30.8 %,   12.0 h   9.8 %
+alarm       20 events  51.3 %,   10.0 h   8.2 %
+analyser     4 events  10.3 %,   12.0 h   9.8 %
+seal         2 events   5.1 %,   28.0 h  23.0 %
+compressor   1 events   2.6 %,   60.0 h  49.2 %
+events 39, down 122.0 h, waiting 76.4 h, availability 0.9861
+mean time between failures 221.5 h, mean down time 3.13 h
+compressor part on the shelf (wait 4 h): down 74.0 h, availability 0.9916

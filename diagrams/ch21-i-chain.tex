@@ -1,0 +1,10 @@
+% Chapter 21: lesson i: five questions
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=25mm, minimum height=16mm}]
+  \foreach \x/\n/\q/\d in {120/a/{۱. مرجع\\کیست؟}/{قانون\\اختیار مرجع}, 90/b/{۲. چه سندی\\خواسته؟}/{مقررات\\یا ارجاع}, 60/c/{۳. کدام\\ویرایش؟}/{شماره\\و تاریخ}, 30/d/{۴. درباره\\این واحد؟}/{بند دامنه\\کاربرد}, 0/e/{۵. چه کسی\\پذیرفت؟}/{نامه یا\\مجوز}}{
+    \node[blkA] (\n) at (\x mm,0) {\q}; \node[blk] (\n x) at (\x mm,-25mm) {\d}; \draw[flowinfo] (\n x)--(\n);}
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \node[anchor=north, text=cInkB] at (60mm,-34.5mm) {سندی که پاسخ هر پرسش است};
+\end{tikzpicture}}
+\end{document}

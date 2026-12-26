@@ -1,0 +1,10 @@
+0.60 m bed takes 350.8 Nm3/h of air; product 35.6 (0.45), 30.8 (0.39)
+flux of the project cycle, factor 0.979: air 343.5, product 34.8 and 30.2
+recovery needed for 35 and 30: 0.443 and 0.380 with 351 of air, 0.450 and
+    0.386 with 345 of air, 0.452 and 0.388 with 343 of air
+feed at 10 C, factor 0.846: 30.1 and 26.1
+345.2 of air: psi 0.44 gives 34.2, psi 0.40 31.4
+vessel 0.4806 m3, zeolite 0.3392 m3 = 0.706
+zeolite 214.2 kg, alumina 36.9 kg
+weight on the support 8.7 kPa
+ratio 14.7 of the pilot plant would ask 257 kg per bed

@@ -1,0 +1,41 @@
+% Chapter 26, lesson d: three sources, their regulators and check valves; filling branch, relief valve, analyser.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum height=10mm},
+    chk/.pic={\draw[cInk, line width=0.8pt, fill=white] (-1.8mm,-1.8mm)--(-1.8mm,1.8mm)--(1.8mm,0)--cycle; \draw[cInk, line width=1pt] (1.8mm,-1.9mm)--(1.8mm,1.9mm);},
+    iso/.pic={\draw[cInk, line width=0.7pt, fill=white] (-2mm,-1.5mm)--(-2mm,1.5mm)--(2mm,-1.5mm)--(2mm,1.5mm)--cycle;},
+    rel/.pic={\draw[c5, line width=0.9pt, fill=white] (-1.7mm,0)--(1.7mm,0)--(0,2.8mm)--cycle; \draw[c5, line width=0.9pt] (0,2.8mm)--(0,5mm);}]
+  \node[blkA, minimum width=20mm] (p) at (-24mm,0) {دستگاه\\تولید};
+  \node[blkA, minimum width=22mm] (t) at (36mm,0) {مخزن محصول};
+  \node[blkB, minimum width=24mm] (m) at (36mm,-20mm) {منیفولد خودکار\\دو ردیف};
+  \node[blkD, minimum width=24mm] (e) at (36mm,-40mm) {منیفولد\\اضطراری};
+  \node[blk, minimum width=17mm] (r1) at (80mm,0) {\mbox{$4.10$}};
+  \node[blk, minimum width=17mm] (r2) at (80mm,-20mm) {\mbox{$3.90$}};
+  \node[blk, minimum width=17mm] (r3) at (80mm,-40mm) {\mbox{$3.60$}};
+  \node[blkC, minimum width=20mm, minimum height=16mm] (n) at (124mm,-20mm) {شبکه\\بیمارستان};
+  \draw[flow] (p)--(t); \draw[flow] (t)--(r1); \draw[flow] (m)--(r2); \draw[flow] (e)--(r3);
+  \draw[cInk, line width=0.8pt] (r1.east)--(104mm,0)--(104mm,-40mm)--(r3.east);
+  \draw[cInk, line width=0.8pt] (r2.east)--(104mm,-20mm);
+  \draw[flow] (104mm,-20mm)--(n);
+  \foreach \y in {0,-20,-40} {\pic at (60mm,\y mm) {iso}; \pic at (96mm,\y mm) {chk};}
+  % analyser closes the product valve
+  \pic at (8mm,0) {iso}; \pic at (18mm,0) {chk};
+  \node[draw=cInkB, circle, inner sep=1.2pt, fill=white] (an) at (-4mm,-13mm) {\mbox{$\mathrm{O_2}$}};
+  \draw[cInkB, line width=0.6pt] (-4mm,0)--(an);
+  \draw[flowinfo] (an) -| (8mm,-2mm);
+  \node[note, anchor=north] at (-4mm,-18mm) {سنجنده};
+  \node[note, anchor=south] at (7mm,3mm) {شیر قطع محصول};
+  % filling branch and relief valve
+  \node[blkB, minimum width=24mm] (b) at (27mm,24mm) {کمپرسور\\تقویت‌کننده};
+  \node[blkB, minimum width=24mm] (f) at (-18mm,24mm) {منیفولد\\پر کردن};
+  \draw[flow] (27mm,5mm)--(b.south); \draw[flow] (b)--(f);
+  \pic[rotate=180] at (3mm,24mm) {chk};
+  \draw[cInk, line width=0.8pt] (43mm,5mm)--(43mm,9mm); \pic at (43mm,9mm) {rel};
+  \node[note, anchor=west] at (46mm,12mm) {شیر اطمینان};
+  \node[note, anchor=south] at (80mm,7mm) {فشار تنظیم (بار نسبی)};
+  \node[note, anchor=south] at (100mm,3mm) {شیر یک‌طرفه};
+  \node[note, anchor=south] at (60mm,2.5mm) {شیر قطع};
+  \node[blkWarn, minimum width=24mm] (al) at (124mm,-44mm) {هشدار قرمز\\زیر \mbox{$3.80$}};
+  \draw[flowinfo] (n)--(al);
+\end{tikzpicture}}
+\end{document}

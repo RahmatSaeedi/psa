@@ -1,0 +1,27 @@
+% Appendix E: P&ID sheet 1, air
+\input{_preamble}
+\input{_app-e}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1mm, y=1mm]
+  \draw[pipe] (152,0)--(10,0); \draw[pipeflow] (10,0)--(0,0);
+  \node[note, anchor=south] at (149,1) {هوای\\بیرون};
+  \draw[equip] (136,0) circle (6); \draw[cInk, line width=0.6pt] (141.2,3)--(130.6,1.8) (141.2,-3)--(130.6,-1.8);
+  \node[tagn] at (136,-9) {\tg{C-101}}; \node[note] at (136,-14) {کمپرسور};
+  \draw[equip] (117,0) circle (5); \draw[cInk, line width=0.6pt] (122,-6)--(118.5,-1)--(115.5,1)--(112,6);
+  \node[tagn] at (117,-9) {\tg{E-101}}; \node[note] at (117,-14) {پس‌خنک‌کن};
+  \draw[equip, rounded corners=3mm] (94,-8) rectangle (102,8); \node[tagn, anchor=north] at (105.5,-8.5) {\tg{S-101}};
+  \draw[thin pipe, ->] (98,-8)--(98,-21); \valve[rotate=90]{98,-14} \node[tagn, anchor=east] at (95.5,-14) {\tg{HV-101}}; \node[note] at (98,-24) {آب چگالیده};
+  \draw[equip] (74,-7) rectangle (88,7); \node[align=center] at (81,0) {خشک‌کن\\\tg{D-101}};
+  \draw[thin pipe, ->] (81,-7)--(81,-21); \valve[rotate=90]{81,-14} \node[tagn, anchor=east] at (78.5,-16.5) {\tg{HV-102}}; \node[note] at (81,-24) {آب چگالیده};
+  \draw[equip] (62,0)--(66,4.5)--(70,0)--(66,-4.5)--cycle; \draw[cInk, densely dashed] (66,4.5)--(66,-4.5); \node[tagn] at (66,-8) {\tg{F-101}}; \node[note] at (66,-13) {فیلتر};
+  \draw[equip, rounded corners=4mm] (32,-14) rectangle (46,14); \node[align=center] at (39,0) {مخزن\\هوا\\\tg{V-101}};
+  \draw[thin pipe] (39,14)--(39,19); \psv{39,22} \node[tagn, anchor=south] at (39,27) {\tg{PSV-101}};
+  \node[inst] (tt) at (54,22) {\itag{TT}{101}}; \draw[thin pipe] (54,0)--(tt);
+  \node[inst] (at) at (22,22) {\itag{AT}{101}}; \draw[thin pipe] (22,0)--(at);
+  \node[inst] (pt) at (22,-22) {\itag{PT}{101}}; \draw[thin pipe] (32,-9)-|(pt);
+  \node[inst] (pd) at (66,22) {\itag{PDT}{101}}; \draw[thin pipe] (71.5,0)|-(66,14)--(pd) (60.5,0)|-(66,14);
+  \node[tagn, anchor=south] at (107,1) {\tg{L-101}}; \node[tagn, anchor=south] at (13,1) {\tg{L-102}};
+  \node[note, anchor=north] at (5,-1.5) {به برگه ۲};
+  \node[inst] (ro) at (124,22) {\itag{AT}{401}}; \node[note, anchor=east] at (118,22) {هوای اتاق};
+\end{tikzpicture}}
+\end{document}

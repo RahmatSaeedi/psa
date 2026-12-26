@@ -1,0 +1,17 @@
+% Chapter 21: lesson a: one need, three numbers (areas to scale)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\w/\num/\lab in {100/40.00/40.0/{اکسیژن خالص\\[1pt]در $20\,{}^\circ\mathrm{C}$}, 52/37.27/37.3/{اکسیژن خالص\\[1pt]در $0\,{}^\circ\mathrm{C}$}, 4/40.08/40.1/{محصول ۹۳ درصد\\[1pt]در $0\,{}^\circ\mathrm{C}$}}{
+    \node[anchor=north, align=center] at (\x mm,-2mm) {\lab};
+    \node[anchor=south, font=\normalsize] at (\x mm,\w mm) {$\num$};
+  }
+  \draw[c1, fill=c1!25, line width=0.8pt] (88mm,0) rectangle (112mm,40mm);
+  \draw[c1, fill=c1!25, line width=0.8pt] (40mm,0) rectangle (64mm,37.27mm);
+  \draw[c1, fill=c1!25, line width=0.8pt] (-8mm,0) rectangle (16mm,37.27mm);
+  \draw[c2, fill=c2!35, line width=0.8pt] (-8mm,37.27mm) rectangle (16mm,40.08mm);
+  \draw[flow] (85mm,20mm)--(67mm,20mm); \node[anchor=south] at (76mm,21mm) {سردتر};
+  \draw[flow] (37mm,20mm)--(19mm,20mm); \node[anchor=south, align=center] at (28mm,21mm) {ناخالصی\\افزوده};
+  \draw[cInkB, line width=0.4pt] (17mm,38.7mm)--(21mm,43mm); \node[anchor=west] at (21mm,43.5mm) {آرگون و نیتروژن};
+\end{tikzpicture}}
+\end{document}

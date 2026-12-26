@@ -1,0 +1,9 @@
+               T1  T2  T3
+R1 flow         2   0   0
+R2 purity       1   1   0
+R3 pressure     1   1   0
+R4 alarm        0   0   1
+R5 noise        0   0   0
+R6 heat         2   0   0
+no part: R5 noise
+part without a requirement: buffer gauge, window

@@ -1,0 +1,14 @@
+% Chapter 18. Data: companion/ch18/better.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=95mm, height=58mm, xbar stacked, bar width=8mm, xmin=0, xmax=1.0, ymin=-0.6, ymax=2.6,
+      ymajorgrids=false, xmajorgrids=true, ytick={0,1,2}, yticklabels={{فشاری، آیزنتروپیک},{خلأ، آیزنتروپیک},{خلأ، ماشین روتس}},
+      yticklabel style={text=cInk}, y dir=reverse, xticklabel style={/pgf/number format/fixed}, xlabel={کیلووات‌ساعت برای هر $\mathrm{Nm^3}$ محصول در ۵ بار}]
+    \addplot[draw=c1, fill=c1!35] table[col sep=comma, x=feed, y=i] {data/ch18-bars.csv};
+    \addplot[draw=c4, fill=c4!35] table[col sep=comma, x=pump, y=i] {data/ch18-bars.csv};
+    \addplot[draw=c2, fill=c2!55] table[col sep=comma, x=boost, y=i] {data/ch18-bars.csv};
+    \legend{فشردن هوا, پمپ خلأ, تقویت فشار اکسیژن}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,33 @@
+Demand by area, ordinary day (L/min at 20 C, no leaks)
+area              beds fraction L/min   mean  basis: fraction /
+emergency           10    0.300    10   25.5  assumed /
+                                              WHO 2020, severe patient
+intensive care      10    1.000    15  127.5  HTM 02-01 par. 4.54 /
+                                              HTM Table 2, typical flow
+high dependency     10    0.800    10   68.0  assumed /
+                                              WHO 2020, severe patient
+neonatal            15    0.245     1    3.1  Graham 2025, pooled /
+                                              Kapoor 2025, 0.5 to 1
+children            35    0.121     2    7.2  Graham 2025, pooled /
+                                              Kapoor 2025, 1 to 2
+medicine            50    0.200     5   42.5  assumed /
+                                              WHO 2020, adult nasal cannula
+surgery             45    0.100     5   19.1  assumed /
+                                              WHO 2020, adult nasal cannula
+maternity           25    0.050     5    5.3  assumed /
+                                              WHO 2020, adult nasal cannula
+theatres                                25.7  HTM Table 2, assumed hours
+
+Case      average  busy hour      peak  short peak  Nm3/h
+base          19.1      23.1      26.2      37.4
+winter        20.5      24.6      27.8      39.0
+design        25.0      30.0      33.5      44.7
+emergency     58.4
+
+Design day, mean flow of every hour (Nm3/h)
+ 0 h    22.8   22.3   21.8   21.5   21.2   21.1   21.1   21.3
+ 8 h    27.6   28.0   28.5   29.0   29.5   30.0   26.5   26.8
+16 h    27.1   27.2   25.2   25.0   24.7   24.3   23.8   23.3
+
+Adult wards on oxygen: 0.131 (pooled data 0.108, 0.049 to 0.187)
+Indian standard, 200 beds: 1520 L/min = 85.0 Nm3/h

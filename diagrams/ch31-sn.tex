@@ -1,0 +1,21 @@
+% Chapter 31, lesson f: class 90 as tested and as used in design, with the welds of the vessel.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=132mm, height=80mm, xmin=1e4, xmax=1e9, ymin=15, ymax=600,
+      ytick={20,50,100,200,500}, yticklabels={20,50,100,200,500}, xtick={1e4,1e5,1e6,1e7,1e8,1e9},
+      xlabel={تعداد چرخه}, ylabel={دامنه تنش (مگاپاسکال)}]
+    \addplot[sLimit] table[col sep=comma, x=n, y=test] {data/ch31-sn.csv};
+    \addplot[s1] table[col sep=comma, x=n, y=design] {data/ch31-sn.csv};
+    \draw[cInkB, line width=.5pt, densely dotted] (axis cs:3.667e6,15)--(axis cs:3.667e6,330);
+    \node[anchor=south, text=cInk] at (axis cs:3.667e6,330) {ده سال: $3.67$ میلیون چرخه};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c5] table[col sep=comma, x=n, y=range, restrict expr to domain={\thisrow{final}}{0:0}] {data/ch31-marks.csv};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c3] table[col sep=comma, x=n, y=range, restrict expr to domain={\thisrow{final}}{1:1}] {data/ch31-marks.csv};
+    \node[anchor=north east, align=right, text=cInk] at (axis cs:6.8e5,86) {دیواره ۵ میلی‌متر،\\نازل پهلو};
+    \draw[flowinfo] (axis cs:3.0e7,80)--(axis cs:1.12e7,45); \node[anchor=west, align=right, text=cInk] at (axis cs:3.0e7,86) {دیواره ۸، نازل قله};
+    \draw[flowinfo] (axis cs:1.2e8,50)--(axis cs:3.5e7,35); \node[anchor=west, align=right, text=cInk] at (axis cs:1.2e8,52) {ورق ۱۲، نازل پهلو};
+    \node[anchor=west, text=cInkB] at (axis cs:3.6e4,440) {رده ۹۰ آزمایش};
+    \node[anchor=north east, text=cInk] at (axis cs:7.5e4,190) {رده ۹۰ طراحی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 16, lesson i: outlet of the regenerated bed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=74mm, xmin=0, xmax=24, ymode=log, ymin=0.00003, ymax=1, xtick={0,4,...,24}, ytick={0.0001,0.001,0.01,0.1,1},
+      minor tick style={draw=none}, xlabel={زمان از ورود هوا (ثانیه)}, ylabel={کسر مولی نیتروژن در خروجی}]
+    \addplot[s5, restrict x to domain=0.05:24] table[col sep=comma, x=t, y=p0] {data/ch16-regenerated.csv};
+    \addplot[s2, restrict x to domain=0.05:24] table[col sep=comma, x=t, y=p100] {data/ch16-regenerated.csv};
+    \addplot[s1, restrict x to domain=0.05:24] table[col sep=comma, x=t, y=p200] {data/ch16-regenerated.csv};
+    \addplot[s3, restrict x to domain=0.05:24] table[col sep=comma, x=t, y=p400] {data/ch16-regenerated.csv};
+    \draw[sLimit] (axis cs:0,0.01)--(axis cs:24,0.01); \node[anchor=south east] at (axis cs:24,0.0102) {حد ۱ درصد};
+    \legend{بدون شست‌وشو,$100$,$200$,{$400\ \mathrm{mol/m^2}$}}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

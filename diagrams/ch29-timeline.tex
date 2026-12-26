@@ -1,0 +1,15 @@
+% Chapter 29: what happens after a power cut
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow] (0,0)--(134mm,0) node[right]{زمان};
+  \foreach \x/\t in {4/{۰},22/{۱۵ ثانیه},42/{۷۵ ثانیه},88/{۹٫۲ دقیقه},112/{۱۲٫۴ دقیقه}} {\draw[line width=0.6pt] (\x mm,-1.5mm)--(\x mm,1.5mm); \node[note, anchor=north] at (\x mm,-2mm) {\t};}
+  \fill[c4!35] (4mm,10mm) rectangle (128mm,17mm); \node at (66mm,13.5mm) {کنترل و سنجنده: \textrm{UPS}، بدون وقفه};
+  \fill[c5!30] (4mm,20mm) rectangle (42mm,27mm); \node at (23mm,23.5mm) {موتورها: خاموش};
+  \fill[c1!25] (42mm,20mm) rectangle (128mm,27mm); \node at (85mm,23.5mm) {موتورها: روشن با مولد};
+  \fill[c5!30] (4mm,30mm) rectangle (88mm,37mm); \node at (46mm,33.5mm) {محصول هنوز پذیرفته نیست};
+  \fill[c1!25] (88mm,30mm) rectangle (128mm,37mm); \node at (108mm,33.5mm) {محصول};
+  \fill[c3!30] (4mm,40mm) rectangle (112mm,47mm); \node at (58mm,43.5mm) {مخزن تحویل مصرف را تأمین می‌کند};
+  \draw[dimline] (88mm,51mm)--(112mm,51mm) node[midway, above]{ذخیره زمان، گاز هم‌دما: ۳٫۲ دقیقه};
+\end{tikzpicture}}
+\end{document}

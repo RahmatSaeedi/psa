@@ -1,0 +1,5 @@
+three charges -0.405, +0.810, -0.405 e at 0.055 nm: -3.93e-40 C m2
+at r = 0.258 nm in line: exact -20.8, leading term -19.8 kJ/mol (+4.8 %)
+charge for the measured value -4.65e-40: 0.480 e; O2 with 0.060 nm: 0.090 e
+ratio of the moments 4.50; second table 3.9; model of the DOE report 3.0
+side-on is -1/2 of end-on; zero at 54.7 deg

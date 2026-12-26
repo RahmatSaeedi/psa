@@ -1,0 +1,8 @@
+window 48 h, chance per look 0.8
+round every   8 h: found with probability 0.9999
+round every  24 h: found with probability 0.9600
+round every  72 h: found with probability 0.5333
+round every 168 h: found with probability 0.2286
+goal 0.95, chance per look 0.8: at least 1.86 rounds in the window -> 2, every
+    24 h
+case with 5 h, p 0.7, window 12: 0.9352

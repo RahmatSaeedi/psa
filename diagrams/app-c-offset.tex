@@ -1,0 +1,28 @@
+% Appendix C: stress at the girth weld against the offset of the edges
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[shift={(-46mm,18mm)}]
+    \path[fill=cFill, draw=cInk, line width=0.6pt] (-8mm,0) rectangle (0,24mm);
+    \path[fill=cFill, draw=cInk, line width=0.6pt] (-4mm,24mm) rectangle (4mm,48mm);
+    \path[fill=c2!50, draw=c2!70!black] (-8mm,23mm)--(0,23mm)--(4mm,25mm)--(-4mm,25mm)--cycle;
+    \draw[cMuted, line width=0.4pt, dash pattern=on 4pt off 2pt] (-4mm,-6mm)--(-4mm,23mm) (0,25mm)--(0,54mm);
+    \draw[flow, draw=c1] (0,50mm)--(0,60mm) node[anchor=west] {$N$};
+    \draw[flow, draw=c1] (-4mm,-2mm)--(-4mm,-12mm) node[anchor=west] {$N$};
+    \draw[dimline] (-4mm,56mm)--(0,56mm); \node[anchor=east] at (-4mm,56mm) {$e$};
+    \node[anchor=west] at (4.5mm,38mm) {عدسی}; \node[anchor=east] at (-8.5mm,10mm) {بدنه};
+  \end{scope}
+  \begin{axis}[bookplot, width=100mm, height=74mm, xmin=0, xmax=5, ymin=0, ymax=85, xtick={0,1,2,3,3.99,5}, xticklabels={0,1,2,3,3.99,5},
+      ytick={0,19,40,47.1,68.5}, yticklabels={0,19,40,47,68.5}, xlabel={ناهم‌ترازی $e$ (میلی‌متر)}, ylabel={تنش (مگاپاسکال)}]
+    \path[fill=c5!12] (axis cs:2,0) rectangle (axis cs:5,85);
+    \draw[cInkB, line width=0.5pt, dash pattern=on 3pt off 2pt] (axis cs:0,19)--(axis cs:5,19);
+    \addplot[s1] table[col sep=comma, x=e, y=stress] {data/app-c-offset.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(3.993,68.45)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c3] coordinates {(1,47.14)};
+    \node[anchor=south east] at (axis cs:3.9,69) {ورق کوتاه};
+    \node[anchor=north west] at (axis cs:0.75,44) {حد این نقشه};
+    \node[anchor=north west] at (axis cs:0.05,18) {تنش محوری میانگین};
+    \node[anchor=south, align=center] at (axis cs:3.5,1) {پیشانی‌های ریشه\\هم‌پوشانی ندارند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

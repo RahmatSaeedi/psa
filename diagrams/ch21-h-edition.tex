@@ -1,0 +1,14 @@
+% Chapter 21: lesson h: probability that at least one entry has a new edition
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=68mm, xmin=0, xmax=3.02, ymin=0, ymax=100, xtick={0,0.5,1,2,3}, ytick={0,20,50,100},
+      xlabel={زمان از آخرین وارسی (سال)}, ylabel={احتمال تغییر دست‌کم یک ویرایش (درصد)}]
+    \addplot[s1] table[col sep=comma, x=t, y=n12] {data/ch21-editions.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=n5] {data/ch21-editions.csv};
+    \addplot[s3] table[col sep=comma, x=t, y=n1] {data/ch21-editions.csv};
+    \node[anchor=south east] at (axis cs:2.05,84) {۱۲ استاندارد}; \node[anchor=south east] at (axis cs:2.3,55) {۵ استاندارد};
+    \node[anchor=south east] at (axis cs:2.6,17.5) {یک استاندارد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

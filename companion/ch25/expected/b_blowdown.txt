@@ -1,0 +1,13 @@
+sonic conductance per Kv: 0.18285 mol/(s bar); this valve: 1.4628
+capacity at 4.0: 31.2  2.0: 67.1  1.2: 110.0  1.013: 126.7 mol/bar; voids 8.09
+choked while P > 3.38 bar
+voids only, choked: 6.66 s; with the subsonic end 7.19 s
+with zeolite: choked closed form 52.8 s; full 59.0 s; ratio to voids 8.20
+terms of the closed form: C_g ln = 9.74 mol/bar; m qmax B = 364.5 mol/bar;
+    bracket at 4.0 -0.0383, at 1.2 -0.2235
+Kv for 7 s: voids 8.22; with zeolite 67.4
+valve 18.56 (base case of the simulator, bed B): 2.78 bar 4.1 s; 1.80 bar 12.0
+    s; 1.39 bar 19.3 s; 1.20 bar 25.4 s
+moles 4.0 -> 1.2: 158.5, of which voids 22.7
+outside air 0.90 bar (Herat) instead of 1.013: Kv 8 56 s, Kv 40.4 11.1 s
+time 4.0 -> 2.0: 22.5 s; 2.0 -> 1.2: 36.5 s

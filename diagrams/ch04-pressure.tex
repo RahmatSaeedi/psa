@@ -1,0 +1,16 @@
+% Chapter 4, lesson b: gauge pressure is measured from the atmosphere, absolute pressure from vacuum.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 1 bar = 11 mm
+  \draw[cInk, line width=1pt] (-6mm,0)--(66mm,0) node[anchor=west] {خلأ کامل: فشار مطلق صفر};
+  \draw[cInkB, line width=0.8pt, densely dashed] (-6mm,11.1mm)--(66mm,11.1mm) node[anchor=west, text=cInk] {جو در سطح دریا: $1.013\ \mathrm{bar}$ مطلق};
+  \draw[c1, line width=1.2pt] (-6mm,66.1mm)--(66mm,66.1mm) node[anchor=west, text=cInk] {گازی با فشار نسبی ۵ بار};
+  \draw[dimline, draw=c1, line width=0.8pt] (12mm,0)--(12mm,66.1mm);
+  \node[align=center, fill=white, inner sep=1.5pt] at (12mm,38mm) {فشار مطلق\\$6.013\ \mathrm{bar}$};
+  \draw[dimline, draw=c2, line width=0.8pt] (48mm,11.1mm)--(48mm,66.1mm);
+  \node[align=center, fill=white, inner sep=1.5pt] at (48mm,38mm) {فشار نسبی\\$5\ \mathrm{bar}$};
+  \draw[dimline] (48mm,0)--(48mm,11.1mm);
+  \node[note, anchor=west] at (49mm,5.5mm) {فشار جو};
+\end{tikzpicture}}
+\end{document}

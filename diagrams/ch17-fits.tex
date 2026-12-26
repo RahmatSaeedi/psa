@@ -1,0 +1,21 @@
+% Chapter 17: three fits of one constant each (companion/ch17/ch17_validation.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=74mm, xmin=0.7, xmax=2.1, ymin=84, ymax=98, xtick={0.8,1.0,1.2,1.4,1.6,1.8,2.0}, ytick={84,86,88,90,92,94,96},
+      xlabel={دبی محصول (لیتر در دقیقه)}, ylabel={خلوص اکسیژن (درصد)}]
+    \addplot[sInk] table[col sep=comma, x=qp, y=none] {data/ch17-fits.csv};
+    \addplot[s1] table[col sep=comma, x=qp, y=Pe] {data/ch17-fits.csv};
+    \addplot[s2] table[col sep=comma, x=qp, y=rate] {data/ch17-fits.csv};
+    \addplot[s3] table[col sep=comma, x=qp, y=bO] {data/ch17-fits.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, black] coordinates {(1.0,93.3) (1.4,91.8) (1.8,89.5)};
+    \addplot[only marks, mark=*, mark size=2.4pt, black, mark options={fill=white}] coordinates {(0.8,93.6) (1.2,92.6) (1.6,91.0) (2.0,86.8)};
+    \node[anchor=south west] at (axis cs:1.42,95.3) {بدون تنظیم};
+    \addplot[s1] coordinates {(0.99,89.6) (1.09,89.6)}; \node[anchor=west] at (axis cs:1.11,89.6) {پراکندگی محوری بیشتر};
+    \addplot[s2] coordinates {(0.99,88.5) (1.09,88.5)}; \node[anchor=west] at (axis cs:1.11,88.5) {سرعت جذب سطحی کمتر};
+    \addplot[s3] coordinates {(0.99,87.4) (1.09,87.4)}; \node[anchor=west] at (axis cs:1.11,87.4) {جذب سطحی بیشتر اکسیژن و آرگون};
+    \addplot[only marks, mark=*, mark size=2.4pt, black] coordinates {(1.04,86.3)}; \node[anchor=west] at (axis cs:1.11,86.3) {اندازه‌گیری، در برازش};
+    \addplot[only marks, mark=*, mark size=2.4pt, black, mark options={fill=white}] coordinates {(1.04,85.2)}; \node[anchor=west] at (axis cs:1.11,85.2) {اندازه‌گیری، برای آزمون};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

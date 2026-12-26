@@ -1,0 +1,8 @@
+bend strain 8 mm, former 32: 20.0 %; former 24: 25.0 %
+former for 14 % at 8 mm: 49.1 mm
+tensile 25 x 8 mm: least force 97 kN; 84.6 kN -> 423 MPa
+3 mm, 1 pass(es): 3.0 to 3.3 mm
+8 mm, 4 pass(es): 3.2 to 16.0 mm
+12 mm, 5 pass(es): 3.2 to 24.0 mm
+overhead pool 52 mm2
+example 12 x 25: least 145.5 kN; 156 kN -> 520 MPa; former 48 -> 20 %

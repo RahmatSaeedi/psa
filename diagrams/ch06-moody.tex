@@ -1,0 +1,23 @@
+% Chapter 6, lesson b: Darcy friction factor, laminar line and Colebrook equation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{loglogaxis}[bookplot, width=130mm, height=82mm, xmin=500, xmax=1e8, ymin=0.0055, ymax=0.13,
+      ytick={0.01,0.02,0.03,0.05,0.1}, yticklabels={0.01,0.02,0.03,0.05,0.1},
+      xtick={1e3,1e4,1e5,1e6,1e7,1e8}, xmajorgrids=true, minor tick num=0,
+      xlabel={عدد رینولدز}, ylabel={ضریب اصطکاک دارسی}]
+    \addplot[sInk] table[col sep=comma, x=re, y=f] {data/ch06-moodylam.csv};
+    \addplot[s4] table[col sep=comma, x=re, y=x] {data/ch06-moody.csv};
+    \addplot[s3] table[col sep=comma, x=re, y=r] {data/ch06-moody.csv};
+    \addplot[s2] table[col sep=comma, x=re, y=m] {data/ch06-moody.csv};
+    \addplot[s1] table[col sep=comma, x=re, y=s] {data/ch06-moody.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c5] coordinates {(399551,0.01994)};
+    \node[anchor=south west, align=center] at (axis cs:4.2e5,0.0215) {لوله خوراک};
+    \node[anchor=west] at (axis cs:1.05e3,0.075) {جریان آرام: $f=64/Re$};
+    \node[anchor=south east] at (axis cs:9e7,0.0585) {زبری نسبی $0.03$};
+    \node[anchor=south east] at (axis cs:9e7,0.0308) {$0.005$};
+    \node[anchor=south east] at (axis cs:9e7,0.0194) {$0.0009$};
+    \node[anchor=north east] at (axis cs:1.2e6,0.0100) {لوله صاف};
+  \end{loglogaxis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+site: vapour 0.01476 bar; 1 m3 inlet air = 0.7621 Nm3 dry
+pressure factor 0.8737, temperature factor 0.8723
+need 480 Nm3/h = 629.9 m3/h = 10.50 m3/min at the inlet
+1 m3 at 1 bar, 20 C, dry = 0.9196 Nm3; dry site air at 1.0 bar, 20 C would
+   need 8.70 m3/min
+A: 624.0 m3/h, 10.40 m3/min -> 475.5 Nm3/h at site (-0.9 %)
+B: 601.0 m3/h, 10.02 m3/min -> 458.0 Nm3/h at site (-4.6 %)
+C: 648.0 m3/h, 10.80 m3/min -> 493.8 Nm3/h at site (+2.9 %)
+A at the -5 % limit: 9.88 m3/min -> 451.8 Nm3/h (-5.9 %)
+inlet at 0.80 bar, same T and vapour: factor 0.6760, need 11.83 m3/min

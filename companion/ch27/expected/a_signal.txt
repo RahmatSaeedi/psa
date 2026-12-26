@@ -1,0 +1,7 @@
+0 to 100 %: 92 % is 18.720 mA; 80 to 100 %: 13.600 mA
+14.40 mA on 0 to 10 bar: 6.500 bar
+broken wire, 0 to 20 mA on 0 to 10 bar reads 0.0; on 4 to 20 mA reads -2.50 
+    bar
+error 0.016 mA (0.1 % of span): 0.100 on 0 to 100, 0.020 on 80 to 100
+21 % on the range 80 to 100: -43.2 mA
+3.8 mA and 20.5 mA on 0 to 10 bar: -0.125, 10.312

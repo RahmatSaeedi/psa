@@ -1,0 +1,9 @@
+cycle 70 s; open per cycle, both beds {'feed': 60, 'vent': 60, 'product': 60}
+while open: feed 436.3, waste 396.7, product 39.67 Nm3/h
+molar mass feed 28.960, waste 28.634, product 32.214
+needed Kv: feed 13.61, vent 29.47, product 1.88
+vent valve of Kv 16: drop 0.78 bar, bed at 1.78 bar
+cycles per year 450514
+openings per cycle: feed_A 1, vent_A 1, equal 2, purge 2
+soft parts: 3.33 years at one opening per cycle, 1.66 at two
+  hours open per year, feed_A 3754

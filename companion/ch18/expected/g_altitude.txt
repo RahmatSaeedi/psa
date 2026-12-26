@@ -1,0 +1,15 @@
+sea: P0 1.0132 bar; r PSA 6.415, feed 1.579, vacuum 2.533
+  PSA same recovery 0.8660 (1.0000); own run (recovery 0.5940, zeolite 9.12)
+      0.8660 (1.0000)
+  VPSA feed 0.1287 pump 0.2305 sum 0.4307 (1.0000); lobe 0.4915 (1.0000)
+  volume x 1.0000
+Herat: P0 0.9009 bar; r PSA 7.215, feed 1.776, vacuum 2.252
+  PSA same recovery 0.9378 (1.0829); own run (recovery 0.6024, zeolite 8.53)
+      0.9249 (1.0680)
+  VPSA feed 0.1646 pump 0.1979 sum 0.4340 (1.0076); lobe 0.4839 (0.9844)
+  volume x 1.1247
+Kabul: P0 0.8159 bar; r PSA 7.967, feed 1.961, vacuum 2.040
+  PSA same recovery 1.0003 (1.1550); own run (recovery 0.6071, zeolite 8.16)
+      0.9786 (1.1300)
+  VPSA feed 0.1959 pump 0.1712 sum 0.4385 (1.0182); lobe 0.4863 (0.9893)
+  volume x 1.2419

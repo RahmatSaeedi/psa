@@ -1,0 +1,14 @@
+water added 1.246 L, shell 1.536 L, sum 2.783 L
+energy: water 891 J, shell 1099 J, sum 1990 J; gas 3.926 MJ
+ratio gas/(water+shell) 1973; gas/water 4405
+bracket 0.5397; absolute 15.3132 bar
+1500 kg car: 260 km/h; sum lifts 1500 kg by 13.5 cm
+gas lifts 1500 kg by 267 m
+air pocket 1 % = 19 L at test pressure: 39.3 kJ, 19.7 x (water+shell)
+  it was 287 L at 1 atm
+final volume 13.22 m3; work on the outside air 1.147 MJ = 29 %; left 2.78 MJ =
+    1397 x (water+shell)
+5 L trapped air: extra water 4.67 L, sum 7.45 L
+nitrogen at 1.1 PS: 2.891 MJ
+vessel volume for 1677 kJ at PT: 0.81 m3
+exercise 0.5 m3 at 8 bar: 0.523 MJ

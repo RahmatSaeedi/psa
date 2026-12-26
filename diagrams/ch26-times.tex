@@ -1,0 +1,19 @@
+% Chapter 26, lesson i: how long each store supplies the hospital. Axis: log10(seconds) * 21 mm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[->, cInk, line width=0.7pt] (15mm,0)--(112mm,0);
+  \foreach \s/\t in {1/{۱۰ ثانیه}, 1.778/{۱ دقیقه}, 2.778/{۱۰ دقیقه}, 3.556/{۱ ساعت}, 4.936/{۲۴ ساعت}}{
+    \draw[cRule] (\s*21mm,0)--(\s*21mm,44mm); \node[anchor=north] at (\s*21mm,-1mm) {\t};}
+  % 10.4 s, 87 to 233 s, 7200 s, 86900 s
+  \fill[c4!75] (15mm,34mm) rectangle (1.015*21mm,40mm);
+  \fill[c1!75] (15mm,24mm) rectangle (1.940*21mm,30mm);
+  \fill[c1!35] (1.940*21mm,24mm) rectangle (2.367*21mm,30mm);
+  \fill[c2!75] (15mm,14mm) rectangle (3.857*21mm,20mm);
+  \fill[c2!45] (15mm,4mm) rectangle (4.939*21mm,10mm);
+  \node[anchor=east] at (13mm,37mm) {گاز درون شبکه};
+  \node[anchor=east] at (13mm,27mm) {مخزن محصول};
+  \node[anchor=east] at (13mm,17mm) {یک ردیف ۱۰ سیلندری};
+  \node[anchor=east] at (13mm,7mm) {۹۰ سیلندر};
+\end{tikzpicture}}
+\end{document}

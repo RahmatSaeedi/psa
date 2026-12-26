@@ -1,0 +1,8 @@
+D 0.6, H 1.0: section 0.2827; 168 kg 594.2, 178 kg 629.5 kg/m3; sink 56.2 mm;
+    void 0.425, 0.391
+weight/area 6174 Pa; dp 0.10 bar: need 1082 N; 178 kg to close packing 48 mm
+rinse 0.4 L left, 1500 mg/L, 3.2 m2: start 188 mg/m2; one 12 L: 6.05; 2 x 6:
+    0.732; 3 x 4: 0.1409
+one rinse to 1 mg/m2: 75 L; three: 5.7 L
+purge 0.35 m3 r 6 factor 400: flow 5.99 vol = 2.10 m3; n 3.34 -> 4; gas 7.00
+    m3

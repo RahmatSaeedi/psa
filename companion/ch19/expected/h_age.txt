@@ -1,0 +1,23 @@
+bed                O2 %  recov %  product  kg/(Nm3/h)  kWh/Nm3
+new                93.0    59.4     2.060       9.12     0.866
+even 0.9           93.0    60.1     1.965       9.56     0.856
+even 0.8           93.0    60.5     1.852      10.14     0.850
+even 0.7           93.0    60.7     1.718      10.93     0.848
+layer 0.9          93.0    56.3     1.725      10.88     0.913
+layer 0.8          93.0    48.3     1.196      15.70     1.064
+layer 0.7          93.0    44.2     0.963      19.51     1.163
+0.9: even 0.954, layer 0.837; slopes 0.46 1.63
+0.8: even 0.899, layer 0.581; slopes 0.50 2.10
+0.7: even 0.834, layer 0.467; slopes 0.55 1.78
+product flow held at 1.75 mol/(s m2):
+bed                O2 %  recov %  product  kg/(Nm3/h)  kWh/Nm3
+capacity 1.0       95.7    52.2     1.750      10.73     1.014
+capacity 0.9       95.6    55.3     1.750      10.73     0.956
+capacity 0.8       94.5    58.4     1.750      10.73     0.895
+capacity 0.7       92.3    61.2     1.750      10.73     0.834
+without heat: even 0.8 0.869, layer 0.8 0.816
+margin 1.020, years at 1, 2, 5 %: even 4.3 2.2 0.9, layer 1.2 0.6 0.2
+margin 1.074, years at 1, 2, 5 %: even 15.0 7.5 3.0, layer 4.2 2.1 0.8
+margin 1.099, years at 1, 2, 5 %: even 19.6 9.8 3.9, layer 5.5 2.8 1.1
+margin 1.200, years at 1, 2, 5 %: even 36.2 18.1 7.2, layer 10.3 5.1 2.1
+margin 1.250, years at 1, 2, 5 %: even 43.5 21.7 8.7, layer 12.3 6.2 2.5

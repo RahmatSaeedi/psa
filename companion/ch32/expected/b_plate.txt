@@ -1,0 +1,19 @@
+radius of the support 475 mm; allowable 150 MPa; ligament 0.2857
+coefficient 3(3+nu)/8 = 1.2375; clamped 0.75
+workshop: solid, weight only: 50.7 MPa
+gas force x2.72, holes x3.50: 483 MPa, 9.5 times, 3.2 times allowable
+solid with design load 138; perforated, weight only 177 MPa
+needed thickness 14.35 mm, with 1 mm corrosion 15.35 -> 16 mm; stress of 15 mm
+    137 MPa
+with beams: strip 81.0 MPa (7 mm: 106), largest gap 340 mm; beam W 10667 mm3,
+    M 0.892 kN m, 83.6 MPa
+beam on its flat side (80 wide, 10 high): 669 MPa
+deflection: solid 16 mm 1.30 mm, over ligament 4.6 mm; beam 0.94 mm
+plate diameter 980; holes 4444; mass 8 mm 25.5, 16 mm 50.9, beams 16.3, rim
+    19.1, frame 60.9 kg
+rim at radius 485: beam 87.1 MPa
+after corrosion of 1 mm on every face: plate 7 mm 106, beam 8 x 78 110 MPa
+7 mm plate, walls of the holes corroded too: 0.5 mm: 141 MPa, 1 mm: 212 MPa
+strip between beams 0.57 mm, with the beam 1.5 mm
+range of strip stress in a cycle 52 MPa
+range of beam stress in a cycle 54 MPa; cycles a year at 120 s 262800

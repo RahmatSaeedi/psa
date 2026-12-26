@@ -1,0 +1,19 @@
+% Chapter 8: a tetrahedron inside its cube (oblique view)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x={(34mm,0mm)}, y={(15mm,11mm)}, z={(0mm,34mm)}]
+  % cube, hidden edges thin
+  \draw[cRule, line width=0.6pt] (0,1,0)--(0,0,0) (0,1,0)--(1,1,0) (0,1,0)--(0,1,1);
+  \draw[cInkB, line width=0.8pt] (0,0,0)--(1,0,0)--(1,1,0)--(1,1,1)--(0,1,1)--(0,0,1)--cycle (1,0,0)--(1,0,1)--(1,1,1) (1,0,1)--(0,0,1);
+  % four oxygen corners: (0,0,0) (1,1,0) (1,0,1) (0,1,1); centre T
+  \foreach \a in {(0,0,0),(1,1,0),(1,0,1),(0,1,1)} \draw[c1, line width=1.4pt] (.5,.5,.5)--\a;
+  \draw[c5, line width=1.1pt, densely dashed] (1,1,0)--(1,0,1);
+  \foreach \a in {(0,0,0),(1,1,0),(1,0,1),(0,1,1)} \draw[cInkB, fill=c2!45] \a circle (3.2mm);
+  \draw[cInkB, fill=c1!60] (.5,.5,.5) circle (2.2mm);
+  \draw[dimline] ([yshift=-7mm]0,0,0)--([yshift=-7mm]1,0,0) node[midway, below] {$c_t$};
+  \node[text=c5, fill=white, inner sep=1.2pt] at (1,.5,.5) {$w$};
+  \node[text=c1, fill=white, inner sep=1.2pt] at (.24,.24,.24) {$\ell$};
+  \node[anchor=west] at ([xshift=6mm]1,1,.80) {دایره بزرگ: اکسیژن};
+  \node[anchor=west] at ([xshift=6mm]1,1,.55) {دایره کوچک: سیلیسیم یا آلومینیم};
+\end{tikzpicture}}
+\end{document}

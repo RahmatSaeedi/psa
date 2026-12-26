@@ -1,0 +1,21 @@
+% Chapter 40, lesson d: steady oxygen fraction against ventilation, waste gas or product into the room.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=0, xmax=12, ymin=14, ymax=30, restrict y to domain*=13:31,
+      xtick={0,2,4,6,8,10,12}, ytick={15,17,19.5,21,23.5,26,29},
+      xlabel={تعویض هوای اتاق (بار در ساعت)}, ylabel={اکسیژن در حالت پایا (درصد)}]
+    \addplot[s2, restrict y to domain=13:29.6] table[col sep=comma, x=air, y=leak] {data/ch40-waste.csv};
+    \addplot[s1] table[col sep=comma, x=air, y=waste] {data/ch40-waste.csv};
+    \addplot[sLimit] coordinates {(0,23.5) (12,23.5)};
+    \addplot[sLimit] coordinates {(0,19.5) (12,19.5)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(4.54,23.5) (6.35,19.5)};
+    \node[anchor=west] at (axis cs:3,26.6) {نشت همه محصول در اتاق};
+    \node[anchor=west] at (axis cs:3.7,17.4) {خروج گاز پسماند در اتاق};
+    \node[anchor=north] at (axis cs:4.54,23.4) {$4.5$};
+    \node[anchor=south] at (axis cs:6.35,19.6) {$6.4$};
+    \node[anchor=south east, note] at (axis cs:12,23.5) {مرز هوای غنی};
+    \node[anchor=north east, note] at (axis cs:12,19.4) {مرز هوای کم‌اکسیژن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

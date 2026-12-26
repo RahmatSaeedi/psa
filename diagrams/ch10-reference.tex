@@ -1,0 +1,20 @@
+% Chapter 10, lesson e: one value of Phi, two reference pressures.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=74mm, xmode=log, xmin=0.1, xmax=40, ymin=0, ymax=5.2,
+      log ticks with fixed point, xtick={0.1,1,3.389,21.16}, xticklabels={0.1,1,3.39,21.2}, ytick={0,1,2,2.83,4,5}, yticklabels={0,1,2,2.83,4,5},
+      xlabel={فشار گاز خالص (بار)}, ylabel={$\Phi$ (مول بر کیلوگرم)}]
+    \addplot[s1, restrict x to domain=-2.4:2.18] table[col sep=comma, x=p, y=n] {data/ch10-potential.csv};
+    \addplot[s2, restrict x to domain=-2.4:3.46] table[col sep=comma, x=p, y=o] {data/ch10-potential.csv};
+    \draw[sLimit] (axis cs:0.1,2.83)--(axis cs:21.16,2.83);
+    \draw[cInkB, line width=0.6pt] (axis cs:3.389,0)--(axis cs:3.389,2.83) (axis cs:21.16,0)--(axis cs:21.16,2.83);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(3.389,2.83) (21.16,2.83)};
+    \node[anchor=east] at (axis cs:5.2,4.2) {نیتروژن خالص};
+    \node[anchor=east] at (axis cs:2.9,0.85) {اکسیژن خالص};
+    \node[anchor=south, note] at (axis cs:0.55,2.86) {$\Phi$ مخلوط};
+    \node[anchor=west, note] at (axis cs:3.6,0.35) {$P_N^{\circ}$};
+    \node[anchor=west, note] at (axis cs:22.2,0.35) {$P_O^{\circ}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

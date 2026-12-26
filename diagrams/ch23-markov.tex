@@ -1,0 +1,21 @@
+% Chapter 23: lesson b: the two states and the approach to the long-run availability
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkC, minimum width=22mm] (u) at (0,0) {سالم};
+  \node[blkWarn, minimum width=22mm] (d) at (0,-32mm) {در تعمیر};
+  \draw[flow] (u.south east) ++(-3mm,0) coordinate (ue) -- (ue |- d.north);
+  \draw[flow] (d.north west) ++(3mm,0) coordinate (dw) -- (dw |- u.south);
+  \node[anchor=west] at (9mm,-16mm) {نرخ خرابی $\lambda$};
+  \node[anchor=east] at (-9mm,-16mm) {نرخ تعمیر $r$};
+  \begin{axis}[bookplot, at={(52mm,-44mm)}, anchor=south west, width=92mm, height=66mm, xmin=0, xmax=300, ymin=0, ymax=1.08,
+      xtick={0,46.9,100,200,300}, xticklabels={$0$,$47$,$100$,$200$,$300$}, ytick={0,0.2,0.4,0.6,0.8,1}, yticklabel style={/pgf/number format/fixed},
+      xlabel={زمان (ساعت)}, ylabel={احتمال سالم بودن $A(t)$}]
+    \addplot[s1] table[col sep=comma, x=t, y=a] {data/ch23-markov.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=b] {data/ch23-markov.csv};
+    \draw[sLimit] (axis cs:46.9,0) -- (axis cs:46.9,0.617);
+    \node[anchor=north west] at (axis cs:150,0.9) {آغاز از حالت سالم: خط پر};
+    \node[anchor=north west] at (axis cs:62,0.62) {آغاز از حالت در تعمیر: خط‌چین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

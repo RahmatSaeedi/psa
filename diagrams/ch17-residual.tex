@@ -1,0 +1,16 @@
+% Chapter 17: distance to the steady state and change per half cycle, for a factor near one.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=0, xmax=20, ymin=0, ymax=1.12, xtick={0,5,10,15,20}, ytick={0,0.5,1},
+     xlabel={شماره نیم‌چرخه $j$}, ylabel={فاصله از حالت پایا (نسبت به آغاز)}]
+    \addplot[s1, mark=*, mark size=1.2pt, samples at={0,1,...,20}] {0.95^x};
+    \addplot[s2, mark=*, mark size=1.2pt, mark options={solid}, samples at={0,1,...,20}] {0.5^x};
+    \node[anchor=south west] at (axis cs:4.2,0.84) {$\mu=0.95$: تغییر هر تکرار ۵ درصد فاصله است};
+    \node[anchor=south west] at (axis cs:2.6,0.17) {$\mu=0.5$: تغییر هر تکرار نصف فاصله است};
+    \draw[dimline, draw=c5] (axis cs:14,0)--(axis cs:14,0.4877); \node[anchor=west, text=cInk] at (axis cs:14.1,0.23) {فاصله تا حالت پایا، $e$};
+    \draw[c5, line width=1.6pt] (axis cs:15,0.4633)--(axis cs:15,0.4877); \draw[cInkB, line width=0.4pt] (axis cs:14,0.4877)--(axis cs:16.6,0.4877);
+    \node[anchor=south west] at (axis cs:14.8,0.5) {تغییر یک تکرار، $d$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

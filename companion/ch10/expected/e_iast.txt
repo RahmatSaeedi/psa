@@ -1,0 +1,22 @@
+phi     P_N      P_O     pN/P_N  pO/P_O  sum
+2.000    2.129   13.704   1.5372  0.0531  1.5903
+3.000    3.682   22.843   0.8886  0.0319  0.9204
+2.800    3.339   20.870   0.9800  0.0349  1.0149
+2.830    3.389   21.161   0.9654  0.0344  0.9998
+2.830    3.389   21.161   0.9654  0.0344  0.9998
+one-site fits: phi 2.8296, P_N 3.389, P_O 21.16, x_N 0.9656
+  q0_N 2.0086, q0_O 2.1742; qN 1.9446, qO 0.0693, alpha 6.244
+two-site N2 fit: phi 3.1213, P_N 3.374, P_O 24.08, x_N 0.9698
+  q0_N 1.9749, q0_O 2.3373; qN 1.9242, qO 0.0600, alpha 7.136
+shared-site isotherms: phi 3.0641, P_N 3.377, P_O 23.35, alpha 6.913
+Henry ratio one-site 6.89; two-site N2 9.63
+P  0.01 bar: alpha IAST one-site 6.88, IAST 9.62, shared sites 8.39; P_O 0.1 
+    bar
+P  1.00 bar: alpha IAST one-site 6.68, IAST 8.53, shared sites 7.32; P_O 7.2 
+    bar
+P  4.00 bar: alpha IAST one-site 6.24, IAST 7.14, shared sites 5.55; P_O 24.1 
+    bar
+P 10.00 bar: alpha IAST one-site 5.70, IAST 6.15, shared sites 4.17; P_O 52.1 
+    bar
+P 30.00 bar: alpha IAST one-site 4.85, IAST 5.16, shared sites 3.02; P_O 132.1
+     bar

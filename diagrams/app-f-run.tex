@@ -1,0 +1,16 @@
+% Appendix F, lesson d: hourly readings of the acceptance run and two windows of six readings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=-0.3, xmax=10.6, ymin=36.8, ymax=40.2, xtick={0,2,...,10}, ytick={37,38,39,40},
+      xlabel={ساعت پس از آغاز آزمون}, ylabel={عدد دبی‌سنج (متر مکعب در ساعت)}]
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] table[col sep=comma, x=t, y=v] {data/app-f-run.csv};
+    \addplot[s2] coordinates {(0,39.490) (5,37.276)};
+    \addplot[s1] coordinates {(5,37.514) (10,37.486)};
+    \draw[sLimit] (axis cs:-0.3,37.982)--(axis cs:10.5,37.982);
+    \node[note, anchor=south east] at (axis cs:10.5,38.0) {میانگین همه: ۳۸٫۰};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.9,38.85) {شیب ساعت ۰ تا ۵: \mbox{$-0.44$}};
+    \node[note, text=cInk, anchor=north] at (axis cs:7.6,37.3) {شیب ساعت ۵ تا ۱۰: \mbox{$-0.01$}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

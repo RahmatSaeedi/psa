@@ -1,0 +1,22 @@
+leak 20.0 m3/h of 0.93; air needed for 0.235: 544.6 m3/h = 4.54 per h; ratio 
+    27.23
+numbers: 0.93 - 0.235 = 0.6950; 0.235 - 0.209476 = 0.025524
+air 720 m3/h: steady 0.2289, time constant 9.7 min, time to 0.235: inf min
+air 360 m3/h: steady 0.2474, time constant 18.9 min, time to 0.235: 21.2 min
+air 60 m3/h: steady 0.3896, time constant 90.0 min, time to 0.235: 13.8 min
+air 0 m3/h: steady 0.9300, time constant 360.0 min, time to 0.235: 13.0 min
+largest leak with 720 m3/h: 26.4 m3/h
+gas released / room at the limit, no ventilation: 0.0361; room 120: 4.33 m3; 
+    1/ratio = 27.7
+cylinder 40 L, 150 bar abs, pure O2: 5.88 m3 (Z = 1); crit for pure O2 0.0328,
+     room 179 m3; limit in 120 m3: 3.94 m3
+after one cylinder in 120 m3: 0.2473
+receiver 2 m3, 7 bar abs, if it stood in the room: 11.82 m3; no ventilation 
+    0.2770; fan on, production goes on, emptied in
+  1 min: flow 729 m3/h, steady 0.5720, reached 0.2756
+  5 min: flow 162 m3/h, steady 0.3417, reached 0.2700
+  15 min: flow 67 m3/h, steady 0.2710, reached 0.2591
+molar mass product 32.21, air 28.95, ratio 1.113
+20 Nm3/h at 20 C: 1 atm 21.46 m3/h; Kabul 0.805 atm: 26.66 m3/h, air needed 
+    726 m3/h
+half mixing with 720 m3/h: steady 0.2474

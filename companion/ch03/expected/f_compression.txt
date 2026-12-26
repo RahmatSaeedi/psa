@@ -1,0 +1,46 @@
+gauge bar   ratio   gamma 1.4   cp(T)   mixed (C)
+      5      5.93       214       207       111
+     18     18.76       404       377       129
+     50     50.35       625       558       134
+    150    149.04       952       806       136
+    200    198.38      1056       881       136
+exponent 0.4/1.4 = 0.2857; ln ratio 5.004
+heating share of ln P in the first 10 % of the pressure rise: 0.55
+cp of O2: 20 C 29.4, 800 C 35.2 J/(mol K)
+NIST real-gas entropy route: 809 C
+slug: 1.175 mmol, 30.1 J down to 20 C; cooling to 225 C 22.9 J
+length of 1 m at the end: 25 mm
+mean cp from 20 C to T2: 32.6 J/(mol K)
+loss time: 20 C, 1 atm 0.073 s; at the end 1.20 s
+10 mg grease to 225 C: 4.1 J; it releases 434 J = 14 x gas
+opening time (s): peak at 150 bar, at 5 bar (C); hose 6 mm
+    0.01     796     199
+    0.02     786     191
+    0.05     759     172
+    0.10     719     147
+    0.20     652     114
+    0.50     517      71
+    1.00     393      48
+    2.00     274      34
+    3.00     215      30
+    5.00     153      26
+   10.00      95      23
+   20.00      61      21
+   30.00      48      21
+hose 12 mm, 1 s: 623 C; 3 mm, 1 s: 178 C
+example: 50 bar gauge at 35 C start: gamma 1.4 671, cp(T) 595; two steps from 
+    50 to 150: ratio 2.96, 127 C
+Kabul 200 bar gauge, 0.805 atm: ratio 246, 1140, 941 C; sea level 1056, 881 C
+mean cp over ln T, 20 C to T2: 31.92 J/(mol K), exponent R/cp 0.2604, 
+    ln(T2/T1) 1.3033, factor 3.682
+  1 equal steps to 151 bar: ratio 149.038, 952 C; pressures 151.01 bar 
+    absolute
+  2 equal steps to 151 bar: ratio 12.208, 326 C; pressures 12.37, 151.01 bar 
+    absolute
+  3 equal steps to 151 bar: ratio 5.302, 199 C; pressures 5.37, 28.48, 151.01 
+    bar absolute
+  4 equal steps to 151 bar: ratio 3.494, 146 C; pressures 3.54, 12.37, 43.22, 
+    151.01 bar absolute
+  steps for 150 C: 3.90
+pressure for 225 C from 20 C, gamma 1.4: ratio 6.4 = 5.5 bar gauge
+pressure for 520 C from 20 C, gamma 1.4: ratio 32.6 = 32.0 bar gauge

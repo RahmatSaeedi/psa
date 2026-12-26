@@ -1,0 +1,18 @@
+{
+  "example_cost_difference": {
+    "value": 91280,
+    "unit": "USD",
+    "note": "present value of the cost of offer 1 minus offer 2 in the example of chapter 43 (not the project): 15 yr, 8 % real",
+    "tag": "computed",
+    "source": "companion/ch43/run43.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_equal_repair_time": {
+    "value": 21.1,
+    "unit": "day",
+    "note": "mean repair time of offer 1 at which the two offers of the example cost the same",
+    "tag": "computed",
+    "source": "companion/ch43/run43.py",
+    "retrieved": "2026-12-25"
+  }
+}

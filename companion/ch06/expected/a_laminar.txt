@@ -1,0 +1,7 @@
+1 mm bore, outlet at 1.013 bar: drop / inlet pressure 0.157
+air 300 K: viscosity 1.8460e-05 Pa s; at 288.15 K 1.7894e-05; at 320 K
+    1.9391e-05
+kinetic estimate rho v lambda/3 = 1.243e-05 Pa s; ratio 1.44
+sample line 2 mm, 3 m, 0.5 L/min: Q 8.3333e-06 m3/s  v 2.653 m/s
+  drop 1175.2 Pa = 11.75 mbar; 1 mm bore: 188.0 mbar
+  wall shear 0.1959 Pa; density 1.1763; Re 338

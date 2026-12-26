@@ -1,0 +1,33 @@
+total pressure of the feed 6.403 atm absolute
+mixture li100, y_N 0.818: measured alpha 5.08; our constants 1.629, 0.0351, 
+    alpha 10.34
+mixture lilsx, y_N 0.759: measured alpha 4.56; our constants 1.585, 0.0487, 
+    alpha 10.34
+this chapter: dq_N 0.8628, dq_O 0.0221, lost share 0.0957
+alpha 5.1: dq_N 0.8315, dq_O 0.0473, lost share 0.2121
+alpha 3: dq_N 0.7940, dq_O 0.0770, lost share 0.3614
+b_N 0.5, same b_O (alpha 5.63): dq_N 0.9358, dq_O 0.0467, lost share 0.1860
+  denominators 3.619 and 1.418
+b_N 0.5, same alpha 11.29: dq_N 0.9582, dq_O 0.0238, lost share 0.0927
+gas after regeneration 0.9/0.1: dq_N 0.7910, dq_O 0.0339, lost share 0.1596
+43 C, constants of 43 C: dq_N 0.9493, dq_O 0.0303, lost share 0.1189
+heat balance: dq_N 0.6616, dT 13.63; mean loading 1.50 mmol/g, its heat 
+    capacity 0.037 of the zeolite
+  with the adsorbed gas: 0.6673, 13.25; with the air too: 0.6705, 13.05
+mass, lost O2 made good: 179.9 kg; alpha 5.1: dq_N 0.635, dq_O 0.0505, lost 
+    0.296, 231 kg
+void gas 9.46e-04 m3/kg: N2 0.158, O2 0.0431 mol/kg, ratio 0.272 (air 0.268); 
+    mass with it 180.6 kg
+half the O2 lost: argon fed 0.083 mol/s; N2 fed 6.933; to remove 6.863 to 
+    6.933; mass 311 to 314 kg
+pure N2 at 303 K, lilsx: q(5) 1.88, q(0.8) 0.66, difference 1.22; ours 0.94; 
+    ratio 1.30
+pure N2 at 303 K, li100: q(5) 2.33, q(0.8) 0.95, difference 1.38; ours 0.94; 
+    ratio 1.47
+argon 0.060 atm counted as O2: q_N 1.8704 against 1.8720
+two kinds of site, air at 0.3 bar: pN 0.234, pO 0.0628, D1 4.18, D2 1.182, 
+    4.8101/0.5154 = 9.33; share of the N2 on strong sites 0.77
+two kinds of site, air at 1.0 bar: pN 0.781, pO 0.2095, D1 11.60, D2 1.605, 
+    2.1451/0.3505 = 6.12; share of the N2 on strong sites 0.62
+two kinds of site, air at 3.0 bar: pN 2.343, pO 0.6284, D1 32.80, D2 2.816, 
+    0.9332/0.1938 = 4.82; share of the N2 on strong sites 0.51

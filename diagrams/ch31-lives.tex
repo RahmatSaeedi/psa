@@ -1,0 +1,18 @@
+% Chapter 31, lesson g: allowed years against nominal wall for two welds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, width=128mm, height=78mm, xmin=3.5, xmax=14, ymin=.3, ymax=300, xtick={4,5,6,8,10,12,14},
+      ytick={1,2,10,100}, yticklabels={1,2,10,100}, xlabel={ضخامت اسمی ورق (میلی‌متر)}, ylabel={عمر مجاز (سال)}]
+    \addplot[sLimit] coordinates {(3.5,10) (14,10)};
+    \node[anchor=south east, text=cInkB] at (axis cs:14,10.2) {عمر لازم};
+    \addplot[s1, restrict y to domain=-10:5.7] table[col sep=comma, x=t, y=port] {data/ch31-lives.csv};
+    \addplot[s2, restrict y to domain=-10:5.15] table[col sep=comma, x=t, y=crown] {data/ch31-lives.csv};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c5] table[col sep=comma, x=t, y=years, restrict expr to domain={\thisrow{final}}{0:0}] {data/ch31-marks.csv};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c3] table[col sep=comma, x=t, y=years, restrict expr to domain={\thisrow{final}}{1:1}] {data/ch31-marks.csv};
+    \node[anchor=north west, text=cInk] at (axis cs:5.1,1.9) {پیشنهاد ابراهیم};
+    \node[anchor=west, text=cInk] at (axis cs:10.4,33) {نازل پهلو در بدنه};
+    \node[anchor=east, text=cInk] at (axis cs:14,250) {نازل در قله عدسی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

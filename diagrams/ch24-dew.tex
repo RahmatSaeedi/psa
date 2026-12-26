@@ -1,0 +1,14 @@
+% Chapter 24, lesson f: water that goes on to the beds against the pressure dew point.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, width=122mm, height=74mm, xmin=-72, xmax=22, ymin=0.05, ymax=2000,
+      xtick={-70,-40,-20,3,20}, ytick={0.1,1,10,100,1000}, yticklabels={$0.1$,$1$,$10$,$100$,$1000$},
+      xlabel={نقطه شبنم تحت فشار، $\mathrm{{}^\circ C}$}, ylabel={آب به بسترها، گرم در ساعت}]
+    \addplot[s1] table[col sep=comma, x=t, y=gh] {data/ch24-dew.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(3,290.1) (-40,4.91)};
+    \node[note, anchor=north west] at (axis cs:4,240) {خشک‌کن\\سرمایشی};
+    \node[note, anchor=north west] at (axis cs:-39,4.2) {خشک‌کن با جاذب};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

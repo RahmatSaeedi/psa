@@ -1,0 +1,15 @@
+% Appendix E: steady filling and pulsed use of the air receiver
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=46mm, xmin=0, xmax=140, ymin=0, ymax=520, xtick={0,30,35,65,70,100,105,135,140}, xticklabels={0,30,,65,,100,,135,}, ytick={0,374,436}, ylabel={دبی ($\mathrm{Nm^3/h}$)}]
+    \addplot[s2, const plot] table[col sep=comma, x=t, y=out] {data/app-e-receiver.csv};
+    \addplot[s1] coordinates {(0,374) (140,374)};
+    \node[anchor=west] at (axis cs:141,350) {ورودی از خشک‌کن}; \node[anchor=west] at (axis cs:141,450) {خروجی به بسترها};
+  \end{axis}
+  \begin{axis}[yshift=-52mm, bookplot, width=128mm, height=46mm, xmin=0, xmax=140, ymin=7.55, ymax=7.95, xtick={0,30,35,65,70,100,105,135,140}, xticklabels={0,30,,65,,100,,135,}, ytick={7.6,7.7,7.8,7.9}, yticklabel style={/pgf/number format/fixed}, xlabel={زمان (ثانیه)}, ylabel={فشار مطلق (بار)}]
+    \addplot[s3] table[col sep=comma, x=t, y=p] {data/app-e-receiver.csv};
+    \node[anchor=west] at (axis cs:141,7.75) {فشار مخزن هوا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

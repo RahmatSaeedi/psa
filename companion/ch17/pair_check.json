@@ -1,0 +1,22 @@
+[
+ {
+  "change": {
+   "qmax": 0.9,
+   "bO": 1.1,
+   "P_waste": 1.1
+  },
+  "product": 1.7601254555250159,
+  "purity": 0.9299890768794727,
+  "steady": true
+ },
+ {
+  "change": {
+   "qmax": 1.1,
+   "bO": 0.9,
+   "P_waste": 0.9
+  },
+  "product": 2.3637850528312105,
+  "purity": 0.9299993472388975,
+  "steady": true
+ }
+]

@@ -1,0 +1,20 @@
+% Appendix B: fluxes are divided by the cross section of one bed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, fill=c1!12] (0mm,0) rectangle +(20mm,46mm);
+  \node at (0mm+10mm,23mm) {بستر \babelsublr{A}};
+  \draw[cInkB, line width=0.8pt, fill=c2!12] (52mm,0) rectangle +(20mm,46mm);
+  \node at (52mm+10mm,23mm) {بستر \babelsublr{B}};
+  \draw[flow, line width=1.2pt] (10mm,-16mm)--(10mm,0) node[pos=0.25, left=1mm] {$j_F$};
+  \node[note, anchor=east] at (3mm,-9mm) {خوراک};
+  \draw[flow, line width=1.2pt] (62mm,0)--(62mm,-16mm) node[pos=0.6, right=1mm] {$j_W$ پسماند};
+  \draw[flow, line width=1.2pt] (10mm,46mm)--(10mm,62mm) node[pos=0.75, left=1mm] {$j_P$};
+  \node[note, anchor=east] at (3mm,57mm) {محصول};
+  \draw[flow] (20mm,40mm)--(52mm,40mm) node[midway, above] {شست‌وشو};
+  \draw[c5, line width=1.4pt] (0,-1.5mm)--(20mm,-1.5mm);
+  \draw[dimline] (0,-22mm)--(20mm,-22mm) node[midway, below] {$D$};
+  \node[blkWarn, minimum width=44mm] at (112mm,30mm) {بر سطح \textbf{یک} بستر تقسیم کنید\\$j=\dot n/A,\quad A=\pi D^2/4$};
+  \node[blkC, minimum width=44mm] at (112mm,8mm) {دبی دستگاه\\$\dot n_P=j_P\,A$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,61 @@
+offer A, mean 25.0 C
+  first two passes 20.52, 12.24 K; kappa 0.403; estimate 14.62 K, exact 14.65 
+      K
+  at 1st pass T_H 35.26, T_L 14.74 C; at the estimate T_H 32.31, T_L 17.69 C
+  b_N hot 1.2442, cold 2.0838; b_O hot 0.0961, cold 0.1268 1/atm
+  q_N 2.263 - 1.654 = 0.6087; with the estimate 0.6093 ; O2 0.0207 mol/kg, 
+      lost O2 0.121
+  Lambda 12.56, D_e 3.231e-07 m2/s, k 0.476 1/s, r 0.227, t_st - t_b 4.75 s
+  w 0.0497, at the clean end 0.0151 m/s; w t 0.596, unused 0.0717, L 0.668; 
+      with margins 0.777 m = 497 kg/m2
+offer A, mean 2.8 C
+  first two passes 12.69, 8.73 K; kappa 0.312; estimate 9.67 K, exact 9.66 K
+  at 1st pass T_H 9.12, T_L -3.57 C; at the estimate T_H 7.61, T_L -2.06 C
+  b_N hot 3.0639, cold 4.5574; b_O hot 0.1561, cold 0.1933 1/atm
+  q_N 2.491 - 2.088 = 0.4031; with the estimate 0.4030 ; O2 0.0106 mol/kg, 
+      lost O2 0.094
+  Lambda 13.79, D_e 3.231e-07 m2/s, k 0.434 1/s, r 0.124, t_st - t_b 3.70 s
+  w 0.0695, at the clean end 0.0138 m/s; w t 0.834, unused 0.0510, L 0.885; 
+      with margins 0.982 m = 629 kg/m2
+offer A, mean 50.0 C
+  first two passes 25.89, 15.21 K; kappa 0.413; estimate 18.33 K, exact 18.43 
+      K
+  at 1st pass T_H 62.95, T_L 37.05 C; at the estimate T_H 59.16, T_L 40.84 C
+  b_N hot 0.5435, cold 0.9442; b_O hot 0.0615, cold 0.0828 1/atm
+  q_N 1.895 - 1.133 = 0.7622; with the estimate 0.7640 ; O2 0.0322 mol/kg, 
+      lost O2 0.150
+  Lambda 10.57, D_e 3.231e-07 m2/s, k 0.566 1/s, r 0.377, t_st - t_b 6.40 s
+  w 0.0410, at the clean end 0.0179 m/s; w t 0.492, unused 0.1144, L 0.606; 
+      with margins 0.757 m = 484 kg/m2
+offer B, mean 25.0 C
+  first two passes 18.09, 13.29 K; kappa 0.265; estimate 14.29 K, exact 14.32 
+      K
+  at 1st pass T_H 34.04, T_L 15.96 C; at the estimate T_H 32.15, T_L 17.85 C
+  b_N hot 0.5083, cold 0.7637; b_O hot 0.0660, cold 0.0858 1/atm
+  q_N 1.579 - 0.849 = 0.7306; with the estimate 0.7310 ; O2 0.0307 mol/kg, 
+      lost O2 0.150
+  Lambda 8.87, D_e 3.231e-07 m2/s, k 1.518 1/s, r 0.403, t_st - t_b 2.58 s
+  w 0.0425, at the clean end 0.0212 m/s; w t 0.510, unused 0.0547, L 0.565; 
+      with margins 0.651 m = 416 kg/m2
+offer B, mean 2.8 C
+  first two passes 15.64, 11.26 K; kappa 0.280; estimate 12.22 K, exact 12.23 
+      K
+  at 1st pass T_H 10.60, T_L -5.04 C; at the estimate T_H 8.88, T_L -3.33 C
+  b_N hot 1.0057, cold 1.5095; b_O hot 0.1024, cold 0.1329 1/atm
+  q_N 1.854 - 1.227 = 0.6264; with the estimate 0.6267 ; O2 0.0225 mol/kg, 
+      lost O2 0.128
+  Lambda 10.35, D_e 3.231e-07 m2/s, k 1.301 1/s, r 0.276, t_st - t_b 2.03 s
+  w 0.0485, at the clean end 0.0183 m/s; w t 0.582, unused 0.0371, L 0.619; 
+      with margins 0.689 m = 441 kg/m2
+offer B, mean 50.0 C
+  first two passes 17.47, 13.69 K; kappa 0.216; estimate 14.36 K, exact 14.38 
+      K
+  at 1st pass T_H 58.73, T_L 41.27 C; at the estimate T_H 57.18, T_L 42.82 C
+  b_N hot 0.2716, cold 0.3846; b_O hot 0.0441, cold 0.0552 1/atm
+  q_N 1.256 - 0.526 = 0.7299; with the estimate 0.7301 ; O2 0.0360 mol/kg, 
+      lost O2 0.176
+  Lambda 7.12, D_e 3.231e-07 m2/s, k 1.891 1/s, r 0.543, t_st - t_b 3.25 s
+  w 0.0426, at the clean end 0.0262 m/s; w t 0.511, unused 0.0852, L 0.596; 
+      with margins 0.715 m = 458 kg/m2
+offer A with the pellet of B, cold bed: k 0.98, unused 0.0227, L 0.856, with 
+      margins 0.923 m

@@ -1,0 +1,19 @@
+% Chapter 35: the question of each lesson
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=29mm, minimum height=13mm}}
+  \node[blkA, b] (a) at (111mm,0) {هوای کافی؟\\(دبی)};
+  \node[blkA, b] (b) at (74mm,0)  {برق کمتر؟\\(توان)};
+  \node[blkA, b] (c) at (37mm,0)  {ارزان‌تر در عمر؟\\(ارزش فعلی)};
+  \node[blkC, b] (d) at (0,0)     {مدرک معتبر؟\\(گواهی)};
+  \node[blkC, b] (e) at (0,-25mm)    {چند قطعه\\بازرسی شود؟};
+  \node[blkC, b] (f) at (37mm,-25mm) {چرا چند وارسی\\مستقل؟};
+  \node[blkD, b] (g) at (74mm,-25mm) {کدام آزمون برای\\کدام الزام؟};
+  \node[blkD, b] (h) at (111mm,-25mm){اثر یک تغییر؟};
+  \node[blkD, b] (i) at (111mm,-50mm){پس از پذیرش\\هنوز سالم؟};
+  \node[blkB, b] (j) at (74mm,-50mm){سفارش کدام\\پیشنهاد؟};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+one input changed, 120 cells, all effects
+                                      t(1 %)  rise K
+base case                              24.11    23.2
+tortuosity 6 instead of 3              20.87    23.2
+pore radius 65 nm instead of 150       23.83    23.2
+pellet 2.0 mm instead of 1.6           22.16    23.1
+q_max 10 % lower                       22.27    21.3
+feed flow 5 % higher                   22.80    23.2
+tortuosity 6 and flow 5 % higher       19.57    23.2
+tortuosity 6 and q_max 10 % lower      19.32    21.3
+tortuosity 6 and pellet 2.0 mm         17.12    23.1
+tortuosity 6 q_max -10 % flow +5 %     18.12    21.3
+wall 20 W/(m2 K), D 0.1 m              24.15    23.0
+tortuosity, q_max and flow together: N2 at 19 s 0.019

@@ -1,0 +1,11 @@
+motor: P 57.47 kW, S 69.24 kVA, Q 38.62 kvar, phi 33.9 deg, I 99.9 A
+current needed at cos 1: 83.0 A; numerical mean of 2 sin sin(-phi): 0.8300
+type test: load, A, cos, P kW, Q kvar
+  1.000  100.0 0.84  58.20  37.59
+  0.755   78.6 0.81  44.11  31.93
+  0.507   59.5 0.72  29.68  28.61
+  0.259   44.1 0.51  15.58  26.28
+  0.000   35.9 0.05   1.24  24.84
+capacitor to 0.95 (motor): 19.7 kvar; current 87.3 A; loss in the cable x
+    0.763
+  C per phase in delta: 131 uF

@@ -1,0 +1,15 @@
+1. tube 0.30 m, u = 0.10 m/s, c_F = 2.0 mol/m3, eps 0.40, rho_b 650: t(1%) = 
+    540 s, t_st = 610 s
+   fed 122.0 mol/m2; gas 0.24; q_F = 0.624 mol/kg; w = 0.492 mm/s; LUB = 
+    0.0344 m; share 88.5 %
+   bed 1.5 m: t_st 3050 s, t_b 2980 s, used 97.7 %; proportional rule gives 
+    2700 s
+2. low pressure column: 1.5 atm air, u = 0.1 m/s, k = 4 1/s, L = 0.5 m
+   q_N 1.2203, q_O 0.0303, q_O0 0.2692; c 61.73, c_N 48.20; w 6.120 mm/s; t_st
+     81.70 s
+   u_P 0.0387 m/s; r 0.514; s 0.372; rs 0.191; theta 0.00480; t_b - t_st 
+    -0.56; t_b 81.14 s
+   LUB 3.5 mm
+   numerical t_b 80.99 s
+3. longest velocity so that 10 % of a 1 m bed is unused, test column:
+   k (t_st - t_b) = 1.796; t_st = 25.66 s; u = 0.238 m/s

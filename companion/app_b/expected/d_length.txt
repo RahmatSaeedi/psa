@@ -1,0 +1,51 @@
+held at 4.03 bar 1214, at 1.2 bar 756 mol/m3; time constant 16.2 s
+
+scaling law against runs (j in mol/(s m2), 20 cells)
+base pressures, 1.5 m, valves x 1.25   law 2.575 run 2.579 +0.2 %
+own case, 2.5 m, valves x 2.08         law 4.399 run 4.343 -1.3 %
+own case, 1.5 m, times x 1.25          law 2.111 run 2.157 +2.2 %
+L 0.8: law 32.1, valves grown 32.0 (True, u 0.23 0.55), fixed 35.3 (True) 
+        Nm3/h
+L 1.2: law 48.2, valves grown 48.1 (True, u 0.34 0.78), fixed 48.1 (True) 
+        Nm3/h
+L 1.5: law 60.2, valves grown 60.2 (True, u 0.42 0.94), fixed 53.6 (True) 
+        Nm3/h
+L 2.0: law 80.3, valves grown 79.8 (True, u 0.54 1.17), fixed 54.7 (True) 
+        Nm3/h
+L 2.5: law 100.4, valves grown 99.1 (True, u 0.65 1.37), fixed 48.0 (True) 
+        Nm3/h
+L 3.5: law 140.5, valves grown 135.5 (True, u 0.84 1.66), fixed 28.5 (False) 
+        Nm3/h
+
+2.5 m, 93 %, some valves grown (x 2.08), the others of the base case
+  none             47.98 Nm3/h, mean bed pressure 1.19 to 4.66 bar True
+  feed             56.66 Nm3/h, mean bed pressure 1.27 to 5.47 bar True
+  waste            58.54 Nm3/h, mean bed pressure 0.91 to 3.90 bar True
+  feed and waste   87.72 Nm3/h, mean bed pressure 0.92 to 5.42 bar True
+  all five         99.07 Nm3/h, mean bed pressure 0.95 to 5.41 bar True
+3.5 m, all grown, 5 % of the friction: 141.4 (True); law 140.5, full friction 
+        135.5 Nm3/h
+
+upward velocity over the smallest fluidising velocity
+  by hand, full valve at the start: P 1.74 bar, u 0.489 m/s, u_mf 0.393, ratio
+         1.25
+  by hand, small valve at the start: P 1.74 bar, u 0.266 m/s, u_mf 0.393, 
+        ratio 0.68
+  by hand, 0.7 m x 2 m, full valve: P 1.74 bar, u 0.652 m/s, u_mf 0.393, ratio
+         1.66
+  by hand, full valve at 4.0 bar: flow 30.6 mol/(s m2), u 0.190, u_mf 0.284, 
+        ratio 0.67
+  by hand, equalising 7.5e-05 at 5.41 bar: u 0.186, ratio 0.74
+  by hand, equalising 4.5e-05 at 5.41 bar: u 0.112, ratio 0.45
+  lift one stage   60.21 Nm3/h O2 92.98 recovery 61.0 start 1.74 bar; adsorb 
+        0.84, equalise 1.00, pressurise 1.08 u 0.42 0.94 True
+  lift two stages  57.16 Nm3/h O2 93.01 recovery 61.1 start 1.70 bar; adsorb 
+        0.62, equalise 0.97, pressurise 0.61 u 0.30 0.90 True
+  lift late        51.01 Nm3/h O2 93.00 recovery 61.0 start 1.57 bar; adsorb 
+        0.56, equalise 0.92, pressurise 0.64 u 0.29 0.78 True
+  lift gentle      57.09 Nm3/h O2 93.01 recovery 62.6 start 1.70 bar; adsorb 
+        0.62, equalise 0.59, pressurise 0.62 u 0.24 0.55 True
+  lift gentle 40   58.08 Nm3/h O2 93.01 recovery 63.8 start 1.71 bar; adsorb 
+        0.64, equalise 0.62, pressurise 0.64 u 0.25 0.58 True
+  lift 2.5 m       99.07 Nm3/h O2 93.00 recovery 60.7 start 1.75 bar; adsorb 
+        1.38, equalise 1.65, pressurise 1.72 u 0.65 1.37 True

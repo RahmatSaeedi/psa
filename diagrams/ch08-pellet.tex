@@ -1,0 +1,26 @@
+% Chapter 8: three scales: crystal, pellet, bed
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % bed (right)
+  \draw[cInkB, line width=0.9pt] (100mm,-20mm) rectangle (132mm,20mm);
+  \foreach \x/\y in {105/-15,113/-15,121/-15,128/-14,109/-8,117/-8,125/-7,105/-1,113/-1,121/-1,128/1,109/6,117/6,125/8,105/13,113/13,121/14}
+    \draw[cInkB, fill=c1!18] (\x mm,\y mm) circle (3.7mm);
+  \node[align=center] at (116mm,-29mm) {بستر\\فضای خالی $\varepsilon_b$};
+  % pellet
+  \draw[cInkB, line width=0.9pt, fill=white] (62mm,0) circle (20mm);
+  \foreach \x/\y/\r in {52/9/10,60/12/40,70/11/20,49/0/30,58/2/0,67/2/15,75/3/35,54/-8/25,63/-7/5,72/-7/40,60/-15/20,68/-14/10}
+    \draw[c1, fill=c1!30, rotate around={\r:(\x mm,\y mm)}] (\x mm-3mm,\y mm-3mm) rectangle (\x mm+3mm,\y mm+3mm);
+  \foreach \x/\y in {55.5/5.5,64/7,53/-3.5,62.5/-2,71/-1.5,58.5/-10.5,67/-9.5}
+    \fill[c2!70] (\x mm,\y mm) circle (1.3mm);
+  \node[align=center] at (62mm,-29mm) {دانه\\فضای خالی $\varepsilon_p$};
+  % crystal
+  \draw[c1, line width=0.9pt, fill=c1!10] (0,-15mm) rectangle (30mm,15mm);
+  \foreach \x in {5,12,...,26} \foreach \y in {-10,-3,...,11} \draw[c1, fill=white] (\x mm,\y mm) circle (2mm);
+  \node[align=center] at (15mm,-29mm) {بلور زئولیت\\حفره‌های نانومتری};
+  \draw[cRule, line width=0.6pt] (109mm,9.7mm)--(66mm,19.6mm) (109mm,2.3mm)--(66mm,-19.6mm);
+  \draw[cRule, line width=0.6pt] (49mm,3mm)--(30mm,15mm) (49mm,-3mm)--(30mm,-15mm);
+  \node[text=cInkB] at (116mm,25mm) {متر}; \node[text=cInkB] at (62mm,25mm) {میلی‌متر}; \node[text=cInkB] at (15mm,25mm) {میکرومتر};
+  \fill[c2!70] (84mm,-39mm) circle (1.3mm); \node[anchor=east] at (82mm,-39mm) {چسباننده};
+\end{tikzpicture}}
+\end{document}

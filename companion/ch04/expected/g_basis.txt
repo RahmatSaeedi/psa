@@ -1,0 +1,12 @@
+room at 35 C, 50 % relative humidity: p_w 2.814 kPa, y_w 0.02778
+O2 wet basis 20.37 %, N2 75.92 %, Ar 0.91 %
+100 mol of dry air needs 102.86 mol of this humid air
+meter set to 20.95 % in this air: factor 1.0286, dry 93.0 % is shown as 95.7 %
+100 m3/h of this air: 88.6 with the water, 86.2 Nm3/h dry
+product 93 % dry with 100 ppm of water: wet 92.991 %
+N2 0.5 %, rest O2 and Ar in the ratio of air: O2 95.25 %, Ar 4.25 %
+product 93 %: 100 % - N2 = 97.15 %
+offer C at that purity: 51.44 Nm3/h of O2, 0.6375 mol/s
+compressed to 7 bar absolute, same y_w: p_w would be 19.4 kPa, above 
+    saturation 5.629 kPa at 35 C
+after water removal at 7 bar absolute, 35 C: y_w at most 0.00804

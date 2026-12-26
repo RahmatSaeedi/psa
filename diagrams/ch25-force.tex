@@ -1,0 +1,36 @@
+% Chapter 25, lesson e: section of a seat valve (left) and catalogue limits against seat size (right).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-62mm,8mm)}]
+    \draw[line width=1pt, fill=cFill] (-14mm,28mm) rectangle (14mm,52mm);
+    \fill[c1!25] (-13.5mm,28.5mm) rectangle (13.5mm,37mm);
+    \fill[cInkB] (-13.5mm,37mm) rectangle (13.5mm,39.5mm);
+    \draw[line width=2pt, cInkB] (0,37mm)--(0,10mm);
+    \draw[line width=0.9pt, c4] (-6mm,39.5mm)--(6mm,41.5mm)--(-6mm,43.5mm)--(6mm,45.5mm)--(-6mm,47.5mm)--(6mm,49.5mm)--(-6mm,51.7mm);
+    \fill[cInkB] (-9mm,7mm) rectangle (9mm,10mm);
+    \draw[line width=1.2pt] (-20mm,7mm)--(-7mm,7mm)--(-7mm,-7mm);
+    \draw[line width=1.2pt] (20mm,7mm)--(7mm,7mm)--(7mm,-7mm);
+    \draw[flow, draw=c2, line width=1.3pt] (0,-10mm)--(0,5.5mm);
+    \draw[flow, draw=c4, line width=1.3pt] (18mm,51mm)--(18mm,40mm);
+    \draw[flow, draw=c1, line width=1.3pt] (-18mm,28mm)--(-18mm,38mm);
+    \node[anchor=west] at (19.5mm,45mm) {$F_s$}; \node[anchor=east] at (-19.5mm,33mm) {$p_aA_a$};
+    \node[anchor=west] at (9mm,-7mm) {$\Delta p\,A_s$};
+    \node[anchor=east, align=center] at (-15.5mm,23mm) {هوای\\فرمان};
+    \node[anchor=north] at (0,-12mm) {نشیمنگاه و گاز زیر آن};
+  \end{scope}
+  \begin{axis}[bookplot, width=88mm, height=74mm, xmin=17, xmax=70, ymin=0, ymax=27,
+      xtick={20,25,32,40,50,65}, ytick={0,5,10,15,20,25},
+      xlabel={قطر نامی (میلی‌متر)}, ylabel={بیشترین فشار نسبی گاز (بار)}]
+    \addplot[s3] table[col sep=comma, x=d, y=p] {data/ch25-curve46.csv};
+    \addplot[s2] table[col sep=comma, x=d, y=p] {data/ch25-curve75.csv};
+    \addplot[s1] table[col sep=comma, x=d, y=p] {data/ch25-curve90.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c3] table[col sep=comma, x=d, y=p] {data/ch25-force46.csv};
+    \addplot[only marks, mark=square*, mark size=2.1pt, color=c2] table[col sep=comma, x=d, y=p] {data/ch25-force75.csv};
+    \addplot[only marks, mark=triangle*, mark size=2.8pt, color=c1] table[col sep=comma, x=d, y=p] {data/ch25-force90.csv};
+    \node[anchor=west] at (axis cs:36,23) {$F_s\approx1960\ \mathrm{N}$};
+    \node[anchor=east, fill=white, inner sep=1pt] at (axis cs:46,4.2) {$1120\ \mathrm{N}$};
+    \node[anchor=north] at (axis cs:22,5.6) {$390\ \mathrm{N}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

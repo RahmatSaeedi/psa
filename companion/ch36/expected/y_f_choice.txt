@@ -1,0 +1,7 @@
+new 16000, repair 11400, tests first 1050
+break-even chance 0.228
+chance 0.2: 16130
+chance 0.5: 14750
+chance 0.8: 13370
+passed 12450, refused 17050
+judged 0.8 x 0.4 = 0.32; welds need 0.285

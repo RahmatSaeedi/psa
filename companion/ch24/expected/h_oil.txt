@@ -1,0 +1,15 @@
+flow at 1 bar, 20 C: 435.0 m3/h
+3.0 mg/m3: 1.3049 g/h = 11.4312 kg/yr; in 40000 h 52.197 kg
+0.1 mg/m3: 0.0435 g/h = 0.3810 kg/yr; in 40000 h 1.740 kg
+0.01 mg/m3: 0.0043 g/h = 0.0381 kg/yr; in 40000 h 0.174 kg
+0.003 mg/m3: 0.0013 g/h = 0.0114 kg/yr; in 40000 h 0.052 kg
+factor 20 from 20 to 40 C means 114.3 kJ/mol
+heat 102 kJ/mol: 52/21 C 53.3; 3/21 C 0.066; 40/20 14.5; 10 K at 30 C 3.80
+heat 114 kJ/mol: 52/21 C 86.2; 3/21 C 0.048; 40/20 20.0; 10 K at 30 C 4.47
+heat 142 kJ/mol: 52/21 C 253.6; 3/21 C 0.023; 40/20 41.3; 10 K at 30 C 6.42
+condensate 8.93 kg/h in the wet night, 4.34 on the hot day; oil 3 mg/m3: 146 
+    and 300 mg per kg of water
+carbon 50 kg, 0.10 of its mass, vapour 0.05 mg/m3: 229898 h
+carbon 50 kg, 0.10 of its mass, vapour 0.5 mg/m3: 22990 h
+carbon 50 kg, 0.10 of its mass, vapour 3.0 mg/m3: 3832 h
+carbon 50 kg, 0.10 of its mass, vapour 3.5 mg/m3: 3284 h

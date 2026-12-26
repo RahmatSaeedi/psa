@@ -1,0 +1,7 @@
+electrode   U V    I A    P W    v mm/s  E kJ/mm  Q kJ/mm  pass mm2  leg mm
+3.2 mm     26.5  130.0  3445.0   2.90   1.1879   0.9503    14.47    5.38
+4.0 mm     28.0  170.0  4760.0   2.60   1.8308   1.4646    24.21    6.96
+metal laid per second, 3.2 mm: 41.97 mm3; melting it takes 420 W
+= 12.2 % of the arc power; lost to the room 689 W
+into the plates 2756 W; heat beyond the melting of the deposit 2336 W
+speed 20 % lower: Q = 1.188 kJ/mm

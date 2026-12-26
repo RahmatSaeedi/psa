@@ -1,0 +1,18 @@
+% Chapter 11, lesson j: largest pellet for a given adsorption time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=84mm, xmode=log, ymode=log, xmin=0.3, xmax=60, ymin=0.12, ymax=8,
+      xtick={0.3,1,3,10,30,60}, xticklabels={0.3,1,3,10,30,60}, ytick={0.2,0.5,1,2,5}, yticklabels={0.2,0.5,1,2,5},
+      xlabel={زمان جذب سطحی (ثانیه)}, ylabel={قطر دانه (میلی‌متر)}]
+    \addplot[s5] table[col sep=comma, x=t, y=swing] {data/ch11-size.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=zone] {data/ch11-size.csv};
+    \node[anchor=south east, align=center] at (axis cs:2.6,2.3) {دانه بیش از اندازه بزرگ};
+    \node[anchor=north west, align=center] at (axis cs:9,0.55) {دانه مناسب};
+    \node[rotate=27, fill=white, inner sep=1pt] at (axis cs:12,3.3) {$k_Nt=3.7$};
+    \node[rotate=27, fill=white, inner sep=1pt] at (axis cs:12,0.9) {$k_Nt=50$};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(0.3,0.5) (3,0.5) (3,2) (30,2)};
+    \node[anchor=north east, fill=white, inner sep=1.5pt] at (axis cs:2.8,1.93) {$2$ میلی‌متر}; \node[anchor=north west, fill=white, inner sep=1.5pt] at (axis cs:3.2,0.46) {$0.5$ میلی‌متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

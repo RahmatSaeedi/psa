@@ -1,0 +1,22 @@
+daily maxima 2008-2018: 3987 days, highest 44.0 C; whole degrees: 96 %
+  34 C: above  83.46, at or above  99.31 days a year
+  35 C: above  65.23, at or above  82.45 days a year
+  36 C: above  45.99, at or above  64.49 days a year
+  37 C: above  31.51, at or above  45.35 days a year
+  38 C: above  19.42, at or above  30.23 days a year
+  39 C: above  11.36, at or above  18.51 days a year
+  40 C: above   5.22, at or above  11.08 days a year
+  41 C: above   1.92, at or above   5.04 days a year
+  42 C: above   0.46, at or above   1.65 days a year
+  43 C: above   0.18, at or above   0.46 days a year
+  44 C: above   0.00, at or above   0.18 days a year
+42 C: 5 days above, 13 days exactly 42
+intake volume, 42 against 40 C: 1.0064; 44 against 42 C: 1.0063
+2020 days above 40 C: 46, 2008-2018 per year 5.2
+pressure: Herat 90.09 kPa, Kabul 81.59 kPa
+m3 of air per Nm3: sea 20 C 1.073; Herat 42 C 1.298; Kabul 35 C 1.401
+Herat 42 C against sea level 20 C: 1.209 = pressure 1.125 x temperature 1.075
+Kabul 35 C against sea level 20 C: 1.305
+2008-2020 instead: > 40 C 9.4, > 42 C 2.9, > 44 C 1.5 days a year
+lapse between 1384.5 m and 977.2 m: 2.65 K
+station minus grid 2.86 K (1457 days)

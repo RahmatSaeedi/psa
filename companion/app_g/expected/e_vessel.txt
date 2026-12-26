@@ -1,0 +1,21 @@
+air receiver PS  8.0 V  800 PS.V  6400 group 2: category 4;  1600 kJ
+small tank   PS  8.0 V  100 PS.V   800 group 2: category 2;   200 kJ
+product tank PS  5.0 V  500 PS.V  2500 group 2: category 3;   625 kJ
+product tank PS  5.0 V  500 PS.V  2500 group 1: category 4;   625 kJ
+example 2    PS  6.0 V  400 PS.V  2400 group 2: category 3;   600 kJ
+example 2    PS  6.0 V  400 PS.V  2400 group 1: category 4;   600 kJ
+low pressure PS  3.5 V 1500 PS.V  5250 group 2: category 3;  1313 kJ
+limit    25 bar.L =    6.3 kJ
+limit    50 bar.L =   12.5 kJ
+limit   200 bar.L =   50.0 kJ
+limit  1000 bar.L =  250.0 kJ
+limit  3000 bar.L =  750.0 kJ
+car of 1000 kg lifted by 750 kJ: 76 m
+PS  0.5 bar: expansion work / stored energy 0.059
+PS  4.0 bar: expansion work / stored energy 0.243
+PS  8.0 bar: expansion work / stored energy 0.333
+PS 150.0 bar: expansion work / stored energy 0.672
+inside the pressure and size limits of 2014/29/EU: 8 bar, 100 L: True
+inside the pressure and size limits of 2014/29/EU: 8 bar, 800 L: True
+inside the pressure and size limits of 2014/29/EU: 3.5 bar, 1500 L: True
+inside the pressure and size limits of 2014/29/EU: 30 bar, 400 L: False

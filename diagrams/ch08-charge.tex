@@ -1,0 +1,21 @@
+% Chapter 8: charge of the tetrahedra and the cation
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{ox/.style={circle, draw=c5, fill=c5!12, minimum size=7mm, inner sep=0, font=\footnotesize},
+           ta/.style={circle, draw=cInkB, fill=white, minimum size=11mm, inner sep=0}}
+  \foreach \i/\x/\n in {1/0/Si,2/26/Al,3/52/Si,4/78/Al,5/104/Si}{
+    \node[ta] (t\i) at (\x mm,0) {$\mathrm{\n}$};
+    \node[ox] (u\i) at (\x mm,14mm) {$\mathrm{O}$}; \node[ox] (d\i) at (\x mm,-14mm) {$\mathrm{O}$};
+    \draw[cInkB, line width=0.8pt] (t\i)--(u\i) (t\i)--(d\i);}
+  \foreach \i/\j/\x in {1/2/13,2/3/39,3/4/65,4/5/91}{
+    \node[ox] (b\i) at (\x mm,0) {$\mathrm{O}$}; \draw[cInkB, line width=0.8pt] (t\i)--(b\i)--(t\j);}
+  \foreach \x in {26,78}{
+    \draw[c1, densely dashed, line width=0.8pt] (\x mm,0) circle (8.6mm);
+    \node[circle, draw=c1, fill=c1!20, minimum size=9mm, inner sep=0] at (\x mm,29mm) {$\mathrm{Li^{+}}$};}
+  \foreach \x/\q in {0/0,26/-1,52/0,78/-1,104/0} \node at (\x mm,-25mm) {$\q$};
+  \node[anchor=west, align=right] at (112mm,-25mm) {بار هر چهاروجهی};
+  \node[anchor=west, align=right] at (112mm,29mm) {کاتیون‌ها};
+  \node[anchor=west, align=right] at (112mm,0) {چارچوب};
+\end{tikzpicture}}
+\end{document}

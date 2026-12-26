@@ -1,0 +1,10 @@
+one simulated bed, N2 mol/kg: feed - product 0.665, + equalisation 0.006, -
+    purge 0.001, sum 0.669; used 0.721
+p_N 4.633 and 0.905 bar; p_O 1.243, 0.134; p_Ar 0.055, 0.006
+b (1/bar) [0.9275, 0.0844, 0.0844]
+q 1.8201, 1.0384, dq 0.7817, gas 0.1408, total 0.9225 mol/kg
+N2 held 3.3292 mol/s, 143.2 mol per half cycle
+mass if all is used 155.2 kg; chosen 214.2; used 0.724
+simulated zeolite swing 0.554; equilibrium at the simulated temperatures
+    0.619; at 25 C 0.782
+T after adsorption 28..54, after purge 16..48 C

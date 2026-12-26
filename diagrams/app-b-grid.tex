@@ -1,0 +1,13 @@
+% Appendix B: product against one over the number of cells.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=0.072, ymin=57, ymax=63, xtick={0,0.0166667,0.025,0.0333333,0.05,0.0666667},
+      xticklabels={$0$,$1/60$,$1/40$,$1/30$,$1/20$,$1/15$}, xlabel={یک تقسیم بر تعداد سلول‌ها}, ylabel={محصول ($\mathrm{Nm^3/h}$)}]
+    \addplot[s1] table[col sep=comma, x=x, y=flow] {data/app-b-gridline.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] table[col sep=comma, x=x, y=flow] {data/app-b-grid.csv};
+    \addplot[sLimit, domain=0:0.072] {62.13};
+    \node[anchor=south west, font=\footnotesize, text=cInkB] at (axis cs:0.036,62.15) {مقدار حدی: $62.1$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

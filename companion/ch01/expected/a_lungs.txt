@@ -1,0 +1,16 @@
+place         P(kPa)  P_O2 inspired  alveolar(kPa) (mmHg)  saturation
+sea level      101.3        19.91          13.25     99.4      0.972
+Herat           90.1        17.56          10.89     81.7      0.953
+Kabul           81.6        15.78           9.11     68.3      0.926
+water 6.27 kPa, CO2 5.33 kPa, CO2/R 6.67 kPa, P50 3.57 kPa
+sea level, exact equation: 13.53 kPa (101 mmHg)
+fraction in Kabul for the alveolar pressure of sea level: 0.264
+oxygen in blood, air: bound 19.5, dissolved 0.30 mL/dL
+oxygen in blood, 93 % inspired: alveolar 81.7 kPa, bound 20.1, dissolved 1.84
+    mL/dL
+patient: 5.33 kPa S 0.746 content 15.1 mL/dL; 8.0 kPa S 0.898 content 18.2
+    mL/dL
+healthy: 13.25 kPa content 19.8, 93 % inspired 21.9, rise 68.5 kPa
+largest oxygen capacity of haemoglobin 1.39 mL/g
+saturation at 8 kPa 0.898, at 4 kPa 0.576, at 5.33 kPa 0.747
+Kabul with CO2 34 mmHg: 10.11 kPa, saturation 0.943

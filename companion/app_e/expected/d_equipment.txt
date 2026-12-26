@@ -1,0 +1,17 @@
+air receiver: takes 374, gives 436.3 Nm3/h; deficit 0.519 Nm3; V 2.01 m3
+product receiver: 2.833 Nm3 in 5 min; V 2.49 m3
+  5 min in 3 m3 need 1.08 bar
+  with 3 m3: 6.0 min; air receiver of 2.5 m3 swings 0.24 bar
+zeolite 500 kg (pilot plant), 301 kg (simulator)
+bulk density 631.4 kg/m3; bed 0.396 m3, D 0.6 m, L 1.40 m
+compressor ratio 9.325, ideal 38.5 kW, electric 50.6 kW
+compressor of 500 m3/h on the cold day: 470.4 Nm3/h, 1.258 x feed
+book, Herat: tank needs 5.4 bar abs, beds give 4.82; here the beds give 7.40
+vessel of ch 31 here: 7.00 bar, 8.70 MPa/bar, 60.9 MPa
+  allowed cycles 2.62e+06, 5.8 years
+  in the cycle of the book, Herat: 5.1 bar, 22.7 years
+book, cold day: 472 Nm3/h from a plate of 510.0 m3/h
+  cycle valves 10, here 8; dryer 1200.0, with room air 1280 m3/h
+  delivery tanks 2 x 3.5 m3; peak 17.1 min, 15.7 cooling
+  restart 15.0 min; generator 125 kVA
+two sound analysers beyond 1.0, 1.5, 2.0 points: 0.2500, 0.0625, 0.0000

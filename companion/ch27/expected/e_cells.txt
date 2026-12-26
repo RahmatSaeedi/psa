@@ -1,0 +1,15 @@
+F = 96485.33 C/mol; RT/4F at 923 K = 19.884 mV
+y =   1e-06:   243.632 mV
+y =    0.01:    60.489 mV
+y =  0.2095:     0.000 mV
+y =     0.5:   -17.299 mV
+y =     0.9:   -28.987 mV
+y =    0.92:   -29.424 mV
+y =    0.95:   -30.062 mV
+y =       1:   -31.082 mV
+0.1 mV at 92 %: 0.463 points; at 1 %: 0.0050 points; relative 0.503 %
+1 K at 92 %: 0.147 points; at 21 %: 0
+reference air 26 C 50 % RH: y_ref dry 0.2095, wet 0.2056; E/k = 1.4798
+zirconia with that wet reference, 92.0 dry reads 93.73
+1 mV at 92 %: 4.63 points, at 1 %: 0.050; 92 against 91.5: 0.108 mV
+galvanic life 900000 %h: in 92 % 9783 h = 1.12 a; in air 42959 h = 4.90 a

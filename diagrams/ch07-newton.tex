@@ -1,0 +1,24 @@
+% Chapter 7, lesson l: Newton's method for the balance error of one cell.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=18, ymin=-850, ymax=420, xtick={0,3,6,9,12,15,18}, ytick={-800,-400,0,400},
+      xlabel={غلظت سلول، $c$ (مول بر متر مکعب)}, ylabel={خطای موازنه، $g(c)$ (مول بر متر مکعب)}]
+    \addplot[sLimit] coordinates {(0,0) (18,0)};
+    \addplot[s2, restrict y to domain=-850:420] table[col sep=comma, x=c, y=a] {data/ch07-newton.csv};
+    \addplot[s3, restrict y to domain=-850:420] table[col sep=comma, x=c, y=b] {data/ch07-newton.csv};
+    \addplot[s1] table[col sep=comma, x=c, y=g] {data/ch07-newton.csv};
+    \draw[cRule] (axis cs:10.64,0)--(axis cs:10.64,-76.2);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(0,-800) (10.64,0)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(10.64,-76.2)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c3] coordinates {(11.86,0)};
+    \node[anchor=west] at (axis cs:0.4,-800) {حدس نخست: ۰};
+    \node[anchor=south east] at (axis cs:10.5,25) {حدس دوم: ۱۰٫۶};
+    \draw[cRule] (axis cs:11.95,-15)--(axis cs:12.9,-190);
+    \node[anchor=north west] at (axis cs:12.4,-180) {حدس سوم: ۱۱٫۸۶};
+    \node[anchor=south east] at (axis cs:5.6,-420) {خط مماس نخست};
+    \draw[cRule] (axis cs:7,-307)--(axis cs:8.2,-520);
+    \node[anchor=north west] at (axis cs:7.6,-510) {منحنی $g(c)$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

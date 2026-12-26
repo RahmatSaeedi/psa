@@ -1,0 +1,10 @@
+weight 11.77 kN  tipping without bolts at k = b/2h = 0.286
+Herat deep     SDS 0.537 lam 0.793 k 0.322 F 3.79 kN  M 5.31 hold 3.73 kNm T
+    1.05 V 0.95 kN
+Herat shallow  SDS 0.537 lam 0.793 k 0.645 F 7.59 kN  M 10.62 hold 3.73 kNm T
+    4.60 V 1.90 kN
+Kabul deep     SDS 0.791 lam 0.742 k 0.475 F 5.59 kN  M 7.82 hold 3.49 kNm T
+    2.88 V 1.40 kN
+Kabul shallow  SDS 0.791 lam 0.742 k 0.949 F 11.17 kN  M 15.64 hold 3.49 kNm T
+    8.10 V 2.79 kN
+T with twice the mass 9.19 kN; as a hanging mass 469 kg

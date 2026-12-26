@@ -1,0 +1,18 @@
+% Chapter 29: windings in star and delta
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}
+    \coordinate (A) at (90:17mm); \coordinate (B) at (210:17mm); \coordinate (D) at (330:17mm);
+    \draw[line width=0.8pt] (A) to[R] (0,0); \draw[line width=0.8pt] (B) to[R] (0,0); \draw[line width=0.8pt] (D) to[R] (0,0);
+    \foreach \p/\a in {A/90,B/210,D/330} \draw[flow] ($(\p)+(\a:10mm)$)--(\p);
+    \node at (0,-24mm) {ستاره}; \node[note] at (0,-31mm) {ولتاژ هر سیم‌پیچ: $U_L/\sqrt3$};
+  \end{scope}
+  \begin{scope}[xshift=80mm]
+    \coordinate (A) at (90:17mm); \coordinate (B) at (210:17mm); \coordinate (D) at (330:17mm);
+    \draw[line width=0.8pt] (A) to[R] (B) to[R] (D) to[R] (A);
+    \foreach \p/\a in {A/90,B/210,D/330} \draw[flow] ($(\p)+(\a:10mm)$)--(\p);
+    \node at (0,-24mm) {مثلث}; \node[note] at (0,-31mm) {ولتاژ هر سیم‌پیچ: $U_L$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

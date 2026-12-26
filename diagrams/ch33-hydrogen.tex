@@ -1,0 +1,15 @@
+% Chapter 33: lesson e: hydrogen left in 5 mm of steel with one free surface.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=12, ymin=0, ymax=105, xtick={0,2,4,6,8,10,12},
+     xlabel={زمان (ساعت)}, ylabel={هیدروژن باقی‌مانده (درصد مقدار آغازین)}]
+    \addplot[s1] table[col sep=comma, x=h, y=c20] {data/ch33-hydrogen.csv};
+    \addplot[s3] table[col sep=comma, x=h, y=c50] {data/ch33-hydrogen.csv};
+    \addplot[s2] table[col sep=comma, x=h, y=c125] {data/ch33-hydrogen.csv};
+    \node[anchor=south] at (axis cs:10,82) {$20\,^\circ\mathrm C$};
+    \node[anchor=north] at (axis cs:10,63) {$50\,^\circ\mathrm C$};
+    \node[anchor=south west] at (axis cs:5.6,24) {$125\,^\circ\mathrm C$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

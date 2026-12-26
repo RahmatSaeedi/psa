@@ -1,0 +1,18 @@
+% Chapter 19, design studio of Part 3: ten-year cost against the adsorption time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=76mm, xmin=17, xmax=58, ymin=4.7, ymax=5.2,
+      xlabel={زمان جذب سطحی (ثانیه)}, ylabel={هزینه ده‌ساله (هزار دلار)},
+      xtick={20,28,38,50}, ytick={4.7,4.8,4.9,5.0,5.1,5.2},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1}]
+    \addplot[s2, mark=*, mark size=1.8pt] table[col sep=comma, x=t, y=large] {data/ch19-studio.csv};
+    \addplot[s1, mark=*, mark size=1.8pt] table[col sep=comma, x=t, y=middle] {data/ch19-studio.csv};
+    \addplot[s3, mark=*, mark size=1.8pt, mark options={solid}] table[col sep=comma, x=t, y=small] {data/ch19-studio.csv};
+    \node[anchor=east] at (axis cs:46,5.06) {شیر ۱٫۵};
+    \node[anchor=west] at (axis cs:51,4.80) {شیر ۱٫۰};
+    \node[anchor=west] at (axis cs:51,4.86) {شیر ۰٫۵};
+    \node[anchor=north] at (axis cs:38,4.76) {انتخاب ما};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

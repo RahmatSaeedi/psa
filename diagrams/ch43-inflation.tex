@@ -1,0 +1,14 @@
+% Chapter 43: yearly inflation of Afghanistan
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=66mm, xmin=2004.2, xmax=2024.8, ymin=-10, ymax=30, ybar, bar width=3.4mm,
+      xtick={2005,2010,2015,2020,2024}, xticklabel style={/pgf/number format/1000 sep={}}, ytick={-10,0,10,20,30},
+      xlabel={سال میلادی}, ylabel={تورم سالانه (درصد)}]
+    \addplot[draw=c1, fill=c1!45] table[col sep=comma, x=y, y=j] {data/ch43-inflation.csv};
+    \draw[cInkB, line width=0.7pt] (axis cs:2004.2,0)--(axis cs:2024.8,0);
+    \draw[sLimit] (axis cs:2004.2,5)--(axis cs:2024.8,5);
+    \node[note, anchor=south, fill=white, inner sep=1pt] at (axis cs:2017.3,8.4) {نرخ میانگین $20$ سال: $5.0$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

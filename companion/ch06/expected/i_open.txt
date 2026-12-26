@@ -1,0 +1,15 @@
+lift velocity at 1 bar 0.4758, at 6 bar 0.2402 m/s
+safe flow (70 %) at 1 bar 3.775 mol/s, at 6 bar 11.434 mol/s; ratio 3.03
+valve Kv 40 gives 43.75 mol/s, 11.6 times the safe flow; safe Kv 3.45
+pure inertial ratio sqrt 6 = 2.45; viscous ratio 6
+gas to fill: void 22.3 mol, adsorbed 158.4 mol (chapter 9 constants, 23 C)
+time at constant safe flow of 1 bar: void 5.9 s, all 47.9 s
+time when the flow follows the safe limit: void 3.0 s, all 29.1 s
+bed volume 0.2851 m3; grad at safe flow 1 bar 3708 Pa/m
+line and open valve in series: 28.19 mol/s, 3.866 bar before the valve, 7.5
+    times the safe flow
+loading: B 0.7908 1/bar; q(1 bar) 1.011, q(6 bar) 1.891 mol/kg
+bounds of the filling time: 15.8 to 47.9 s; open valve 4.1 s
+stress on the bottom beads, downward feed: 8915 Pa
+safe flow at 0.816 bar (Kabul) 3.28, at 1.013 bar 3.81 mol/s; pressure ratio
+    at 1790 m 0.8052

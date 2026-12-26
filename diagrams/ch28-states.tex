@@ -1,0 +1,15 @@
+% Chapter 28: states of the plant
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=34mm, minimum height=19mm}]
+  \node[blk]     (s) at (105mm,0) {خاموش\\\footnotesize چرخه متوقف\\\footnotesize شیر محصول بسته};
+  \node[blkA]    (p) at (0,0) {آماده‌سازی\\\footnotesize چرخه در حال کار\\\footnotesize شیر محصول بسته};
+  \node[blkC]    (u) at (0,-46mm) {تحویل\\\footnotesize چرخه در حال کار\\\footnotesize شیر محصول باز};
+  \node[blkWarn] (l) at (105mm,-46mm) {قفل‌شده\\\footnotesize چرخه متوقف\\\footnotesize شیر محصول بسته};
+  \draw[flow] (s)--node[above, note] {فرمان آغاز \textbf{و}\\همه شرط‌های اجازه} (p);
+  \draw[flow] (p)--node[left, note] {خلوص کافی، پیوسته\\در مدت معین} (u);
+  \draw[flow] (u)--node[below, note] {خلوص کم، \textbf{یا} خرابی سنجنده،\\شیر یا هوای خوراک} (l);
+  \draw[flow] (p)--node[pos=0.5, sloped, above, note] {خرابی سنجنده، شیر یا هوا} (l);
+  \draw[flow] (l)--node[right, note] {علت رفع شده\\\textbf{و} بازنشانی\\به دست کاربر} (s);
+\end{tikzpicture}}
+\end{document}

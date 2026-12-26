@@ -1,0 +1,8 @@
+product tank 1 m3 at 4.82 bar, delivery tank 7 m3 at 7 bar, 42 C, 35 Nm3/h
+time constants 7.07 and 71.9 min
+feed falls 93 to 80: passes 90 after 1.85 min (product tank alone), 18.9 min 
+    (delivery tank alone), 26.0 min (both in series)
+cycle 86 s: amplitude ratio 0.0323 product tank; analyser 5 s 0.939
+limits: WHO 90, design 93, United Kingdom 94 %
+air pressure of the scene 91.0 kPa; monthly mean of Herat 90.4; Kabul: 
+    exercise 81.5, monthly mean 82.0

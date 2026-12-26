@@ -1,0 +1,19 @@
+bed V 0.3393 m3  mass 214.21 kg  eps_t 0.5913  B 0.7430 1/bar  C_g 8.093
+    mol/bar  qmax 2.29
+held at 6.0 449.2  4.0 399.4  2.0 309.4  1.2 240.9  1.013 218.9 mol; voids
+    only at 6: 48.6
+product 0.4338 mol/s = 18.7 mol per half cycle (43 s)
+feed 4.278 mol/s mean over the half cycle = 184.0 mol
+constants b: N2 0.9275, O2 0.0844, Ar 0.0844 1/bar; air 0.7811, 0.2095,
+    0.0093; sum b y 0.7430
+equalising, air estimate 6 -> 4 bar: 49.8 mol; the valve Kv 6.96 passes at
+    most 7.64 mol/s = 30.5 mol in 4 s
+purge valve 0.339 mol/s = 10.8 mol; waste by balance 165.3 mol
+blowdown 4 -> 1.013 bar: 180.5 mol; in 7 s 25.8 mol/s, in 43 s 4.20
+blowdown 4 -> 1.2 bar: 158.5 mol; in 7 s 22.6 mol/s; over the inlet pressure
+    5.7 to 18.9 mol/(s bar)
+feed step 184.0 mol in 39 s = 4.72 mol/s
+product step 0.478 mol/s in 39 s
+volume flow at the valve inlet, L/s: feed 19.5, blowdown (7 s, 1.2 bar) 533
+simulator valves as Kv: feed 7.73  waste 18.56  product 4.64  purge 0.309
+    equalise 9.28

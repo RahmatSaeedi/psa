@@ -1,0 +1,4 @@
+plate of 10 mm would weigh 359.6 kg; weighed 322.0: t = 8.97 mm
+2 kg of the balance = 0.055 mm
+paint adds 0.647; steel 8.953 mm; +2u 9.09, -2u 8.81
+head 9.8 on bare metal, -2u 9.66, limit 9.0

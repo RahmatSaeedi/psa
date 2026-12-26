@@ -1,0 +1,10 @@
+g_F 15.380 mol/(s m2); n_F 4.278; A 0.2782 m2; D 0.5951 m
+D 0.60: area 0.2827, mass 214.2 kg, both beds per Nm3/h 12.24
+same product, f_dead of each bed in its recovery; lift by hand
+at the opening | largest in the simulator (press, eq)
+height  psi  flux  D      kg/bed  L/D  f_dead hand  press  eq
+0.9   60.4  11.55 0.712   226.5  1.26  0.821 0.51  0.46  0.46
+1.2   60.7  15.38 0.594   210.1  2.02  0.882 0.69  0.61  0.61
+1.6   60.6  20.47 0.505   202.2  3.17  0.918 0.91  0.81  0.81
+2.0   60.6  25.55 0.447   198.4  4.47  0.938 1.14  1.00  1.01
+project cycle takes 0.979 of the air of the base cycle: D 0.601 m

@@ -1,0 +1,5 @@
+tank 2 m3, 6.00 bar, 25 C: n = 484.1 mol
+5.76 bar read as a leak at constant T: 19.36 mol, 1.936 mol/h, 43.4 NL/h
+no leak, 25 C to 13 C: p = 5.759 bar
+n after, 5.76 bar and 13 C: 484.2 mol
+1 K wrong: 0.335 % of p = 0.0201 bar = 1.62 mol

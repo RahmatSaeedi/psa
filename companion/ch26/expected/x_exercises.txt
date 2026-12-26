@@ -1,0 +1,15 @@
+1: 0.2479 mol/s, 0.0461 bar
+2: 369.2 mol, 19.9 min
+3: 4x(1-x) at 0.9 = 0.36; 2.99 per hour
+4: 44.7 Nm3/h
+5: 10.65 bar
+5 real gas: 247 mol/m3 in the tank, 451 after, 10.91 bar absolute, 10.01
+    gauge in Herat
+6: rho 6569.3: B rho -0.0764, C rho2 0.0486, Z 0.9722, P 171.6 bar, ideal
+    165.4
+7: n 123.1 mol, 2592 + 13500 J/K, 17.4 K
+8: ln 75 = 4.317, stages 4.30; fifth roots: 150 C
+9: p_ice(-20) 103.1 Pa, B -28.28, C 1384, Z 0.8739, 6.9 ppm; at the pressure
+    of the cold cylinder 120.8 bar 8.5 ppm
+10: 10 m3 from 6.0 bar: 12.9 min
+10: 10 m3 from 5.5 bar: 4.8 min

@@ -1,0 +1,18 @@
+% Chapter 34, lesson e: water taken by the bed while the vessel stands open.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=9.6, ymin=0, ymax=0.235,
+     xtick={0,2,4,6,8}, ytick={0,0.05,0.10,0.15,0.20}, yticklabel style={/pgf/number format/.cd, fixed, fixed zerofill, precision=2},
+     xlabel={مدت باز بودن مخزن (ساعت)}, ylabel={آب گرفته (درصد جرم جاذب)}]
+    \addplot[s5] table[col sep=comma, x=t, y=rain] {data/ch34-open.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=wind] {data/ch34-open.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=calm] {data/ch34-open.csv};
+    \addplot[sLimit, domain=0:9.6] {0.1};
+    \node[anchor=south west] at (axis cs:0.1,0.102) {حد مجاز مثال};
+    \node[anchor=south east] at (axis cs:7.0,0.2) {باد، هوای بارانی};
+    \node[anchor=north west] at (axis cs:5.9,0.088) {باد، رطوبت ۵۰ درصد};
+    \node[anchor=south east] at (axis cs:8.0,0.006) {هوای ساکن، رطوبت ۵۰ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

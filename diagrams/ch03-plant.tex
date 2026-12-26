@@ -1,0 +1,22 @@
+% Chapter 3, lesson i: the plant with oxygen fraction and pressure of each zone.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=25mm, minimum height=14mm}]
+  \node[blk]     (a) at (124mm,0) {کمپرسور هوا\\و فیلتر};
+  \node[blk]     (b) at (90mm,0)  {بسترهای\\زئولیت};
+  \node[blkB]    (c) at (56mm,0)  {مخزن محصول};
+  \node[blkB]    (d) at (22mm,0)  {شبکه لوله‌کشی};
+  \node[blkWarn] (e) at (56mm,-29mm){کمپرسور\\پر کردن};
+  \node[blkWarn] (f) at (22mm,-29mm){سیلندر\\و منیفولد};
+  \node[blk]     (g) at (90mm,-29mm){خروجی\\گاز پسماند};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (c)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (b)--(g); \draw[flow] (f)--(d);
+  \node[note, anchor=south] at (124mm,8mm) {$21$ درصد\\$5$ بار};
+  \node[note, anchor=south] at (90mm,8mm) {$21$ تا $93$ درصد\\$5$ بار};
+  \node[note, anchor=south] at (56mm,8mm) {$93$ درصد\\$5$ بار};
+  \node[note, anchor=south] at (22mm,8mm) {$93$ درصد\\$4$ بار};
+  \node[note, anchor=north] at (56mm,-37mm) {$93$ درصد، تا $150$ بار\\روغن ممنوع};
+  \node[note, anchor=north] at (22mm,-37mm) {$93$ درصد، $150$ بار\\شیر آهسته باز شود};
+  \node[note, anchor=north] at (90mm,-37mm) {کم‌اکسیژن: خطر خفگی};
+\end{tikzpicture}}
+\end{document}

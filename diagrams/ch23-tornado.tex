@@ -1,0 +1,17 @@
+% Chapter 23: lesson i: yearly hours without the plant, one input changed at a time
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=100mm, height=76mm, xmin=15, xmax=80, ymin=-0.6, ymax=5.6, ytick=\empty, ymajorgrids=false, xmajorgrids=true, axis y line=none, xtick={20,40,60,80},
+      xlabel={ساعت توقف واحد در سال}]
+    \addplot[color=c1!75, line width=9pt, quiver={u=\thisrow{high}-\thisrow{low}, v=0}, -] table[col sep=comma, x=low, y=y] {data/ch23-tornado.csv};
+    \draw[sLimit] (axis cs:37.87,-0.6) -- (axis cs:37.87,5.6);
+    \node[anchor=west] at (axis cs:83,5) {تعداد خرابی: نصف تا دو برابر};
+    \node[anchor=west] at (axis cs:83,4) {مدت تعمیر: نصف تا دو برابر};
+    \node[anchor=west] at (axis cs:83,3) {مولد: نگه‌داری خوب تا ضعیف};
+    \node[anchor=west] at (axis cs:83,2) {ضریب بتا: از $0.05$ تا $0.20$};
+    \node[anchor=west] at (axis cs:83,1) {قطع برق: از $2.5$ تا $10$ درصد سال};
+    \node[anchor=west] at (axis cs:83,0) {سرویس هر خط: از $50$ تا $200$ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

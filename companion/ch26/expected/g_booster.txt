@@ -1,0 +1,22 @@
+mean of four stages: a 0.0714, factors 1.2663 1.0436, bracket 0.1968, R T/a
+    36451 J/mol
+suction 5.5 bar; ratio 27.273, ln 3.3059
+largest ratio of one stage for 170 C from 40 C: eta 1 3.371, eta 0.8 2.728
+  stages needed, eta 1: 2.72
+  stages needed, eta 0.8: 3.29
+N 1: ratio 27.273, reversible  532.2 C, eta 0.8  655.2 C, work 14.32 kJ/mol
+N 2: ratio  5.222, reversible  229.0 C, eta 0.8  276.3 C, work 11.00 kJ/mol
+N 3: ratio  3.010, reversible  155.9 C, eta 0.8  184.9 C, work 10.12 kJ/mol
+N 4: ratio  2.285, reversible  123.4 C, eta 0.8  144.3 C, work 9.71 kJ/mol
+N 5: ratio  1.937, reversible  105.1 C, eta 0.8  121.4 C, work 9.47 kJ/mol
+isothermal: mean ln 2.4993, last 3.3059, ratio 0.756
+  mean work 6507 J/mol = 0.0806 kWh/Nm3
+real gas at 40 C, final pressure: 8461 against 8607 J/mol
+4 stages, mean over the filling 7173 J/mol = 0.0889; / 0.6 = 0.148 kWh/Nm3
+  last cylinder pressure 0.201 kWh/Nm3
+power of the booster 2.22 kW mean, 3.01 at the end
+24 h at mean: 600 Nm3 / 6.712 = 89.3 -> 90 cylinders
+filling them: 604 Nm3 / 15 = 40.3 h; 89 kWh
+spare flow at mean 20.02, at peak 11.46 Nm3/h
+one bank of 10: 67.1 Nm3 = 2.69 h at mean, 2.00 h at peak
+time for a ramp of 10 at 15: 4.47 h

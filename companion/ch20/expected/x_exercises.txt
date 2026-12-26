@@ -1,0 +1,13 @@
+self-test a: mean 183.3, load factor 0.61
+self-test c: 56 beds, a = 1/4: level 1 % 22
+self-test d: P(0), m = 0.623: 0.536
+ex 2: 20 beds, a = 0.2: P(0) 0.0115, P(X>8) 0.0100; s 1.789
+ex 3: 2.5 per d x 6 d = 15; s 3.87; level 1% 25; normal 24.0
+ex 4: mean 12.8, mean square 348.8; m = 10: 128, s 59.1; share of 40: 92 %; 
+    5 % level 225 L/min
+ex 5: one ward 74.9, four wards 229.8, factor 1.30, limit 1.87
+ex 6: S = 1.60, rest 0.80; growth 1.03^8 = 1.267; 24.3 Nm3/h
+ex 7: u = 71 L/min; time for 5 L/min 14.1 h
+ex 8: Z 0.9361 and 0.9954; ideal gas 5.334, 2.30 Nm3/h; one cylinder 5.711 
+    Nm3; 310 a month 1771 Nm3; 2.46 Nm3/h; d = 3.6
+ex 9: 85 Nm3/h: 107 x 10 + 15 x 30 = 1520 L/min = 85.0 Nm3/h

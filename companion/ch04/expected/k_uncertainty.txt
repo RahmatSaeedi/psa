@@ -1,0 +1,11 @@
+relative parts of offer A (%): flow 2.00, pressure 1.66, temperature 0.65, 
+    purity 0.54; together 2.73
+offer A: 0.7276 mol/s, u 0.0199 (2.73 %)
+offer B: 0.6444 mol/s, u 0.0133 (2.07 %)
+offer C: 0.6407 mol/s, u 0.0132 (2.07 %)
+A - B = 0.0832, u 0.0240, ratio 3.5; 13 % of B
+B - C = 0.0037, u 0.0188, ratio 0.2
+offer C at 93 %: 0.6224 mol/s; B - C 0.0220, u 0.0186, ratio 1.2
+offer A if 5 bar is absolute: 0.6050; B - A 0.0394, u 0.0223, ratio 1.8
+share of the flow term in the sum of squares of A: 54 %
+half the flow uncertainty of A: 2.12 %; half the temperature one: 2.68 %

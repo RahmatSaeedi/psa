@@ -1,0 +1,11 @@
+5 C: 0.872 kPa; 25 C: 3.162; 35 C: 5.618 kPa
+P_H 648.8 kPa: y = 1.343e-03 (dew point 5 C), 8.66e-03 (35 C), ratio 6.45
+relative humidity in the bed at 25 C: 0.276
+p, kPa     5A, mol/kg   alumina, mol/kg   at 25 C
+  0.0001       1.75          0.28
+  0.0010       3.75          0.43
+  0.0100       6.59          0.79
+  0.1000       9.88          1.78
+  0.8716      12.92          4.90
+5A: half of the loading held at 9.08e-03 kPa = inlet pressure / 96
+alumina: half of the loading held at 2.15e-01 kPa = inlet pressure / 4

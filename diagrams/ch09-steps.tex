@@ -1,0 +1,16 @@
+% Chapter 9, map: the loading of the data sheet corrected step by step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cRule, line width=0.6pt] (0,0)--(126mm,0);
+  \foreach \x/\q/\h/\c/\t in {
+     4/1.91/47.7/cInkB/{برگه مشخصات\\در ۵ اتمسفر},
+     35/0.89/22.3/c1/{پس از\\احیای ناقص},
+     66/0.86/21.6/c1/{با رقابت\\اکسیژن},
+     97/0.66/16.5/c2/{با گرم و سرد\\شدن بستر}}{
+    \fill[\c!75] (\x mm,0) rectangle (\x mm+24mm,\h mm);
+    \node[anchor=south, font=\small\bfseries] at (\x mm+12mm,\h mm) {$\q$};
+    \node[anchor=north, align=center] at (\x mm+12mm,-1.5mm) {\t};}
+  \node[anchor=south east, text=cInkB, align=center] at (126mm,42mm) {نیتروژن (میلی‌مول بر گرم زئولیت)};
+\end{tikzpicture}}
+\end{document}

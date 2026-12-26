@@ -1,0 +1,14 @@
+% Appendix H, lesson h: one place for each number; everything printed is made from it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=33mm, minimum height=13mm}]
+  \node[blkC] (a) at (110mm,0) {منبع\\سند، پایگاه داده، فرض};
+  \node[blkA] (b) at (66mm,0) {پرونده داده\\شش مشخصه برای هر عدد};
+  \node[blk] (c) at (22mm,12mm) {برنامه‌های فصل‌ها};
+  \node[blk] (d) at (22mm,-12mm) {برنامه جدول‌ها};
+  \node[blkD] (e) at (-20mm,12mm) {نتیجه‌ها\\و شکل‌ها};
+  \node[blkD] (f) at (-20mm,-12mm) {جدول‌های\\این پیوست};
+  \draw[flow] (a)--(b); \draw[flow] (b.west)--(c.east); \draw[flow] (b.west)--(d.east); \draw[flow] (c)--(e); \draw[flow] (d)--(f);
+  \node[note] at (66mm,-14mm) {تنها جایی که\\عدد نوشته می‌شود};
+\end{tikzpicture}}
+\end{document}

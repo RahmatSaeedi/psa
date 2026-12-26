@@ -1,0 +1,57 @@
+# ریاضی و تبدیل یکاها {#sec-app-a}
+
+<!-- title_en: Mathematics and units. Plan: outline/plans/app-a-plan.md. Programs: companion/app_a/. -->
+
+ابراهیم یک مخزن کوچک آزمایشی را با هوای خشک پر کرده است. فشار **مطلق** مخزن ۶ بار است. او شیر کوچکی را باز می‌کند تا هوا آرام بیرون برود. ده دقیقه بعد، فشارسنج ۵ بار مطلق نشان می‌دهد. ابراهیم می‌خواهد وقتی فشار به ۳ بار رسید شیر را ببندد. می‌گوید: «فشار در ده دقیقه به اندازه ۱ بار کم شد. پس ۳ بار کاهش، سی دقیقه طول می‌کشد. سی دقیقه پس از باز کردن شیر برمی‌گردم.»
+
+مهتاب می‌گوید: «سی دقیقه زود است.»
+
+**چند دقیقه پس از باز شدن شیر، فشار به ۳ بار مطلق می‌رسد؟ و به این عدد چقدر می‌توان اعتماد کرد؟**
+
+پاسخ این پرسش به بیشتر ریاضیات این کتاب نیاز دارد: آهنگ تغییر، تابع نمایی، موازنه، تقریب و عدم قطعیت. این پیوست هر ابزار را از پایه می‌سازد و روی همین مخزن می‌آزماید. لازم نیست آن را از آغاز تا پایان بخوانید. اگر در فصلی به رابطه‌ای رسیدید که دلیل آن را به یاد ندارید، درس همان رابطه را بخوانید.
+
+**پیش‌نیاز:** جبر دبیرستان، نمودار تابع و قانون گاز کامل (@sec-ch04).
+
+## نقشه پیوست {#sec-app-a-map}
+
+| اگر این را لازم دارید | درس | نمونه کاربرد در کتاب |
+|------------------------------|------------------------|--------------------------------|
+| آهنگ تغییر، شیب، بیشینه | @sec-app-a-a-derivative | شیب هم‌دما (@sec-ch09) |
+| ثابت زمانی، لگاریتم، نمای کسری | @sec-app-a-b-exponential | تراکم هوا (@sec-ch05) |
+| مقدار کل از روی دبی | @sec-app-a-c-integral | بستن موازنه جرم (@sec-ch07) |
+| تغییر فشار یا غلظت با زمان | @sec-app-a-d-ode | انتقال جرم (@sec-ch11) |
+| تقریب خطی، خطای روش عددی | @sec-app-a-e-taylor | حل عددی (@sec-ch07) |
+| چند معادله هم‌زمان | @sec-app-a-f-matrix | شبیه‌ساز بستر (@sec-ch16) |
+| پایداری عددی و حد گام زمانی (درس تکمیلی) | @sec-app-a-g-modes | شبیه‌ساز چرخه (@sec-ch17) |
+| میانگین و پراکندگی اندازه‌گیری | @sec-app-a-h-distribution | سنجنده اکسیژن (@sec-ch27) |
+| تعداد خرابی و منبع پشتیبان | @sec-app-a-i-events | ظرفیت و پشتیبان (@sec-ch23) |
+| عدم قطعیت یک نتیجه | @sec-app-a-j-uncertainty | بازبینی طراحی (@sec-ch44) |
+| تبدیل فشار، دبی و انرژی | @sec-app-a-k-units | همه فصل‌ها |
+
+: هر درس به کدام نیاز پاسخ می‌دهد {#tbl-app-a-map}
+
+{{< include /appendices/A/_A-a-derivative.qmd >}}
+
+{{< include /appendices/A/_A-b-exponential.qmd >}}
+
+{{< include /appendices/A/_A-c-integral.qmd >}}
+
+{{< include /appendices/A/_A-d-ode.qmd >}}
+
+{{< include /appendices/A/_A-e-taylor.qmd >}}
+
+{{< include /appendices/A/_A-f-matrix.qmd >}}
+
+{{< include /appendices/A/_A-g-modes.qmd >}}
+
+{{< include /appendices/A/_A-h-distribution.qmd >}}
+
+{{< include /appendices/A/_A-i-events.qmd >}}
+
+{{< include /appendices/A/_A-j-uncertainty.qmd >}}
+
+{{< include /appendices/A/_A-k-units.qmd >}}
+
+{{< include /appendices/A/_A-m-examples.qmd >}}
+
+{{< include /appendices/A/_A-z-closing.qmd >}}

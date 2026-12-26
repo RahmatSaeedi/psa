@@ -1,0 +1,18 @@
+direct  alternator 84.8, engine 115.9, start 275.6 kVA
+star    alternator 84.8, engine 115.9, start 91.9 kVA
+soft    alternator 84.8, engine 115.9, start 106.0 kVA
+Herat star: 81.7, 100.0, 91.9
+75 kVA in Kabul: engine 43.3 kW against 66.9; dip star 29 %, direct 55 %
+150 kVA: dip star 17.0 %, exact 16.4 %, direct 38.0 %; torque left star 0.76
+    Tn
+150 kVA engine at Kabul 86.6 kW, load 77 %
+125 kVA engine at Kabul 72.2 kW; dip star 19.7 %
+maker's curve of the 150 kVA set, read: 100 kVA dip 0.118 -> reactance 0.201
+maker's curve of the 150 kVA set, read: 150 kVA dip 0.167 -> reactance 0.200
+maker's curve of the 150 kVA set, read: 250 kVA dip 0.250 -> reactance 0.200
+maker's curve of the 150 kVA set, read: 400 kVA dip 0.350 -> reactance 0.202
+reactance .20: start limits star 108, direct 324 kVA; dip of 150 kVA star
+    19.4 %; of 100 kVA star 26.5 %
+with booster: P 79.0: engine limit 137 kVA
+fuel: 17.0 L/h at 198.7 g/kWh, alternator .92, 850 g/L
+engine power at direct start 91 kW

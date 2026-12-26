@@ -1,0 +1,9 @@
+feed 345.2 Nm3/h; flow at recovery 0.45: 35.0, at 0.404: 31.4; peak 33.54
+recovery that covers the peak: 0.431
+acceptance limit with u 1 % (0.35): 35.58
+true flow for 90 %: 36.0, recovery 0.463
+with u 3 %: limit 36.7, true flow for 90 % 38.1
+grid cut: tank 7.0 m3, 7.0 to 5.40 bar, 42 C: 17.1 min
+  no heat from the wall: factor 0.74, 12.7 min; with wall heat (ch26) 15.7
+  restart 15.0 min needs 8.38 Nm3; tank gives 9.57
+  tank test of 16.0 min at 20 C, taken to 42 C: 14.9 min

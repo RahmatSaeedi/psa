@@ -1,0 +1,27 @@
+% Chapter 32, lesson j: upper head of the project vessel (600 mm), balls levelled at the closed end of the strainer of N2. Scale 0.15.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \fill[c1!14] (-44.2mm,-34mm) rectangle (44.2mm,-22.5mm);
+  \begin{scope}
+    \clip (-44.2mm,-22.5mm)--(-44.2mm,0) arc[start angle=180,end angle=151.2,x radius=44.2mm,y radius=21.8mm]--(38.8mm,10.5mm) arc[start angle=28.8,end angle=0,x radius=44.2mm,y radius=21.8mm]--(44.2mm,-22.5mm)--cycle;
+    \foreach \j in {0,...,28}{\foreach \i in {0,...,67}{\pgfmathsetmacro{\x}{-45+\i*1.35+0.675*mod(\j,2)}\pgfmathsetmacro{\y}{9.9-\j*1.17}\fill[cInkB!45] (\x mm,\y mm) circle (0.6mm);}}
+  \end{scope}
+  \draw[c2, line width=1.3pt, densely dashed] (-6.7mm,22mm)--(-6.7mm,10.5mm) (6.7mm,10.5mm)--(6.7mm,22mm);
+  \draw[c2, line width=2pt] (-7mm,10.5mm)--(7mm,10.5mm);
+  \draw[c2, line width=1.3pt] (-6.7mm,22mm)--(-6.7mm,34mm) (6.7mm,22mm)--(6.7mm,34mm);
+  \draw[cInk, line width=1.6pt] (-45mm,-36mm)--(-45mm,0) arc[start angle=180,end angle=100.5,x radius=45mm,y radius=22.5mm] (45mm,-36mm)--(45mm,0) arc[start angle=0,end angle=79.5,x radius=45mm,y radius=22.5mm];
+  \draw[cInk, line width=1.2pt] (-8.2mm,22.1mm)--(-8.2mm,34mm) (8.2mm,22.1mm)--(8.2mm,34mm);
+  \draw[sLimit] (-50mm,0)--(50mm,0); \node[anchor=west] at (56mm,0) {خط مماس بالا};
+  \foreach \x in {-30,-18,18,30}{\draw[flow, draw=c1] (\x mm,-33mm)--(\x mm,-25mm);}
+  \foreach \x in {-24,24}{\draw[flow, draw=c1] (\x mm,5mm)--(\x mm,13mm);}
+  \draw[flow, draw=c1] (-14mm,15mm)--(-3mm,17mm); \draw[flow, draw=c1] (14mm,15mm)--(3mm,17mm);
+  \draw[flow, draw=c1, line width=1.1pt] (0,20mm)--(0,33mm);
+  \draw[cInkB,line width=0.4pt] (6.7mm,28mm)--(56mm,28mm) (19mm,15.8mm)--(56mm,15.8mm) (36mm,-12mm)--(56mm,-12mm) (36mm,-28mm)--(56mm,-28mm);
+  \node[anchor=west] at (56mm,28mm) {صافی، انتها بسته}; \node[anchor=west] at (56mm,15.8mm) {فضای بدون گلوله}; \node[anchor=west] at (56mm,-12mm) {گلوله سرامیکی $6$}; \node[anchor=west] at (56mm,-28mm) {زئولیت};
+  \draw[cRule,line width=0.4pt] (-9mm,22.5mm)--(-60mm,22.5mm) (-7mm,10.5mm)--(-60mm,10.5mm) (-50mm,0)--(-60mm,0);
+  \draw[dimline] (-57mm,22.5mm)--(-57mm,10.5mm) node[midway, left=1mm] {$80$};
+  \draw[dimline] (-57mm,10.5mm)--(-57mm,0) node[midway, left=1mm] {$70$};
+\end{tikzpicture}}
+\end{document}

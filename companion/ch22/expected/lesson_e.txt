@@ -1,0 +1,13 @@
+t_ad cycle psi  g_P  bed size  kWh/Nm3 cycles/year  1.5e6 lasts
+ 12   44  51.3 2.49    7.5    1.00     716727   2.09 y
+ 18   56  55.8 2.49    7.5    0.92     563143   2.66 y
+ 25   70  58.1 2.31    8.1    0.89     450514   3.33 y
+ 33   86  59.4 2.06    9.1    0.87     366698   4.09 y
+ 45  110  59.9 1.75   10.8    0.86     286691   5.23 y
+ 60  140  58.8 1.45   13.0    0.88     225257   6.66 y
+by hand BSF = 2 rho_b L / (g_P 3600/44.615): 7.54 7.54 8.13 9.12 10.73 12.95
+air work 0.1159 kWh/Nm3; e at psi 59.4: 0.866, at 45: 1.143
+real / simulated 1.32: bed size 12.0; chosen bed 12.24
+18 -> 33 s: zeolite +74 kg per train; 0.066 kWh/Nm3 = 14.4 MWh/y less at 25.0
+    Nm3/h
+33 -> 45 s: zeolite +79 kg

@@ -1,0 +1,14 @@
+vessel_wall 8 mm: preheat formula 26 C
+  warmest start for 25 s, shape factor 1: 116 C
+  the same, shape factor 0.9: 136 C; at 110 C with factor 1: 24.2 s
+  start 20 C: t8/5 = 14.4 s, HV 262
+  start 50 C: t8/5 = 16.4 s, HV 254
+  start 50 C, finite plate: 16.2 s, HV 255
+vessel_insert_wall 12 mm: preheat formula 43 C
+  warmest start for 25 s, shape factor 1: 246 C
+  the same, shape factor 0.9: 259 C; at 110 C with factor 1: 10.7 s
+  start 20 C: t8/5 = 6.4 s, HV 336
+  start 50 C: t8/5 = 7.3 s, HV 322
+  start 50 C, finite plate: 5.9 s, HV 344
+weld metal 4.46 kg, pressure welds 8.98 m
+four main seams alone: 36.8 mm2 x 6577 mm x 7850 = 1.90 kg

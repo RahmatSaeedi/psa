@@ -1,0 +1,12 @@
+heat 66.9 kW; density Herat 0.996
+open room, 6 K: 11.1 m3/s = 40109 m3/h; area at 2.5 m/s 4.5 m2
+duct 90 % at 20 K: 3.01 m3/s = 10829; rest 10 % at 6 K: 1.11 m3/s; the duct
+    flow alone: room +2.2 K
+duct area at 5 m/s 0.60 m2; Kabul 35 C flow x 1.080: 3.25 m3/s
+winter -15 C, mixed 5 C, hot 25 C: recirculated share 0.50
+waste gas 310 Nm3/h, 12.8 % O2, 0.1118 m3/s, in 3 m3/s air at 42 C: O2 20.66
+    %, in 0.2 m3/s 18.04 %
+air for a waste leak 1427 Nm3/h (design 1423); for a product leak 954
+    (design 956)
+condensing 3.67 and 7.63 kg/h of water gives 2.5 and 5.2 kW, 4 and 8 % of
+    the heat

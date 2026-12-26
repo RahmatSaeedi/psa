@@ -1,0 +1,33 @@
+                                    example   project
+bed diameter, height, m           0.5 x 1.2   0.6 x 1.2
+zeolite volume of a bed, m3        0.2356    0.3393
+steps, s                          7/33/3    7/32/4
+cycle, s                              86        86
+cycle valves                           8        10
+product, Nm3/h                      31.7      35.0
+air, Nm3/h                         243.3     345.2
+
+compressor of one train at full load, Herat
+  suction 88.59 kPa
+  42 C:  m_c 0.0703, healthy load 93.4 %
+  -15 C: m_c 0.3258, healthy load 75.4 %
+leak of today 39.9 Nm3/h: lambda example 0.0630, project 0.0430
+  load of the project at 42 C with this leak 97.5 %
+shortest cycle of the project at 42 C 79.8 s
+receiver: difference of dP for 0.495 mol/s: 1 m3 0.53 bar, project 0.088 bar
+
+closed bed, 6 to 5 bar, same leak, isothermal relation
+  example 34.0 s; project 48.9 s, at most 61.5 s with 0.1414 m3 more gas space
+
+delivery tank
+  41.9 Nm3 at 7 bar and 42 C; time constant 71.9 min
+  share of a sudden change seen behind it after 20 min 0.243
+  supply at the design peak 15.7 min, restart 15 min
+
+first feed valve of a bed alone: 0.680 of the full Kv
+  example, healthy        air 243.3 243.2 Nm3/h, load 94.3 %,
+      highest pressure 5.94 5.94 bar, purity 94.0 %
+  example, feed 3         air 241.1 257.7 Nm3/h, load 96.7 %,
+      highest pressure 5.94 5.94 bar, purity 93.7 %
+  example, feed valve 0.7 air 232.8 246.9 Nm3/h, load 93.0 %,
+      highest pressure 5.74 5.94 bar, purity 88.2 %

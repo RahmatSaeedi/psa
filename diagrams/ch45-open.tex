@@ -1,0 +1,22 @@
+% Chapter 45: open. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{blk/.append style={minimum width=36mm, minimum height=14mm}}
+  \node[blkA] (a) at (100mm,0) {برگه طراحی\\(این فصل)};
+  \node[blkB] (b) at (50mm,18mm) {آزمون ظرفیت\\در کارخانه};
+  \node[blkB] (c) at (50mm,0) {بازبینی مخزن\\با متن کد};
+  \node[blkB] (d) at (50mm,-18mm) {ثبت تقاضا و\\بررسی محل};
+  \node[blkC] (e) at (0,0) {سفارش، نصب و\\آزمون پذیرش};
+  \node[blkD] (f) at (0,-36mm) {آزمون گاز و شبکه گاز،\\شخص مجاز};
+  \node[blkWarn] (g) at (50mm,-36mm) {اجازه مصرف\\برای بیمار};
+  \draw[flow] (a.west) -- ++(-7mm,0) |- (b.east);
+  \draw[flow] (a)--(c);
+  \draw[flow] (a.west) -- ++(-7mm,0) |- (d.east);
+  \draw[flow] (b.west) -- ++(-7mm,0) |- ([yshift=4mm]e.east);
+  \draw[flow] (c)--(e);
+  \draw[flow] (d.west) -- ++(-7mm,0) |- ([yshift=-4mm]e.east);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g);
+  \node[note] at (100mm,-36mm) {هیچ پیکانی از برگه طراحی\\مستقیم به این خانه نمی‌رود.};
+\end{tikzpicture}}
+\end{document}

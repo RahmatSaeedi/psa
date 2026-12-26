@@ -1,0 +1,24 @@
+% Chapter 35: what one changed step time can affect
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=24mm, minimum height=11mm, font=\footnotesize}}
+  \node[blkB, b] (t) at (112mm,0) {زمان مرحله\\جذب سطحی};
+  \node[blkA, b] (f) at (76mm,28mm) {جبهه نیتروژن};
+  \node[blkA, b] (r) at (76mm,10mm) {بازیابی};
+  \node[blkA, b] (n) at (76mm,-10mm) {تعداد چرخه\\در سال};
+  \node[blkA, b] (w) at (76mm,-34mm) {نوسان فشار\\خط};
+  \node[blkA, b] (p) at (40mm,28mm) {خلوص};
+  \node[blkA, b] (q) at (40mm,10mm) {دبی محصول};
+  \node[blkA, b] (v) at (40mm,-6mm) {عمر مخزن};
+  \node[blkA, b] (s) at (40mm,-20mm) {سرویس شیر};
+  \node[blkC, b] (P) at (2mm,28mm) {آزمون خلوص};
+  \node[blkC, b] (Q) at (2mm,10mm) {آزمون ظرفیت};
+  \node[blkC, b] (V) at (2mm,-6mm) {محاسبه خستگی};
+  \node[blkC, b] (S) at (2mm,-20mm) {برنامه نگه‌داری};
+  \node[blkC, b] (W) at (2mm,-34mm) {آزمون نوسان\\فشار};
+  \draw[flow] (t.west)--(f.east); \draw[flow] (t.west)--(r.east); \draw[flow] (t.west)--(n.east); \draw[flow] (t.west)--(w.east);
+  \draw[flow] (f)--(p); \draw[flow] (r)--(q); \draw[flow] (n.west)--(v.east); \draw[flow] (n.west)--(s.east);
+  \draw[flow] (p)--(P); \draw[flow] (q)--(Q); \draw[flow] (v)--(V); \draw[flow] (s)--(S); \draw[flow] (w)--(W);
+\end{tikzpicture}}
+\end{document}

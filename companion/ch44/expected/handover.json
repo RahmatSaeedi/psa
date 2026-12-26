@@ -1,0 +1,18 @@
+{
+  "trial_design_probability_enough": {
+    "value": 0.057,
+    "unit": "",
+    "tag": "computed",
+    "note": "trial design of chapter 44 (two beds of 0.5 m), design peak, Herat; assumed input distributions; not the plant of the project",
+    "source": "companion/ch44/model44.py",
+    "retrieved": "2026-12-25"
+  },
+  "trial_design_specific_energy_median": {
+    "value": 1.427,
+    "unit": "kWh/Nm3",
+    "tag": "computed",
+    "note": "trial design of chapter 44, Herat, median of the assumed distributions",
+    "source": "companion/ch44/model44.py",
+    "retrieved": "2026-12-25"
+  }
+}

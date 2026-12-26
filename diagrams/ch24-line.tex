@@ -1,0 +1,30 @@
+% Chapter 24, lesson i: the whole line, right to left, with what each part protects.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, blk/.append style={minimum width=25mm, minimum height=13mm},
+    mon/.style={note, font=\scriptsize}]
+  \node[blk]  (a) at (128mm,0) {فیلتر مکش};
+  \node[blkA] (b) at (96mm,0)  {کمپرسور};
+  \node[blkA] (c) at (64mm,0)  {پس‌خنک‌کن و\\جداکننده};
+  \node[blkB] (d) at (32mm,0)  {فیلتر\\انعقادی درشت};
+  \node[blkC] (e) at (0,0)     {خشک‌کن\\سرمایشی};
+  \node[blkB] (f) at (128mm,-36mm) {فیلتر\\انعقادی ریز};
+  \node[blkB] (g) at (96mm,-36mm)  {برج کربن};
+  \node[blkB] (h) at (64mm,-36mm)  {فیلتر غبار};
+  \node[blkA] (i) at (32mm,-36mm)  {مخزن هوا};
+  \node[blkD] (j) at (0,-36mm)     {بسترها};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,f/g,g/h,h/i,i/j} \draw[flow] (\x)--(\y);
+  \draw[flow] (e.west) -- ++(-4mm,0) -- ++(0,-18mm) -| (f.north);
+  \node[mon, above=1mm of a] {افت فشار};
+  \node[mon, above=1mm of b] {فشار، دما، ساعت کار};
+  \node[mon, above=1mm of c] {دمای خروجی};
+  \node[mon, above=1mm of d] {افت فشار};
+  \node[mon, above=1mm of e] {نقطه شبنم، دما};
+  \node[mon, below=1mm of f] {افت فشار};
+  \node[mon, below=1mm of g] {نمونه روغن};
+  \node[mon, below=1mm of h] {افت فشار};
+  \node[mon, below=1mm of i] {فشار};
+  \foreach \n in {c,d,e} \draw[flow, draw=c1] (\n.south) -- ++(0,-7mm) node[pos=0.7, right, mon] {آب};
+  \foreach \n in {f} \draw[flow, draw=c1] ([xshift=9mm]\n.south) -- ++(0,-10mm) node[pos=0.95, right, mon] {آب};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,13 @@
+quantity                      Herat    Kabul   ratio
+ambient pressure, bar          0.90     0.82   0.906
+suction volume, m3/h         492.30   531.00   1.079
+pressure ratio                 9.32    10.19   1.093
+compressor power, kW          50.64    52.17   1.030
+feed, Nm3/h                  374.00   374.00   1.000
+line L-102, m/s                5.77     5.83   1.011
+feed valve Kv                 13.61    13.69   1.006
+vent valve Kv                 29.47    30.76   1.044
+vent header bore, mm          88.04    92.03   1.045
+product receiver, m3           2.49     2.49   1.000
+current, A                    90.99    93.55   1.028
+same compressor in Kabul: product 31.5 Nm3/h, power 48.4 kW; design peak 33.54

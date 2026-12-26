@@ -1,0 +1,31 @@
+% Appendix E: P&ID sheet 3, product
+\input{_preamble}
+\input{_app-e}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1mm, y=1mm]
+  \draw[pipe] (152,0)--(4,0); \draw[pipeflow] (152,0)--(146,0); \draw[pipeflow] (6,0)--(-3,0);
+  \node[note, anchor=south] at (148,1.5) {از برگه ۲}; \node[tagn, anchor=north] at (148,-1.5) {\tg{L-202}};
+  \node[inst] (ft) at (139,-13) {\itag{FT}{301}}; \draw[thin pipe] (139,0)--(ft);
+  \cvalve{128,0} \node[tagn] at (128,-4.5) {\tg{FV-301}};
+  \node[inst] (a1) at (116,-13) {\itag{AT}{301}}; \draw[thin pipe] (116,0)--(a1);
+  \node[safeinst] (a2) at (104,13) {\itag{AT}{302}}; \draw[thin pipe] (104,0)--(a2);
+  \draw[thin pipe, ->] (96,0)--(96,-24); \xvalve[rotate=90]{96,-12} \node[tagn, anchor=west] at (98,-12) {\tg{XV-302}}; \node[note, anchor=north] at (96,-24.5) {محصول کم‌خلوص\\به بیرون};
+  \xvalve{86,0} \node[tagn] at (86,-4.5) {\tg{XV-301}};
+  \valve{76,0} \node[tagn] at (76,4.5) {\tg{HV-301}};
+  \checkv{67,0} \node[tagn] at (67,-4.5) {\tg{NRV-301}};
+  \draw[equip, rounded corners=4mm] (46,-14) rectangle (60,14); \node[align=center] at (53,0) {مخزن\\محصول\\\tg{V-301}};
+  \draw[thin pipe] (53,14)--(53,19); \psv{53,22} \node[tagn, anchor=west] at (57,22) {\tg{PSV-301}};
+  \node[inst] (p1) at (66,-20) {\itag{PT}{301}}; \draw[thin pipe] (60,-9)-|(p1);
+  \draw[equip] (34,0)--(38,4.5)--(42,0)--(38,-4.5)--cycle; \draw[cInk, densely dashed] (38,4.5)--(38,-4.5); \node[tagn] at (38,-7.5) {\tg{F-301}};
+  \cvalve{28,0} \node[tagn] at (28,-4.5) {\tg{PCV-301}};
+  \node[inst] (a3) at (31,20) {\itag{AT}{303}}; \draw[thin pipe] (33,0)--(33,8)-|(a3);
+  \node[inst] (p2) at (19,13) {\itag{PT}{302}}; \draw[thin pipe] (19,0)--(p2);
+  \draw[pipe] (10,-26)--(10,0); \draw[pipeflow] (10,-7)--(10,-3); \xvalve[rotate=90]{10,-14} \node[tagn, anchor=west] at (12.5,-14) {\tg{XV-401}}; \node[note, anchor=north] at (10,-27) {منبع پشتیبان\\\tg{Z-401}};
+  \fill[cInk] (10,0) circle (0.8) (96,0) circle (0.8);
+  \node[tagn, anchor=south] at (4,1.2) {\tg{L-301}}; \node[note, anchor=north] at (0,-1.5) {به شبکه گاز};
+  \node[blkD, minimum width=17mm, minimum height=8mm] (pl) at (127,-33) {کنترل\\\tg{UC-101}};
+  \draw[signal, ->] (a1.south)|-(pl.west); \draw[signal, ->] (ft.south)|-(pl.east); \draw[signal, ->] (pl.north)--(128,-7);
+  \node[blkWarn, minimum width=17mm, minimum height=8mm] (ls) at (95,28) {منطق ایمنی\\\tg{LS-301}};
+  \draw[signal, draw=c5, ->] (a2.north)|-(ls.east); \draw[signal, draw=c5, ->] (86,24)--(86,5.4);
+\end{tikzpicture}}
+\end{document}

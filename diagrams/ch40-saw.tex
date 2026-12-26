@@ -1,0 +1,14 @@
+% Chapter 40, lesson h: probability that the monitor is failed, between yearly tests.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=115mm, height=56mm, xmin=0, xmax=3.25, ymin=0, ymax=6.4, xtick={0,1,2,3}, ytick={0,2.5,5},
+      yticklabel style={/pgf/number format/fixed}, xlabel={زمان (سال)}, ylabel={احتمال خراب بودن (درصد)}]
+    \addplot[s1] table[col sep=comma, x=t, y=q] {data/ch40-saw.csv};
+    \addplot[s2] coordinates {(0,2.5) (3,2.5)};
+    \node[anchor=west] at (axis cs:3.02,2.5) {میانگین: $\lambda t_p/2$};
+    \node[anchor=south] at (axis cs:1,5.1) {آزمون}; \node[anchor=south] at (axis cs:2,5.1) {آزمون};
+    \node[anchor=south, fill=white, inner sep=1pt] at (axis cs:0.36,3.1) {$\lambda t$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

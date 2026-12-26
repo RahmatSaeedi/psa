@@ -1,0 +1,34 @@
+{
+  "free_air_kabul": {
+    "value": 490.0,
+    "unit": "m3/h",
+    "note": "V = F beta, outdoor air that must REACH the beds; one train of the project, hot design day, recovery 0.45",
+    "tag": "computed",
+    "source": "companion/ch45/chain45.py",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_plate_kabul": {
+    "value": 542.0,
+    "unit": "m3/h",
+    "note": "the same with filter, leaks and tolerance of the plate, without the recovery gain of Ch 29; one train of the project, hot design day, recovery 0.45",
+    "tag": "computed",
+    "source": "companion/ch45/chain45.py",
+    "retrieved": "2026-12-25"
+  },
+  "product_herat_beds_air_kabul": {
+    "value": 32.4,
+    "unit": "Nm3/h",
+    "note": "35 beta_H/beta_K, no recovery gain; one train of the project, hot design day, recovery 0.45",
+    "tag": "computed",
+    "source": "companion/ch45/chain45.py",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_power_kabul": {
+    "value": 54.6,
+    "unit": "kW",
+    "note": "package at that plate, 7.5 bar gauge; one train of the project, hot design day, recovery 0.45",
+    "tag": "computed",
+    "source": "companion/ch45/chain45.py",
+    "retrieved": "2026-12-25"
+  }
+}

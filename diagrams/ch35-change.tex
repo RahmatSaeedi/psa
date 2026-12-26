@@ -1,0 +1,17 @@
+% Chapter 35: control loop of one change
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=27mm, minimum height=13mm}}
+  \node[blkB, b] (a) at (108mm,0) {پیشنهاد تغییر\\با دلیل};
+  \node[blkA, b] (b) at (72mm,0) {تحلیل اثر\\و خطر};
+  \node[blkA, b] (c) at (36mm,0) {تأیید\\افراد مسئول};
+  \node[blk, b]  (d) at (0,0) {اجرا روی\\نسخه معین};
+  \node[blkC, b] (e) at (0,-26mm) {آزمون دوباره\\موارد اثرپذیر};
+  \node[blkC, b] (f) at (36mm,-26mm) {پیکربندی مبنای\\تازه};
+  \node[blkWarn, b] (g) at (72mm,-26mm) {بازگشت به\\نسخه پیشین};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--node[above, note]{قبول}(f);
+  \draw[flow] (c.south east) ++(-3mm,0) |- ++(8mm,-6mm) -| node[pos=0.25, below, note]{رد} (a.south);
+  \draw[flow] (e.south)--++(0,-6mm)-|node[pos=0.25, below, note]{ناموفق}(g.south);
+\end{tikzpicture}}
+\end{document}

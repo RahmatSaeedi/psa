@@ -1,0 +1,32 @@
+offer A: with 2.8 C at the END of adsorption: mean -1.6 C, L with margins 
+      1.053 m
+  cold part: 1/k with film x 1.057, with axial dispersion x 1.030; beta 0.62 
+      would give 0.968 m
+  regeneration at 0.5 atm, same gas: 0.689 m
+  largest length 0.982 m; rounded up to 5 cm 1.00 m = 640 kg/m2
+  0.85 m is enough down to a mean of 14.0 C (n_B/n_P constant: delta - delta_0
+       below 1.06 K)
+  at 3.4 atm the bed lifts at 0.315 m/s; 0.7 of it is 30.7 mol/(m2 s)
+  at 4.7 atm the bed lifts at 0.275 m/s; 0.7 of it is 37.0 mol/(m2 s)
+  at 6.0 atm the bed lifts at 0.248 m/s; 0.7 of it is 42.6 mol/(m2 s)
+offer B: with 2.8 C at the END of adsorption: mean -2.9 C, L with margins 
+      0.719 m
+  cold part: 1/k with film x 1.071, with axial dispersion x 1.046; beta 0.57 
+      would give 0.667 m
+  regeneration at 0.5 atm, same gas: 0.518 m
+  largest length 0.715 m; rounded up to 5 cm 0.75 m = 480 kg/m2
+  0.75 m is enough down to a mean of -7.4 C (n_B/n_P constant: delta - delta_0
+       below 3.14 K)
+  0.85 m is enough down to a mean of -17.6 C (n_B/n_P constant: delta - 
+      delta_0 below 4.12 K)
+  at 3.4 atm the bed lifts at 0.223 m/s; 0.7 of it is 21.7 mol/(m2 s)
+  at 4.7 atm the bed lifts at 0.198 m/s; 0.7 of it is 26.7 mol/(m2 s)
+  at 6.0 atm the bed lifts at 0.181 m/s; 0.7 of it is 31.1 mol/(m2 s)
+slow steps, A4: 160 mol/m2 in 11 s of filling, at 4.7 atm 0.076 m/s; lift 0.00
+       0.39 0.33 0.36 0.03 0.00
+slow steps, B3: 188 mol/m2 in 11 s of filling, at 4.7 atm 0.089 m/s; lift 0.00
+       0.62 0.45 0.62 0.00 0.00
+fast steps, A4: 161 mol/m2 in 2 s of filling, at 4.7 atm 0.418 m/s; lift 0.00 
+      1.67 0.32 1.07 0.13 0.00
+fast steps, B3: 190 mol/m2 in 2 s of filling, at 4.7 atm 0.494 m/s; lift 0.00 
+      2.81 0.45 1.98 0.04 0.00

@@ -1,0 +1,26 @@
+two-stage valve and slow equalising: factor 0.948 on 20 cells, 0.938 on 40
+product 58.9 Nm3/h, 53.6 to 64.2 (k = 2)
+with the factors of Ch 22 (0.921 or 0.845, 0.879, 0.91): 43.4 or 39.8
+
+published experiment, feed 16 L/min; measured 92.6 % at 1.2 L/min
+  product 1.2: computed 95.29 % recovery 34.1 unsteady 3.9e-05, 140 half 
+        cycles, steady True
+  product 1.5: computed 93.26 % recovery 41.7 unsteady 3.7e-06, 170 half 
+        cycles, steady True
+  product 1.6: computed 92.12 % recovery 44.0 unsteady 4.6e-06, 170 half 
+        cycles, steady True
+  product 2.0: computed 85.80 % recovery 51.2 unsteady 5.4e-07, 120 half 
+        cycles, steady True
+  product 2.2: computed 82.15 % recovery 53.9 unsteady 1.7e-05, 130 half 
+        cycles, steady True
+  product 2.4: computed 78.43 % recovery 56.1 unsteady 1.3e-05, 160 half 
+        cycles, steady True
+  product 2.6: computed 74.52 % recovery 57.8 unsteady 3.7e-06, 180 half 
+        cycles, steady True
+computed 92.6 % at 1.56 L/min: ratio measured/computed 0.77; times 58.9: 45.4 
+        Nm3/h
+product 1.6 again without moving the temperature: 92.12 %, 280 half cycles
+  weak selectivity, product 0.8: 91.58
+  weak selectivity, product 1.2: 82.86
+  weak selectivity, product 1.6: 69.70
+asked for 96 %: flow 38.6544 Nm3/h, purity 95.70, False

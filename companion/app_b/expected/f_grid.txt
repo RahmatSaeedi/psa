@@ -1,0 +1,12 @@
+ 15 cells 58.20 Nm3/h recovery 59.06 True
+ 20 cells 60.21 Nm3/h recovery 61.01 True
+ 30 cells 61.44 Nm3/h recovery 62.26 True
+ 40 cells 61.92 Nm3/h recovery 62.74 True
+ 60 cells 62.01 Nm3/h recovery 62.88 True
+15, 30, 60: order 2.51, limit 62.13
+  error of 15 cells -3.93 Nm3/h = -6.3 %
+  error of 20 cells -1.92 Nm3/h = -3.1 %
+  error of 30 cells -0.69 Nm3/h = -1.1 %
+  error of 40 cells -0.21 Nm3/h = -0.3 %
+  error of 60 cells -0.12 Nm3/h = -0.2 %
+base case, recovery: order 2.55, limit 61.35

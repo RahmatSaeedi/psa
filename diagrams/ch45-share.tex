@@ -1,0 +1,21 @@
+% Chapter 45: share. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=70, xmax=105, ymin=20, ymax=76, xtick={70,80,90,100},
+      xlabel={ظرفیت واقعی هر خط، درصد ظرفیت برگه}, ylabel={تولید (\mbox{$\mathrm{Nm^3/h}$})}]
+    \addplot[s1] table[col sep=comma, x=share, y=two35, restrict x to domain=70:105] {data/ch45-share.csv};
+    \addplot[s2] table[col sep=comma, x=share, y=three20, restrict x to domain=70:105] {data/ch45-share.csv};
+    \addplot[s1] table[col sep=comma, x=share, y=one35, restrict x to domain=70:105] {data/ch45-share.csv};
+    \addplot[s2] table[col sep=comma, x=share, y=two20, restrict x to domain=70:105] {data/ch45-share.csv};
+    \draw[sLimit] (axis cs:70,58.45) -- (axis cs:105,58.45);
+    \draw[sLimit] (axis cs:70,33.54) -- (axis cs:105,33.54);
+    \node[anchor=south west, text=cInkB] at (axis cs:70,58.6) {همه‌گیری: 58.5};
+    \node[anchor=south west, text=cInkB] at (axis cs:70,33.7) {ساعت مبنا: 33.5};
+    \node[anchor=east, text=cInk] at (axis cs:94,69) {دو خط ۳۵};
+    \node[anchor=west, text=cInk] at (axis cs:84.5,48) {سه خط ۲۰};
+    \node[anchor=south east, text=cInk] at (axis cs:99,40.5) {دو خط ۲۰ (یکی متوقف)};
+    \node[anchor=north west, text=cInk] at (axis cs:86,29) {یک خط ۳۵ (یکی متوقف)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

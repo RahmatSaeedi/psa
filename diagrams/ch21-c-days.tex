@@ -1,0 +1,17 @@
+% Chapter 21: lesson c: days a year with a maximum above t
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=33.5, xmax=44.6, ymin=0, ymax=108, xtick={34,36,38,40,42,44},
+      ytick={0,20,40,60,80,100}, xlabel={دما (درجه سلسیوس)}, ylabel={روز در سال}]
+    \addplot[s1, mark=*, mark size=1.8pt, restrict x to domain=34:44] table[col sep=comma, x=t, y=days] {data/ch21-days.csv};
+    \addlegendentry{فقط بیشتر از حد}
+    \addplot[s2, mark=square*, mark size=1.6pt, restrict x to domain=34:44] table[col sep=comma, x=t, y=from] {data/ch21-days.csv};
+    \addlegendentry{بیشتر از حد یا برابر آن}
+    \draw[sLimit] (axis cs:40,0)--(axis cs:40,60); \draw[sLimit] (axis cs:42,0)--(axis cs:42,30);
+    \node[anchor=south west] at (axis cs:35.1,83) {بیشتر یا برابر}; \node[anchor=north east] at (axis cs:35.4,60) {بیشتر};
+    \node[anchor=south, align=center] at (axis cs:40.6,60) {حد بالای مشخصات عمومی: $40\,{}^\circ\mathrm{C}$\\۵ تا ۱۱ روز در سال};
+    \node[anchor=south, align=center] at (axis cs:42.9,30) {دمای طراحی: $42\,{}^\circ\mathrm{C}$\\۰٫۵ تا ۱٫۷ روز در سال};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

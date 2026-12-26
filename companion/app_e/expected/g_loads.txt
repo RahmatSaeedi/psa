@@ -1,0 +1,10 @@
+C-101   compressor package                 57.7   50.6  0.86
+D-101   dryer                               1.5    1.5  0.80
+FN-101  room fan                            1.1    1.1  0.80
+UC-101  control panel and instruments       0.4    0.4  0.95
+H-101   drain heaters, winter only          0.5    0.0  1.00
+LT-101  room lighting                       0.5    0.5  0.95
+connected 61.7 kW
+running P 54.1 kW, Q 32.3 kvar, S 63.0 kVA, cos phi 0.859
+current 91.0 A; without the power factor 78.1 A
+specific energy 1.59 kWh/Nm3 at full flow, hot day

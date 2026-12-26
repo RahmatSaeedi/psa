@@ -1,0 +1,26 @@
+ISO 7396-1:2002        4.58 years ended
+ISO 7396-1:2007        8.89 years ended
+ISO 7396-1:2016       10.86 years open
+ISO 10083:1992        13.75 years ended
+ISO 10083:2006         9.58 years ended
+ISO 15001:2003         7.00 years ended
+ISO 15001:2010        16.60 years open
+ISO 8573-1:2001        9.14 years ended
+ISO 8573-1:2010       16.72 years open
+ISO 8359:1996         17.61 years ended
+ISO 80601-2-69:2014    6.31 years ended
+ISO 80601-2-69:2020    5.42 years ended
+ISO 80601-2-69:2026    0.71 years open
+ended 9, total 127.2 years, rate 0.0708 a year, mean life 14.1 years
+wide set: rate 0.0435, ended 377, 8665 years, 873 editions
+standard uncertainty of the rate 0.0236 a year (33 %)
+interval for 12 entries and 20 %: 0.26 years; with the wide rate 0.43 years
+  12 entries, 1 year: 41 %; 50 % after 15.9 months
+mean of ended lives only: 9.1 years
+register of 12 entries, 0.25 years: 19 %
+register of 12 entries, 0.5 years: 35 %
+register of 12 entries, 1 years: 57 %
+register of 12 entries, 2 years: 82 %
+register of 12 entries, 3 years: 92 %
+one entry, 1 year: 6.8 %; 3 years 19 %
+12 entries: 10 % after 1.5 months, 50 % after 9.8 months

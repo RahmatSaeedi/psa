@@ -1,0 +1,20 @@
+one real day of stop, offer 1: 529 USD; slope of the yearly cost:
+  0.5 failures a year: 235 by formula, 235 by difference
+  1.0 failures a year: 420 by formula, 420 by difference
+  2.0 failures a year: 681 by formula, 681 by difference
+cylinders a day 65.0; gas of a 10 dollar cylinder 1.355 USD per Nm3 of product
+electricity really used: 32.1 % and 34.6 % of the totals
+electricity twice as dear: 97793, change 6513
+fixed 474062, 584137; with output 551952, 350597; half: 1.0756, 1.0891
+difference: fixed -110075, with output 201355; equal at 10.93 Nm3/h
+down time of 2: needed 13343/yr, U 0.0673, T 26.3 d
+price of electricity: zero at -2.47
+one input at the middle of its range: one.repair 159770, p_cyl 141795,
+    both.failures 124970, rate 81595, two.repair 62382, flow 91280,
+    two.upkeep 82721, two.energy 91280, p_el 92480, growth 91728
+  all at the middle 215444
+no stop in a year: (1 - U) exp(-1) = 0.328
+plain division 0.3825; N/a 1.752, a/N 0.571
+real home rate 15.41 %; wrong / right in year 5 1.39
+inflation more than 2 points from 5 %: 13 of 20 years
+purchase alone, both 15 yr: 8762/yr

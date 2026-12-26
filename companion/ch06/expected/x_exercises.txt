@@ -1,0 +1,14 @@
+1 bar feed pipe 50 mm: 125.4 m/s
+laminar limit Re 2000 in 50 mm at 6 bar: v 0.1060 m/s, n 0.0501 mol/s
+sudden expansion 25 -> 50 mm: K on inlet velocity 0.5625
+bed at 3 bar: u 0.2941 grad 1995 + 3388 = 5383, drop 5428 Pa, u/umf 0.920, umf
+    0.3196, D70 0.688
+largest safe upward flow at 3 bar: 7.61 mol/s
+valve constant sqrt(1000 x 1e5 / R) = 3468; isothermal limit 293.5 m/s; Kv for
+    1 s: 25.9
+log law slope 1.986; pipe factors 66.0 mm, 1.69
+helium critical ratio (5/3): 0.4871
+valve Kv 40 from 6 bar: to 1 bar 43.75, to 0.3 bar 43.75 mol/s
+Kv for 0.05 bar: x 0.00833 Y 0.9960 Kv 56.1
+bead 2.5 mm: umf 0.3236 D70 0.4834 L 1.55; a, b 2779 50153
+   u 0.2265 grad 3202 drop 4974 Pa

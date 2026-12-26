@@ -1,0 +1,78 @@
+area 0.1963 m2; air 3.015 mol/s = 243 Nm3/h; product 0.3927 mol/s = 31.7 Nm3/h
+compressor 3.196 mol/s; open waste valve 2.356e-05 mol/(s Pa)
+
+b: extra flow, healthy run, floor
+  + 4 %   92.74   91.19
+  + 6 %   91.98   89.87
+  + 8 %   91.18   88.59
+  +16 %   87.25   83.93
+  slope -31.6 points per unit of relative flow
+
+c: leak %, lambda, load hand/run %, receiver hand/run bar, purity
+  0.5  0.0090    95.2   95.2    6.00  6.00   93.94
+  1.0  0.0180    96.0   96.1    6.00  6.00   93.93
+  2.0  0.0360    97.7   97.5    6.00  6.00   93.85
+  3.0  0.0540    99.4   98.6    6.00  6.00   92.75
+  3.5  0.0630   100.0   99.0    5.98  6.00   91.28
+  4.0  0.0720   100.0   99.5    5.93  6.00   89.74
+  5.0  0.0900   100.0   99.6    5.84  5.92   88.03
+  6.0  0.1080   100.0   99.5    5.74  5.81   87.21
+  spare capacity used up at 3.33 % leak
+
+d: air of bed 1 and 2, Nm3/h; purity of bed 1 and 2; half difference
+  healthy          243.3  243.2   94.00  94.00    0.04
+  waste 1          252.1  243.6   93.77  94.05    4.25
+  waste 1 both     251.8  251.8   93.88  93.88    0.00
+  waste 3.5        275.2  235.3   91.93  90.52   19.95
+  feed 3           241.1  257.7   93.81  93.68   -8.34
+  link 2           257.8  257.9   94.38  94.38   -0.03
+  dead 5           232.9  231.9   91.51  91.56    0.50
+  compressor 0.9   231.9  232.2   92.54  92.58   -0.14
+  feed valve 0.7   232.8  246.9   85.06  89.83   -7.08
+  linear rule: both valves 1 %: 252.4, run 251.8 Nm3/h
+  1 m3 receiver: difference of dP 0.53 bar for 0.495 mol/s
+
+g: same 0.1 bar at the two ends
+  slope ratio 9.31
+  purity lost: waste side 2.39, feed side 0.32, ratio 7.4
+  lowest pressure, silencer 0.6: 1.200 bar, purity 84.9; healthy 1.039
+  bed drop x 3: purity 93.76
+
+i: step s, cycle s, air needed at 6 bar, receiver hand/run, purity, load
+  20 60   4.151   4.62   4.78   94.52  100.0
+  25 70   3.614   5.31   5.34   95.41  100.0
+  29 78   3.284   5.84   5.91   95.35  100.0
+  33 86   3.015   6.00   6.00   94.00   94.3
+  41 102   2.603   6.00   6.00   89.44   84.5
+  waste per cycle 225.5 mol; shortest cycle 80.5 s, step 30.2 s
+  waste 3.5         91.28  6.00   99.0
+  t 25, waste 3.5   93.70  5.12   99.9
+  t 20, waste 3.5   91.83  4.65  100.0
+  waste 5           88.03  5.92   99.6
+  t 25, waste 5     92.81  5.04   99.9
+  t 25, waste 7     91.26  4.95   99.7
+  dead 5            91.54  6.00   90.1 *
+  t 25, dead 5      94.81  5.70  100.0 *
+  dead 10           86.29  6.00   84.4 *
+  t 25, dead 10     92.30  6.00   96.9 *
+  today (3.5 % leak): lambda 0.0630, shortest cycle 86.3 s
+  20 s, 3.5 % leak, compressor without limit: 94.45 % at 6.00 bar
+  * still moving by a few 0.1 point
+
+j: tank 0.471 m3, 5.8 to 4.5 bar: 63 s
+
+added after the reviews
+  air of each bed minus the healthy value, over the air of the plant
+  2.0 %: formula 0.036, bed 1 +0.035, bed 2 -0.002, sum +0.033
+  3.0 %: formula 0.054, bed 1 +0.055, bed 2 -0.011, sum +0.045
+  3.5 %: formula 0.063, bed 1 +0.066, bed 2 -0.016, sum +0.049
+  5.0 %: formula 0.090, bed 1 +0.089, bed 2 -0.033, sum +0.056
+  outside pressure + 0.165 bar: lowest 1.197 bar, purity 89.17
+  3.5 % leak and 1 % more product: purity 90.91
+  5.5 bar: ratio 1.74 for air, 2.32 for 40 % N2
+  Ergun at the mean air flow: u 0.0317 m/s, 210 + 79 Pa/m, 3.5 mbar over 1.2 m
+  thermometer of 30 s: 0.415 of the swing
+
+examples: bed 0.8 m3, 4.00 to 3.90 bar in 60 s
+  ratio 2.909; C 3.148e-07; at 6 bar 0.1889 mol/s = 15.2 Nm3/h
+  3 bar: ratio 4.320, per K 0.0790 bar

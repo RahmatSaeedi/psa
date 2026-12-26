@@ -1,0 +1,9 @@
+hoop 38.00, axial 19.00, near head 21.01, sum 40.01 MPa, 1/beta 38.4
+groove 36.78 mm2, L1 C1 C2 5240 mm, 1.51 kg
+crown nozzles N1 N2: K 2.00, range 42.5, years 28
+side port N3: K 2.50, range 34.0, years 85
+edge of the insert: K 1.81, range 38.5, years 46
+longitudinal seam: K 1.81, range 38.4, years 47
+girth seams: K 1.30, range 27.6, years 241
+closing seam C2 (class 71): K 1.30, range 27.6, years 74
+skirt weld (class 71): K 1.09, range 23.1, years 182

@@ -1,0 +1,47 @@
+id,reference,edition,published,stage,committee,replaced_by,title
+3659,ISO 32:1977,1,1977-05-01,9093,ISO/TC 58/SC 4,42176 33252,Gas cylinders for medical use — Marking for identification of content
+18055,ISO 10083:1992,1,1992-10-15,9599,ISO/TC 121/SC 6,32061,Oxygen concentrators for use with medical gas pipeline systems
+25795,ISO 7396-1:2002,1,2002-08-29,9599,ISO/TC 121/SC 6,40440,Medical gas pipeline systems — Part 1: Pipelines for compressed medical gases and vacuum
+26186,ISO 15001:2003,1,2003-05-21,9599,ISO/TC 121/SC 6,44250,Anaesthetic and respiratory equipment — Compatibility with oxygen
+32061,ISO 10083:2006,2,2006-07-17,9599,ISO/TC 121/SC 6,60046 60061,Oxygen concentrator supply systems for use with medical gas pipeline systems
+40440,ISO 7396-1:2007,2,2007-03-28,9599,ISO/TC 121/SC 6,60061,Medical gas pipeline systems — Part 1: Pipeline systems for compressed medical gases and vacuum
+41079,ISO 16528-1:2007,1,2007-08-08,9093,ISO/TC 11,,Boilers and pressure vessels — Part 1: Performance requirements
+44250,ISO 15001:2010,2,2010-05-20,9093,ISO/TC 121/SC 6,,Anaesthetic and respiratory equipment — Compatibility with oxygen
+44769,ISO 1217:2009,4,2009-06-30,9092,ISO/TC 118/SC 6,93261,Displacement compressors — Acceptance tests
+46418,ISO 8573-1:2010,3,2010-04-06,9092,ISO/TC 118/SC 4,93584,Compressed air — Part 1: Contaminants and purity classes
+50826,ISO 4126-1:2013,3,2013-07-12,9093,ISO/TC 185,,Safety devices for protection against excessive pressure — Part 1: Safety valves
+51792,ISO 15614-1:2017,2,2017-05-29,9092,ISO/TC 44/SC 10,86026,Specification and qualification of welding procedures for metallic materials — Welding procedure test — Part 1: Arc and gas welding of steels and arc welding of nickel and nickel alloys
+52967,ISO 21969:2009,2,2009-10-16,9093,ISO/TC 121/SC 6,75975,High-pressure flexible connections for use with medical gas systems
+54936,ISO 9606-1:2012,2,2012-07-13,9092,ISO/TC 44/SC 11,78315,Qualification testing of welders — Fusion welding — Part 1: Steels
+59752,ISO 13485:2016,3,2016-02-25,9093,ISO/TC 210,,Medical devices — Quality management systems — Requirements for regulatory purposes
+59953,ISO 5359:2014,4,2014-09-30,9092,ISO/TC 121/SC 1,93005,Anaesthetic and respiratory equipment — Low-pressure hose assemblies for use with medical gases
+59978,ISO 80601-2-69:2014,1,2014-07-15,9599,ISO/TC 121/SC 3,75946,Medical electrical equipment — Part 2-69: Particular requirements for basic safety and essential performance of oxygen concentrator equipment
+60061,ISO 7396-1:2016,3,2016-02-15,9092,ISO/TC 121/SC 6,75974 87169,Medical gas pipeline systems — Part 1: Pipeline systems for compressed medical gases and vacuum
+62752,ISO 9606-1:2012/Cor 1:2012,2,2012-09-17,6060,ISO/TC 44/SC 11,78315,Qualification testing of welders — Fusion welding — Part 1: Steels — Technical Corrigendum 1
+63882,ISO 9606-1:2012/Cor 2:2013,2,2013-07-15,6060,ISO/TC 44/SC 11,78315,Qualification testing of welders — Fusion welding — Part 1: Steels — Technical Corrigendum 2
+66690,ISO 10524-2:2018,2,2018-02-01,9093,ISO/TC 121/SC 6,,Pressure regulators for use with medical gases — Part 2: Manifold and line pressure regulators
+66912,ISO/IEC 17025:2017,3,2017-11-29,9093,ISO/CASCO,,General requirements for the competence of testing and calibration laboratories
+66998,ISO 1217:2009/Amd 1:2016,4,2016-04-07,6060,ISO/TC 118/SC 6,93261,Displacement compressors — Acceptance tests — Amendment 1: Calculation of isentropic efficiency and relationship with specific energy
+67190,ISO 10524-1:2018,2,2018-02-01,9093,ISO/TC 121/SC 6,,Pressure regulators for use with medical gases — Part 1: Pressure regulators and pressure regulators with flow-metering devices
+67451,ISO 9170-1:2017,3,2017-07-24,9093,ISO/TC 121/SC 6,,Terminal units for medical gas pipeline systems — Part 1: Terminal units for use with compressed medical gases and vacuum
+68680,ISO 5359:2014/Amd 1:2017,4,2017-07-24,6060,ISO/TC 121/SC 1,93005,Anaesthetic and respiratory equipment — Low-pressure hose assemblies for use with medical gases — Amendment 1
+69937,ISO 5145:2017,4,2017-11-28,9093,ISO/TC 58/SC 2,,Gas cylinders — Cylinder valve outlets for gases and gas mixtures — Selection and dimensioning
+70107,ISO 4126-1:2013/Amd 1:2016,3,2016-06-03,6060,ISO/TC 185,,Safety devices for protection against excessive pressure — Part 1: Safety valves — Amendment 1
+70377,ISO 9809-1:2019,3,2019-08-22,9092,ISO/TC 58/SC 3,95223,"Gas cylinders — Design, construction and testing of refillable seamless steel gas cylinders and tubes — Part 1: Quenched and tempered steel cylinders and tubes with tensile strength less than 1 100 MPa"
+72456,ISO 7396-1:2016/Amd 1:2017,3,2017-12-14,6060,ISO/TC 121/SC 6,75974 87169,Medical gas pipeline systems — Part 1: Pipeline systems for compressed medical gases and vacuum — Amendment 1
+72704,ISO 14971:2019,3,2019-12-10,9093,ISO/TC 210,,Medical devices — Application of risk management to medical devices
+75553,ISO 15614-1:2017/Amd 1:2019,2,2019-07-09,6060,ISO/TC 44/SC 10,86026,Specification and qualification of welding procedures for metallic materials — Welding procedure test — Part 1: Arc and gas welding of steels and arc welding of nickel and nickel alloys — Amendment 1
+75556,ISO 15609-1:2019,2,2019-08-16,9093,ISO/TC 44/SC 10,,Specification and qualification of welding procedures for metallic materials — Welding procedure specification — Part 1: Arc welding
+75561,ISO 13585:2021,2,2021-12-21,9092,ISO/TC 44/SC 11,92192,Brazing — Qualification testing of brazers and brazing operators
+75614,ISO 9712:2021,5,2021-12-21,6060,ISO/TC 135/SC 7,,Non-destructive testing — Qualification and certification of NDT personnel
+75946,ISO 80601-2-69:2020,2,2020-11-06,9599,ISO/TC 121/SC 3,87164,Medical electrical equipment — Part 2-69: Particular requirements for the basic safety and essential performance of oxygen concentrator equipment
+78315,ISO/DIS 9606.2,1,,4060,ISO/TC 44/SC 11,,Qualification testing of welders — Fusion welding
+78319,ISO 17636-1:2022,2,2022-07-20,6060,ISO/TC 44/SC 5,,Non-destructive testing of welds — Radiographic testing — Part 1: X- and gamma-ray techniques with film
+80209,ISO 5817:2023,4,2023-02-24,6060,ISO/TC 44/SC 10,,"Welding — Fusion-welded joints in steel, nickel, titanium and their alloys (beam welding excluded) — Quality levels for imperfections"
+81651,ISO 3834-2:2021,3,2021-04-12,9093,ISO/TC 44/SC 10,,Quality requirements for fusion welding of metallic materials — Part 2: Comprehensive quality requirements
+84344,ISO 17672:2024,3,2024-04-23,6060,ISO/TC 44/SC 13,,Brazing — Filler metals
+86026,ISO/FDIS 15614-1,3,,5000,ISO/TC 44/SC 10,,Specification and qualification of welding procedures for metallic materials — Welding procedure test — Part 1: Arc and gas welding of steels and arc welding of nickel and nickel alloys
+86102,ISO 10524-1:2018/Amd 1:2023,2,2023-10-19,6060,ISO/TC 121/SC 6,,Pressure regulators for use with medical gases — Part 1: Pressure regulators and pressure regulators with flow-metering devices — Amendment 1
+87164,ISO 80601-2-69:2026,3,2026-04-10,6060,ISO/TC 121/SC 3,,Medical electrical equipment — Part 2-69: Particular requirements for the basic safety and essential performance of oxygen concentrator equipment
+87169,ISO 7396-1,4,,6000,ISO/TC 121/SC 6,,Medical gas pipeline systems — Part 1: Pipeline systems for compressed medical gases and vacuum
+88464,ISO 9001:2026,6,2026-09-16,6060,ISO/TC 176/SC 2,,Quality management systems — Requirements

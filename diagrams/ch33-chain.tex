@@ -1,0 +1,15 @@
+% Chapter 33: lesson h: from the draft procedure to the production weld.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=34mm, minimum height=15mm}]
+  \node[blkA] (a) at (100mm,0) {دستورالعمل اولیه\\ pWPS};
+  \node[blkB] (b) at (50mm,0) {قطعه آزمون و\\آزمون‌های مخرب};
+  \node[blkB] (c) at (0,0) {سابقه تأیید\\ PQR};
+  \node[blkA] (d) at (0,-28mm) {دستورالعمل جوش\\ WPS};
+  \node[blkC] (e) at (50mm,-28mm) {جوشکار\\تأییدشده WPQ};
+  \node[blkD] (f) at (100mm,-28mm) {جوش مخزن\\و آزمون غیرمخرب};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flowinfo] (d.north west) ++(4mm,0) -- ++(0,6mm) -| (a.south);
+  \node[note, fill=white] at (62mm,-14mm) {تغییر بیرون از بازه متغیر اساسی: آزمون دوباره};
+\end{tikzpicture}}
+\end{document}

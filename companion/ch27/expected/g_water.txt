@@ -1,0 +1,11 @@
+saturation 26 C 3.3533 kPa; room pw 1.6767 kPa; y_w 0.01842
+humid air O2: 20.562 % of the moles
+handheld set to 20.95 in humid air, dry gas 92.0 reads 93.727; 93.7 corrected 
+    91.974; dew point of room 14.77 C
+3 C: e = 0.7576 kPa; at 800 kPa 947 ppm; at 500 kPa partial 0.4735, dew -3.1 C
+  at 91 kPa partial 0.08618 kPa, frost -21.9 C; dry-basis change at 92 %: 
+    0.087 points
+fit of chapter 5 at 26 C: 3.3552 kPa
+room at 5 C, saturated, Kabul: ps 0.8717 kPa, ps/P 0.0107
+frost -40 C: 12.850 Pa; at 500 kPa 25.7 ppm
+wet sample saturated at 26 C, 91 kPa: 92.0 dry reads 88.61

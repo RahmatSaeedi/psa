@@ -1,0 +1,15 @@
+1: 20 C, r = 3 : 401.2 K = 128 C
+2: work 2 kJ/mol out, no heat: dT 96.2 K
+3: 30 C, 1->7 bar 5 mol/s eta .8: 7^2/7 1.7436, 41.00 kW, out 312 C
+4: 1 -> 27 bar three stages ratio 3; one 13.66, three 9.66 kJ/mol; T 496, 137 
+    C
+5: 30 C 50 %: p_w 2118 Pa, dew 18.4 C, psat 4237
+6: Herat 38 C 25 %: psat 6622, p_w 1655 Pa, omega 0.01872, P 90093; ratio to 
+    7.5 bar 8.32
+   p_w compressed 13781 Pa; pressure dew point 52.2 C; psat(45) 9590
+   omega sat 45 C 0.01295; psat(20) 2333, omega sat 20 C 0.00312; condensed 
+    10.12 kg/h at 10 mol/s
+7: eta from measured: 25 -> 190 C at r = 3.2: ideal rise 117.5, eta 0.712
+8: outlet 8 -> 7 bar, sea level, two stages: power -7.4 %
+9: argon-like gamma 5/3, 300 K r 8: 689 K; diatomic 543 K
+10: 10 K hotter cooling: omega 45 C 0.01213 vs 35 C 0.00707 ratio 1.72

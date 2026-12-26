@@ -1,0 +1,17 @@
+% Chapter 38, derivations: temperature along the bed at four times of the cold start.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=120mm, height=74mm, xmin=0, xmax=1.2, ymin=20, ymax=66, xtick={0,0.3,0.6,0.9,1.2}, ytick={20,30,40,50,60},
+      xlabel={فاصله از سر خوراک (متر)}, ylabel={دمای بستر (درجه)}]
+    \addplot[s4] table[col sep=comma, x=x, y=h1] {data/ch38-profile.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=h4] {data/ch38-profile.csv};
+    \addplot[s3] table[col sep=comma, x=x, y=h8] {data/ch38-profile.csv};
+    \addplot[s1] table[col sep=comma, x=x, y=h12] {data/ch38-profile.csv};
+    \node[anchor=south east] at (axis cs:0.36,33.5) {ساعت ۱};
+    \node[anchor=south east] at (axis cs:0.86,45.5) {ساعت ۴};
+    \node[anchor=south east] at (axis cs:1.1,60.5) {ساعت ۸};
+    \node[anchor=north west] at (axis cs:1.05,46) {ساعت ۱۲};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

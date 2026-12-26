@@ -1,0 +1,21 @@
+% Chapter 34, lesson b: one patch is washed; the mean of the whole wall hides a small spot.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % wall with patch and spot
+  \draw[draw=cInkB, fill=cFill, line width=0.6pt] (86mm,0) rectangle (140mm,44mm);
+  \draw[draw=c1, fill=c1!20, line width=0.8pt] (92mm,8mm) rectangle (108mm,24mm);
+  \fill[c5] (127mm,34mm) ellipse (2.4mm and 1.6mm);
+  \node[anchor=north, align=center] at (100mm,7.6mm) {تکه نمونه};
+  \node[anchor=north, align=center] at (125mm,31mm) {لکه، ۳۰۰۰\\میلی‌گرم بر متر مربع};
+  \node[anchor=south] at (113mm,45mm) {دیواره مخزن: ۸٫۷ متر مربع};
+  % solvent, dish
+  \node[blkA] (s) at (58mm,30mm) {حلال مصرف‌شده\\روی تکه، ۲۰۰ میلی‌لیتر};
+  \node[blkA] (d) at (14mm,30mm) {نمونه ۱۰۰ میلی‌لیتری\\در ظرف توزین};
+  \node[blkA] (r) at (14mm,4mm) {باقی‌مانده پس از\\تبخیر حلال};
+  \draw[flow] (92mm,20mm) -- (s.east |- 0,28mm);
+  \draw[flow] (s)--(d); \draw[flow] (d)--(r);
+  \node[blk] (q) at (58mm,4mm) {جرم روغن بر\\مساحت تکه};
+  \draw[flow] (r)--(q);
+\end{tikzpicture}}
+\end{document}

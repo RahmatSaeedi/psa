@@ -1,0 +1,19 @@
+example 1: r 10.192, ideal 8440 J/mol, real 11254, power 55.8 kW, 0.1395 
+    kWh/Nm3 of air; r^k 1.9412
+   behind the intake filter: r 10.383, power 56.4 kW
+example 2, Kabul, inlet 45: 0.670 x 0.880 x 1.025 = 0.6043; plate 720 m3/h
+example 2, Kabul, inlet 50: 0.550 x 0.880 x 1.025 = 0.4961; plate 877 m3/h
+example 3: carbon 34.8 kg, 70 l; gas 15.5 l/s, contact 4.49 s; oil taken 1.74 
+    kg
+ex 1: Kabul wet 81590 15.3 1735: 536.0 m3/h; water ratio 1.0217
+ex 2: y_air 0.209476, g 0.660, x 0.0732
+ex 3: x0 0.265, x 0.6: 0.706; e/e1 1.177
+ex 3: x0 0.350, x 0.6: 0.740; e/e1 1.233
+ex 4: n_c 5.380, stored 18.49 mol, loaded 7.8, unloaded 6.2 s, 258 per hour; V
+     for 40 s unloaded 6.49 m3
+ex 5: p_w 3651, omega 0.0374 0.0114, 8.36 kg/h, 201 kg/day, 20 l in 2.4 h
+ex 6: 0.5919, plate 735
+ex 7: least 0.1403, x1.5 0.2104, compressor 1.267
+ex 8: bypass 2 %: 0.02010, 201 times; ln 9.21
+ex 9: 45/30 C 8.49
+ex 10: 0.4 bar extra: 2.88 %, 1.56 kW, 13671 kWh/yr, 1367 a year

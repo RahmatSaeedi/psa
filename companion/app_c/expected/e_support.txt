@@ -1,0 +1,13 @@
+fill kg: balls, lower head 39.6, activated alumina 36.9, zeolite 214.2,
+    balls, top 59.4, balls, upper head 39.6
+above the tangent line 350.1 kg = 12.14 kPa, load 32.14 kPa, force 9.09 kN,
+    of design pressure 0.032
+open plate 0.4627, cloth 0.5612, ratio 2.05
+end plate 26.6, tube 1.67 MPa; throats 2.01, 0.93, alumina 0.46 mm
+strainer of N2: 80 mm, closed end, ratio 1.07; ratio 1 needs 74 mm; velocity
+    in the bore 33.2, in the openings 31 m/s
+rows of holes of N2: 20 a row, 12.12 mm apart; six rows give 0.98; seven,
+    the first 1.7 mm above the crown, 1.03
+balls up to z = 1570 mm; free above 9.9 L = 13.9 kg less; poured on top
+    85.1, all 124.7 kg; load with these balls 31.66 kPa
+grid type, 8 mm, span 200: 52.7 MPa

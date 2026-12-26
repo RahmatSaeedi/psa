@@ -1,0 +1,17 @@
+Li+ water: r 0.216 nm, 115 kJ/mol
+Na+ water: r 0.242 nm, 92 kJ/mol
+K+ water: r 0.278 nm, 70 kJ/mol
+measured Na+ water 87.9 kJ/mol
+32 water per cell = 2.645 mmol/g = 4.77 % by mass; 366 = 55 %
+water  N2 measured  N2 (one water stops one site)
+  0.0   17.4     17.4
+  9.5   14.9     12.2
+ 13.1    6.3     10.3
+ 31.0    1.5      0.5
+ 34.0    1.8      0.0
+ 40.0    1.6      0.0
+189.0    0.2      0.0
+265.0    0.1      0.0
+N2/O2 pure, dry: 7.1; about 32 to 35 water: 1.2
+cycles to 2.65 mmol/g, 1.1 mmol/g air a cycle: wet 668, dried 120249
+  with 60 s cycles: 11 h, 84 days

@@ -1,0 +1,20 @@
+% Chapter 22: map of the nine lessons (right to left)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=26mm, minimum height=13mm}]
+  \node[blkA] (a) at (128mm,0) {موازنه\\جریان‌ها};
+  \node[blkA] (b) at (96mm,0)  {مجهول آزاد\\موازنه};
+  \node[blkA] (c) at (64mm,0)  {بازیابی\\طراحی};
+  \node[blkB] (d) at (32mm,0)  {جرم\\زئولیت};
+  \node[blkB] (e) at (0,0)     {زمان چرخه};
+  \node[blkB] (f) at (0,-26mm) {قطر و ارتفاع};
+  \node[blkC] (g) at (32mm,-26mm)  {سیال‌شدن\\بستر};
+  \node[blkC] (h) at (64mm,-26mm)  {حساسیت};
+  \node[blkD] (i) at (96mm,-26mm)  {تصمیم};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+  \node[note] at (96mm,10.5mm) {هوای لازم};
+  \node[note] at (16mm,10.5mm) {زئولیت و چرخه};
+  \node[note] at (48mm,-36.5mm) {وارسی انتخاب};
+\end{tikzpicture}}
+\end{document}

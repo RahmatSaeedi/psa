@@ -1,0 +1,21 @@
+two beds half a cycle apart; purity of the first bed
+cycle     light      air   closed
+    1    0.9573   0.5850   0.9573
+    2    0.9573   0.8782   0.9559
+    3    0.9558   0.9186   0.5377
+    4    0.9490   0.9255   0.4322
+    5    0.9407   0.9281   0.4326
+    6    0.9352   0.9292   0.4326
+    7    0.9323   0.9297   0.4326
+    8    0.9310   0.9299   0.4326
+    9    0.9304   0.9299   0.4326
+   10    0.9302   0.9300   0.4326
+   15    0.9300   0.9300   0.4326
+   20    0.9300   0.9300   0.4326
+   30    0.9300   0.9300   0.4326
+   40    0.9300   0.9300   0.4326
+factor per cycle, start light: 0.4206; cycles for a factor of 1000: 8.0
+factor per cycle, start air: 0.4188; cycles for a factor of 1000: 7.9
+factor per cycle, purge from the previous cycle of one bed: 0.6151
+factor per cycle, purge from the same cycle of one bed: 0.4841
+start with air: purity within 0.001 after 6 cycles

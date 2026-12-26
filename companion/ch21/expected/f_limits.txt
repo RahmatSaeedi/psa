@@ -1,0 +1,2 @@
+oxygen 93: (90, 95.732)
+above 99 %: None

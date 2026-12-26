@@ -1,0 +1,37 @@
+% Chapter 22, lesson a: streams of one train, heights to scale (Nm3/h, dry)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, y=0.135mm, x=1mm]
+  % feed at the right, 345.2 high: N2 269.6, O2 72.3, Ar 3.2
+  \fill[c1!30] (104,0) rectangle (128,268.6);
+  \fill[c1!55] (104,268.6) rectangle (128,269.6);
+  \fill[c2!45] (104,269.6) rectangle (128,342);
+  \fill[c4!55] (104,342) rectangle (128,345.2);
+  \draw[cInkB] (104,0) rectangle (128,345.2);
+  % beds
+  \draw[cInkB, fill=cFill, rounded corners=3pt] (62,-10) rectangle (82,355);
+  \node[align=center] at (72,172) {دو بستر\\یک خط تولید};
+  \draw[flow] (103,172) -- (83,172);
+  % waste 310.2 : N2 268.6 O2 39.8 Ar 1.8
+  \fill[c1!30] (18,0) rectangle (40,268.6);
+  \fill[c2!45] (18,268.6) rectangle (40,308.4);
+  \fill[c4!55] (18,308.4) rectangle (40,310.2);
+  \draw[cInkB] (18,0) rectangle (40,310.2);
+  \draw[flow] (61,140) -- (41,140);
+  % product 35: N2 1 O2 32.55 Ar 1.45
+  \fill[c1!30] (18,352) rectangle (40,353);
+  \fill[c2!45] (18,353) rectangle (40,385.5);
+  \fill[c4!55] (18,385.5) rectangle (40,387);
+  \draw[cInkB] (18,352) rectangle (40,387);
+  \draw[flow] (61,330) -- (41,366);
+  \node at (116,134) {نیتروژن \mbox{$269.6$}};
+  \node at (116,306) {اکسیژن \mbox{$72.3$}};
+  \node at (29,134) {نیتروژن \mbox{$268.6$}};
+  \node at (29,288) {اکسیژن \mbox{$39.8$}};
+  \node at (29,369) {اکسیژن \mbox{$32.6$}};
+  \node[anchor=north] at (116,-4) {خوراک \mbox{$345.2$}};
+  \node[anchor=north] at (29,-4) {پسماند \mbox{$310.2$}};
+  \node[anchor=east] at (17,369) {محصول \mbox{$35.0$}};
+  \draw[cInkB, line width=.4pt] (128,343.6) -- (133,356); \node[anchor=south] at (128,356) {آرگون \mbox{$3.2$}};
+\end{tikzpicture}}
+\end{document}

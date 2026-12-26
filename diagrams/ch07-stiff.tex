@@ -1,0 +1,17 @@
+% Chapter 7, lesson h: gas in one closed cell with zeolite; steps of 2.5 ms.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=0, xmax=15.5, ymin=-3, ymax=3.5, xtick={0,2.5,5,7.5,10,12.5,15}, ytick={-3,-2,-1,0,1,2,3},
+      xlabel={زمان (میلی‌ثانیه)}, ylabel={غلظت گاز تقسیم بر غلظت آغازین}]
+    \addplot[sInk] table[col sep=comma, x=t, y=x] {data/ch07-stiff-exact.csv};
+    \addplot[s5, mark=square*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=t, y=e] {data/ch07-stiff.csv};
+    \addplot[s1, dash pattern=on 1.4pt off 1.8pt, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=t, y=i] {data/ch07-stiff.csv};
+    \node[anchor=east] at (axis cs:14.3,2.7) {صریح: غلظت منفی و رشد انحراف};
+    \draw[cRule] (axis cs:2.6,0.32)--(axis cs:4.2,1.0);
+    \node[anchor=south] at (axis cs:4.0,0.98) {ضمنی};
+    \draw[cRule] (axis cs:0.9,0.45)--(axis cs:0.7,-1.6);
+    \node[anchor=north west] at (axis cs:0.15,-1.6) {جواب دقیق};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

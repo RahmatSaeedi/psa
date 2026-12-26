@@ -1,0 +1,5 @@
+t =    1 ms: last cell 0.012 of the final rise
+t =    5 ms: last cell 0.279 of the final rise
+t =   10 ms: last cell 0.584 of the final rise
+t =   20 ms: last cell 0.864 of the final rise
+t =   40 ms: last cell 0.985 of the final rise

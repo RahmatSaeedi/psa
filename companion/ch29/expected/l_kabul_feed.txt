@@ -1,0 +1,4 @@
+feed Herat 387, Kabul 359 Nm3/h dry: 0.927; pressure 0.906, temperature
+    1.023, dry share 1.0010
+shaft at 6.5 bar gauge: 51.2, 49.0 kW (0.956); per Nm3 0.1321, 0.1363 kWh
+    (1.032); r 8.21, 8.97

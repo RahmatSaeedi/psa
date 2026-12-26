@@ -1,0 +1,17 @@
+Herat 0.9009 bar; one tank 3.5 m3 at 8 bar abs: gas 27.58 m3, 2 tanks 55.16 
+    m3; smallest closed room 765 and 1529 m3
+buffer 1.0 m3 at 5.931 bar abs: gas 5.58 m3; smallest closed room 155 m3
+stored energy of one tank: p1 V/(g-1) = 7.00 MJ, (p0/p1)^(2/7) = 0.5358, W = 
+    3.249 MJ; both 6.50 MJ
+  against the teaching receiver: 2.19 times
+delivery booster: 1.03 kW, ratio 1.66, outlet 103 C
+leak of all product 35.0 Nm3/h: air 953 Nm3/h here, 956 in the design; room 
+    fan 2926 Nm3/h = 3.1 times; steady 0.2180
+grid cuts 100 1/yr x generator fails 0.02 = 2.0 1/yr without any supply
+tanks at the design peak: 9.57 Nm3 / 33.54 Nm3/h = 17.1 min; published 17.1, 
+    cooling gas 15.7; restart 15.0 min; margin 42 s; no heat from the wall 
+    12.7 min
+one tank shut: 8.55 min; missing gas 3.60 Nm3
+cylinders at the design-day mean: 29.0 h
+side port: bore 146.36 mm, area 0.01682 m2, force at 0.88 bar gauge 1.48 kN = 
+    151 kg

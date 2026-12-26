@@ -1,0 +1,4 @@
+tank outlet passes 90 after 297 s; analyser before the tank passes 90 after 
+    the line delay + 0.91 s:
+  delay 15.1 s: 16.0 s; left 281 s = 4.68 min
+  delay 82.9 s: 83.8 s; left 213 s = 3.55 min

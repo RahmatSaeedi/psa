@@ -1,0 +1,8 @@
+P feed 6.403 atm; O2 1.341 atm; q high 1.8720 low 1.0091; dq 0.8628 (Ch 9 
+    0.8628)
+1 atm = 41.15 mol/m3; dc 172.8 mol/m3; rho_p dq 893 mol/m3; adsorbed/gas 5.17;
+     Lambda 5.497; Lambda/eps 16.7
+D apparent 5.565e-08 m2/s; Dm/Dapp 58
+d 0.5 mm: R^2/D 1.123 s; without adsorption 0.0674 s
+d 1.0 mm: R^2/D 4.492 s; without adsorption 0.2697 s
+d 2.0 mm: R^2/D 17.968 s; without adsorption 1.0787 s

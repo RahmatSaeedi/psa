@@ -1,0 +1,8 @@
+adsorbed behind 1.9168, ahead 0.8302, difference 1.0866 mol/kg
+outlet velocity 0.1151 m/s = 0.575 of the inlet
+if O2 were not adsorbed: 0.0538 m/s
+O2 fed 11.55, O2 out 30.32 mol/(m2 s): ratio 2.62
+  from the voids 2.62, from the zeolite 16.14
+O2 in the bed at the start 626 mol/m2, at the end 52
+O2 out over t_st 927 mol/m2, fed 353
+velocity ratio seen from the front s = 0.546 (0.1023 / 0.1872)

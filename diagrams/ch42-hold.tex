@@ -1,0 +1,18 @@
+% Chapter 42, lesson e: pressure of a closed bed at 4 bar with one leaking valve.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=112mm, height=70mm, xmin=0, xmax=60, ymin=2, ymax=6.3,
+      ytick={2,3,4,5,6}, xlabel={زمان پس از بستن شیرها (ثانیه)}, ylabel={فشار بستر (بار مطلق)}]
+    \draw[sLimit] (axis cs:0,6) -- (axis cs:60,6) node[pos=0.3, above, note] {فشار مخزن هوا};
+    \addplot[s1] table[col sep=comma, x=t, y=in] {data/ch42-hold.csv};
+    \addplot[sInk] table[col sep=comma, x=t, y=tight] {data/ch42-hold.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=out] {data/ch42-hold.csv};
+    \addplot[color=cMuted, line width=0.6pt] table[col sep=comma, x=t, y=empty] {data/ch42-hold.csv};
+    \node[note, anchor=west, text=cInk] at (axis cs:61,4.95) {گاز وارد می‌شود:\\نشت شیر خوراک};
+    \node[note, anchor=west, text=cInk] at (axis cs:61,4.0) {هیچ شیری\\نشت ندارد};
+    \node[note, anchor=west, text=cInk] at (axis cs:61,3.12) {گاز بیرون می‌رود:\\نشت شیر تخلیه};
+    \node[note, anchor=west] at (axis cs:61,2.3) {همان نشت،\\مخزن خالی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

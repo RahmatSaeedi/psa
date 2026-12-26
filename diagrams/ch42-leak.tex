@@ -1,0 +1,18 @@
+% Chapter 42, lesson c: load, purity and receiver pressure against the leak.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=A, width=108mm, height=46mm, xmin=0, xmax=6, ymin=94, ymax=101,
+      ytick={94,96,98,100}, xticklabels={}, ylabel={کسر بار (درصد)}]
+    \addplot[s2, mark=square*, mark options={solid}, mark size=1.4pt] table[col sep=comma, x=x, y=load] {data/ch42-leak.csv};
+    \draw[sLimit] (axis cs:3.3,94) -- (axis cs:3.3,101);
+    \node[note, anchor=west] at (axis cs:3.4,95.2) {پایان ظرفیت اضافی، از رابطه};
+  \end{axis}
+  \begin{axis}[bookplot, name=B, at={(A.south west)}, anchor=north west, yshift=-7mm, width=108mm, height=52mm, xmin=0, xmax=6, ymin=86, ymax=95,
+      ytick={86,88,90,92,94}, xlabel={نشت شیر تخلیه بستر ۱ (درصد حالت کاملاً باز)}, ylabel={خلوص (درصد)}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[col sep=comma, x=x, y=y] {data/ch42-leak.csv};
+    \draw[sLimit] (axis cs:3.3,86) -- (axis cs:3.3,95);
+    \fill[c1] (axis cs:3.5,91.28) circle (1.4mm) node[note, text=cInk, anchor=west, xshift=2mm] {واحد امروز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 39, lesson d: a sample line and the three ways it changes the gas. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=3.2pt, c1!60] (66mm,12mm)--(66mm,-14mm);
+  \node[anchor=south, align=center] at (66mm,13mm) {لوله محصول};
+  \draw[line width=1pt, cInk] (66mm,0)--(50mm,0);
+  \node[blk, minimum width=17mm, minimum height=9mm] (reg) at (41mm,0) {تنظیم‌کننده\\فشار};
+  \draw[line width=1pt, cInk] (reg.west)--(-13.5mm,0);
+  \draw[line width=1pt, cInk, fill=white] (-4mm,0) circle (4mm);
+  \draw[line width=0.8pt, cInk] (-2mm,3.4mm)--(-8mm,0)--(-2mm,-3.4mm);
+  \node[anchor=north, align=center] at (-4mm,-5mm) {پمپ\\مکنده};
+  \node[blk, minimum width=17mm, minimum height=9mm] (cell) at (-22mm,0) {سنجنده};
+  \draw[line width=1pt, cInk] (cell.west)--(-37mm,0);
+  \draw[flow] (-37mm,0)--(-47mm,0) node[left, note] {خروج\\ایمن};
+  \draw[line width=1pt, cInk] (9mm,0)--(9mm,14mm); \draw[line width=1pt, cInk, fill=c2!15] (5mm,14mm) rectangle (13mm,21mm);
+  \node[anchor=south, align=center] at (9mm,21.5mm) {شاخه بن‌بست (۲)};
+  \draw[flow, draw=c5] (21mm,-14mm)--(21mm,-1mm);
+  \node[anchor=north, align=center] at (23mm,-14.5mm) {نشت هوای محیط (۳)، فقط اگر\\فشار خط از فشار محیط کمتر باشد};
+  \draw[dimline] (32mm,6mm)--(11mm,6mm); \node[anchor=south west] at (13.5mm,6.5mm) {تأخیر (۱)};
+\end{tikzpicture}}
+\end{document}

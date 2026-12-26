@@ -1,0 +1,18 @@
+mean 7: 1% level Poisson 14, binomial of 28 beds 13
+  P(X > 12): Poisson 0.0270, 280 beds 0.0254, 28 beds 0.0112
+  P(X > 13): Poisson 0.0128, 280 beds 0.0118, 28 beds 0.0038
+  j  binomial 28  binomial 280  Poisson
+  0      0.0003       0.0008     0.0009
+  3      0.0385       0.0509     0.0521
+  5      0.1284       0.1279     0.1277
+  7      0.1719       0.1509     0.1490
+  9      0.1114       0.1023     0.1014
+ 11      0.0385       0.0447     0.0452
+ 13      0.0075       0.0136     0.0142
+tau = 4.0 d, lam = 1.75 per d; X >= 15: share 0.00572 = 50 h/yr
+  upward crossings per year 4.53; mean length 11.1 h
+Bradley: 65 patients per year; mean users 0.623
+  high: m = 0.841; P(0) 0.431; P(0.5 L/min) 0.133; above the mean 43.5 % 
+    (paper 43.8 %)
+  low: m = 0.514; P(0) 0.598; P(0.5 L/min) 0.113; above the mean 28.9 % 
+    (paper 29.3 %)

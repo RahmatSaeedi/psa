@@ -1,0 +1,16 @@
+% Chapter 45: bedside. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=3, xmax=21, ymin=1, ymax=1.25, xtick={5,10,15,20},
+      ytick={1,1.05,1.1,1.15,1.2,1.25}, yticklabel style={/pgf/number format/.cd, fixed, fixed zerofill, precision=2},
+      xlabel={دبی کنار تخت در هرات (لیتر بر دقیقه)}, ylabel={دبی کابل نسبت به هرات}]
+    \addplot[s2] table[col sep=comma, x=flow, y=ratio] {data/ch45-bedside.csv};
+    \draw[sLimit] (axis cs:3,1.0435) -- (axis cs:21,1.0435);
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(6,1.140) (15,1.061)};
+    \node[anchor=south west, text=cInk] at (axis cs:6.1,1.142) {1.14};
+    \node[anchor=south west, text=cInk] at (axis cs:15,1.063) {1.06};
+    \node[anchor=north west, text=cInkB] at (axis cs:3.3,1.041) {یک خط ۳۵ تا اینجا کافی است: 1.04};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

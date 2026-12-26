@@ -1,0 +1,17 @@
+% Chapter 37, lesson a: everything that crosses the boundary.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[boundary, line width=0.9pt] (0,0) rectangle (62mm,34mm);
+  \node[blk, minimum width=34mm] at (31mm,19mm) {دستگاه تولید\\اکسیژن};
+  \node[note] at (31mm,5mm) {مرز};
+  \draw[flow, draw=c1] (92mm,27mm)--(63mm,27mm); \node[anchor=south] at (79mm,27.5mm) {هوای خوراک};
+  \draw[flow, draw=c2] (92mm,9mm)--(63mm,9mm); \node[anchor=south] at (79mm,9.5mm) {برق};
+  \draw[flow, draw=c3] (-1mm,27mm)--(-30mm,27mm); \node[anchor=south] at (-16mm,27.5mm) {محصول};
+  \draw[flow, draw=cInkB] (-1mm,9mm)--(-30mm,9mm); \node[anchor=south] at (-16mm,9.5mm) {آب چگالیده};
+  \draw[flow, draw=c4] (18mm,35mm)--(18mm,50mm); \node[anchor=south] at (18mm,50mm) {گاز پسماند};
+  \draw[flow, draw=c5] (44mm,35mm)--(44mm,50mm); \node[anchor=south] at (44mm,50mm) {گرما};
+  \draw[flow, line width=1.2pt] (18mm,-1mm)--(18mm,-14mm); \node[anchor=north] at (18mm,-14mm) {نیرو به کف};
+  \draw[{Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}, line width=0.8pt] (44mm,-1mm)--(44mm,-14mm); \node[anchor=north] at (44mm,-14mm) {افراد و قطعه‌ها};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Appendix G, lesson a: the parts of a designation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \tikzset{part/.style={blk, minimum height=11mm, font=\large}}
+  \node[part, blkA, minimum width=16mm] (body) at (0,0) {ISO};
+  \node[part, blkB, minimum width=20mm] (num) at (21mm,0) {7396};
+  \node[part, blkB, minimum width=12mm] (prt) at (40mm,0) {\foreignlanguage{english}{-1}};
+  \node[part, blkC, minimum width=20mm] (yr) at (59mm,0) {\foreignlanguage{english}{:2016}};
+  \node[part, blkD, minimum width=36mm] (amd) at (90mm,0) {\foreignlanguage{english}{/Amd 1:2017}};
+  \node[note] (t1) at (-3mm,-17mm) {نهاد ناشر};
+  \node[note] (t2) at (21mm,-17mm) {شماره موضوع};
+  \node[note] (t3) at (40mm,-27mm) {شماره بخش};
+  \node[note] (t4) at (61mm,-17mm) {سال ویرایش};
+  \node[note] (t5) at (92mm,-17mm) {اصلاحیه و سال آن};
+  \foreach \u/\v in {body/t1,num/t2,prt/t3,yr/t4,amd/t5} \draw[line width=0.5pt, draw=cRule] (\u.south)--(\v.north);
+  \draw[decorate, decoration={brace, amplitude=2mm}, draw=cInkB] (-9mm,9mm)--(47mm,9mm);
+  \node[note] at (19mm,17mm) {کدام موضوع؟};
+  \draw[decorate, decoration={brace, amplitude=2mm}, draw=cInkB] (49mm,9mm)--(109mm,9mm);
+  \node[note] at (79mm,17mm) {کدام متن؟};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,27 @@
+% Chapter 31, lesson h: the vessel of the project; 1 mm on paper = 20 mm (walls thicker than scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  \draw[draw=cInk, line width=1.2pt, fill=cFill] (-15,0)--(-15,75) arc (180:0:15 and 7.5)--(15,0) arc (0:-180:15 and 7.5)--cycle;
+  \draw[draw=c1, line width=2.6pt] (15,6)--(15,24);
+  \draw[draw=cInk, line width=1pt, fill=white] (15.6,11) rectangle (23,19); \draw[draw=cInk, line width=1.4pt] (23,8)--(23,22);
+  \draw[draw=cInk, line width=1pt, fill=white] (-2.5,82.6) rectangle (2.5,90); \draw[line width=1.4pt] (-5.5,90)--(5.5,90);
+  \draw[draw=cInkB, line width=1pt] (-15.4,-1)--(-15.4,-37.5)--(15.4,-37.5)--(15.4,-1); \draw[line width=1.8pt, draw=cInkB] (-19.5,-37.5)--(19.5,-37.5);
+  \draw[draw=cInkB, line width=.9pt, fill=white] (0,-25) circle (7.5);
+  \draw[draw=cInk, line width=1pt, fill=white] (-2.5,-7.6) rectangle (2.5,-15); \draw[line width=1.4pt] (-5.5,-15)--(5.5,-15);
+  \draw[c5, line width=1pt] (-15,73)--(15,73) (-15,2)--(15,2);
+  \draw[c5, line width=1pt, densely dashed] (-9,2.6)--(-9,72.4);
+  \draw[cRule] (-26,75)--(-15,75) (-26,0)--(-15,0);
+  \draw[dimline] (-25,0)--(-25,75) node[midway, left] {$1500$};
+  \draw[dimline] (-15,40)--(15,40) node[midway, above, fill=cFill, inner sep=1pt] {$600$};
+  \draw[flowinfo] (34,86)--(3.5,86); \node[anchor=west, align=right] at (34,86) {نازل محصول، در قله عدسی};
+  \draw[flowinfo] (34,73)--(16,73); \node[anchor=west, align=right] at (34,73) {جوش محیطی، نفوذ کامل};
+  \draw[flowinfo] (34,56)--(-8,56); \node[anchor=west, align=right] at (34,56) {جوش طولی، نفوذ کامل};
+  \draw[flowinfo] (34,34)--(15.8,23); \node[anchor=west, align=right] at (34,34) {ورق ضخیم‌تر، ۱۲ میلی‌متر};
+  \node[anchor=west, align=right] at (26,15) {نازل پهلو، \mbox{$\mathrm{DN}\,150$}،\\برای تخلیه زئولیت};
+  \draw[flowinfo] (34,-11)--(3.5,-11); \node[anchor=west, align=right] at (34,-11) {نازل خوراک، در قله عدسی};
+  \draw[flowinfo] (34,-33)--(16.4,-33); \node[anchor=west, align=right] at (34,-33) {پایه استوانه‌ای};
+  \draw[flowinfo] (-34,-25)--(-8,-25); \node[anchor=east, align=right] at (-34,-25) {دهانه ۳۰۰ میلی‌متری\\برای لوله خوراک};
+  \node[anchor=east, align=right] at (-34,66) {بدنه و عدسی‌ها:\\ورق ۸ میلی‌متر};  \draw[flowinfo] (-34,64)--(-16,62);
+\end{tikzpicture}}
+\end{document}

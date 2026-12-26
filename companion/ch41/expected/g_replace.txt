@@ -1,0 +1,27 @@
+best age 10.63 months; short formula 10.60
+F at best age 0.0695, lived 10.445, hazard 0.02033
+age    F       lived   cost/month   against best
+  6.0 0.0129   5.981    0.1823    +28.0 %
+  9.0 0.0428   8.903    0.1459     +2.5 %
+ 10.6 0.0695  10.445    0.1423     +0.0 %
+ 12.0 0.0984  11.698    0.1444     +1.4 %
+ 15.0 0.1832  14.283    0.1598    +12.3 %
+ 18.0 0.2951  16.572    0.1850    +30.0 %
+ 22.8 0.5094  19.460    0.2346    +64.8 %
+only after failure: 0.3506 (+146.3 %)
+exponential, replaced at 12: 0.4140, never: 0.3506
+kappa  2.0: best 20.70, 12 months costs 21.8 % more
+kappa  3.0: best 16.26, 12 months costs 7.5 % more
+kappa  4.0: best 14.16, 12 months costs 2.4 % more
+kappa  8.0: best 10.63, 12 months costs 1.4 % more
+kappa 16.0: best 8.23, 12 months costs 15.7 % more
+all pairs (shape, scale) accepted by the record: best age 8.4 to 15.8 months,
+    12 months costs at most 13 % more than the best
+all seals renewed at every yearly service: 0.0989 failures per seal in 12
+    months, cost 0.1493 per month against 0.1444 (3.4 % more)
+shape 1.5: best 11.40
+shape 2: best 9.85
+shape 3: best 10.63
+shape 4: best 11.77
+failures of 4 valves per year: at 12 0.404, at mean life 1.256, only after
+    failure 2.104

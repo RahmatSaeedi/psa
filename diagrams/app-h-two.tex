@@ -1,0 +1,21 @@
+% Appendix H, lesson e: argon (three sources agree) and oxygen (two do not). Data: companion/app_h/sources_h.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, name=ar, width=72mm, height=62mm, xmin=0.4, xmax=3.6, ymin=9326, ymax=9340, title={آرگون: سه منبع سازگار},
+      xtick={1,2,3}, xticklabels={2002,2004,2015}, ytick={9328,9332,9336,9340}, ylabel={میکرومول بر مول}, xlabel={سال نمونه}]
+    \fill[c1!15] (axis cs:0.4,9333.52) rectangle (axis cs:3.6,9334.82);
+    \draw[s1] (axis cs:0.4,9334.17)--(axis cs:3.6,9334.17);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.8pt}]
+      table[col sep=comma, x=row, y=x, y error=u] {data/app-h-argon.csv};
+  \end{axis}
+  \begin{axis}[bookplot, at={(ar.south east)}, anchor=south west, xshift=24mm, width=72mm, height=62mm, xmin=1997, xmax=2018, ymin=209325, ymax=209400,
+      title={اکسیژن: خود کمیت تغییر کرده است}, xtick={2000,2005,2010,2015}, ytick={209340,209360,209380,209400},
+      xticklabel style={/pgf/number format/1000 sep=}, yticklabel style={/pgf/number format/fixed}, xlabel={سال نمونه}]
+    \fill[c2!18] (axis cs:2000,209392)--(axis cs:2015,209344.8)--(axis cs:2015,209332.3)--cycle;
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.8pt}]
+      coordinates {(2000,209392) +- (0,3) (2015,209339.1) +- (0,1.1)};
+    \node[note, text=cInk, anchor=south west] at (axis cs:2006,209376) {کاهشی که از پایش\\جداگانه انتظار داریم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

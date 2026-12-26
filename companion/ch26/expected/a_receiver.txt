@@ -1,0 +1,11 @@
+demand peak 33.54 mean 24.98 Nm3/h = 0.4157, 0.3096 mol/s; RT 2479.0 J/mol
+inflow while a bed delivers 0.7558 mol/s; no inflow for 19.35 s
+moles drawn in that time 8.043; swing 0.0665 bar
+step by step 0.0665 bar
+no tank but 0.5 m3 of pipe: 0.399 bar
+V for 0.1 bar: 1.99 m3
+adiabatic gas: 0.0930 bar
+simulator: falling slope RT n/V = 2189 Pa/s; formula with 20.4 s: 0.446
+  bar; simulator table: highest 5.895, lowest 5.495: 0.400 bar
+gas in tank at 6 bar 726.1 mol; exchange time 29.1 min
+product falls to 85 %: tank 93 -> 90 % after 13.7 min

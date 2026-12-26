@@ -1,0 +1,8 @@
+Li96Al96Si96O384: 12096 g/mol; Na form 13637 g/mol
+cations per gram: Li 7.936, Na 7.040 mmol/g
+lithium by mass 5.5 %
+crystal density with the Li-X edge: 1.338 g/cm3
+cations per N2 at saturation: 3.47
+one N2 at each of 32 sites: 2.645 mmol/g; measured 2.29 = 87 %
+Li86 (Si/Al 1.23): 12038 g/mol, 7.14 mmol/g
+no Al-O-Al: Al at most 1 in 2 T

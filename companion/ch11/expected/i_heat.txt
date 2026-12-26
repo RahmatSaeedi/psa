@@ -1,0 +1,10 @@
+k gas 0.0260 W/mK; Pr 0.707; full rise 17.4 K
+d 0.5 mm: Nu 9.74 h 506; heat time 0.200 s; 1/k 0.082 s; h R/(5 ks) 0.084; 
+    pellet - gas, 0.6616 mol/kg in 3 s: 0.89 K, in 1/k: 32.5 K
+d 1.0 mm: Nu 13.73 h 356; heat time 0.567 s; 1/k 0.320 s; h R/(5 ks) 0.119; 
+    pellet - gas, 0.6616 mol/kg in 3 s: 2.52 K, in 1/k: 23.7 K
+d 2.0 mm: Nu 19.78 h 257; heat time 1.575 s; 1/k 1.255 s; h R/(5 ks) 0.171; 
+    pellet - gas, 0.6616 mol/kg in 3 s: 7.01 K, in 1/k: 16.8 K
+front passes a 0.5 mm pellet with s.d. 0.70 s: peak rate 0.376 mol/(kg s), 
+    pellet - gas 1.52 K; mean rate 0.221
+heat capacity per m3 of bed: gas 2991, pellets 738360, ratio 247

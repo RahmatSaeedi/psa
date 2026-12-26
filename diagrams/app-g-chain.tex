@@ -1,0 +1,20 @@
+% Appendix G, lesson b: lives of the editions of ISO 10083 and ISO 7396-1. Dates: companion/app_g/iso_records.csv.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=3.35mm, y=1mm]
+  % x = year - 1992
+  \foreach \t/\l in {0/1992,5/1997,10/2002,15/2007,20/2012,25/2017,30/2022,35/2027}
+    {\draw[draw=cGridline] (\t,-2)--(\t,47); \node[font=\footnotesize, text=cMuted] at (\t,-6) {\l};}
+  \draw[draw=cRule] (0,-2)--(36,-2);
+  \draw[fill=c2!25, draw=c2] (0.79,32) rectangle (14.54,41) node[pos=.5] {ISO 10083:1992};
+  \draw[fill=c2!25, draw=c2] (14.54,32) rectangle (24.12,41) node[pos=.5] {ISO 10083:2006};
+  \draw[fill=c1!15, draw=c1] (10.66,8) rectangle (15.24,17) node[pos=.5] {2002};
+  \node[anchor=east] at (10.2,12.5) {ISO 7396-1};
+  \draw[fill=c1!15, draw=c1] (15.24,8) rectangle (24.12,17) node[pos=.5] {2007};
+  \draw[fill=c1!15, draw=c1] (24.12,8) rectangle (34.98,17) node[pos=.5] {2016};
+  \draw[flow, draw=c5] (24.12,32)--(24.12,18.2);
+  \node[note, anchor=west] at (24.7,25) {فوریه ۲۰۱۶: ادغام دو متن};
+  \draw[line width=0.8pt, draw=cInk, densely dashed] (34.98,4)--(34.98,42);
+  \node[note, anchor=south] at (34,42) {دسامبر ۲۰۲۶};
+\end{tikzpicture}}
+\end{document}

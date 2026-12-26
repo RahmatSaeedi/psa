@@ -1,0 +1,8 @@
+8.00 mm: round trip 2.7165 us
+with 0.3 mm paint: read 8.647 mm, excess 0.647, factor 2.158
+2.655 us: t = 7.819 mm; u = 0.071 mm; t - 2u = 7.679
+velocity 1 % high: 7.897
+exercise 3.40 us: 10.013; coat 0.5: 1.079
+acceptance limit 7.6 + 2u = 7.74 mm
+tape: circumference 3172 mm, wall 8: outside D = 1009.68, inside 993.68; 3 mm
+    of tape = 0.95 mm

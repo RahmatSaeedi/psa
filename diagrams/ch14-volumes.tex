@@ -1,0 +1,21 @@
+% Chapter 14: the same actual volume of gas carries the front through the bed at both pressures.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \newcommand{\cyl}[4]{\begin{scope}[shift={(#1,#2)}]\draw[cInkB, line width=0.8pt, fill=#3] (0,0) rectangle (44mm,14mm);\node[align=center] at (22mm,7mm) {#4};\end{scope}}
+  \node[font=\small\bfseries] at (96mm,42mm) {گاز ورودی}; \node[font=\small\bfseries] at (22mm,42mm) {بستر};
+  \cyl{74mm}{22mm}{c4!20}{هوا در $6\ \mathrm{bar}$\\حجم $V$}
+  \cyl{74mm}{0}{c2!20}{گاز شست‌وشو در $1\ \mathrm{bar}$\\همان حجم $V$}
+  \fill[c1!50] (4mm,22mm) rectangle (44mm,36mm); \fill[c2!14] (0,22mm) rectangle (4mm,36mm); \draw[cInkB, line width=0.8pt] (0,22mm) rectangle (44mm,36mm);
+  \node at (24mm,29mm) {نیتروژن به انتها رسید};
+  \fill[c2!14] (4mm,0) rectangle (44mm,14mm); \fill[c1!50] (0,0) rectangle (4mm,14mm); \draw[cInkB, line width=0.8pt] (0,0) rectangle (44mm,14mm);
+  \node at (24mm,7mm) {نیتروژن بیرون رفت};
+  \draw[flow, draw=c4] (72mm,29mm)--(46mm,29mm); \draw[flow, draw=c2] (72mm,7mm)--(46mm,7mm);
+  \foreach \i in {0,...,95} {\pgfmathsetmacro{\px}{75+mod(\i,16)*2.65+1.3*rnd}\pgfmathsetmacro{\py}{-20+floor(\i/16)*2.1+rnd}\fill[c4] (\px mm,\py mm) circle (0.45mm);}
+  \draw[cInkB, line width=0.6pt] (74mm,-21mm) rectangle (118mm,-7mm);
+  \foreach \i in {0,...,15} {\pgfmathsetmacro{\px}{2+mod(\i,8)*5.1+2*rnd}\pgfmathsetmacro{\py}{-19+floor(\i/8)*6+3*rnd}\fill[c2] (\px mm,\py mm) circle (0.45mm);}
+  \draw[cInkB, line width=0.6pt] (0,-21mm) rectangle (44mm,-7mm);
+  \node[note] at (96mm,-26mm) {$6\ \mathrm{bar}$: تعداد مولکول شش برابر}; \node[note] at (22mm,-26mm) {$1\ \mathrm{bar}$: تعداد مولکول یک‌ششم};
+  \node at (59mm,-14mm) {حجم برابر};
+\end{tikzpicture}}
+\end{document}

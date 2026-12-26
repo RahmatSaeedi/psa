@@ -1,0 +1,13 @@
+k = 7.250e-04 bar/s per %, dead time 5.0 s, load step 20.0 %
+limit of P gain 433 %/bar
+SIMC: Kc = 138 %/bar, tau_I = 40 s, damping without dead time 1.00
+tau_I = 10 s: damping without dead time 0.50
+P only: offset by formula -0.145 bar, by simulation -0.145 bar
+PI: lowest -0.142 bar at 15 s, after 200 s -0.0002 bar
+PI with tau_I = 10 s: lowest -0.131, highest 0.068 bar
+fall during the dead time alone: k * step * dead time = 0.0725 bar
+  PI, tau_I = 40 s, gain 138: lowest -0.142 bar
+  PI, tau_I = 40 s, gain 250: lowest -0.111 bar
+  PI, tau_I = 40 s, gain 300: lowest -0.105 bar
+gain limit of the PI loop with tau_I = 40 s: 409 %/bar
+gain 400 (P only) becomes unstable at dead time 5.42 s

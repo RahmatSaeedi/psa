@@ -1,0 +1,9 @@
+mean molar mass of N2+O2+Ar: 28.960 g/mol
+air, mole %: N2 78.08, O2 20.95, Ar 0.93
+air, mass %: N2 75.52, O2 23.14, Ar 1.29
+terms y M (g): N2 21.874, O2 6.703, Ar 0.373
+1 kg of air = 34.53 mol; O2 in it 7.23 mol = 231 g
+molar masses / mean: N2 0.9673, O2 1.1049, Ar 1.3794
+product 93 % O2: N2 2.85 %, Ar 4.15 %; mean M 32.21 g/mol; O2 92.38 mass %
+1 mol/s of product = 116.0 kg/h
+exercise: 50 kg O2 = 1563 mol

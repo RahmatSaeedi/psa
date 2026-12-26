@@ -1,0 +1,16 @@
+% Chapter 20, lesson g: where the oxygen of one hospital can be counted, and what each count misses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=27mm, minimum height=13mm}]
+  \node[blkA] (a) at (108mm,0) {انبار سیلندر};
+  \node[blk]  (b) at (72mm,0) {منیفولد};
+  \node[blk]  (c) at (36mm,0) {لوله اصلی};
+  \node[blkC] (d) at (0,0) {تخت‌ها};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \node[note] (n1) at (108mm,-25mm) {شمارش سیلندر:\\حجم ماهانه؛ گاز\\برگشتی را می‌شمارد};
+  \node[note] (n2) at (54mm,-25mm) {دبی‌سنج:\\تغییر لحظه‌ای؛\\نشتی را هم می‌شمارد};
+  \node[note] (n3) at (0,-25mm) {سرشماری تخت:\\علت مصرف؛ نشتی\\و شب را نمی‌بیند};
+  \draw[flowinfo] (n1)--(a); \draw[flowinfo] (n2)--(54mm,-1mm); \draw[flowinfo] (n3)--(d);
+  \draw[flow, draw=c5] (c.north) -- ++(0,8mm) node[above] {نشتی و تخلیه};
+\end{tikzpicture}}
+\end{document}

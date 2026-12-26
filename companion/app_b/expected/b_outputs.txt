@@ -1,0 +1,20 @@
+base                 j 2.060 Nm3/h  32.64 O2 93.00 Ar 4.15 rec 59.4
+    air/product 7.47 by balance 7.47; bed size 9.12; both beds 298 kg; 0.866 
+        kWh
+    productivity 1.264 mmol/(kg s), BSF 286 kg/(t/day); halves 30 True
+echo                 j 1.900 Nm3/h  43.34 O2 95.72 Ar 4.28 rec 47.2
+    air/product 9.67 by balance 9.67; bed size 12.36; both beds 536 kg; 1.150 
+        kWh
+    productivity 0.960 mmol/(kg s), BSF 377 kg/(t/day); halves 400 False
+own default valves   j 2.350 Nm3/h  53.61 O2 93.00 Ar 4.15 rec 56.9
+    air/product 7.80 by balance 7.80; bed size 9.99; both beds 536 kg; 0.927 
+        kWh
+    productivity 1.154 mmol/(kg s), BSF 313 kg/(t/day); halves 210 True
+own                  j 2.639 Nm3/h  60.21 O2 92.98 Ar 4.15 rec 61.0
+    air/product 7.27 by balance 7.27; bed size 8.89; both beds 536 kg; 0.865 
+        kWh
+    productivity 1.296 mmol/(kg s), BSF 279 kg/(t/day); halves 160 True
+own 40 cells         j 2.714 Nm3/h  61.92 O2 92.99 Ar 4.15 rec 62.7
+    air/product 7.07 by balance 7.07; bed size 8.65; both beds 536 kg; 0.841 
+        kWh
+    productivity 1.332 mmol/(kg s), BSF 271 kg/(t/day); halves 180 True

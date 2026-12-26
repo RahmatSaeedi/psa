@@ -1,0 +1,6 @@
+35 mm2: r20 .524, r70 0.627 ohm/km; drop 5.87 V = 1.47 %; exact 5.88 V
+  terms 0.5204 + 0.0446
+50 mm2: r70 0.463; drop 4.46 V
+start 780 A cos .3: terms 0.1881 + 0.0763; drop 21.4 V = 5.36 %; exact 24.0
+loss in 35 mm2: 1129 W; 50 mm2 833 W; saved in 6000 h 1770 kWh
+longest 35 mm2 for 3 % running: 123 m; for 25 mm2 60 m: 7.97 V

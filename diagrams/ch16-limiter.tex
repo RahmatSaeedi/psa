@@ -1,0 +1,15 @@
+% Chapter 16, lesson b: half slope in the cell for two limiters
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=68mm, xmin=0, xmax=4, ymin=0, ymax=1.12, xtick={0,0.5,1,2,3,4}, ytick={0,0.5,1},
+      xlabel={نسبت دو تفاوت همسایه، $\Delta_1/\Delta_2$}, ylabel={افزوده وجه تقسیم بر $\Delta_2$}]
+    \addplot[s1] coordinates {(0,0) (0.5,0.5) (1,0.5) (2,1) (4,1)};
+    \addplot[s2, domain=0:4, samples=80] {x/(1+x)};
+    \addplot[sLimit] coordinates {(0,0) (1,1) (4,1)};
+    \legend{superbee,فان لیر,مرز همسایه‌ها}
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(1,0.5)};
+    \node[anchor=north west, align=left] at (axis cs:1.05,0.47) {نیمرخ خطی: مقدار میان دو سلول};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

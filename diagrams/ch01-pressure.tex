@@ -1,0 +1,25 @@
+% Chapter 1, lesson e: pressure at the last ward against its flow, three cases.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=84mm, xmin=0, xmax=185, ymin=2.8, ymax=4.3,
+      restrict y to domain=2.8:4.4, unbounded coords=discard,
+      xtick={0,40,80,120,160}, ytick={2.8,3,3.2,3.4,3.6,3.8,4,4.2},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill},
+      xlabel={دبی بخش آخر (لیتر در دقیقه)}, ylabel={فشار نسبی در بخش آخر (بار)}]
+    \addplot[sLimit] coordinates {(0,3.7) (185,3.7)};
+    \node[anchor=south west, text=cInkB] at (axis cs:2,3.7) {کمترین فشار کافی};
+    \addplot[s1] table[col sep=comma, x=v, y=shared] {data/ch01-pressure.csv};
+    \addplot[s2] table[col sep=comma, x=v, y=alone] {data/ch01-pressure.csv};
+    \addplot[s3] table[col sep=comma, x=v, y=second] {data/ch01-pressure.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(86.8,3.7) (160,3.087)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(141.4,3.7)};
+    \node[anchor=north east] at (axis cs:85,3.69) {$87$};
+    \node[anchor=east] at (axis cs:157,3.06) {آن شب: $160$};
+    \node[anchor=north east, align=center] at (axis cs:112,3.48) {بخش یک هم\\اکسیژن می‌گیرد};
+    \node[anchor=south west] at (axis cs:60,4.13) {بخش یک مصرف ندارد};
+    \node[anchor=west, align=center] at (axis cs:158,3.86) {با لوله\\اصلی دوم};
+    \draw[cRule, line width=0.5pt] (axis cs:163,3.77)--(axis cs:158,3.65);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

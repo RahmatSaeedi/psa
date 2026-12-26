@@ -1,0 +1,22 @@
+% Chapter 8: the 8-ring to scale with the two molecules (100 mm = 1 nm)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % ring of 8 oxygens: centres on a circle of 0.687 nm, oxygen radius 0.135, free 0.417
+  \foreach \i in {0,...,7} \draw[cInkB, line width=0.6pt, fill=c2!30] ({45*\i+22.5}:34.35mm) circle (13.5mm);
+  \draw[c1, line width=1pt, densely dashed] (0,0) circle (20.85mm);
+  \draw[dimline] (-20.85mm,0)--(20.85mm,0) node[midway, fill=white, inner sep=1.5pt] {$0.417\ \mathrm{nm}$};
+  \draw[dimline] ({22.5}:34.35mm)--({67.5}:34.35mm) node[midway, fill=white, inner sep=1pt, font=\footnotesize] {$w$};
+  \draw[dimline, draw=cInk] ({-22.5}:34.35mm)--++(13.5mm,0) node[midway, fill=c2!30, inner sep=1pt, font=\footnotesize] {$r_O$};
+  \node[text=cInkB, align=center] at (0,-54mm) {پنجره هشت‌تایی زئولیت نوع \mbox{$\mathrm{A}$}};
+  \begin{scope}[shift={(82mm,0)}]
+    \draw[c1, line width=1pt, densely dashed] (0,24mm) circle (20.85mm);
+    \draw[cInk, line width=0.8pt, fill=c1!35] (0,24mm) circle (18.2mm);
+    \node[align=center] at (0,24mm) {نیتروژن\\$0.364\ \mathrm{nm}$};
+    \draw[c1, line width=1pt, densely dashed] (0,-24mm) circle (20.85mm);
+    \draw[cInk, line width=0.8pt, fill=c5!25] (0,-24mm) circle (17.3mm);
+    \node[align=center] at (0,-24mm) {اکسیژن\\$0.346\ \mathrm{nm}$};
+    \node[text=cInkB, align=center] at (0,-54mm) {دو مولکول در همان مقیاس};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

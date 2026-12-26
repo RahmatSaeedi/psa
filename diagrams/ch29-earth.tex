@@ -1,0 +1,16 @@
+% Chapter 29: fault loop
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=0.8pt] (0,0) to[sV] (0,14mm) to[R, l_={$R_S$}] (0,30mm) -- (8mm,30mm) to[R, l={$R_L$ (فاز)}] (70mm,30mm) -- (88mm,30mm);
+  \draw[line width=0.8pt, draw=c5] (0,0) -- (8mm,0) to[R, l_={$R_{\mathrm{PE}}$ (هادی حفاظتی)}] (70mm,0) -- (88mm,0);
+  \draw[cInkB, line width=0.8pt, rounded corners=2pt, fill=cFill] (88mm,-5mm) rectangle (112mm,35mm); \node[align=center] at (102mm,15mm) {بدنه\\موتور};
+  \draw[line width=1.2pt, draw=c5, -{Stealth[length=2.5mm]}] (90mm,30mm) -- (90mm,15mm) -- (90mm,2mm); \node[text=c5, anchor=west] at (91mm,28mm) {خطا};
+  \node[align=center, anchor=east] at (-10mm,15mm) {مولد یا\\ترانسفورماتور};
+  \node[ground] at (0,0) {}; 
+  \draw[dimline] (120mm,-14mm)--(120mm,0) node[midway, right, align=center]{ولتاژ\\تماس $U_T$};
+  \draw[line width=0.5pt] (-6mm,-14mm)--(130mm,-14mm); \node[note, anchor=north] at (64mm,-15mm) {زمین};
+  \draw[dash pattern=on 2pt off 2pt] (112mm,0)--(122mm,0);
+  \draw[->, line width=0.8pt, draw=c5] (30mm,20mm) arc[start angle=120, end angle=-160, radius=7mm]; \node at (33.5mm,13.5mm) {$I_F$};
+\end{tikzpicture}}
+\end{document}

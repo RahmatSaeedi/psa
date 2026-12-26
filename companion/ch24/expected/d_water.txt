@@ -1,0 +1,26 @@
+Herat hot day: P2 8.401 bar, omega in 0.01441, after cooler 52.0 C limit 
+    0.01651, dew point under pressure 49.3 C
+   water kg/h: in 4.63, cooler 0.00, dryer 4.34, left 0.290
+Herat wet night: P2 8.401 bar, omega in 0.02869, after cooler 31.2 C limit 
+    0.00543, dew point under pressure 63.4 C
+   water kg/h: in 9.22, cooler 7.48, dryer 1.46, left 0.290
+Kabul hot day: P2 8.316 bar, omega in 0.01341, after cooler 45.0 C limit 
+    0.01167, dew point under pressure 47.7 C
+   water kg/h: in 4.31, cooler 0.56, dryer 3.46, left 0.293
+sea side 35 C 65 %: P2 8.513 bar, omega in 0.03738, after cooler 45.0 C limit 
+    0.01139, dew point under pressure 69.4 C
+   water kg/h: in 12.02, cooler 8.36, dryer 3.38, left 0.286
+drop 2 um: falls 0.111 mm/s, in the swirl (15 m/s, r 5 cm, 459 g) 51.0 mm/s; 
+    Re 0.05
+drop 5 um: falls 0.694 mm/s, in the swirl (15 m/s, r 5 cm, 459 g) 318.4 mm/s; 
+    Re 0.73
+drop 10 um: falls 2.777 mm/s, in the swirl (15 m/s, r 5 cm, 459 g) 1273.8 
+    mm/s; Re 5.84
+drop 100 um: falls 277.684 mm/s, in the swirl (15 m/s, r 5 cm, 459 g) 127378.1
+     mm/s; Re 5839.96
+viscosity at 52 C 1.963e-05; swirl through 270 degrees: path 0.236 m, time 
+    15.7 ms; drop that crosses 1 cm: 7.1 um
+   drop that crosses 1 cm, Stokes: 7.07 um, Re 2.06
+   drop that crosses 1 cm, larger drag: 7.96 um, Re 2.32
+open drain 4 mm at 8.4 bar: 0.817 mol/s = 65.9 Nm3/h; 5 s in 10 min: 0.55 
+    Nm3/h = 0.14 % of the feed; stuck open 16 %

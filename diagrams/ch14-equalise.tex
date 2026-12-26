@@ -1,0 +1,18 @@
+% Chapter 14: two beds before, during and after pressure equalisation.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \newcommand{\bb}[4]{\draw[cInkB, line width=0.8pt, rounded corners=1.5pt, fill=c4!#3] (#1,#2) rectangle +(13mm,24mm); \node[align=center] at ($(#1,#2)+(6.5mm,12mm)$) {#4};}
+  \bb{98mm}{0}{45}{$6$}\bb{78mm}{0}{6}{$1$}
+  \bb{53mm}{0}{24}{$3.5$}\bb{33mm}{0}{24}{$3.5$}
+  \bb{8mm}{0}{6}{$1$}\bb{-12mm}{0}{45}{$6$}
+  \foreach \x in {78,33,-12} {\draw[cInkB, line width=0.8pt] (\x mm+6.5mm,24mm)--(\x mm+6.5mm,30mm)--(\x mm+26.5mm,30mm)--(\x mm+26.5mm,24mm);}
+  \draw[flow, draw=c2] (57mm,30mm)--(42mm,30mm);
+  \foreach \x in {94.5,4.5} {\draw[c5, line width=1pt] (\x mm-1.5mm,28.5mm)--+(3mm,3mm) (\x mm-1.5mm,31.5mm)--+(3mm,-3mm);}
+  \foreach \x/\t in {104.5/A,84.5/B,59.5/A,39.5/B,14.5/A,-5.5/B} \node at (\x mm,-4mm) {$\mathrm{\t}$};
+  \draw[flow, draw=c1] (14.5mm,-7mm)--(14.5mm,-14mm); \draw[flow, draw=c4] (-5.5mm,-14mm)--(-5.5mm,-7mm);
+  \node at (14.5mm,-18mm) {پسماند}; \node at (-5.5mm,-18mm) {هوا};
+  \node[font=\small\bfseries] at (94.5mm,37mm) {پیش از اتصال}; \node[font=\small\bfseries] at (49.5mm,37mm) {هم‌فشارسازی}; \node[font=\small\bfseries] at (4.5mm,37mm) {پس از جدا شدن};
+  \node[note] at (49.5mm,-14mm) {فشار مطلق بر حسب بار};
+\end{tikzpicture}}
+\end{document}

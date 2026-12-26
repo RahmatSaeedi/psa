@@ -1,0 +1,9 @@
+feed 353.2, waste 322.0 mol/m2 per cycle; V_H/V_L 0.2285
+p_w 1.071 kPa, y_w 1.762e-03; theta 1.414, product 0.323
+decay length 1.222 cm, ln 7.474, layer 9.14 cm
+no layer: 5A holds 13.2 mol/kg; front 0.0737 mm per cycle, 22.7 cm per day, 
+      3.3 days for 0.75 m, 3.7 for 0.85 m
+offer A: Ergun a 5968, b 78031, rho 7.10; 1.84 kPa/m, lifting velocity 0.248 
+      m/s, ratio 0.48, with 5 % more flow 0.51
+offer B: Ergun a 13427, b 117047, rho 7.10; 3.30 kPa/m, lifting velocity 0.181
+       m/s, ratio 0.66, with 5 % more flow 0.70

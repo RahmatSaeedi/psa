@@ -1,0 +1,27 @@
+% Chapter 31, lesson e: section through a nozzle; removed and available areas (not to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % shell plate both sides
+  \foreach \s in {-1,1}{
+    \draw[draw=cInkB, fill=cFill] (\s*26,0) rectangle (\s*66,13);
+    \fill[c3!35] (\s*26,8) rectangle (\s*40,13);
+    \draw[draw=cInkB, fill=cFill] (\s*20,0) rectangle (\s*26,46);
+    \fill[c1!35] (\s*22.2,13) rectangle (\s*26,36);
+    \draw[draw=cInkB] (\s*20,0) rectangle (\s*26,46);
+    \draw[draw=cInkB] (\s*26,0) rectangle (\s*66,13);
+  }
+  \draw[draw=c5, fill=c5!14, densely dashed] (-20,0) rectangle (20,8);
+  \node at (0,4) {سطح لازم: $d_n\,t_r$};
+  \draw[boundary] (-40,-7) rectangle (40,36);
+  \draw[dimline] (-20,-12)--(20,-12) node[midway, below] {$d_n$};
+  \draw[dimline] (-40,-20)--(40,-20) node[midway, below] {$2d_n$};
+  \draw[cRule] (-40,-7)--(-40,-21) (40,-7)--(40,-21) (-20,0)--(-20,-13) (20,0)--(20,-13);
+  \draw[dimline] (69,0)--(69,13) node[midway, right] {$t_c$};
+  \draw[dimline] (45,13)--(45,36) node[midway, right] {$2.5\,t_c$};
+  \draw[cRule] (40,36)--(47,36);
+  \draw[flowinfo] (-52,34)--(-24,27); \node[anchor=east, align=right] at (-52,34) {فولاد اضافی\\نازل، $A_2$};
+  \draw[flowinfo] (-56,20)--(-34,11); \node[anchor=east, align=right] at (-56,20) {فولاد اضافی\\بدنه، $A_1$};
+  \node at (0,42) {نازل};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,6 @@
+1 atm at 23 C = 41.15 mol/m3; B = 0.02436 m3/mol
+slope of the loading at zero concentration: H = 0.05578 m3/kg
+rho_b H / eps = 87.9; k = 10.0 1/s: fast rate = 889 1/s, time 1.13 ms
+share of nitrogen in the gas at equilibrium: 1/88.9
+explicit limit 2/rate = 2.25 ms; residence time of a 1 cm cell = 100 ms
+explicit steps for 600 s: 266560; implicit with 0.5 s: 1200

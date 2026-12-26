@@ -1,0 +1,15 @@
+% Chapter 7, lesson a: a control volume and the four terms of a balance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInkB, line width=0.9pt, fill=c1!12, rounded corners=3pt] (0,0) rectangle (56mm,30mm);
+  \draw[boundary, draw=c2, line width=0.9pt] (-4mm,-4mm) rectangle (60mm,34mm);
+  \node[align=center] at (28mm,20mm) {انباشت\\$\mathrm{d}n_i/\mathrm{d}t$};
+  \node[align=center] at (28mm,7mm) {تولید یا مصرف: $G_i$};
+  \draw[flow] (-30mm,15mm)--(0,15mm);
+  \node[anchor=south] at (-18mm,16mm) {ورودی $\dot n_{\mathrm{in}}\,y_{i,\mathrm{in}}$};
+  \draw[flow] (56mm,15mm)--(86mm,15mm);
+  \node[anchor=south] at (74mm,16mm) {خروجی $\dot n_{\mathrm{out}}\,y_{i,\mathrm{out}}$};
+  \node[anchor=north, text=cInkB] at (28mm,-5mm) {مرز حجم کنترل (خط‌چین)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,20 @@
+% Chapter 41, lesson g: cost per month against age of planned replacement.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=74mm, xmin=0, xmax=40, ymin=0, ymax=0.62,
+      ytick={0,0.2,0.4,0.6}, yticklabel style={/pgf/number format/fixed},
+      xlabel={سن تعویض برنامه‌ریزی‌شده $t_r$ (ماه)}, ylabel={هزینه میانگین در ماه}]
+    \addplot[s1, restrict y to domain=0:0.62] table[col sep=comma, x=t, y=w] {data/ch41-cost.csv};
+    \addplot[s2, restrict y to domain=0:0.62] table[col sep=comma, x=t, y=e] {data/ch41-cost.csv};
+    \fill[c1] (axis cs:10.63,0.1423) circle (1.3mm);
+    \node[anchor=north] at (axis cs:10.63,0.128) {کمترین: $10.6$ ماه};
+    \fill[c3] (axis cs:22.82,0.2346) circle (1.3mm);
+    \node[anchor=north west] at (axis cs:23,0.228) {پیشنهاد ابراهیم: $22.8$ ماه};
+    \draw[sLimit] (axis cs:0,0.3506) -- (axis cs:40,0.3506);
+    \node[note, anchor=south east] at (axis cs:40,0.36) {فقط پس از خرابی};
+    \node[anchor=west] at (axis cs:31.5,0.265) {ویبول، $\beta=3$};
+    \node[anchor=west] at (axis cs:12.5,0.44) {نمایی: کمینه ندارد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

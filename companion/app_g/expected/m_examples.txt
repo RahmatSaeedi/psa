@@ -1,0 +1,11 @@
+rows of age 2, 7, 14: rates 0.0064, 0.0834, 0.0808, sum 0.1706
+  one year 15.7 %, one rate 12.2 %
+  share of the youngest row 3.8 %
+exercise: 10 rows of age 7, half a year 34 %
+exercise: 10 rows of age 2, half a year 3 %
+exercise: age 7, risk 10 %: 1.26 y
+three rows, risk 5 %: 0.30 y
+exercise: argon ceiling with 1 % nitrogen left: 94.8 %
+0.5 % nitrogen left, shown as 100 minus nitrogen: true oxygen 95.3 %
+exercise: difference of the two rates 0.0770, standard uncertainty 0.0075
+exercise: relative uncertainty of the first and third band 0.25 0.09

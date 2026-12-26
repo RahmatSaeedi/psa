@@ -1,0 +1,27 @@
+example 1: suction 333.0 m3/h, relative V 0.0800, psi 0.0750, phi 0.0250
+   u_c 0.1125 = 37.5 m3/h; both V and psi from one wrong meter (+5 %): 0.000
+example 2: p 0.05, standard error 0.01: N = 475
+example 2: p 0.05, standard error 0.005: N = 1900
+example 2: p 0.001, standard error 0.0002: N = 24975
+example 3: update(0.20, 0.08) = 0.0743; weight 0.8621
+   margin factor 95 %: 1.390 -> 1.130
+exercise: Kabul triangle mean 10.02, u 10.64 K
+exercise: 4 faults, 48 + 6 h: down 211 h/yr, A 0.9759
+two trains: one 0.2236, two 0.2121, if independent 0.1581
+mean of 1/m: straight 1.2121, second order 1.2303, exact 1.2308
+table 2x2: [[0.49, 0.91], [0.91, 1.69]], V 0.1881, V_p 0.0900, rest 0.0081;
+    S 0.4785, T 0.5215
+ex 2: wait 24 h: tau 0.0137, down 118 h/yr
+ex 4: with the common error 0.165, without 0.069
+ex 5: -1.66 C
+ex 7: 0.0063; N 4900
+ex 8: s 0.1190, z 1.490, P 0.932, needed 40.7
+ex 9: 41.9, then 45.1 Nm3/h
+air factor 11: recovery 0.404, ratio 0.660
+one train at that recovery: 35.0 x 0.404 / 0.45 = 31.4 Nm3/h, demand 33.5
+factors of chapter 22: 0.921 x 0.879 x 0.91 = 0.737; equal purity 0.845: 0.676
+generator 125 kVA, both trains 200 kVA
+Kabul with the compressor of Herat: 0.927
+part after 90 days: tau 0.989
+ln of the ratio of medians, s 0.052 and 0.108: two quantiles 0.263, 95 %
+    probability 0.197; bed of 0.70 m 0.209

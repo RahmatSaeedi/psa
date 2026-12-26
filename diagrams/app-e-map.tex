@@ -1,0 +1,16 @@
+% Appendix E: one register, many documents
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm, blk/.append style={minimum width=40mm, minimum height=14mm}]
+  \node[blkD, minimum width=34mm, minimum height=20mm] (r) at (75,0) {\textbf{جدول مرجع}\\یک ردیف برای\\هر شناسه};
+  \node[blkA] (p) at (130,24) {نمودار جریان فرایند\\\footnotesize چه مقدار گاز کجا می‌رود؟};
+  \node[blkA] (i) at (130,0) {نمودار لوله‌کشی\\\footnotesize چه چیزی به چه وصل است؟};
+  \node[blkA] (e) at (130,-24) {فهرست تجهیزات و لوله‌ها\\\footnotesize اندازه هر کدام چقدر است؟};
+  \node[blkB] (v) at (75,28) {فهرست شیرها\\\footnotesize بدون برق باز است یا بسته؟};
+  \node[blkB] (n) at (75,-28) {فهرست ابزارها\\\footnotesize چه بازه و چه حدی دارد؟};
+  \node[blkC] (l) at (20,24) {فهرست بارهای برقی\\\footnotesize چه جریانی می‌کشد؟};
+  \node[blkC] (s) at (20,0) {جدول ترتیب شیرها\\\footnotesize هر لحظه چه باز است؟};
+  \node[blkC] (c) at (20,-24) {ماتریس علت و اثر\\\footnotesize در خرابی چه می‌شود؟};
+  \foreach \x in {p,i,e,v,n,l,s,c} \draw[flow] (r)--(\x);
+\end{tikzpicture}}
+\end{document}

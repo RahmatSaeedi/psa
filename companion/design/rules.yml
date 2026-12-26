@@ -1,0 +1,48 @@
+# Facts and typical values for sizing. Each entry: value, unit, note, tag, source.
+# rules.py turns them into records and writes rules.md. Do not edit rules.md.
+# tag document = read in the source named; assumed = recalled or chosen.
+product:
+  purity_min: [0.90, "", "lowest oxygen fraction of oxygen 93; WHO asks for 93 +/- 3 % and an alarm below 90 %", document, "WHO 2020, p. 1 and points 1 and 2 (who2020psa)"]
+  purity_nominal: [0.93, "", "nominal oxygen fraction, dry", document, "WHO 2020, point 1 (who2020psa)"]
+  purity_max: [0.96, "", "highest oxygen fraction of oxygen 93", document, "WHO 2020, p. 1, both pharmacopoeias as quoted there (who2020psa)"]
+  purity_alarm_uk: [0.94, "", "United Kingdom only: the plant is isolated below 94 %, stricter than WHO", document, "HTM 02-01 Part A 2026, par. 6.122 (nhs2026htm0201a)"]
+  analyser_error: [0.01, "", "accuracy asked of the oxygen monitor, +/-", document, "WHO 2020, point 2 (who2020psa)"]
+  dew_point: [-46, "C", "product drier than this, at atmospheric pressure (67 ppm water by volume)", document, "HTM 02-01 Part A 2026, table of gas quality, row Oxygen (PSA plant) (nhs2026htm0201a)"]
+  dew_point_measured: [-79, "C", "dew point measured in the product of a pilot plant fed with air of +3 C pressure dew point", document, "Sulc and Kos 2023, Table 2 (sulc2023)"]
+delivery:
+  pressure_min: [300, "kPa", "lowest outlet pressure, gauge (gauge is our reading: the text does not say); alarm below it", document, "WHO 2020, point 2 (who2020psa)"]
+  pressure_max: [600, "kPa", "highest outlet pressure, gauge (our reading)", document, "WHO 2020, point 2 (who2020psa)"]
+  pipeline_nominal: [400, "kPa", "nominal pressure of the oxygen pipeline, gauge", document, "HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)"]
+  pipeline_loss: [0.05, "", "largest pressure loss from the plant to the outlet, as a part of the nominal pressure", document, "HTM 02-01 Part A 2026, par. 4.7 and 4.47 (nhs2026htm0201a)"]
+  ward_test_flow: [40, "L/min", "test flow of one ordinary oxygen outlet", document, "HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)"]
+feed_air:
+  compressor_pressure_min: [750, "kPa", "least pressure of the feed-air compressor, gauge (our reading)", document, "WHO 2020, point 2 (who2020psa)"]
+  dryer_alarm: [3, "C", "alarm when the pressure dew point of the dryer is above this", document, "WHO 2020, point 4 (who2020psa)"]
+  generator_inlet_dew_point: [3, "C", "pressure dew point of the feed that a maker asks for (ISO 8573-1 class 1.4.1)", document, "Inmatec PO series data sheets, note 5 (inmatec2025)"]
+  air_factor: [11.0, "", "Nm3 of feed air per Nm3 of product at 93 %, models PO 220 N to PO 2000 N; 10.9 to 15.3 for the smaller models", document, "Inmatec PO series data sheets (inmatec2025)"]
+  air_factor_second: [11.0, "", "the same at 93 % and 7 bar, model IM-GO 120 (11.5 Nm3/h)", document, "Ideal Makina IM-GO 120 data sheet (idealmakina2023)"]
+site_limits:
+  temperature_min: [10, "C", "lowest outdoor temperature at which WHO asks for full output (minimum range)", document, "WHO 2020, point 8 (who2020psa)"]
+  temperature_max: [40, "C", "highest outdoor temperature at which WHO asks for full output (minimum range)", document, "WHO 2020, point 8 (who2020psa)"]
+  elevation_who: [1000, "m", "highest site of the minimum range of WHO", document, "WHO 2020, point 8 (who2020psa)"]
+  elevation_path: [2000, "m", "elevation that the PATH brief asks a plant to reach at least", document, "PATH 2021, p. 1 (path2021psa)"]
+energy:
+  specific_typical: [1.2, "kWh/Nm3", "conventional PSA plant, product at 65 psig (4.5 bar gauge); 'notable variation'", document, "PATH 2021, p. 2 (path2021psa)"]
+  specific_vsa: [0.39, "kWh/Nm3", "VSA, product at only 2.7 psig, before any booster; per Nm3 of 'total flow'", document, "PATH 2021, p. 2 (path2021psa)"]
+  small_unit_low: [1450, "kWh/t", "measured, small generator with zeolite 5A, 95 %, 5.5 bar gauge: low end", document, "Gizicki and Banaszkiewicz 2020 as quoted by Sulc and Kos 2023, p. 223; original not opened (sulc2023)"]
+  small_unit_high: [1530, "kWh/t", "the same: high end", document, "Gizicki and Banaszkiewicz 2020 as quoted by Sulc and Kos 2023, p. 223; original not opened (sulc2023)"]
+  compression_only: [0.621, "kWh/Nm3", "CALCULATED compression work of a pilot plant per Nm3 of O2 at 93.3 %, efficiency 0.76; no dryer, no losses, so a lower bound", document, "Sulc and Kos 2023, Table 5, set 8 (sulc2023)"]
+compressor:
+  overall_efficiency: [0.76, "", "overall efficiency (against isentropic) taken from a maker's data sheet of small screw compressors", document, "Sulc and Kos 2023, p. 228 (sulc2023)"]
+adsorbent:
+  column_mass: [8.69, "kg", "zeolite in ONE of the two columns of the pilot plant", document, "Sulc and Kos 2023, p. 224 (sulc2023)"]
+  product_flow: [1.70, "kg/h", "product of the pilot plant at 93.3 %", document, "Sulc and Kos 2023, Table 2, set 8 (sulc2023)"]
+  recovery: [0.39, "", "recovery of oxygen of the pilot plant at 93.3 %; 0.32 at 94.7 % and 0.44 at 89.4 %", document, "Sulc and Kos 2023, abstract and Table 5, set 8 (sulc2023)"]
+  rapid_low: [41, "kg/(t/d)", "bed size factor of a laboratory rapid cycle of 3 to 9 s; not a hospital plant", document, "TechConnect Briefs 2015, medical concentrator (techconnect2015)"]
+valves:
+  service_soft: [1.5e+6, "cycles", "first check of a VSA butterfly valve; bearings and seals of its actuator are replaced", document, "Valmet VMR009EN, 2022 (valmet2022)"]
+  service_seat: [3.0e+6, "cycles", "replacement of bearings, seals and seat of the same valve", document, "Valmet VMR009EN, 2022 (valmet2022)"]
+  cycle_time: [120, "s", "example of a full cycle of a two-bed plant, to count strokes", assumed, "chosen for teaching"]
+  hours_per_year: [8760, "h", "a plant that runs all year", assumed, "chosen for teaching"]
+life:
+  plant: [10, "year", "least life asked of the plant", document, "WHO 2020, point 1 (who2020psa)"]

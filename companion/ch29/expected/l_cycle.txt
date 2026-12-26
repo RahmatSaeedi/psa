@@ -1,0 +1,6 @@
+case                 waste  feed   recovery  product  air/prod  drift K
+herat                0.901  6.000  0.6133    2.227   7.237     0.029
+kabul, same gauge    0.816  5.915  0.6188    2.307   7.173     0.011
+kabul, same absolute 0.816  6.000  0.6174    2.321   7.188     0.012
+kabul, same gauge: recovery x 1.0089, product of the beds x 1.0360
+kabul, same absolute: recovery x 1.0067, product of the beds x 1.0422

@@ -1,0 +1,16 @@
+One train, 35 Nm3/h, psi = 0.45 (Nm3/h)
+          N2      O2      Ar     sum
+feed     269.63   72.33    3.23  345.19
+product    1.00   32.55    1.45   35.00
+waste    268.63   39.78    1.77  310.19
+argon in product 0.0415
+waste: 0.8660 0.1283 0.0057
+feed 4.278 mol/s, F/P 9.862
+water hot: ratio 0.01441, in 4.00 kg/h
+water wet: ratio 0.02869, in 7.96 kg/h
+to the beds: p_s 0.7574 kPa, ratio 0.001167, 0.324 kg/h
+
+Pilot plant, set 8 (Sulc and Kos 2023)
+product 32.22 g/mol; feed 0.5938, product 0.05276 kmol/h; ratio 11.26
+O2 in waste: balance 0.1405, measured 0.1353, missing 2.2 % of the O2 fed
+recovery: flows 0.393, analyses 0.419; slope 5.02

@@ -1,0 +1,20 @@
+% Chapter 33: lesson c: cooling time against thickness, 20 C, butt weld.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=5, xmax=52, ymin=0, ymax=30, restrict y to domain=0:30,
+     xtick={10,20,30,40,50}, xlabel={ضخامت ورق (میلی‌متر)}, ylabel={زمان سرد شدن (ثانیه)}]
+    \addplot[s1] table[col sep=comma, x=d, y=small] {data/ch33-t85.csv};
+    \addplot[s2] table[col sep=comma, x=d, y=large] {data/ch33-t85.csv};
+    \addplot[s1, dash pattern=on 3pt off 2pt, line width=0.9pt] table[col sep=comma, x=d, y=exact] {data/ch33-t85.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(10,9.24)};
+    \draw[thin] (axis cs:9.8,8.6) -- (axis cs:8.9,3.2);
+    \node[anchor=west] at (axis cs:5.2,2.0) {بدنه: $9.2\ \mathrm{s}$};
+    \node[anchor=south] at (axis cs:42,7.2) {$H=1.46\ \mathrm{kJ/mm}$};
+    \node[anchor=north] at (axis cs:42,4.2) {$H=0.95\ \mathrm{kJ/mm}$};
+    \draw[sLimit] (axis cs:14.3,0)--(axis cs:14.3,4.5);
+    \draw[sLimit] (axis cs:17.8,0)--(axis cs:17.8,7);
+    \node[anchor=west, align=right] at (axis cs:22,22) {سمت چپ گوشه: ورق نازک\\سمت راست گوشه: ورق ضخیم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

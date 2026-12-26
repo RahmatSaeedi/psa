@@ -1,0 +1,14 @@
+% Chapter 18. Data: companion/ch18/better.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=72mm, xmin=-1, xmax=17.6, ymin=0, ymax=6.8, ytick={1,2,3,4,5,6},
+      xtick={0.5,4.2,8.9,14.6}, xticklabels={$m=0$,$m=1$,$m=2$,$m=3$}, xticklabel style={text=cInk}, tick style={draw=none},
+      ylabel={فشار مطلق (بار)}]
+    \addplot[ybar, bar width=4.6mm, draw=c1, fill=c1!25] table[col sep=comma, x=x, y=P] {data/ch18-ladder-a.csv};
+    \addplot[ybar, bar width=4.6mm, draw=c5, fill=c5!25] table[col sep=comma, x=x, y=P] {data/ch18-ladder-b.csv};
+    \addplot[only marks, mark=none, nodes near coords, point meta=y, every node near coord/.append style={font=\footnotesize, text=cInk, anchor=south, /pgf/number format/fixed, /pgf/number format/precision=1, /pgf/number format/fixed zerofill}]
+      table[col sep=comma, x=x, y=P] {data/ch18-ladder.csv};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

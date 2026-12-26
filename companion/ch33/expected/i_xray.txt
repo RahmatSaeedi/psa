@@ -1,0 +1,11 @@
+mu at 200 keV = 0.1140 per mm; half-value layer 6.1 mm
+through 10 mm of steel passes 32 %
+crack 3 x 0.05 mm, tilt    0 deg: path 3.000 mm, contrast 29.0 %
+crack 3 x 0.05 mm, tilt    2 deg: path 1.433 mm, contrast 15.1 %
+crack 3 x 0.05 mm, tilt    5 deg: path 0.574 mm, contrast 6.3 %
+crack 3 x 0.05 mm, tilt   10 deg: path 0.288 mm, contrast 3.2 %
+crack 3 x 0.05 mm, tilt 14.5 deg: path 0.200 mm, contrast 2.3 %
+crack 3 x 0.05 mm, tilt   30 deg: path 0.100 mm, contrast 1.1 %
+pore of 1.5 mm: contrast 15.7 %
+unsharpness F=3, b=12, D=600: 0.060 mm; D=200: 0.18 mm
+void of 0.2 mm (2 % of 10 mm): contrast 2.3 %, reached at 14.5 deg

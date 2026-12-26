@@ -1,0 +1,18 @@
+ex1: 500 L/min at 20 C = 27.95 Nm3/h oxygen; product 0.93: 30.06
+  known x 1.03^8 = 1.2668 / 0.92 -> 41.39
+  s 0.1196 0.0599 -> 0.1338; margin 90 % 1.1870; 49.13
+ex2 Kabul: 1.4010 m3/Nm3 at 35 C; 300 Nm3/h -> 420 m3/h
+  20 C sea level compressor rating 450 m3/h -> 321 Nm3/h
+ex3: s = 0.2589; 60 -> 91.8; measured 0.10: 74.0; 0.1278
+exr: margin 95 % for two 10 %: s 0.1411 -> 1.261; both 95 % one by one 1.388
+exr: margin 1.5 with s 0.1764: shortage 1.08 %; margin 1.2: 15.1 %
+exr: 8 entries, 2 years 68 %; check interval for 20 %, 8 entries 4.7 months
+exr: gauge 5 bar at Kabul = 5.82 bar abs; at sea 6.01
+ex2: same compressor in a room of 45 C -> 311 Nm3/h
+self d: demand 5 %: u = 11.2 %, recovery share 0.80
+self e: s = 0.1066, margin 1.192
+self h: 3 entries 1 year 19 %
+exr: factory 520 Nm3/h -> Herat 430 Nm3/h
+exr: linked two 10 %: s 0.1995 -> 1.388
+exr: 70 m3/h at 35 C and 1 atm = 62.0 Nm3/h
+exr: days > 40 C 5.2; > 39 11.4

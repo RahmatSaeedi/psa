@@ -1,0 +1,14 @@
+feed 400 Nm3/h = 4.957 mol/s dry
+Herat: P1 90093 Pa, 42 C, p_w 1280 Pa, rh 0.156; 1.3163 m3/Nm3, intake 526.5 
+    m3/h; plate 581.0 m3/h = 9.68 m3/min; ratio 1.1036
+   pressure 1.1247 x temperature 1.1538 x water 1.0144; filter 1.0169
+Kabul: P1 81590 Pa, 35 C, p_w 1080 Pa, rh 0.192; 1.4198 m3/Nm3, intake 567.9 
+    m3/h; plate 627.8 m3/h = 10.46 m3/min; ratio 1.1055
+   pressure 1.2419 x temperature 1.1281 x water 1.0134; filter 1.0187
+waste holds 0.1374 O2 (balance), 0.1383 (recovery)
+recirculated part 0.05: intake 0.2058 O2, -1.8 %; first pass only 0.2059; loop
+     gain 0.0330
+recirculated part 0.1: intake 0.2019 O2, -3.6 %; first pass only 0.2023; loop 
+    gain 0.0660
+recirculated part 0.2: intake 0.1931 O2, -7.8 %; first pass only 0.1951; loop 
+    gain 0.1320

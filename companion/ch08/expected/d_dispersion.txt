@@ -1,0 +1,5 @@
+polarizability ratio N2/O2 1.120; distance factor 0.841; product 0.942
+ionization factor with 13.6 eV for the solid 1.136; product 1.070
+distances N2 0.3170, O2 0.3080 nm
+x 2 in distance: 1/64; wall 1/8
+two N2 at 0.40 nm, C6 = 3/4 I beta^2: 0.86 kJ/mol

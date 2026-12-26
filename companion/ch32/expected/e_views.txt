@@ -1,0 +1,5 @@
+H2 at 180: x 0, y -650 mm
+N3 at 90: x 650, y 0 mm
+shell mass 397.7 kg; 2.5 mm on paper at 1:20 is 50 mm; 0.5 mm error 10 mm
+with the inside diameter 394.6; one mm of wall 49.7 kg
+ring 14.1 kg

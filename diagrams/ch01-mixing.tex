@@ -1,0 +1,21 @@
+% Chapter 1, lesson b: inspired oxygen fraction against the oxygen flow.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=80mm, xmin=0, xmax=36, ymin=0, ymax=108,
+      xtick={0,5,10,15,20,25,30,35}, ytick={0,20,40,60,80,100},
+      xlabel={دبی اکسیژن (لیتر در دقیقه)}, ylabel={اکسیژن هوای دمی (درصد)}]
+    \addplot[s2] table[col sep=comma, x=v, y=b] {data/ch01-mixing.csv};
+    \addplot[s1] table[col sep=comma, x=v, y=a] {data/ch01-mixing.csv};
+    \addplot[s3] table[col sep=comma, x=v, y=c] {data/ch01-mixing.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(10,44.96)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c3] coordinates {(10,32.95)};
+    \node[anchor=east] at (axis cs:23.4,85) {خلوص \mbox{$99.5\,\%$}، دبی دم ۳۰};
+    \draw[cRule, line width=0.5pt] (axis cs:23.6,85)--(axis cs:26.4,89.5);
+    \node[anchor=west] at (axis cs:27.5,72) {خلوص \mbox{$93\,\%$}،};
+    \node[anchor=west] at (axis cs:27.5,65) {دبی دم ۳۰};
+    \draw[cRule, line width=0.5pt] (axis cs:27.4,72)--(axis cs:23.6,77);
+    \node[anchor=north west] at (axis cs:22,42) {خلوص \mbox{$93\,\%$}، دبی دم ۶۰};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

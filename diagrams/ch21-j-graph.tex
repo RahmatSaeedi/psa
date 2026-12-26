@@ -1,0 +1,12 @@
+% Chapter 21: lesson j: requirement, part, test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=27mm, minimum height=7.5mm}]
+  \foreach \i/\t/\s in {1/{دبی}/blk,2/{خلوص}/blk,3/{فشار تحویل}/blk,4/{هشدار خلوص}/blk,5/{صدا}/blkWarn,6/{کار در گرما}/blk}{\node[\s] (r\i) at (110mm,-\i*11mm) {\t};}
+  \foreach \i/\t/\s in {1/{بسترها}/blk,2/{کمپرسور}/blk,3/{شیر محصول}/blk,4/{سنجنده}/blk,5/{نمایشگر دوم}/blkWarn,6/{پنجره اتاق}/blkWarn}{\node[\s] (p\i) at (55mm,-\i*11mm) {\t};}
+  \foreach \i/\t/\y in {1/{کارکرد}/16.5,2/{نشتی}/33,3/{هشدار}/44}{\node[blk] (t\i) at (0,-\y mm) {\t};}
+  \node[anchor=south] at (110mm,-5mm) {الزام}; \node[anchor=south] at (55mm,-5mm) {بخش طراحی}; \node[anchor=south] at (0,-5mm) {آزمون};
+  \foreach \u/\v in {r1/p1,r1/p2,r2/p1,r2/p3,r3/p2,r4/p4,r6/p1,r6/p2,p1/t1,p2/t1,p4/t3}{\draw[flow, draw=cInkB, line width=0.6pt] (\u.west)--(\v.east);}
+  \draw[flow, draw=c2, line width=1.1pt] (r3.west)--(p3.east); \draw[flow, draw=c2, line width=1.1pt] (p3.west)--(t2.east);
+\end{tikzpicture}}
+\end{document}

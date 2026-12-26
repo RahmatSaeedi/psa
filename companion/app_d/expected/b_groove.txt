@@ -1,0 +1,17 @@
+groove 36.8 mm2, width 8.93 mm, cap 8.9, face 45.7 mm2
+back gouge 18.0 mm2
+pass 1: d 2.5 mm, 90 A, 24 V, 150 mm/min: 0.873 kg/h, bead 12.4 mm2,
+   E 0.864, Q 0.691 kJ/mm, t85 7.6 s at 20 C, 11.5 s at 110 C
+pass 2: d 3.2 mm, 120 A, 23 V, 150 mm/min: 1.181 kg/h, bead 16.7 mm2,
+   E 1.104, Q 0.883 kJ/mm, t85 12.5 s at 20 C, 18.8 s at 110 C
+pass 3: d 3.2 mm, 120 A, 23 V, 150 mm/min: 1.181 kg/h, bead 16.7 mm2,
+   E 1.104, Q 0.883 kJ/mm, t85 12.5 s at 20 C, 18.8 s at 110 C
+pass 4: d 3.2 mm, 120 A, 23 V, 140 mm/min: 1.181 kg/h, bead 17.9 mm2,
+   E 1.183, Q 0.946 kJ/mm, t85 14.3 s at 20 C, 21.6 s at 110 C
+three front beads 45.8 mm2; all four 63.7 mm2
+mean front bead 15.3 mm2; passes 3.00
+deposited 0.500 kg/m, electrodes 0.720 kg/m, arc time 27.1 min/m
+for 4.67 m: 2.3 kg, 3.4 kg of electrodes, 2.1 h of arc
+angle 50: groove 32.8 mm2;  t 16: 123.4 mm2
+angle 60: groove 36.8 mm2;  t 16: 145.2 mm2
+angle 70: groove 41.2 mm2;  t 16: 169.2 mm2

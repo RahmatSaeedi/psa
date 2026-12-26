@@ -1,0 +1,16 @@
+% Chapter 1, lesson e: the shared main line and the branch, with flows and pressures of that night.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=25mm] (s) at (118mm,0) {اتاق منبع\\$4.20$ بار};
+  \node[blkC, minimum width=25mm] (w) at (60mm,-26mm) {بخش یک\\$110$ لیتر در دقیقه};
+  \node[blkWarn, minimum width=25mm] (l) at (4mm,0) {بخش آخر\\$3.09$ بار};
+  \fill[cInk] (60mm,0) circle (1.1mm);
+  \draw[flow, line width=2.2pt, draw=c1] (s.west)--(61.3mm,0);
+  \draw[flow, line width=1.3pt, draw=c2] (58.7mm,0)--(l.east);
+  \draw[flow, line width=1pt] (60mm,-1.3mm)--(w.north);
+  \node[anchor=south, align=center] at (83mm,2mm) {لوله اصلی، $\beta_1$\\$110+160=270$ لیتر در دقیقه};
+  \node[anchor=south, align=center] at (37mm,2mm) {انشعاب، $\beta_2$\\$160$ لیتر در دقیقه};
+  \node[anchor=north west, align=center] at (62mm,-2mm) {محل انشعاب\\$3.47$ بار};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+molar volume at 0 C, 1 atm: 22.414 L/mol; density 1.4276 kg/Nm3
+full (150 bar abs, 20 C): 328.68 mol; left at 10 bar: 20.66 mol; usable 308.02
+     mol
+usable 6.904 Nm3 = 9.86 kg O2; full cylinder 70.5 kg
+Z at 150 bar: 0.9362; ideal gas 307.7 mol; more than ideal 6.8 %
+left behind: 6.3 % of the content
+mass carried per kg of O2 used: 7.15
+at 10 Nm3/h: 34.8 cylinders a day, 2.45 t full
+40 L at 150 bar: usable 5.523 Nm3
+BOC size N: 9.92 m3 at 15 C = 13.42 kg in 78 kg = 17.2 %
+price 10 USD: 1.4484 USD/Nm3

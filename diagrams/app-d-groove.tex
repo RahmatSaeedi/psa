@@ -1,0 +1,29 @@
+% Appendix D, lesson b: groove of L1, C1 and P1 (left) and the four passes (right). Scale 5:1, wall 8 mm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=5mm, y=5mm]
+  \begin{scope}
+    \foreach \m in {-1,1} \draw[fill=cInk!18, draw=cInk, line width=0.7pt]
+       (\m*1,0)--(\m*1,2)--(\m*4.464,8)--(\m*8,8)--(\m*8,0)--cycle;
+    \draw[dimline] (-1,-0.7)--(1,-0.7); \node[below, font=\footnotesize] at (0,-0.8) {$g=2$};
+    \draw[dimline] (7,0)--(7,8); \node[left, font=\footnotesize] at (7,4) {$t_w=8$};
+    \draw[dimline] (-2,0)--(-2,2); \node[left, font=\footnotesize] at (-2,1) {$h_r=2$};
+    \draw[cInkB, line width=0.4pt] (0,0.27)--(-5.6,9.97); \draw[cInkB, line width=0.4pt] (0,0.27)--(5.6,9.97);
+    \draw[cInkB, line width=0.4pt] (1.6,3.04) arc[start angle=60, end angle=120, radius=3.2];
+    \node[font=\footnotesize] at (0,4.4) {$\theta=60^\circ$};
+    \node[font=\small\bfseries] at (0,11.2) {لبه‌سازی};
+    \node[font=\footnotesize, text=cInkB] at (0,-3) {بیرون بالا، درون پایین؛ اندازه‌ها به میلی‌متر};
+  \end{scope}
+  \begin{scope}[shift={(20,0)}]
+    \foreach \m in {-1,1} \draw[fill=cInk!18, draw=cInk, line width=0.7pt]
+       (\m*1,0)--(\m*1,2)--(\m*4.464,8)--(\m*8,8)--(\m*8,0)--cycle;
+    \draw[fill=c1!35, draw=c1!80!black, line width=0.6pt] (-1,0)--(-1,2)--(-2.2,4.08)..controls (-0.8,3.7) and (0.8,3.7)..(2.2,4.08)--(1,2)--(1,0)--cycle;
+    \draw[fill=c1!20, draw=c1!80!black, line width=0.6pt] (-2.2,4.08)--(-3.5,6.33)..controls (-1.2,5.9) and (1.2,5.9)..(3.5,6.33)--(2.2,4.08)..controls (0.8,3.7) and (-0.8,3.7)..cycle;
+    \draw[fill=c1!10, draw=c1!80!black, line width=0.6pt] (-3.5,6.33)--(-4.464,8)..controls (-2,10) and (2,10)..(4.464,8)--(3.5,6.33)..controls (1.2,5.9) and (-1.2,5.9)..cycle;
+    \draw[fill=c2!35, draw=c2!80!black, line width=0.6pt] (-3,0)..controls (-1.6,4) and (1.6,4)..(3,0)..controls (1.4,-2) and (-1.4,-2)..cycle;
+    \node at (0,0.8) {$4$}; \node at (0,3.4) {$1$}; \node at (0,5) {$2$}; \node at (0,7.7) {$3$};
+    \node[font=\small\bfseries] at (0,11.2) {چهار پاس};
+    \node[font=\footnotesize, text=cInkB] at (0,-3) {پاس ۴ پس از شیارزنی پشت، از درون مخزن};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

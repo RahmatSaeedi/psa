@@ -1,0 +1,12 @@
+CO2 180 ppm: ratio 0.4212, beta 0.0378, limit 267; recovery 0.5: 144 ppm
+4.5 bar abs: -35 C 22.4 Pa 49.8 ppm; -31.7 C 31.9 Pa 70.8 ppm
+clean tests for 5 %: 58.4; for 1 %: 298
+1 NO2 2 ppm at 20 C: 3.83 mg/m3
+2 oil 0.1 mg/m3 in the feed: beta up to 0.090
+3 recovery 0.6: 7.43
+4 67 ppm at 8 bar abs: 53.6 Pa, -26.7 C
+5 leak 0.0193; water 178 ppm
+6 k 2.326: A 3.60; risk of 3.8 0.0231
+7 O2 90.5: 0.106
+8 seven tests at 5 %: 0.302
+9 share 0.0238; one test 0.0226; twelve 0.240

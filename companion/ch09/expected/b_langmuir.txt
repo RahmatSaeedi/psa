@@ -1,0 +1,21 @@
+ratio r = 0.7597; 0.18233 b^2 + 0.06357 b - 0.24031 = 0
+b = 0.9869 1/atm, qmax = 2.5971 mmol/g; half full at 1.013 atm
+rounding of the source: b 1.029, qmax 2.553, q(5) 2.138
+rounding of the source: b 0.945, qmax 2.645, q(5) 2.183
+p (atm)   q (mmol/g)   share of sites
+   0.2      0.428        0.165
+   0.4      0.735        0.283
+   0.8      1.146        0.441
+   1.0      1.290        0.497
+   1.2      1.408        0.542
+   5.0      2.159        0.831
+  10.0      2.358        0.908
+q(5)/q(1) = 1.674
+first proposal          5.0 to 0.8 atm: 1.014 mmol/g  (+0 %)
+high pressure doubled  10.0 to 0.8 atm: 1.212 mmol/g  (+20 %)
+low pressure halved     5.0 to 0.4 atm: 1.424 mmol/g  (+41 %)
+same three, rounding corner: 0.985, 1.174, 1.393
+same three, rounding corner: 1.044, 1.253, 1.457
+low pressure 0.8 to 0.4 atm: +0.411; high pressure 5 to 10 atm: +0.199
+weaker zeolite: b = 0.2, qmax = 2.6
+  q(5) = 1.300, q(0.8) = 0.359, working 0.941

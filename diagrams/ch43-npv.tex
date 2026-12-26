@@ -1,0 +1,14 @@
+% Chapter 43: net present value of the extra investment against the rate
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=0, xmax=40, ymin=-45, ymax=230, xtick={0,8,15,25,40}, ytick={0,50,100,150,200},
+      xlabel={نرخ تنزیل واقعی (درصد)}, ylabel={ارزش فعلی خالص (هزار دلار)}]
+    \draw[cInkB, line width=0.8pt] (axis cs:0,0)--(axis cs:40,0);
+    \addplot[s1] table[col sep=comma, x=r, y=d] {data/ch43-npv.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(8,91.3) (24.9,0)};
+    \node[anchor=south west] at (axis cs:8.4,92) {نرخ ما: $8$ درصد، $91$ هزار دلار};
+    \node[anchor=south west] at (axis cs:25,3) {نرخ بازده داخلی: $24.9$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

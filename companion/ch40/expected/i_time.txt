@@ -1,0 +1,9 @@
+fan off, 60 m3/h: end 0.3896; to 22 %: 5.4 min, 22.5 %: 8.1, 0.235: 13.8 min
+margin from 22 %: 8.3 min; from 22.5 %: 5.6 min
+rate at the start 0.200 % per min; approximate 23.5: 12.8 min
+response 8 min: alarm must come before 22.06 %
+ventilating after isolation, 720 m3/h, from 26 % to 23.5 %: 6.8 min
+  same with 60 m3/h: 82 min
+rate at 22 %: 0.188 % per min; reading that reaches 22 % 0.33 min later: 22.06
+     %
+reserve 12 m3 at a demand of 8 m3/h: 90 min

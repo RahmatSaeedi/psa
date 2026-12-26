@@ -1,0 +1,16 @@
+% Chapter 21: lesson g: three areas, three questions
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=20mm, minimum height=13mm}]
+  \node[blkA] (air) at (110mm,0) {کمپرسور\\و خشک‌کن}; \node[blkA] (bed) at (82mm,0) {بسترهای\\جاذب};
+  \node[blkA] (tank) at (54mm,0) {مخزن\\اکسیژن};
+  \node[blkC] (pipe) at (18mm,0) {خط لوله}; \node[blkC] (ward) at (-10mm,0) {خروجی\\دیواری};
+  \draw[flow] (air)--(bed); \draw[flow] (bed)--(tank); \draw[flow] (tank)--(pipe); \draw[flow] (pipe)--(ward);
+  \draw[boundary] (41mm,-11mm) rectangle (123mm,14mm); \draw[boundary] (-23mm,-11mm) rectangle (31mm,14mm);
+  \node[anchor=south] at (82mm,14.5mm) {۱. واحد تولید: آیا دستگاه ایمن است؟};
+  \node[anchor=south] at (4mm,14.5mm) {۲. لوله‌کشی: آیا گاز می‌رسد؟};
+  \draw[c2, line width=0.9pt] (36mm,0)--(36mm,-19mm);
+  \fill[c2] (36mm,0) circle (1.3mm);
+  \node[blkB, minimum width=72mm, minimum height=9mm] at (36mm,-23.5mm) {۳. محصول: آیا گاز همان اکسیژن پزشکی تعریف‌شده است؟};
+\end{tikzpicture}}
+\end{document}

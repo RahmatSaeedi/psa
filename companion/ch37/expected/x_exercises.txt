@@ -1,0 +1,8 @@
+1 drain at 40 Nm3/h 11.3 kg/h
+2 rigid compressor: k by formula 0.129, limit 0.242
+3 pad e 0.30 contact 0.90 q 33.3
+4 sling 800 kg beta 21.8: 4.22 kN
+5 Kabul 20 kW 35 C 6 K: 3.60 m3/s
+6 product vent d 15 mm: 2.12 m
+7 sag 15 x 0.7 at 1.5 m 1.92 mm; 25 m, 45 K: 19.0 mm, leg 1.56 m
+8 lists 18, 15, 9: N 30 found 24 left 6

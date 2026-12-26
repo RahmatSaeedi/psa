@@ -1,0 +1,22 @@
+contact stiffness 7.542e+07 N/m^1.5; F0 at mean 4.448 N: m 3: 4.981 N (Gamma
+    0.8930), m 6: 4.795 N (Gamma 0.9277)
+bead 2.22 mg; final speed 5.91 m/s, Re 603, drag 0.525
+   h m    v m/s     F N  F/static  broken, m = 3, %   m = 6, %
+ 0.1     1.38    0.97       29                0.7              0.0
+ 0.5     2.92    2.38       71               10.3              1.5
+ 1.0     3.87    3.33       99               25.9             10.7
+ 2.0     4.86    4.37      130               49.1             43.6
+ 3.0     5.33    4.89      146               61.2             67.6
+ 5.0     5.73    5.33      159               70.6             84.9
+E  0.5 GPa: F at 1 m 1.91 N
+E  2.0 GPa: F at 1 m 3.33 N
+E 10.0 GPa: F at 1 m 6.34 N
+fall of 1 m, mean 4.448 N, m 3: broken 25.88 %
+fall of 1 m, mean 25 N, m 3: broken 0.17 %
+E / (1 - 0.25^2) instead of E: force x 1.026
+d 0.8 mm: F/d2 at 1 m, in vacuum 1.528 MPa, in air 0.950 MPa
+d 1.6 mm: F/d2 at 1 m, in vacuum 1.528 MPa, in air 1.302 MPa
+d 2.5 mm: F/d2 at 1 m, in vacuum 1.528 MPa, in air 1.412 MPa
+scatter: m 2: 0.523, m 3: 0.363, m 4: 0.281, m 6: 0.194, m 10: 0.120
+mean 10 N, below 4 N: m 2: 11.809 %, m 3: 4.455 %, m 6: 0.261 %
+mean 25 N, below 4 N: m 2: 1.991 %, m 3: 0.291 %, m 6: 0.001 %

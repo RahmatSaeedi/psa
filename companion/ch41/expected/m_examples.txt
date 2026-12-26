@@ -1,0 +1,6 @@
+rings: mean 4500 h, shape 2: scale 5078 h; kappa 5: short 2539, exact 2593 h;
+    F exact 0.230
+  F at 3000 h 0.295, F at 4500 h 0.544
+  cost rate at 3000 h against best 1.0087
+sensors: 10 pieces, 50 months, lead 6: nu 1.20; 1: 0.3012, 2: 0.6626, 3:
+    0.8795, 4: 0.9662

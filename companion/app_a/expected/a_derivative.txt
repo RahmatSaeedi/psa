@@ -1,0 +1,9 @@
+interval   20 min: P(10+h) = 3.47222 bar; slope -0.07639 bar/min
+interval   10 min: P(10+h) = 4.16667 bar; slope -0.08333 bar/min
+interval    5 min: P(10+h) = 4.56435 bar; slope -0.08713 bar/min
+interval    1 min: P(10+h) = 4.90967 bar; slope -0.09033 bar/min
+interval  0.1 min: P(10+h) = 4.99089 bar; slope -0.09108 bar/min
+derivative at 10 min: -0.09116 bar/min
+h = 2: forward error +0.001642, central -0.0000202
+h = 1: forward error +0.000826, central -0.0000051
+Langmuir slope at 0.8 atm 0.7070, at 5 atm 0.0635 mmol/(g atm); ratio 11.1

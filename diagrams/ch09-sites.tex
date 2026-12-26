@@ -1,0 +1,24 @@
+% Chapter 9, lesson b: full and empty adsorption sites; adsorption and desorption balance.
+\input{_preamble}
+\begin{document}
+\newcommand{\Ntwo}[2]{\begin{scope}[shift={(#1,#2)}, rotate=20]
+  \fill[c1!70] (-1.5mm,0) circle (2mm); \fill[c1] (1.5mm,0) circle (2mm);\end{scope}}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[cFill] (0,-9mm) rectangle (120mm,0);
+  \draw[cInkB, line width=0.8pt] (0,0)--(120mm,0);
+  \node[text=cInkB] at (60mm,-5mm) {سطح زئولیت};
+  \foreach \x in {10,30,50,70,90,110}{\draw[cInkB, line width=0.7pt, fill=white] (\x mm-5mm,0) arc (180:360:5mm and 3mm);}
+  \foreach \x in {10,50,70}{\Ntwo{\x mm}{0.8mm}}
+  \foreach \x/\y in {14/31,42/36,66/28,103/37}{\Ntwo{\x mm}{\y mm}}
+  % adsorption on the empty site at 30
+  \Ntwo{30mm}{21mm}
+  \draw[flow, draw=c1] (30mm,17mm)--(30mm,2.5mm);
+  \node[anchor=west, align=center] at (32mm,12mm) {جذب سطحی\\$k_a\,p\,(1-\theta)$};
+  % desorption from the site at 90
+  \Ntwo{90mm}{21mm}
+  \draw[flow, draw=c2] (90mm,2.5mm)--(90mm,17mm);
+  \node[anchor=east, align=center] at (88mm,12mm) {واجذب\\$k_d\,\theta$};
+  \draw[cInkB, line width=0.4pt] (110mm,-0.5mm)--(114mm,9mm) node[anchor=south, text=cInk] {جایگاه خالی};
+  \draw[cInkB, line width=0.4pt] (10mm,4mm)--(10mm,9mm) node[anchor=south, text=cInk] {جایگاه پر};
+\end{tikzpicture}}
+\end{document}

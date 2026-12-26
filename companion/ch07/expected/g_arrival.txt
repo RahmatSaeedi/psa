@@ -1,0 +1,17 @@
+L = 1.0 m, v = 0.1 m/s, L/v = 10.0 s
+D_ax = 0.8 x 2e-05 + 0.5 x 0.1 x 0.0017 = 0.000101 m2/s
+1 % at the outlet, formula: 9.01 s; first guess 8.95 s
+s at 10 s = 4.49 cm
+upwind, D_ax=0: N  D_num   ratio  1% time  s(cm)  1% by run
+             10  5.0e-03  49.50     4.13   31.6     4.13
+             20  2.5e-03  24.75     5.54   22.4     5.54
+             50  1.0e-03   9.90     7.01   14.1     7.01
+            100  5.0e-04   4.95     7.82   10.0     7.82
+            500  1.0e-04   0.99     8.99    4.5        -
+           1000  5.0e-05   0.50     9.28    3.2        -
+with D_ax: N  upwind  formula(D_ax+D_num)  limited
+          50    6.90    7.09    8.87
+         100    7.65    7.75    9.02
+         200    8.18    8.23    9.02
+         400    8.53    8.55    9.01
+200 and 400 cells upwind, extrapolated 2b-a: 8.87 s

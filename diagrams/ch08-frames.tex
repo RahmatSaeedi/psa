@@ -1,0 +1,15 @@
+% Chapter 8: LTA and FAU windows from the same cage
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(88mm,0)}]
+    \input{data/ch08-frame-lta.tex}
+    \node[align=center] at (0,-38mm) {زئولیت نوع \mbox{$\mathrm{A}$} (\mbox{$\mathrm{LTA}$})\\پیوند قفس‌ها با مکعب‌های کوچک\\پنجره هشت‌تایی};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \input{data/ch08-frame-fau.tex}
+    \node[align=center] at (0,-49mm) {فوجاسیت (\mbox{$\mathrm{FAU}$})\\پیوند قفس‌ها با منشورهای شش‌ضلعی\\پنجره دوازده‌تایی};
+  \end{scope}
+  \draw[dimline] (62mm,38mm)--(87mm,38mm) node[midway, above] {$1\ \mathrm{nm}$};
+\end{tikzpicture}}
+\end{document}

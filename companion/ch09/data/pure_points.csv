@@ -1,0 +1,11 @@
+sample,gas,T_K,p_bar,q_mmol_g,nist_file
+li100,N2,303,0.776,0.936,10.1016j.micromeso.2011.03.008.Isotherm7
+li100,N2,303,1.04,1.06,10.1016j.micromeso.2011.03.008.Isotherm7
+li100,N2,303,4.51,2.21,10.1016j.micromeso.2011.03.008.Isotherm7
+li100,N2,303,5.01,2.32,10.1016j.micromeso.2011.03.008.Isotherm7
+li100,N2,303,5.53,2.4,10.1016j.micromeso.2011.03.008.Isotherm7
+lilsx,N2,303,0.6,0.529,10.1021je900539m.Isotherm14
+lilsx,N2,303,0.81,0.66,10.1021je900539m.Isotherm14
+lilsx,N2,303,1.06,0.794,10.1021je900539m.Isotherm14
+lilsx,N2,303,4.47,1.786,10.1021je900539m.Isotherm14
+lilsx,N2,303,5.48,1.942,10.1021je900539m.Isotherm14

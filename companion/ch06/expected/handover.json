@@ -1,0 +1,34 @@
+{
+  "example_lift_velocity": {
+    "value": 0.24017,
+    "unit": "m/s",
+    "note": "superficial velocity that lifts 1.6 mm beads, air, 6 bar abs, 300 K",
+    "tag": "computed",
+    "source": "companion/ch06/results.py",
+    "retrieved": "2026-12-24"
+  },
+  "example_smallest_diameter": {
+    "value": 0.46946,
+    "unit": "m",
+    "note": "bed diameter at which 10 mol/s of air at 6 bar lifts the beads",
+    "tag": "computed",
+    "source": "companion/ch06/results.py",
+    "retrieved": "2026-12-24"
+  },
+  "example_safe_diameter": {
+    "value": 0.56111,
+    "unit": "m",
+    "note": "same with the velocity at 70 % of the lift velocity",
+    "tag": "computed",
+    "source": "companion/ch06/results.py",
+    "retrieved": "2026-12-24"
+  },
+  "critical_pressure_ratio_air": {
+    "value": 0.52828,
+    "unit": "",
+    "note": "P2/P1 of choked isentropic flow, gamma 1.4",
+    "tag": "computed",
+    "source": "companion/ch06/results.py",
+    "retrieved": "2026-12-24"
+  }
+}

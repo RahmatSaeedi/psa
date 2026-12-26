@@ -1,0 +1,21 @@
+N2: gamma 1.3995, M/gamma 20.016, c at 26 C 352.51 m/s
+O2: gamma 1.3945, M/gamma 22.946, c at 26 C 329.24 m/s
+Ar: gamma 1.6667, M/gamma 23.969, c at 26 C 322.14 m/s
+cp (J/(mol K)) at 26 C: N2 29.124, O2 29.388, Ar 20.786
+argon weight by hand: mass 2.995 - heat 0.928 = 2.067; exact 2.021; Ar/O2 = 
+    0.04459; factor 1.0901
+gas 92.0/4.10/3.90: c = 329.178 m/s; two-gas reading 100.291 %; by hand 100.48
+100.3 / factor = 92.008; factor at 80 % O2 1.0908, at ceiling 1.0899
+error of thermometer +1 K: 2.555 points; formula M/(dM T): 2.70
+ceiling 95.73 %: reads 104.34
+patent ratio Ar/O2 0.0446: 100.3 -> 92.01 (exact 92.01); 104 -> 95.40, Ar 
+    4.25, N2 0.34
+patent ratio Ar/O2 0.0684: 100.3 -> 88.11 (exact 88.15); 104 -> 91.36, Ar 
+    6.25, N2 2.39
+patent ratio Ar/O2 0.0553: 100.3 -> 90.21 (exact 90.23); 104 -> 93.54, Ar 
+    5.17, N2 1.28
+patent ratio Ar/O2 0.0578: 100.3 -> 89.82 (exact 89.84); 104 -> 93.13, Ar 
+    5.38, N2 1.49
+product 92 against 93 % O2: speed differs by 0.228 m/s
+path 44 mm: 133.666 us; dt for 1 point 85.6 ns
+air read: 22.59 %

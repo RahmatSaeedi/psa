@@ -1,0 +1,11 @@
+feed line: volume flow 0.04157 m3/s, density 6.9672 kg/m3
+  mass flow 0.28964 kg/s = 1042.7 kg/h; normal flow 807 Nm3/h
+  bore 50 mm area 0.001963 m2 v 21.173 m/s Re 399551
+  relative roughness 9.00e-04; f Colebrook 0.01994; Haaland 0.01988
+  1/sqrt f 7.0820
+  iteration from f=0.02: 1/sqrt f = 7.0822, f = 0.01994
+  rho v^2/2 1561.6 Pa; straight pipe 20 m 12454 Pa
+  if laminar were true: f = 1.60e-04, drop 100 Pa
+  smooth pipe f 0.01371; roughness 0.15 mm f 0.02651
+  rough limit f 0.01914
+  v at 2 x flow: drop ratio 3.923

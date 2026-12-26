@@ -1,0 +1,74 @@
+1 demand (L/min, Nm3/h)
+  ward_mean    120.80    6.75
+  hour         212.40   11.87
+  s             24.69    1.38
+  basis        253.02   14.15
+  day          173.55    9.70
+  surge        352.25   19.69
+  surge_peak   431.71   24.14
+  event        368.81   20.62
+  var 429.8  growth 1.2801
+  5 % level of the wards, exact 155, normal 154.9 L/min
+  first winter: calculated 7.58, store book 7.12 Nm3/h, ratio 0.94
+2 trains
+  n=2: least C 14.15
+  n=3: least C 7.07
+  2 x 15: all 30.0, one lost 15.0, outbreak mean 19.69 peak 24.14, margin
+    at the peak +5.86
+  3 x 7.5: all 22.5, one lost 15.0, outbreak mean 19.69 peak 24.14, margin
+    at the peak -1.64
+  backup 349 and 236 Nm3, cylinders 52.1
+  day passed by 5 % of days 11.97 Nm3/h: 431 Nm3, cylinders 64.2; 53 last
+    29.7 h, 65 last 36.4 h
+3 compressor
+  outside pressure 73.75 kPa; air 158.5 Nm3/h; intake 245.5; plate 272.0
+  plate at sea level, 20 C, dry: 187.4
+  shaft of the 290 machine 29.20 kW; motor factor 0.872: 30 -> 26.2, 37 ->
+    32.3
+  air of the 290 machine at the lower tolerance: 169.0 Nm3/h; lowest
+    recovery for the basis 0.371
+  recovery 0.38: product 14.47 Nm3/h
+  240 machine: product 13.24 Nm3/h
+4 tank
+  least useful pressure 523.7 kPa; beds give 470
+  event 1.40 Nm3 -> 1.26 m3; restart 2.83 -> 2.53 m3; starts 1.06 m3
+  at sea level: least 551.3 kPa, restart 3.23 m3, 4 m3 without heat 10.8 min
+  2 m3: warm 9.5 min, no heat 7.0 min
+  3 m3: warm 14.2 min, no heat 10.5 min
+  4 m3: warm 19.0 min, no heat 14.0 min
+5 generator
+  real         36.395
+  apparent     43.164
+  ka            0.904
+  ke            0.604
+  s_start     117.015
+  alternator   47.747
+  engine       75.320
+  start        70.209
+  60 kVA: engine 29.0 kW, load 1.26, dip 0.281, direct 0.539
+  80 kVA: engine 38.7 kW, load 0.94, dip 0.226, direct 0.467
+  100 kVA: engine 48.3 kW, load 0.75, dip 0.190, direct 0.412
+6 pipeline
+  allowed 0.150 bar, 188.5 m, 79.6 Pa/m, inlet 4.587 bar abs (second source)
+  main   first 413.1 tenth 528.8 L/min, bore 22.2 mm
+  riser  first 314.5 tenth 402.5 L/min, bore 20.1 mm
+  icu    first 240.0 tenth 307.2 L/min, bore 18.2 mm
+  (22, 22, 22): 0.1155 0.0518 0.0162 sum 0.1836, 15 % more 0.2118, bed 3.67
+  (28, 22, 22): 0.0330 0.0509 0.0159 sum 0.0998, 15 % more 0.1150, bed 3.75
+  (28, 28, 22): 0.0330 0.0147 0.0158 sum 0.0634, 15 % more 0.0730, bed 3.79
+  (28, 28, 28): 0.0330 0.0147 0.0046 sum 0.0522, 15 % more 0.0601, bed 3.80
+  outbreak main 594, riser 497 L/min
+    (22, 22, 22): loss 0.235, with 15 % more 0.271 bar
+    (28, 22, 22): loss 0.131, with 15 % more 0.151 bar
+    (28, 28, 22): loss 0.078, with 15 % more 0.090 bar
+    three new beds with 30 L/min, 15 % more: (28, 22, 22) 0.209, (28, 28,
+    22) 0.124
+    three new beds with 60 L/min, 15 % more: (28, 22, 22) 0.275, (28, 28,
+    22) 0.164
+7 values on the way, for the reader who works by hand
+  240 machine: shaft 24.2 kW; motor input 31.4 kW, reactive 23.2 kvar
+  tank: least 5.24 bar abs, product 0.186 mol/s, basis 0.1753 mol/s,
+    bracket 0.143
+  wards on the main 69.8 L/min; main 0.00881 m3/s, f 0.0231, bore 0.0222 m
+  backup if the pass is closed in an outbreak 709 Nm3; 40 cylinders last
+    27.7 h

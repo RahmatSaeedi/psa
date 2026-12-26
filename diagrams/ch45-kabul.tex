@@ -1,0 +1,21 @@
+% Chapter 45: kabul. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=-20, xmax=46, ymin=28, ymax=46, xtick={-20,-10,0,10,20,30,40},
+      xlabel={دمای هوای بیرون (درجه سلسیوس)}, ylabel={محصول ممکن با هوای مکیده (\mbox{$\mathrm{Nm^3/h}$})}]
+    \addplot[s1] table[col sep=comma, x=t, y=herat] {data/ch45-product.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=kabul] {data/ch45-product.csv};
+    \draw[sLimit] (axis cs:-20,33.54) -- (axis cs:46,33.54);
+    \draw[sLimit] (axis cs:-20,31.56) -- (axis cs:46,31.56);
+    \node[anchor=south west, text=cInkB] at (axis cs:-20,33.5) {تقاضای زمستان: 33.5};
+    \node[anchor=north west, text=cInkB] at (axis cs:-20,31.5) {تقاضای تابستان: 31.6};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c1] coordinates {(42,35.0)};
+    \addplot[only marks, mark=square*, mark size=2pt, color=c2] coordinates {(35,32.45)};
+    \node[anchor=west, text=cInk] at (axis cs:8,41) {هرات};
+    \node[anchor=north, text=cInk] at (axis cs:-9,37.7) {کابل};
+    \node[anchor=south west, text=cInk] at (axis cs:41,35.4) {35.0};
+    \node[anchor=north, text=cInk] at (axis cs:36.5,31.4) {32.4};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

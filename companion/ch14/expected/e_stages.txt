@@ -1,0 +1,12 @@
+15 stages: best purge 0.214, net 0.0995, recovery 0.267, g 0.682, change 8e-06
+45 stages: best purge 0.153, net 0.2035, recovery 0.545, g 0.429, change 7e-06
+60 stages: best purge 0.141, net 0.2134, recovery 0.574, g 0.399, change 7e-06
+straight isotherms, purge 0.090: net 0.3373, recovery 0.6715
+straight isotherms, purge 0.120: net 0.3510, recovery 0.6627
+straight isotherms, purge 0.150: net 0.3417, recovery 0.6297
+straight isotherms, purge 0.200: net 0.3113, recovery 0.5610
+straight isotherms, purge 0.300: net 0.2308, recovery 0.4069
+straight isotherms, purge 0.432: net 0.1078, recovery 0.1882
+straight isotherms, 6 bar: best purge 0.118, net 0.3518, recovery 0.6631
+straight isotherms, 8 bar: best purge 0.119, net 0.5085, recovery 0.7032
+steps halved: net 0.18033 against 0.18057

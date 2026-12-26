@@ -1,0 +1,18 @@
+% Chapter 43: cost difference against the repair time of offer 1
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=120, ymin=-110, ymax=340, xtick={0,21,45,60,90,120}, ytick={-100,0,100,200,300},
+      xlabel={میانگین زمان توقف پیشنهاد الف (روز)}, ylabel={هزینه الف منهای هزینه ب (هزار دلار)}]
+    \draw[cInkB, line width=0.8pt] (axis cs:0,0)--(axis cs:120,0);
+    \addplot[s1] table[col sep=comma, x=T, y=d] {data/ch43-repair.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(21.07,0) (45,91.3)};
+    \draw[sLimit] (axis cs:90,-110)--(axis cs:90,330);
+    \node[anchor=north west] at (axis cs:22,-4) {سربه‌سر: $21$ روز};
+    \node[anchor=north west] at (axis cs:46,88) {الف $91$ هزار دلار گران‌تر};
+    \node[note, anchor=south east] at (axis cs:89,285) {سه ماه: حد پایین تأخیر\\قطعه در گزارش منتشرشده};
+    \node[note] at (axis cs:12,60) {ب ارزان‌تر};
+    \node[note] at (axis cs:75,-70) {الف ارزان‌تر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

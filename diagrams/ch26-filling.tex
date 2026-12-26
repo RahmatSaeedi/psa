@@ -1,0 +1,18 @@
+% Chapter 26, lesson f: gas temperature against pressure for four filling times.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=74mm, xmin=0, xmax=186, ymin=15, ymax=66,
+      xtick={10,50,100,150}, ytick={20,30,40,50,60},
+      xlabel={فشار مطلق سیلندر (بار)}, ylabel={دمای گاز (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=p, y=tg] {data/ch26-fill5.csv};
+    \addplot[s2] table[col sep=comma, x=p, y=tg] {data/ch26-fill20.csv};
+    \addplot[s3] table[col sep=comma, x=p, y=tg] {data/ch26-fill60.csv};
+    \addplot[s4] table[col sep=comma, x=p, y=tg] {data/ch26-fill268.csv};
+    \node[anchor=west] at (axis cs:151,57) {۵ دقیقه};
+    \node[anchor=west] at (axis cs:151,44) {۲۰ دقیقه};
+    \node[anchor=west] at (axis cs:151,36) {۶۰ دقیقه};
+    \node[anchor=west] at (axis cs:151,26) {۴٫۵ ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

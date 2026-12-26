@@ -1,0 +1,12 @@
+load per length 7.90 N/mm; moment 119 N mm/mm; couple force 9.88 N/mm
+a5 both sides: shear 0.79, couple 1.98, together 2.13 MPa; one side only: 1.58
+    + 28.4 = 30.0 MPa, 14 times
+z5: throat 3.54 mm; both sides 3.01; one side 59.1 MPa, 1.97 times; z7 throat
+    4.95; a5 leg 7.07
+plate pushed aside, load at 35.3 mm: a5 both sides 4.7 MPa, z5 one side 136
+    MPa
+end of the middle beam: p s l/2 over the gap s = 15.3 N/mm, 1.9 times the mean
+ring as a cantilever: 4.9 MPa; pushed aside and end of a beam 22.5 MPa
+weld metal of two fillets a5: 1.23 kg; z5: 0.62 kg
+stress ratio of the same load on z5 for a5: 1.414; life ratio with slope 3
+    2.83

@@ -1,0 +1,15 @@
+% Chapter 38, lesson k: warmer intake air, constant intake volume: moles, work per mole, power.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=5, xmax=45, ymin=85, ymax=115, xtick={12,20,30,40}, ytick={90,100,110},
+      xlabel={دمای هوای ورودی (درجه)}, ylabel={نسبت به ۱۲ درجه (درصد)}]
+    \addplot[s2] table[col sep=comma, x=T, y=work] {data/ch38-power-heat.csv};
+    \addplot[s1] table[col sep=comma, x=T, y=power] {data/ch38-power-heat.csv};
+    \addplot[s3] table[col sep=comma, x=T, y=moles] {data/ch38-power-heat.csv};
+    \node[anchor=south east] at (axis cs:35,108.6) {کار برای هر مول};
+    \node[anchor=south east] at (axis cs:44.5,100.2) {توان};
+    \node[anchor=north east] at (axis cs:35,92) {مول هوا در ساعت};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

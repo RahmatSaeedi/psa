@@ -1,0 +1,6 @@
+X = 1.2681, Y = 0.1394; ln(1+X) 0.8190, ln(1+Y) 0.1305, ln(1+X+Y) 0.8786
+to 4 + 4 bar: N2 first 3.4817, O2 first 3.5698 mol/kg; difference 0.0882
+  work 222 J/kg per cycle; for 100 kg 22.2 kJ
+  difference 2.5 %
+loadings there N2 2.043, O2 0.297
+dqN/dlnpO = -0.1183; dqO/dlnpN = -0.1562

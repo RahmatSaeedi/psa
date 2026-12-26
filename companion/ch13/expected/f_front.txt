@@ -1,0 +1,9 @@
+feed 679 mol/m2 per cycle: water 0.912 mol/m2, 16.4 g/m2
+front, never pushed back: 5A 0.1121 mm per cycle, alumina 0.2142 mm
+1.2 m of zeolite: 10706 cycles = 7.4 days
+0.15 m of alumina: 730 cycles = 12.2 h
+without the dryer (35 C saturated): 1873 cycles, 1.3 days, loading 14.6 mol/kg
+     (bed at 25 C, saturated)
+read off Fig. 1 of the patent: line up to 7.5 % by mass, -12.0 points per 1 %,
+     at zero 98
+water on 5A at the feed pressure: 23.3 % by mass

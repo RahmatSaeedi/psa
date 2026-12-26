@@ -1,0 +1,20 @@
+% Chapter 2: lesson e, what enters an on-site plant and what is paid for
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=30mm, minimum height=11mm}}
+  \node[blkC, minimum width=34mm, minimum height=34mm] (p) at (62mm,0) {واحد تولید\\اکسیژن};
+  \node[blk,b] (a) at (122mm,0) {هوای رایگان};
+  \draw[flow] (a)--(p);
+  \node[blkB,b] (e) at (24mm,33mm) {برق شبکه یا دیزل};
+  \node[blkB,b] (m) at (62mm,33mm) {نگه‌داری و قطعه};
+  \node[blkB,b] (s) at (100mm,33mm) {کاربر آموزش‌دیده};
+  \draw[flow] (e.south)--([xshift=-9mm]p.north); \draw[flow] (m)--(p); \draw[flow] (s.south)--([xshift=9mm]p.north);
+  \node[blkD,b] (k) at (43mm,-33mm) {قیمت دستگاه\\و ساختمان};
+  \node[blkA,b] (r) at (81mm,-33mm) {سیلندر ذخیره};
+  \draw[flow] (k.north)--([xshift=-10mm]p.south);
+  \node[blk,b] (h) at (0,0) {شبکه بیمارستان};
+  \draw[flow] (p)--(h);
+  \draw[flow] (r.south)-- ++(0,-6mm) -| (h.south);
+\end{tikzpicture}}
+\end{document}

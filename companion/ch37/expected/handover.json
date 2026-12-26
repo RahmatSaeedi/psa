@@ -1,0 +1,26 @@
+{
+  "example_anchor_tension": {
+    "value": 4.6,
+    "unit": "kN",
+    "note": "example skid, Herat, shallow anchors, each of two bolts",
+    "tag": "computed",
+    "source": "companion/ch37/install37.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_room_heat_air": {
+    "value": 21589,
+    "unit": "m3/h",
+    "note": "30 kW into the room, rise 5 K, 42 C, Herat",
+    "tag": "computed",
+    "source": "companion/ch37/install37.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_drain": {
+    "value": 5.67,
+    "unit": "kg/h",
+    "note": "condensate, 20 Nm3/h product, wettest month of Herat",
+    "tag": "computed",
+    "source": "companion/ch37/install37.py",
+    "retrieved": "2026-12-25"
+  }
+}

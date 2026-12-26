@@ -1,0 +1,15 @@
+compressor delivers 5.380 mol/s dry on the hot day
+V 2.0 m3, dP 0.5 bar, use 0.6: stored 38.2 mol; loaded 17.7 s, unloaded 11.8 
+    s, cycle 29.6
+   use 0.5: loaded 14.2 s, unloaded 14.2 s, cycle 28.4
+cycle at least 60 s, 0.5 bar: 4.23 m3
+cycle at least 80 s, 0.5 bar: 5.64 m3
+cycle at least 120 s, 0.5 bar: 8.46 m3
+manual example: 6973 l
+beds: peak/mean 1.944, mean 4.957 mol/s; range 12.14 s of mean flow; V 5.25 m3
+     at 0.3 bar and 42 C; half cycle 43 s
+   flow above the mean until 17.0 s; mean of that part 1.714; hand: (1.714 - 
+    1) x 17.0 = 12.14 s
+   in V for one block of the peak: (1.94-1) x 14 = 13.2 s
+chosen 6 m3: swing 0.263 bar with the beds; load cycle at half use 85.1 s, 
+    unloaded 42.6 s; 0.5 bar holds 114.5 mol = 23.1 s of the feed

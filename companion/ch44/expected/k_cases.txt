@@ -1,0 +1,22 @@
+m = 1: P(enough) 16.8 %; m = 1 and f_O = 1: 50.8 %
+capacity above 33.6 in 0.63 % of the samples, largest 38.1
+selectivity: median 7.30, above 6.5 in 63.1 %; P(enough) of the samples
+    below 6.5: 0.2 %
+m psi: median 0.394
+mode = yearly mean 16.2 C: mean 14.4, P(enough) 5.7 %
+mode for the right mean 21.6 C: mean 16.2, P(enough) 6.0 %
+capacity at the means against the outdoor temperature: 0 C 20.7, 10 C 20.7,
+    20 C 22.1, 30 C 22.8, 42 C 22.6
+energy of the sheet 0.90, with eta 0.75 and e_aux 0.03 0.77 kWh/Nm3
+relative u of m psi 0.239, of eta 0.089
+energy, mean, with the idle share 0.265: 1.56 (without 1.52)
+beds of 0.6 m: one train 36.5 %, two together 95.1 %
+index of the outdoor temperature (S, S_tot): room above 10 C 0.014, 0.014;
+    room above 0 C 0.050, 0.051
+by hand: s_C 0.263, s_D 0.192, together 0.326; after: s_C 0.053 (share left
+    0.028), s_D 0.108, together 0.120
+slope for f_O at the means, h = 0.02: 21.226, 21.656, c = -10.75 Nm3/h
+normal curves with the counted means and s: P(enough) 6.3 %
+cost ~ area^1.0: saving, order now -> both measurements 0.33; example 3 0.19
+cost ~ area^0.6: saving, order now -> both measurements 0.21; example 3 0.12
+margin from the log-normal formula, order now: 1.71

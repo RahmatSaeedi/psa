@@ -1,0 +1,13 @@
+% Appendix A, lesson k: the molar flow in the centre of all flow conversions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=34mm] (n) at (0,0) {دبی مولی\\$\dot n$ (mol/s)};
+  \node[blk, minimum width=36mm] (m) at (-52mm,0) {دبی جرمی\\$\dot m$ (kg/s)};
+  \node[blk, minimum width=36mm] (r) at (52mm,14mm) {دبی در شرایط مرجع\\$\dot V_{\mathrm{ref}}$ ($\mathrm{m^3/s}$)};
+  \node[blk, minimum width=36mm] (v) at (52mm,-14mm) {دبی در شرایط محل\\$\dot V$ ($\mathrm{m^3/s}$)};
+  \draw[flow, ->] (n)--(m) node[midway, above=1mm] {$\times M$};
+  \draw[flow, ->] (n.east)--(r.west) node[pos=0.42, above=3.5mm] {$\times\frac{RT_{\mathrm{ref}}}{P_{\mathrm{ref}}}$};
+  \draw[flow, ->] (n.east)--(v.west) node[pos=0.42, below=3.5mm] {$\times\frac{RT}{P}$};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,30 @@
+% Chapter 32, lesson h: anatomy of the symbol, leg and throat, one or two fillets.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \fill[cInkB!30] (0,0) rectangle (6mm,46mm); \fill[cInkB!55] (6mm,18mm) rectangle (30mm,28mm);
+  \fill[c2!75] (6mm,28mm)--(6mm,35mm)--(13mm,28mm)--cycle (6mm,18mm)--(6mm,11mm)--(13mm,18mm)--cycle;
+  \draw[flow] (52mm,44mm)--(11.5mm,31.5mm); \draw[cInk,line width=0.8pt] (52mm,44mm)--(98mm,44mm); \draw[cInk,line width=0.6pt,densely dashed] (52mm,40.8mm)--(98mm,40.8mm);
+  \draw[cInk,line width=0.8pt] (70mm,44mm)--(70mm,50mm)--(76mm,44mm); \draw[cInk,line width=0.8pt] (70mm,40.8mm)--(70mm,34.8mm)--(76mm,40.8mm);
+  \node[anchor=east] at (69.5mm,47mm) {$a5$}; \node[anchor=east] at (69.5mm,37.4mm) {$a5$};
+  \node[anchor=south] at (86mm,50.5mm) {خط پیوسته: سمت پیکان}; \node[anchor=north] at (86mm,33.5mm) {خط‌چین: سمت دیگر};
+  \draw[flow, draw=c1, line width=1.2pt] (18.5mm,47mm)--(18.5mm,28.6mm); \node[anchor=south] at (18.5mm,47mm) {بار لبه، $f_w$};
+  \draw[cRule,line width=0.4pt] (18.5mm,27mm)--(18.5mm,5mm) (30mm,28mm)--(37mm,28mm) (30mm,18mm)--(37mm,18mm); \draw[dimline] (6mm,7mm)--(18.5mm,7mm) node[midway, below] {$e_w$};
+  \draw[dimline] (35mm,18mm)--(35mm,28mm) node[midway, right] {$h_r$};
+  \node[anchor=north, align=center] at (18mm,-1mm) {بدنه و حلقه};
+  \begin{scope}[shift={(4mm,-42mm)}]
+    \fill[cInkB!30] (-8mm,0)--(14mm,0)--(14mm,3mm)--(6.6mm,16mm)--(-8mm,16mm)--cycle (40mm,0)--(18mm,0)--(18mm,3mm)--(25.4mm,16mm)--(40mm,16mm)--cycle;
+    \draw[cInk,line width=0.7pt] (-8mm,0)--(14mm,0)--(14mm,3mm)--(6.6mm,16mm)--(-8mm,16mm) (40mm,0)--(18mm,0)--(18mm,3mm)--(25.4mm,16mm)--(40mm,16mm);
+    \draw[cInkB,line width=0.5pt] (10.3mm,9.5mm) arc[start angle=120,end angle=60,radius=11.4mm]; \node at (16mm,14mm) {$60^\circ$};
+    \draw[cInkB,line width=0.4pt] (14mm,0)--(14mm,-5mm) (18mm,0)--(18mm,-5mm); \draw[dimline] (14mm,-4mm)--(18mm,-4mm); \node[anchor=north] at (16mm,-5mm) {فاصله ریشه $2$};
+    \draw[cInkB,line width=0.4pt] (18.4mm,1.5mm)--(44mm,1.5mm); \node[anchor=west] at (44mm,1.5mm) {پیشانی ریشه $2$};
+    \draw[cInkB,line width=0.4pt] (22.6mm,11mm)--(44mm,11mm); \node[anchor=west] at (44mm,11mm) {پخ};
+  \end{scope}
+  \begin{scope}[shift={(72mm,-8mm)}]
+    \fill[cInkB!25] (-6mm,-6mm) rectangle (0,30mm) (0,-6mm) rectangle (38mm,0);
+    \fill[c2!45, draw=c2!80!black] (0,0)--(0,26mm)--(26mm,0)--cycle; \draw[dimline] (0,0)--(13mm,13mm) node[pos=0.55, below right, inner sep=1pt] {$a_t$};
+    \draw[dimline] (0,-9mm)--(26mm,-9mm) node[midway, fill=white] {ساق $z_f$}; \draw[dimline] (-9mm,0)--(-9mm,26mm) node[midway, fill=white] {$z_f$};
+    \node[anchor=west] at (22mm,16mm) {گلویی $a_t=z_f/\sqrt2$}; \end{scope}
+\end{tikzpicture}}
+\end{document}

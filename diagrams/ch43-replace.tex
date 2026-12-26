@@ -1,0 +1,25 @@
+% Chapter 43: replacements and residual value of the two offers
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=0.8pt, draw=cInk] (0,0)--(123mm,0);
+  \foreach \t in {0,...,15} \draw[draw=cInkB] (\t*8mm,0-1mm)--(\t*8mm,0+1mm);
+  \node[anchor=west] at (127mm,0) {پیشنهاد الف};
+  \foreach \t/\v/\p in {5/30/20.4, 10/30/13.9} {
+    \draw[draw=c2, fill=c2!15, line width=0.8pt] (\t*8mm-2.6mm,0) rectangle (\t*8mm+2.6mm,\v*0.6mm);
+    \fill[c2!75] (\t*8mm-2.6mm,0) rectangle (\t*8mm+2.6mm,\p*0.6mm);
+    \node[anchor=south] at (\t*8mm,\v*0.6mm) {$\v$}; \node[anchor=west, font=\footnotesize] at (\t*8mm+3mm,\p*0.3mm) {$\p$}; }
+  \draw[line width=0.8pt, draw=cInk] (0,-38mm)--(123mm,-38mm);
+  \foreach \t in {0,...,15} \draw[draw=cInkB] (\t*8mm,-38mm-1mm)--(\t*8mm,-38mm+1mm);
+  \node[anchor=west] at (127mm,-38mm) {پیشنهاد ب};
+  \draw[draw=c1, fill=c1!15, line width=0.8pt] (64mm-2.6mm,-38mm) rectangle (64mm+2.6mm,-38mm+36*0.6mm);
+  \fill[c1!75] (64mm-2.6mm,-38mm) rectangle (64mm+2.6mm,-38mm+19.5*0.6mm);
+  \node[anchor=south] at (64mm,-38mm+21.6mm) {$36$}; \node[anchor=west, font=\footnotesize] at (67mm,-32mm) {$19.5$};
+  \draw[draw=c3, fill=c3!15, line width=0.8pt] (120mm-2.6mm,-38mm) rectangle (120mm+2.6mm,-38mm-4.5*0.6mm);
+  \fill[c3!75] (120mm-2.6mm,-38mm) rectangle (120mm+2.6mm,-38mm-1.4*0.6mm);
+  \node[anchor=east, font=\footnotesize] at (116mm,-41.5mm) {ارزش باقی‌مانده: $4.5$، امروز $1.4$};
+  \foreach \t in {0,5,8,10,15} \node[note, anchor=north] at (\t*8mm,-46mm) {$\t$};
+  \node[note, anchor=north] at (60mm,-51mm) {سال};
+  \node[note, anchor=north] at (60mm,-57mm) {ستون روشن: پرداخت در همان سال؛ ستون پررنگ: ارزش فعلی آن (هزار دلار)};
+\end{tikzpicture}}
+\end{document}

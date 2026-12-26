@@ -1,0 +1,15 @@
+    N   ratio    T2 C   kJ/mol  saving %  closes gap %
+    1   8.000   285.0    7.277       0.0           0.0
+    2   2.828   141.6    6.204      14.7          55.1
+    3   2.000   102.5    5.892      19.0          71.0
+    4   1.682    84.3    5.744      21.1          78.7
+    6   1.414    67.1    5.600      23.0          86.0
+ 1000   1.002    35.2    5.329      26.8          99.9
+isothermal 5.328 kJ/mol; ln 8 = 2.0794; saving 26.8 %
+8^(1/7) = 1.34590;  outlet with eta: 177 C
+10 mol/s, eta .75: one stage 97.0 kW, two 82.7 kW
+P_i = 2 bar: 6.322; 4 bar: 6.322 kJ/mol
+second stage inlet 10 K hotter, P_i = 2.83: 6.304 kJ/mol
+cooler reaches only 45 C: best P_i 2.991 bar; power of stage 2 +3.2 %, total 
+    +1.6 %
+16 bar, 35 C: omega 0.00352; dew point 84.8 C

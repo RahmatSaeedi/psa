@@ -1,0 +1,22 @@
+% Chapter 19, lesson a: isotherms of LiLSX and 13X at 23 C.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=0, xmax=6, ymin=0, ymax=2.2,
+      xlabel={فشار گاز خالص (اتمسفر)}, ylabel={بارگذاری (مول بر کیلوگرم)}, clip marker paths=true]
+    \draw[sLimit] (axis cs:0.8,0)--(axis cs:0.8,2.12);
+    \draw[sLimit] (axis cs:5,0)--(axis cs:5,2.12);
+    \node[note, anchor=west] at (axis cs:0.85,2.1) {پایان احیا};
+    \node[note, anchor=east] at (axis cs:4.95,2.1) {پایان جذب سطحی};
+    \addplot[only marks, mark=o, mark size=1.7pt, color=cInkB] table[col sep=comma, x=p, y=q] {data/ch19-points.csv};
+    \addplot[s1] table[col sep=comma, x=p, y=liN] {data/ch19-isotherms.csv};
+    \addplot[s2] table[col sep=comma, x=p, y=naN] {data/ch19-isotherms.csv};
+    \addplot[s4] table[col sep=comma, x=p, y=naO] {data/ch19-isotherms.csv};
+    \addplot[s3] table[col sep=comma, x=p, y=liO] {data/ch19-isotherms.csv};
+    \node[anchor=north west] at (axis cs:2.2,1.52) {نیتروژن، LiLSX};
+    \node[anchor=south east] at (axis cs:3.45,0.97) {نیتروژن، 13X};
+    \node[anchor=north west] at (axis cs:3.6,0.83) {اکسیژن، LiLSX};
+    \node[anchor=north west] at (axis cs:3.3,0.3) {اکسیژن، 13X};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,23 @@
+% Chapter 8: three places of lithium in faujasite (schematic section)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{li/.style={circle, draw=c1, fill=c1!25, minimum size=8mm, inner sep=0, font=\footnotesize}}
+  % large cavity
+  \fill[c1!5] (62mm,2mm) circle (30mm);
+  \node[text=cInkB, align=center] at (60mm,18mm) {حفره بزرگ};
+  % cages (hexagon-like sections)
+  \draw[cInkB, line width=0.9pt, fill=white] (0,-8mm)--(0,10mm)--(12mm,20mm)--(27mm,14mm)--(27mm,-12mm)--(12mm,-18mm)--cycle;
+  \node[text=cInkB, align=center] at (9mm,1mm) {قفس\\سودالیت};
+  \draw[cInkB, line width=0.9pt, fill=white] (0,10mm)--(12mm,20mm)--(3mm,31mm)--(-9mm,21mm)--cycle;
+  \node[text=cInkB, font=\footnotesize, align=center] at (1.5mm,20.5mm) {منشور};
+  \node[li] at (13mm,12mm) {۱}; \node[li] (l2) at (27mm,1mm) {۲};
+  \draw[cInkB, line width=0.9pt, fill=white] (40mm,-31mm) rectangle (84mm,-24mm) node[midway, font=\footnotesize] {دیواره حفره};
+  \node[li] (l3) at (62mm,-20mm) {۳};
+  \begin{scope}[shift={(62mm,-6mm)}, rotate=90] \fill[c2!55] (-3mm,0) circle (4mm); \fill[c2!80] (3mm,0) circle (4mm);\end{scope}
+  \node[anchor=west] at (68mm,-5mm) {نیتروژن};
+  \node[anchor=west, align=right] at (98mm,20mm) {۱: درون قفس، دور از دسترس};
+  \node[anchor=west, align=right] at (98mm,6mm) {۲: در صفحه شش‌ضلعی، پوشیده با اکسیژن};
+  \node[anchor=west, align=right] at (98mm,-8mm) {۳: روی دیواره حفره بزرگ، در دسترس};
+\end{tikzpicture}}
+\end{document}

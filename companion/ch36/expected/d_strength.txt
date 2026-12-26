@@ -1,0 +1,10 @@
+1.43 PS = 14.30; 1.25 PS x 1.1 = 13.75; PT = 14.30 bar
+head 3.0 m: 0.2942 bar; bottom 14.5942 bar
+stress top 89.38, bottom 91.21 MPa, share of yield 0.3881; service 62.50
+thinnest vessel: 1.43 x 2/3 = 0.9533 of yield; largest factor 1.500
+flaw ratio a_T/a_c = 0.4890; for 1.25: 0.6400
+life share 1 - 1/r: 1.43: 0.430; 1.25: 0.250; ratio 1.72
+PT at which the wall yields: 37.6 bar
+measured wall 7.82: bottom 93.3 MPa, share 0.397
+critical crack at 89.4 MPa for Kc 100 MPa m^0.5, Y 1: 0.40 m
+exercise D 600 t 6 PS 9: PT 12.870, stress 64.35

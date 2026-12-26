@@ -1,0 +1,16 @@
+% Chapter 14: the bed as a row of stages; flows and composition of one stage.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \i/\c in {0/60,1/52,2/42,3/28,4/16,5/9} \draw[cInkB, line width=0.6pt, fill=c1!\c] (\i*19mm,0) rectangle +(19mm,16mm);
+  \foreach \i in {1,...,6} \node[font=\footnotesize] at (\i*19mm-9.5mm,-4mm) {$\mathrm{\i}$};
+  \draw[flow] (-13mm,8mm)--(-1mm,8mm); \draw[flow] (115mm,8mm)--(127mm,8mm);
+  \node[anchor=south] at (-9mm,10mm) {هوا}; \node[anchor=south] at (122mm,10mm) {محصول};
+  \draw[cInkB, densely dashed] (38mm,16mm)--(20mm,34mm) (57mm,16mm)--(90mm,34mm);
+  \draw[cInkB, line width=0.8pt, fill=cFill, rounded corners=2pt] (20mm,34mm) rectangle (90mm,62mm);
+  \node at (55mm,55mm) {گاز: کسر مولی نیتروژن $y$}; \node at (55mm,48mm) {زئولیت: $q_N^*(y,P)$ و $q_L^*(y,P)$};
+  \node[text=cInkB] at (55mm,40mm) {گاز و زئولیت در تعادل، آمیخته یکنواخت};
+  \draw[flow] (3mm,48mm)--(19mm,48mm); \draw[flow] (91mm,48mm)--(107mm,48mm);
+  \node[anchor=south] at (8mm,49mm) {$n_{\mathrm{in}},\ y_{\mathrm{in}}$}; \node[anchor=south] at (103mm,49mm) {$n_{\mathrm{out}},\ y$};
+\end{tikzpicture}}
+\end{document}

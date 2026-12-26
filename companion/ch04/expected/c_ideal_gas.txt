@@ -1,0 +1,9 @@
+molar volume at 0 C, 1 atm: 22.414 L/mol; at 20 C: 24.055
+air at 20 C, 1 atm: c 41.57 mol/m3, density 1.204 kg/m3
+rms speed at 20 C: N2 511 m/s, O2 478 m/s
+molecules in 1 cm3 at 0 C, 1 atm: 2.687e+19
+offer A: RT 2562.1 J/mol; c 234.7 mol/m3; gas 0.7823 mol/s; O2 0.7276 mol/s
+offer A with 35 instead of 308.15 K: 2066 mol/m3, 8.80 times too much
+offer A, 5 bar read as absolute: c 195.2 mol/m3
+mean translational energy 3/2 RT at 20 C: 3.66 kJ/mol
+tank 2 m3 at 35 C, 5 -> 4 bar gauge: 78.06 mol

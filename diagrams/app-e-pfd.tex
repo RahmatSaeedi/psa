@@ -1,0 +1,21 @@
+% Appendix E: process flow diagram with stream numbers
+\input{_preamble}
+\input{_app-e}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm, blk/.append style={minimum width=26mm, minimum height=15mm}]
+  \node[blkA] (c) at (112,0) {کمپرسور و\\پس‌خنک‌کن\\\tg{C-101, E-101}};
+  \node[blkA] (t) at (66,0) {خشک کردن و\\فیلتر کردن\\\tg{S-101, D-101, F-101}};
+  \node[blkA] (v) at (20,0) {مخزن هوا\\\tg{V-101}};
+  \node[blkD] (b) at (112,-44) {دو بستر جاذب\\\tg{V-201A, V-201B}};
+  \node[blkC] (r) at (66,-44) {مخزن محصول\\\tg{V-301}};
+  \node[blkC] (h) at (20,-44) {شبکه\\بیمارستان};
+  \draw[pipeflow] (146,0)--(c) node[stream, pos=0.42] {1}; \node[note, anchor=south] at (138,4) {هوای بیرون};
+  \draw[pipeflow] (c)--(t) node[stream, midway] {2};
+  \draw[pipeflow] (t)--(v);
+  \draw[pipeflow] (v.south)--(20,-22)--(112,-22) node[stream, pos=0.5] {3}--(b.north);
+  \draw[pipeflow] (b)--(r) node[stream, midway] {5};
+  \draw[pipeflow] (r)--(h) node[stream, midway] {6};
+  \draw[pipeflow] (b.east)--(146,-44) node[stream, midway] {4}; \node[note, anchor=south] at (138,-40) {گاز پسماند};
+  \draw[pipeflow] (t.north)--(66,18) node[stream, midway] {7}; \node[note, anchor=west] at (68,16) {آب چگالیده};
+\end{tikzpicture}}
+\end{document}

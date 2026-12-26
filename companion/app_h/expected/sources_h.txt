@@ -1,0 +1,81 @@
+Reference state: 0 C, 101.325 kPa
+V_m = 22.4140 L/mol, density of O2 = 1.4276 kg/Nm3
+
+a. Published energies (kWh/Nm3)
+name     printed   per Nm3 O2   with booster
+vsa        0.390       0.419         0.501
+pilot      0.621       1.179         1.179
+path       1.200       1.290         1.290
+small      2.070       2.070         2.070
+booster 2.7 -> 65 psig: 0.0815 kWh per Nm3 O2
+
+b. Test of Table 5 (Sulc and Kos 2023)
+true factor = 3.9656e-04, printed 2.088e-04, ratio 1.899
+ purity kJ/kg printed  implied density  corrected  from eq. 8
+  94.65  3675   0.767          0.751        1.457       1.462
+  94.50  3478   0.726          0.751        1.379       1.382
+  94.55  3384   0.707          0.752        1.342       1.340
+  94.38  3287   0.686          0.751        1.304       1.301
+  94.46  3306   0.690          0.751        1.311       1.311
+  94.31  3214   0.671          0.752        1.275       1.271
+  94.05  3147   0.657          0.752        1.248       1.244
+  93.29  2972   0.621          0.752        1.179       1.181
+  93.56  2971   0.620          0.751        1.178       1.177
+  91.97  2828   0.591          0.752        1.121       1.123
+  91.99  2825   0.590          0.752        1.120       1.123
+  90.98  2759   0.576          0.752        1.094       1.093
+  89.44  2663   0.556          0.752        1.056       1.057
+work per Nm3 air = 350.9 kJ; isentropic term (1.7009...) = 1.7007
+by hand with recovery 0.39: 1.193 kWh/Nm3
+with air factor 11.3, purity 93.29 %: 1.181
+cause of the difference with 1.179: measured y_O = 0.2109 and
+recovery 0.3915 from the air factor (set 8)
+  y_O alone 1.185, recovery alone 1.189, both 1.181
+recovery 0.45 at the same pressure: 1.034
+set 7 in kWh/t: 874 and 460; the paper compares with 892
+project at full load: 1.401 per Nm3 of product
+  = 1.506 per Nm3 O2; 30 Nm3/h: 45.2 kW
+set 1 in kWh/t: 1021; middle of 1450-1530 = 1490; ratio 0.685
+printed column in kWh/t: 537; ratio 0.361
+30 Nm3/h: 18.6 kW against 35.4 kW
+
+d. Quotation chain
+steps  any error 16.9 %  major error 8.0 %
+    1          0.831             0.920
+    2          0.691             0.846
+    3          0.574             0.779
+    4          0.477             0.716
+    5          0.396             0.659
+half right after 3.74 steps
+
+e. Argon in dry air (umol/mol)
+weighted mean 9334.17, u = 0.65, chi2 = 0.844, nu = 2, Birge ratio = 0.65
+weights: 0.1111, 0.2268, 2.0408
+gap of the first and the last: 0.78
+oxygen 2000 and 2015
+difference 52.9, u = 3.20, gap 16.6
+mean 209345.4, u = 1.03, chi2 = 274, Birge ratio 16.6
+expected fall in 15 years: 47.2 to 59.7
+41 per meg in O2/N2 between the two scales: 6.8 umol/mol
+ceiling 1976 values: 95.7316 %
+ceiling with 2015 values: 95.7314 %
+0.1 % more argon alone: 95.7275 %
+
+f. Which input matters
+input       value  half-width      m   u_rel %   part %  share of variance %
+t1          293.1        10    1.000     1.97     1.97         4.7
+p2            650        50    0.693     4.44     3.08        11.5
+eta          0.76      0.05   -1.000     3.80     3.80        17.5
+recovery     0.39      0.05   -1.000     7.40     7.40        66.3
+e = 1.193, u_rel = 9.1 %, u = 0.108
+interval of recovery five times narrower: u_rel = 5.5 %
+interval of eta five times narrower: u_rel = 8.3 %
+m_P is above 1 when the pressure ratio is below gamma^(1/kappa) = 3.25
+1.2 per Nm3 of product = 1.290 per Nm3 O2: 0.9 u above
+
+g. Links (Pew 2024)
+age  2 y, lost 0.20: constant rate 0.1116 1/y
+age 10 y, lost 0.38: constant rate 0.0478 1/y
+rate of 10 years predicts for 2 years 0.091, seen 0.20
+rate of 2 years predicts for 10 years 0.672, seen 0.38
+mean rate between age 2 and 10: 0.0319 1/y

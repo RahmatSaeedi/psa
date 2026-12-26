@@ -1,0 +1,20 @@
+% Appendix E: symbols and a tag
+\input{_preamble}
+\input{_app-e}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, x=1mm, y=1mm]
+  \foreach \x/\y/\t in {96/0/شیر دستی, 96/-13/{شیر قطع و وصل با محرک}, 96/-26/شیر کنترل, 96/-39/شیر یک‌طرفه, 20/0/شیر اطمینان, 20/-13/ابزار اندازه‌گیری, 20/-26/فیلتر, 20/-39/{سیگنال، نه لوله}}
+    \node[anchor=east] at (\x+32,\y) {\t};
+  \foreach \y in {0,-13,-26,-39} \draw[pipe] (132,\y)--(148,\y);
+  \valve{140,0} \xvalve{140,-13} \cvalve{140,-26} \checkv{140,-39}
+  \draw[thin pipe] (63,-5)--(63,-3); \psv{63,0}
+  \node[inst] at (63,-13) {\itag{PT}{101}};
+  \draw[pipe] (55,-26)--(71,-26); \draw[equip] (59,-26)--(63,-21.5)--(67,-26)--(63,-30.5)--cycle; \draw[cInk, densely dashed] (63,-21.5)--(63,-30.5);
+  \draw[signal] (55,-39)--(71,-39);
+  \node[font=\LARGE] (tag) at (75,-58) {$\mathrm{A\;T\,\text{-}\,3\;02}$};
+  \draw[cInkB] (61.5,-62)--(61.5,-67)--(46,-67)--(46,-70) node[note, anchor=north] {کمیت:\\ترکیب گاز}; 
+  \draw[cInkB] (67.5,-62)--(67.5,-70) node[note, anchor=north] {کار:\\فرستنده};
+  \draw[cInkB] (79.5,-62)--(79.5,-67)--(92,-67)--(92,-70) node[note, anchor=north] {ناحیه:\\محصول};
+  \draw[cInkB] (87,-62)--(87,-65)--(116,-65)--(116,-70) node[note, anchor=north] {شماره\\در ناحیه};
+\end{tikzpicture}}
+\end{document}

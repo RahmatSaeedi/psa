@@ -1,0 +1,18 @@
+% Chapter 35: three stated flows and the dry flow each delivers at the site
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cRule, line width=0.6pt] (0,0)--(126mm,0);
+  % 1 mm = 10 units; values from data/ch35-flow.csv
+  \foreach \x/\n/\s/\hs/\q/\hq in {4/A/624/62.4/476/47.6, 46/B/560/56.0/458/45.8, 88/C/648/64.8/494/49.4}{
+    \draw[cInkB, fill=cFill, line width=0.6pt] (\x mm,0) rectangle (\x mm+15mm,\hs mm);
+    \fill[c1!70] (\x mm+17mm,0) rectangle (\x mm+32mm,\hq mm);
+    \node[anchor=south] at (\x mm+7.5mm,\hs mm) {$\s$};
+    \node[anchor=north, fill=white, inner sep=1.5pt] at (\x mm+24.5mm,\hq mm-3mm) {$\q$};
+    \node[anchor=north] at (\x mm+16mm,-1.5mm) {پیشنهاد \mbox{$\mathrm{\n}$}};}
+  \draw[sLimit] (0,48mm)--(126mm,48mm);
+  \node[anchor=south west, note] at (121mm,48.5mm) {نیاز: $480$};
+  \draw[cInkB, fill=cFill] (98mm,-13mm) rectangle ++(5mm,4mm); \node[anchor=east, note] at (97mm,-11mm) {عدد برگه فروشنده};
+  \fill[c1!70] (50mm,-13mm) rectangle ++(5mm,4mm); \node[anchor=east, note] at (49mm,-11mm) {دبی واقعی در محل ($\mathrm{Nm^3/h}$)};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+root pass Q = 0.6912 kJ/mm
+d 3 mm: t85 54.3 s
+d 8 mm: t85 7.6 s
+d 16 mm: t85 3.3 s
+ratio 3 to 8 mm 7.11; (8/3)^2 = 7.11
+transition thickness 12.2 mm (Q 0.691); 13.8 mm (Q 0.883)
+thick-plate result for Q: 3.3 s
+hardness, steel of chapter 33, 3 mm: 209 HV
+hardness, steel of chapter 33, 8 mm: 317 HV
+finite plate, 3 mm: t85 54.3 s, 209 HV
+finite plate, 8 mm: t85 6.7 s, 331 HV
+largest error of the rule: finite plate 0.80 of it, at 9.4 mm
+T0 200: 8 mm 19.3 s, ratio 2.52
+T0 100: 8 mm 10.9 s, ratio 1.43
+at 650 C: lambda 32.4, c 814; constants 4919 (fit 6700), 3850 (fit 4300)
+example 12 mm, 140 A, 23 V, 130 mm/min: Q 1.189, t85 10.0, dt 16.0
+  at 100 C: t85 14.4, dt 17.1
+  finite plate: 8.1 s at 20 C, 12.0 s at 100 C
+exercise 20 mm, Q 1.0: t85 4.8, dt 14.7

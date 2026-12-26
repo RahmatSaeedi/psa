@@ -1,0 +1,31 @@
+capacity: at the means 21.4412, u_c 5.4210
+  f_o       c u =   -4.3177   share  63.4 %
+  m         c u =   +2.6259   share  23.5 %
+  t_out     c u =   +1.6988   share   9.8 %
+  f_k       c u =   +0.8641   share   2.5 %
+  a         c u =   +0.3980   share   0.5 %
+  p_gauge   c u =   +0.2414   share   0.2 %
+margin: at the means -0.4647, u_c 0.3187
+  f_o       c u =   -0.2014   share  39.9 %
+  demand    c u =   -0.1940   share  37.1 %
+  m         c u =   +0.1225   share  14.8 %
+  t_out     c u =   +0.0792   share   6.2 %
+  f_k       c u =   +0.0403   share   1.6 %
+  a         c u =   +0.0186   share   0.3 %
+  p_gauge   c u =   +0.0113   share   0.1 %
+energy: at the means 1.3961, u_c 0.3363
+  f_o       c u =   +0.2617   share  60.6 %
+  m         c u =   -0.1630   share  23.5 %
+  eta       c u =   -0.1182   share  12.4 %
+  f_k       c u =   -0.0529   share   2.5 %
+  a         c u =   +0.0229   share   0.5 %
+  e_aux     c u =   +0.0202   share   0.4 %
+  p_gauge   c u =   +0.0174   share   0.3 %
+  t_out     c u =   +0.0032   share   0.0 %
+down: at the means 288.6520, u_c 240.8358
+  t_wait    c u = +228.8475   share  90.3 %
+  lam       c u =  +70.1115   share   8.5 %
+  p_d       c u =  +17.7156   share   0.5 %
+  t_grid    c u =  +16.8408   share   0.5 %
+  t_fix     c u =  +10.8464   share   0.2 %
+straight-line route to P(enough): u of the difference 8.464, z -1.425, P 7.7 %

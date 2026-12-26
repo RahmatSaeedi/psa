@@ -1,0 +1,12 @@
+1: 0.14872 mol/s; RT 2562.1; swing 0.1143 bar; usable 97.58 mol, 10.94 min;
+    from 7.0 bar 6.56 min
+   volume for 10 min: 0.91 m3; naive 8 m3 / 12 = 40 min
+2: 40 L at 45 C, 150 bar: B -12.54, C 1140, rho 5871.9, Z 0.9657, n 234.9
+    mol; ideal rho 5670.5
+   first pass from ideal: Z 0.9656
+   at 20 C: Z 0.9385, P 134.3 bar; ideal 138.2; content against full 0.8938
+3: ratio 21.43, stages 3.05 (eta 0.8), 2.52 (eta 1)
+   N 3: 173 C at eta 0.8
+   N 4: 136 C at eta 0.8
+   4 stages 0.1328 kWh/Nm3; 20 cylinders 138.0 Nm3, 18.3 kWh, over 10 h
+    13.80 Nm3/h and 1.83 kW

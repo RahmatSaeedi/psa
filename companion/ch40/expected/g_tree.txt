@@ -1,0 +1,18 @@
+monitor: 0.0250 (exact mean 0.0246); breaker open unseen: 0.00479
+report: 5.000e-05 1/yr = once in 20000 yr
+fan and monitor 5.00e-04; with breaker 5.295e-03
+with the shared breaker: 5.292e-04 1/yr = once in 1890 yr; ratio 10.6
+part of the breaker: 91 %
+separate circuits, power loss alarms: 6.199e-05 = once in 16133 yr; better by 
+    8.5
+and monitor tested every 3 months (0.00625): 1.550e-05 = once in 64530 yr; 
+    better by 34
+in 20 years: report 0.00100, real 0.0105, final 0.00031
+OR of 0.05 and 0.08: exact 0.1260, sum 0.13
+second monitor on the same breaker (pair 0.00318): 4.858e-04
+  saves 4.34e-05 against 4.67e-04; per unit of cost (3 and 2): 1.45e-05, 
+    2.34e-04
+power loss seen at once: tested yearly 5.00e-05, every 3 months 1.25e-05
+enriched, warned or not, separate circuits: 2.479e-03 1/yr = 160 times the 
+    unwarned
+breaker checked every day (mean half a day): 1.185e-04

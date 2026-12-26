@@ -1,0 +1,12 @@
+400000 samples, Herat
+capacity: mean 21.167, s 5.316, median 21.057, 5 % 12.752, 95 % 30.207
+energy: mean 1.515, s 0.423, median 1.427, 5 % 0.990, 95 % 2.338
+down: mean 281.027, s 238.551, median 185.931, 5 % 61.415, 95 % 805.195
+P(capacity >= demand) = 5.69 %, standard error 0.037 %
+compressor is the smaller ceiling in 4.2 % of the samples
+variance of the beds alone against the smaller of both: s 5.331, 5.316
+  first    100 samples: P   6.00 %, standard error 2.32 %
+  first   1000 samples: P   5.80 %, standard error 0.73 %
+  first  10000 samples: P   5.78 %, standard error 0.23 %
+  first 100000 samples: P   5.70 %, standard error 0.07 %
+availability: mean 96.8 %, 5 % level 90.8 %

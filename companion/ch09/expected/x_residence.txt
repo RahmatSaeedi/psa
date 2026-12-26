@@ -1,0 +1,3 @@
+mean speed of N2 at 23 C: 473 m/s; flux at 1 atm 2.931e+27 1/(m2 s)
+flux = n v / 4: 2.931e+27
+arrivals on 0.16 nm2: 4.690e+08 1/s; residence if each sticks 2.137e-09 s

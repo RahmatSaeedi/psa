@@ -1,0 +1,21 @@
+% Appendix D, lesson e: allowed current and speed of passes 2 to 4. Data: companion/app_d/weld_docs.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=80, xmax=150, ymin=80, ymax=230,
+      xtick={90,110,120,130,140}, ytick={100,120,140,160,180,200,220},
+      xlabel={شدت جریان (آمپر)}, ylabel={سرعت پیشروی \mbox{($\mathrm{mm/min}$)}}]
+    \addplot[name path=lo, s5] table[col sep=comma, x=i, y=vmin] {data/app-d-window.csv};
+    \addplot[name path=hi, s1] table[col sep=comma, x=i, y=vmax] {data/app-d-window.csv};
+    \addplot[c3!18] fill between[of=lo and hi];
+    \draw[sLimit] (axis cs:90,85)--(axis cs:90,145); \draw[sLimit] (axis cs:140,85)--(axis cs:140,222);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(120,150) (120,140)};
+    \addplot[only marks, mark=x, mark size=3.4pt, color=c5, line width=1.4pt] coordinates {(130,120)};
+    \node[anchor=south, font=\footnotesize] at (axis cs:119,151) {پاس ۲ و ۳};
+    \node[anchor=west, font=\footnotesize] at (axis cs:121,140) {پاس ۴};
+    \node[anchor=north, font=\footnotesize, align=center] at (axis cs:128,116) {هر دو عدد در بازه خود؛\\گرمای ورودی ۱٫۲۶ برابر $H_{\max}$};
+    \node[anchor=south east, font=\footnotesize] at (axis cs:112,176) {مرز $H_{\min}$};
+    \node[anchor=west, font=\footnotesize] at (axis cs:91,94) {مرز $H_{\max}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

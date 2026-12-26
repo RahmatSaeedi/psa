@@ -1,0 +1,21 @@
+% Chapter 44, lesson a: densities of two inputs.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=L, width=70mm, height=56mm, xmin=-20, xmax=47, ymin=0, ymax=4.2,
+      xtick={-15,0,16.2,42}, xticklabels={$-15$,$0$,$16.2$,$42$},
+      xlabel={دمای هوای بیرون (سلسیوس)}, ylabel={درصد احتمال در هر درجه}]
+    \addplot[s1, fill=c1!15] table[col sep=comma, x=t, y=f] {data/ch44-temperature.csv} \closedcycle;
+    \draw[cInkB, line width=0.6pt, dashed] (axis cs:14.4,0)--(axis cs:14.4,3.4);
+    \node[anchor=east, text=cInk, font=\footnotesize] at (axis cs:13.6,3.75) {محتمل‌ترین: ۱۶٫۲};
+    \node[anchor=west, text=cInk, font=\footnotesize] at (axis cs:14.8,0.6) {میانگین: ۱۴٫۴};
+  \end{axis}
+  \begin{axis}[bookplot, at={(L.outer north east)}, anchor=outer north west, xshift=3mm, width=70mm, height=56mm,
+      xmin=0, xmax=250, ymin=0, ymax=6.6, xtick={4,31,57.6,120,240}, xticklabels={$4$,$31$,$58$,$120$,$240$},
+      xlabel={زمان رسیدن تعمیرکار (ساعت)}, ylabel={درصد احتمال در هر ساعت}]
+    \addplot[s2, solid, fill=c2!15] table[col sep=comma, x=t, y=f] {data/ch44-wait.csv} -- (axis cs:240,0) -- (axis cs:4,0) -- cycle;
+    \draw[cInkB, line width=0.6pt, dashed] (axis cs:31,0)--(axis cs:31,4.6) node[anchor=south, text=cInk] {میانه};
+    \draw[cInkB, line width=0.6pt, dashed] (axis cs:57.6,0)--(axis cs:57.6,3.2) node[anchor=south west, text=cInk] {میانگین};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+% Chapter 28: valves over one cycle
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=1.5mm, y=7mm]
+  \foreach \t in {0,10,30,35,45,65,70} { \draw[cGridline] (\t,0.4)--(\t,-7.6); \node[note] at (\t,-8.0) {$\t$}; }
+  \foreach \r/\n in {0/خوراک A, 1/محصول A, 2/تخلیه A, 3/خوراک B, 4/محصول B, 5/تخلیه B, 6/شست‌وشو, 7/هم‌فشارسازی}
+    \node[anchor=west] at (71.5,-\r) {\n};
+  \foreach \r/\a/\b/\c in {0/0/30/c1, 1/0/30/c1, 2/35/65/c2, 3/35/65/c1, 4/35/65/c1, 5/0/30/c2, 6/10/30/c3, 6/45/65/c3, 7/30/35/c4, 7/65/70/c4}
+    \filldraw[draw=\c, fill=\c!35, line width=0.7pt] (\a,-\r-0.28) rectangle (\b,-\r+0.28);
+  \node at (35,-8.9) {زمان از آغاز چرخه (ثانیه)};
+  \draw[decorate, decoration={brace, amplitude=4pt}, cInkB] (0,0.6)--(30,0.6) node[midway, above=5pt] {بستر A در جذب سطحی};
+  \draw[decorate, decoration={brace, amplitude=4pt}, cInkB] (35,0.6)--(65,0.6) node[midway, above=5pt] {بستر B در جذب سطحی};
+\end{tikzpicture}}
+\end{document}

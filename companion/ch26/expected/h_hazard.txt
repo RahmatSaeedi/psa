@@ -1,0 +1,12 @@
+  67 ppm,    1.01 bar: p_w     6.79 Pa, frost  -45.5 C, dew  -49.4 C
+  67 ppm,    6.00 bar: p_w    40.20 Pa, frost  -29.4 C, dew  -32.5 C
+  67 ppm,  150.00 bar: p_w  1005.00 Pa, frost    6.2 C, dew    7.1 C
+  10 ppm,    1.01 bar: p_w     1.01 Pa, frost  -60.5 C, dew  -64.8 C
+  10 ppm,    6.00 bar: p_w     6.00 Pa, frost  -46.5 C, dew  -50.5 C
+  10 ppm,  150.00 bar: p_w   150.00 Pa, frost  -16.0 C, dew  -17.9 C
+  20 C: p_sat  2333.4 Pa; most water at 150 bar 155.6 ppm
+   0 C: p_sat   610.9 Pa; most water at 150 bar 40.7 ppm
+ -15 C: p_sat   165.1 Pa; most water at 150 bar 11.0 ppm
+67 ppm in a cylinder: 22.01 mmol = 396 mg
+  at -15 C the cylinder has 124.5 bar: vapour holds 13.3 ppm
+trapped gas 1 -> 150 bar: gamma 1.4 954 C; 10 -> 150: 362 C

@@ -1,0 +1,11 @@
+sample line volume 125.7 mL, dead time 7.54 s
+first-order part 2.62 s, confirm 5.0 s, valve 2.0 s, total 17.2 s
+receiver gas 9.20 Nm3, time constant 1655 s = 27.6 min
+low-purity gas passed 0.095 Nm3; receiver after it 92.87 %
+without isolation the receiver reaches 90 % after 434 s = 7.2 min
+supply from 5 to 4 bar: 1.84 Nm3, 5.5 min
+reducer beside the analyser, line at 5 bar: delay 37.2 s, total 46.8 s
+to 60.0 %: reading 0.95 s, valve closed 15.5 s, receiver 92.69 %, fall 0.31
+to 80.0 %: reading 2.62 s, valve closed 17.2 s, receiver 92.87 %, fall 0.13
+to 88.0 %: reading 9.16 s, valve closed 23.7 s, receiver 92.93 %, fall 0.07
+to 89.5 %: reading 19.46 s, valve closed 34.0 s, receiver 92.93 %, fall 0.07

@@ -1,0 +1,23 @@
+% Appendix D, lesson f: specimens cut from the test plate, and the bend test.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \draw[fill=cFill, draw=cInk, line width=0.8pt] (0,0) rectangle (60mm,84mm);
+  \fill[c2!45] (27.5mm,0) rectangle (32.5mm,84mm);
+  \foreach \y/\h/\c/\t in {1/6/cInk/کنار گذاشته می‌شود, 9/10/c1/کشش ۱, 21/8/c3/خمش ریشه, 31/8/c3/خمش رویه, 41/12/c4/ضربه: جوش و ناحیه متأثر از گرما,
+      55/8/c2/برش صیقلی و سختی, 65/10/c1/کشش ۲, 77/6/cInk/کنار گذاشته می‌شود}
+    {\draw[draw=\c, line width=0.7pt, fill=\c, fill opacity=0.13, text opacity=1] (3mm,\y mm) rectangle (57mm,\y mm+\h mm);
+     \draw[cInkB, line width=0.3pt] (57mm,\y mm+0.5*\h mm)--(64mm,\y mm+0.5*\h mm) node[anchor=west] {\t};}
+  \node[rotate=90, anchor=south] at (-1mm,42mm) {جهت جوش $\longrightarrow$};
+  \begin{scope}[shift={(128mm,40mm)}]
+    \draw[fill=cFill, draw=cInkB, line width=0.7pt] (0,0) circle (8mm);
+    \node at (0,0) {$D_f$};
+    \draw[fill=c3!18, draw=cInk, line width=0.7pt] (-8mm,24mm)--(-8mm,0) arc[start angle=180, end angle=360, radius=8mm]--(8mm,24mm)--(12mm,24mm)--(12mm,0)
+        arc[start angle=0, end angle=-180, radius=12mm]--(-12mm,24mm)--cycle;
+    \draw[cInkB, dashed, line width=0.5pt] (-10mm,24mm)--(-10mm,0) arc[start angle=180, end angle=360, radius=10mm]--(10mm,24mm);
+    \fill[c2!60] (-2mm,-11.8mm)--(-1.4mm,-8mm)--(1.4mm,-8mm)--(2mm,-11.8mm)--cycle;
+    \draw[dimline] (8mm,20mm)--(12mm,20mm); \draw[cInkB, line width=0.3pt] (10mm,20mm)--(15mm,27mm) node[anchor=south] {$t_b$};
+    \node[align=center, anchor=north] at (0,-15mm) {تار بیرونی کشیده می‌شود\\ \mbox{$\varepsilon_b=t_b/(D_f+t_b)$}};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

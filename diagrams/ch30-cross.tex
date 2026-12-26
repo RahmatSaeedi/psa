@@ -1,0 +1,21 @@
+% Chapter 30, lesson h: one system under pressure at a time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \ox/\t/\oa/\ob in {0/هر دو شبکه زیر فشار/c1/c1,72/فقط اکسیژن زیر فشار/c1/cRule}{
+   \begin{scope}[xshift=\ox mm]
+     \node[font=\small\bfseries] at (28mm,15mm) {\t};
+     \node[anchor=east, align=right] at (6mm,4mm) {اکسیژن};
+     \node[anchor=east, align=right] at (6mm,-16mm) {گاز دوم};
+     \draw[line width=2pt, \oa] (7mm,4mm)--(20mm,4mm)--(38mm,-16mm)--(46mm,-16mm);
+     \draw[line width=5pt, white] (20mm,-16mm)--(38mm,4mm);
+     \draw[line width=2pt, \ob] (7mm,-16mm)--(20mm,-16mm)--(38mm,4mm)--(46mm,4mm);
+   \end{scope}}
+  \node[blk, minimum width=14mm, minimum height=9mm] at (54mm,4mm) {فشار\\دارد};
+  \node[blk, minimum width=14mm, minimum height=9mm] at (54mm,-16mm) {فشار\\دارد};
+  \node[blkWarn, minimum width=14mm, minimum height=9mm] at (126mm,4mm) {فشار\\ندارد};
+  \node[blkWarn, minimum width=14mm, minimum height=9mm] at (126mm,-16mm) {فشار\\دارد};
+  \node[note, anchor=north] at (28mm,-23mm) {خروجی بالا: برچسب اکسیژن\\خطا آشکار نمی‌شود};
+  \node[note, anchor=north] at (100mm,-23mm) {خروجی بالا: برچسب اکسیژن\\خطا آشکار است};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,30 @@
+% Chapter 37, lesson d: sling and crane.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInkB, fill=cFill, line width=0.8pt] (0,0) rectangle (52mm,16mm); \fill[cInk] (26mm,8mm) circle (1.1mm);
+  \draw[flow, line width=1.2pt] (26mm,8mm)--(26mm,-10mm); \node[anchor=west] at (27mm,-7mm) {$F_g$};
+  \coordinate (h) at (26mm,46mm);
+  \draw[c1, line width=1.4pt] (4mm,16mm)--(h)--(48mm,16mm); \draw[flow, line width=1.2pt] (h)--++(0,13mm); \node[anchor=west] at (27mm,55mm) {قلاب};
+  \draw[cRule, densely dashed] (h)--(26mm,16mm); \draw[cInkB] (26mm,34mm) arc[start angle=270, end angle=306, radius=12mm]; \node at (30.5mm,30mm) {$\beta$};
+  \node[anchor=east] at (13mm,33mm) {$F_l$};
+  \draw[flow, draw=c5, line width=1.1pt] (4mm,16mm)--(17mm,16mm) ; \node[anchor=north] at (13mm,15.5mm) {فشار به داخل};
+  \node at (26mm,-17mm) {(الف) زاویه تسمه};
+  \begin{scope}[xshift=88mm]
+    \draw[cInk, line width=0.9pt] (-4mm,-10mm)--(84mm,-10mm);
+    \draw[cInkB, fill=cFill] (0,-4mm) rectangle (30mm,6mm); \draw[cInkB, fill=white] (6mm,-7mm) circle (3mm) (24mm,-7mm) circle (3mm);
+    \draw[cInkB, line width=2pt] (15mm,6mm)--(70mm,48mm); \draw[cInk] (70mm,48mm)--(70mm,18mm); \draw[c1, fill=c1!10] (63mm,8mm) rectangle (77mm,18mm);
+    \draw[flow, line width=1.2pt] (70mm,8mm)--(70mm,-6mm); \node[anchor=west] at (71mm,-2mm) {$m\,g$};
+    \draw[flow, line width=1.2pt] (9mm,2mm)--(9mm,-18mm); \node[anchor=east] at (8mm,-15mm) {$m_c\,g$};
+    \fill[c2] (30mm,-10mm) circle (1.3mm);
+    \draw[dimline] (9mm,-22mm)--(30mm,-22mm); \node[anchor=north] at (19.5mm,-22mm) {$c$};
+    \draw[dimline] (30mm,-22mm)--(70mm,-22mm); \node[anchor=north] at (50mm,-22mm) {$r-a$};
+    \draw[cRule] (30mm,-11mm)--(30mm,-23mm) (70mm,-7mm)--(70mm,-23mm);
+    \draw[dimline] (15mm,54mm)--(70mm,54mm); \node[anchor=south] at (42mm,54mm) {$r$}; \draw[cRule] (15mm,6mm)--(15mm,55mm) (70mm,48mm)--(70mm,55mm);
+    \draw[cRule, densely dashed] (15mm,6mm)--(15mm,-32mm); \draw[cRule] (30mm,-22mm)--(30mm,-32mm);
+    \draw[dimline] (15mm,-31mm)--(30mm,-31mm); \node[anchor=north] at (22.5mm,-31mm) {$a$};
+    \node[anchor=south] at (15mm,55mm) {مرکز گردش}; \node[anchor=west, text=c2] at (32mm,-14mm) {لبه واژگونی};
+    \node at (40mm,-43mm) {(ب) واژگونی جرثقیل};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

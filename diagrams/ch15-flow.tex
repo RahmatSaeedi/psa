@@ -1,0 +1,14 @@
+% Chapter 15, lesson b: the volume of one mole of the same gas.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=95mm, height=58mm, xbar, bar width=6mm, xmin=0, xmax=34, ymin=-0.6, ymax=3.6,
+      ymajorgrids=false, xmajorgrids=true, ytick={3,2,1,0},
+      yticklabels={{صفر درجه، ۱ اتمسفر (مرجع)},{۲۰ درجه، ۱ اتمسفر},{۲۰ درجه، ۵ اتمسفر مطلق},{۲۰ درجه، فشار جو کابل}},
+      yticklabel style={text=cInk}, xlabel={حجم یک مول گاز خشک (لیتر)}]
+    \addplot[draw=c1, fill=c1!30] coordinates {(22.414,3) (24.055,2) (4.811,1) (29.88,0)};
+    \node[anchor=west] at (axis cs:22.5,3) {$22.4$}; \node[anchor=west] at (axis cs:24.1,2) {$24.1$};
+    \node[anchor=west] at (axis cs:4.9,1) {$4.8$}; \node[anchor=west] at (axis cs:29.9,0) {$29.9$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

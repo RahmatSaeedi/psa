@@ -1,0 +1,13 @@
+b N2 at 5 C 1.866, at 25 C 0.940 1/atm
+5 C, 1 atm: adsorbed 1.491, gas 0.0438 mol/kg
+closed, 25 C: 1.866 atm; gauge 0.878 bar; gas alone 1.072 atm = 0.073 bar 
+    gauge
+  adsorbed 1.458, gas 0.0763 mol/kg
+  gas space 0.7 L/kg: 0.909 bar gauge
+  gas space 1.5 L/kg: 0.831 bar gauge
+  quadratic 0.0384 p2^2 + 0.7507 p2 - 1.5347 = 0 (atm): p2 = 1.866
+  air at 20 C: b N2 1.106, O2 0.094 1/atm, q N2 1.050 mol/kg
+  air at 30 C: b N2 0.803, O2 0.078 1/atm, q N2 0.874 mol/kg
+lid 0.5 m: area 0.1963 m2, force 17.2 kN = 1757 kg
+open bed in air, 20 to 30 C: N2 released 0.176 mol/kg; 500 kg: 88 mol = 2.19 
+    m3

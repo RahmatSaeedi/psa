@@ -1,0 +1,50 @@
+product flow 19.06, capacity 70.00 Nm3/h, energy 1.200 kWh/Nm3; oxygen 17.726 
+    Nm3/h
+oxygen of a year 155278 Nm3; capacity factor 0.272
+supplied gas 17.81 Nm3/h = 61.9 cylinders a day
+puzzle: 1.20 x 0.1805 = 0.2166 USD per Nm3 of product; cylinder 1.4484; ratio 
+    6.69
+reserve: 851 Nm3 = 124 cylinders, 2523 USD/yr
+capital 420000; crf 0.1490: 62592 USD/yr; maintenance 25200 USD/yr
+electricity 0.2500, with stops 0.2425 + 0.0437 USD/Nm3 O2
+source      fixed USD/yr  variable USD/Nm3  total USD/yr  unit USD/Nm3
+cylinder          14523       1.4557         240565       1.5493
+lox               38523       0.9579         187258       1.2060
+psa              102315       0.2861         146746       0.9451
+ratio cylinder / psa 1.64; real cost over electricity alone 4.36
+cylinder = psa at 8.57 Nm3/h oxygen = 9.21 Nm3/h product
+cylinder = lox at 5.50 Nm3/h oxygen = 5.92 Nm3/h product
+lox = psa at 10.84 Nm3/h oxygen = 11.66 Nm3/h product
+after the growth: oxygen 21.61 Nm3/h, cylinder 1.5325, lox 1.1614, psa 0.8267
+energy calculated for the plant in its first year, 1.842 kWh/Nm3: psa 1.0748 
+    USD/Nm3, crossing with cylinder 9.64, with lox 13.44; equal at p_cyl 
+    6.640, p_lox 0.723, k (lox) 7392
+  k (cylinder) 11035; difference to cylinder -0.4745, to lox -0.1312
+  with this energy, equal to liquid at p_grid 0.2564, r 0.1477, life 6.746; to
+     cylinder at p_grid 0.4549, r 0.3011, life 3.679; variable cost 0.4159
+power of the project, first year: compressor 47.3 kW loaded, z 0.460, x0 
+    0.265, rest 6.54 kW: 1.842 kWh/Nm3; full product z 0.845, rest 7.10 kW, 
+    1.401 kWh/Nm3
+bridge to chapter 43 (psa, liquid, cylinder; USD/Nm3), energy of the first 
+    year kept
+  this chapter: 1.0748, 1.2060, 1.5493
+  project values of stops and diesel: 1.0342, 1.2060, 1.5493
+  cylinder emptied to 14 bar: 1.0349, 1.2064, 1.5913
+  discounted mean demand 19.17 Nm3/h oxygen: 0.9852, 1.1877, 1.5843
+  chapter 43: 0.982, 1.191 (delivered price 1.091), 1.588
+cylinder to 14 bar 6.712 Nm3, 2.8 % less; backup of the design 720 Nm3 = 108 
+    cylinders = 28.8 h of the design-day mean; generator 125 kVA
+fuel of chapter 29: 0.255 L/kWh against 0.293; mean price of electricity 
+    0.0041 USD/kWh lower
+stops 0.43 % and diesel 5 % of the project: psa 0.9056; with the calculated 
+    energy too 1.0342
+plant for 110000 USD in all: psa 0.5277
+liquid without the added road 1.1056 USD/Nm3
+tank rent 0.1538 USD per Nm3 of gas; liquid cheaper than cylinder up to 2206 
+    km, with the rent 1636 km
+cylinders for the stops: 15.3 % of the variable, 4.6 % of the unit cost
+capital and maintenance 60 % of the unit cost; slope to k 9.423e-05
+life 5 years adds 0.2743 USD/Nm3
+half the capacity: psa 0.6624 USD/Nm3
+cylinder price x 0.75 and k x 1.5 together: psa 1.2168, cylinder 1.1853; one 
+    at a time psa 1.2277 against 1.5493, 0.9451 against 1.1853

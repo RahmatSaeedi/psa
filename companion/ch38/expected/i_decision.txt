@@ -1,0 +1,18 @@
+day 1 flow 42.43 u 1.26: 40.36 to 44.49, chance of meeting 63.4 %, undecided
+  energy 1.284 u 0.039: upper 1.348, accept
+  acceptance limit 44.07; flow for 90 %: 45.68
+day 2 flow 42.92 u 0.38: 42.30 to 43.54, chance of meeting 99.3 %, accept
+  energy 1.267 u 0.014: upper 1.290, accept
+  acceptance limit 42.62; flow for 90 %: 43.10
+difference 0.49, u 1.31, ratio 0.37
+weighted 42.88 u 0.36
+u needed to accept day 1: 0.26
+true 42.0: chance of acceptance 5 and 5 %
+true 43.0: chance of acceptance 20 and 84 %
+true 44.0: chance of acceptance 48 and 100 %
+true 45.0: chance of acceptance 77 and 100 %
+beds still 4 K away on day 2: u 0.48, lower bound 42.13
+plant at the limit, one repeat: accepted 9.5 % with k 1.645, 4.9 % with 1.96
+  day 2, lower bound with 1.96: 42.18
+purity as its own clause: 92.85; reading needed 93.25; chance 75 %
+delivery pressure 5.21 bar g, u 0.058: lower bound 5.1, limit 5.0

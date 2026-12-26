@@ -1,0 +1,14 @@
+change              product  air    (% against the design cycle, same beds)
+feed 10 C           -15.4   -8.6  psi   -7.4  e +0.026
+feed 40 C            +7.6   +3.3  psi   +4.1  e +0.009
+Herat                +6.9   +5.2  psi   +1.6  e +0.065
+Kabul               +11.4   +8.7  psi   +2.4  e +0.128
+capacity 0.9         -4.4   -5.4  psi   +1.0  e -0.010
+purity 0.90          +6.0   +0.4  psi   +2.2  e -0.054
+purity 0.945         -4.7   -0.2  psi   -3.0  e +0.048
+recovery 0.413 instead of 0.45: -8.2
+need 33.54; s demand 0.1920, s recovery 0.0998, together 0.2164
+capacity 35.0: ln ratio 0.0426, chance 0.578
+capacity 32.1: ln ratio -0.0430, chance 0.421
+capacity 70.0: ln ratio 0.7358, chance 1.000
+95 %: F 1.428, capacity 47.9, D 0.702

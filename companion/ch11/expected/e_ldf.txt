@@ -1,0 +1,13 @@
+largest gap LDF - exact 0.170 at x 0.012
+x 0.005: exact 0.224 LDF 0.072
+x 0.01: exact 0.309 LDF 0.139
+x 0.02: exact 0.419 LDF 0.259
+x 0.05: exact 0.607 LDF 0.528
+x 0.1: exact 0.770 LDF 0.777
+x 0.1535: exact 0.866 LDF 0.900
+x 0.2: exact 0.915 LDF 0.950
+x 0.3: exact 0.969 LDF 0.989
+LDF t90: x 0.1535; area 1/15 = 0.0667
+k pore only d 0.5 mm: 13.357 1/s; 1/k 0.0749 s
+k pore only d 1.0 mm: 3.339 1/s; 1/k 0.2995 s
+k pore only d 2.0 mm: 0.835 1/s; 1/k 1.1979 s

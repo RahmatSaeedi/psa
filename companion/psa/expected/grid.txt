@@ -1,0 +1,9 @@
+cells  recovery %  product mol/(m2 s)  bed size  steady
+  10      50.94          1.765          10.64    False
+  15      57.48          1.993           9.42    True
+  20      59.40          2.060           9.12    True
+  30      60.69          2.104           8.93    True
+  40      61.15          2.119           8.86    True
+  60      61.24          2.120           8.86    True
+fast grid (20) against 60 cells: recovery -3.0 %, product -2.8 %
+fine grid (40) against 60 cells: recovery -0.2 %, product -0.0 %

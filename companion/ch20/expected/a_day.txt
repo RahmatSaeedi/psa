@@ -1,0 +1,11 @@
+mean 569, largest 687 at 17.3 h, smallest 499 at 3.7 h (L/min)
+volume of the day 819 m3; mean/peak 0.828; peak/mean 1.208
+largest mean over 10 min: 687 L/min
+largest mean over 1 h: 660 L/min
+largest mean over 3 h: 650 L/min
+largest mean over 6 h: 627 L/min
+largest mean over 12 h: 604 L/min
+largest mean over 24 h: 569 L/min
+volume above 650 L/min: 1.39 m3; above 600: 10.80; hours above 600: 5.7
+20 C to 0 C: factor 0.9318; 1 L/min at 20 C = 0.05591 Nm3/h; 1000 L/min = 
+    55.9 Nm3/h

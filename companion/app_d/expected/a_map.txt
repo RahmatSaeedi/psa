@@ -1,0 +1,21 @@
+hoop 37.50 MPa, axial 18.75 MPa
+with the mean diameter: 38.00 and 19.00 MPa
+beside the head, x = 40 mm: decay length 38.4 mm, bending 21.0,
+   outer face 40.0 MPa
+S from strengths: min(173.3, 138.6); used 138 MPa
+E = 1: wall 2.19, +1: 3.19 mm; with 0.5 P 2.189
+E = 0.85: wall 2.58, +1: 3.58 mm; with 0.5 P 2.577
+E = 0.7: wall 3.14, +1: 4.14 mm; with 0.5 P 3.132
+lengths, mm: L1 1420, C1 1910, C2 1910, P1 1337, N1 359, N2 359
+   N3 529, F1 332, F2 332, F3 494, S1 1935, S2 1935
+WPS-01, L1 + C1 + P1: 4.667 m
+line load: L1 300 N/mm, C1 150 N/mm
+whole seam: L1 426 kN, C1 287 kN
+P V = 10 x 481 = 4807 bar litre
+example D 800, t 6, 8 bar: hoop 53.33, axial 26.67 MPa
+366698 cycles a year; girth seams: range 27.6 MPa
+  class 90, C1, both sides: design class 66.7 MPa, 88.90 million, 242.4 years
+  class 71, C2, root fused: design class 52.6 MPa, 27.16 million, 74.1 years
+  class 36, C2, root not fused: design class 26.7 MPa, 1.80 million, 4.9 years
+  design, with the rare loads: C2 74 years; class ratio ^5: 0.306
+  Herat, pressure range x 1.044: C2 59.8 years, root not fused 4.3

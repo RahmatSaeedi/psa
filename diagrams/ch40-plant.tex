@@ -1,0 +1,23 @@
+% Chapter 40, lesson b: the plant right to left, and what is held at each place.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=25mm, minimum height=13mm},
+    hz/.style={font=\footnotesize, text=cInk, align=center, draw=c5, line width=0.5pt, rounded corners=2pt, fill=c5!6, inner sep=3pt}]
+  \node[blk]  (comp) at (128mm,0) {کمپرسور};
+  \node[blk]  (tank) at (96mm,0)  {خشک‌کن و\\مخزن هوا};
+  \node[blkA] (beds) at (64mm,0)  {دو بستر\\زئولیت};
+  \node[blkC] (rec)  at (32mm,0)  {مخزن\\محصول};
+  \node[blk]  (pipe) at (0,0)     {لوله‌کشی\\بیمارستان};
+  \foreach \x/\y in {comp/tank,tank/beds,beds/rec,rec/pipe} {\draw[flow] (\x)--(\y);}
+  \draw[flow] (beds.south)--++(0,-11mm) node[anchor=north, align=center] (w) {گاز پسماند\\به بیرون ساختمان};
+  \node[hz] (h1) at (128mm,22mm) {برق، قطعه گردان\\سطح داغ، صدا};
+  \node[hz] (h2) at (96mm,22mm)  {فشار\\روغن و آب};
+  \node[hz] (h3) at (64mm,22mm)  {نیتروژن جذب‌شده\\شیر خودکار، گرد\\نشت اکسیژن در اتاق};
+  \node[hz] (h4) at (32mm,22mm)  {فشار\\اکسیژن فشرده، آتش};
+  \node[hz] (h5) at (0,22mm)     {قطع اکسیژن\\آتش در بخش};
+  \node[hz] (h6) at (30mm,-21mm) {هوای کم‌اکسیژن\\صدا};
+  \draw[cInkB, line width=0.7pt, dashed] (48mm,-10mm)--(48mm,10mm) node[anchor=south, note] {دیوار اتاق};
+  \foreach \x/\y in {h1/comp,h2/tank,h3/beds,h4/rec,h5/pipe} {\draw[cRule, line width=0.5pt] (\x)--(\y);}
+  \draw[cRule, line width=0.5pt] (h6.east)--(h6.east-|w.west);
+\end{tikzpicture}}
+\end{document}

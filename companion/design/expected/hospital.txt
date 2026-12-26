@@ -1,0 +1,65 @@
+Branch            node    m   mm   first  design  outbreak  (L/min)
+emergency            1   30   22      68      83      83
+theatres             1   30   22      94     115      50
+family               2   40   22      35      43      43
+wards                3   40   28     115     140     456
+high dependency      4   25   22     100     122     122
+intensive care       4   25   35     600     731     731
+
+Farthest outlet, loss from the plant regulator (bar)
+case        ring whole   worst section shut   branch
+first            0.038                0.072   intensive care
+design           0.054                0.102   intensive care
+outbreak         0.078                0.153   wards
+
+pipeline_flow_first                              977 L/min
+pipeline_flow_design                            1191 L/min
+pipeline_flow_outbreak                          1442 L/min
+pipeline_flow_design_nm3h                       66.6 Nm3/h
+pipeline_supply_flow                            1488 L/min
+pipeline_supply_bore_needed                     34.9 mm
+pipeline_loss_gradient                          67.8 Pa/m
+pipeline_loss_normal                           0.038 bar
+pipeline_loss_first                            0.072 bar
+pipeline_loss_design                           0.102 bar
+pipeline_loss_outbreak                         0.153 bar
+pipeline_outlet_pressure_plant                  3.95 bar
+pipeline_outlet_pressure_backup                 3.73 bar
+pipeline_outlet_pressure_outbreak               3.68 bar
+changeover_set_min                             3.952 bar
+changeover_set_max                             4.000 bar
+changeover_time                                  4.9 s
+pipeline_hold_time                              11.1 s
+pipeline_volume                                  447 L
+pipeline_tank_pressure_needed                   5.40 bar
+pipeline_tank_pressure_margin                  -0.58 bar
+pipeline_set_fallback                           3.62 bar
+pipeline_outlet_pressure_fallback               3.37 bar
+manifold_cylinder_gas                          6.712 Nm3
+manifold_cylinder_gas_cold                     6.618 Nm3
+manifold_cylinder_count                          108 
+manifold_gas_total                             724.9 Nm3
+manifold_bank_count                                4 
+manifold_cylinders_connected                      40 
+manifold_cylinders_stored                         68 
+manifold_bank_gas                               67.1 Nm3
+manifold_bank_time_day                          2.69 h
+manifold_bank_time_outbreak                     1.15 h
+manifold_connected_time_day                     10.7 h
+manifold_connected_time_outbreak                 4.6 h
+manifold_total_time_day                         29.0 h
+manifold_total_time_outbreak                    12.4 h
+manifold_total_time_outbreak_one_train          30.9 h
+manifold_refill_time                              72 h
+pipeline_emergency_size                           22 mm
+pipeline_emergency_flow                           83 L/min
+pipeline_theatres_size                            22 mm
+pipeline_theatres_flow                           115 L/min
+pipeline_family_size                              22 mm
+pipeline_family_flow                              43 L/min
+pipeline_wards_size                               28 mm
+pipeline_wards_flow                              140 L/min
+pipeline_high_dependency_size                     22 mm
+pipeline_high_dependency_flow                    122 L/min
+pipeline_intensive_care_size                      35 mm
+pipeline_intensive_care_flow                     731 L/min

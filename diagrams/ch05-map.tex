@@ -1,0 +1,18 @@
+% Chapter 5, map of the lessons.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=26mm, minimum height=13mm}]
+  \node[blk]  (a) at (128mm,0) {قانون اول};
+  \node[blk]  (b) at (96mm,0)  {تراکم\\بی‌دررو};
+  \node[blk]  (c) at (64mm,0)  {آنتالپی و\\جریان پایا};
+  \node[blkA] (d) at (32mm,0)  {توان\\کمپرسور};
+  \node[blkA] (e) at (0,0)     {خنک‌کاری\\میانی};
+  \node[blkC] (f) at (128mm,-24mm) {فشار بخار\\آب};
+  \node[blkC] (g) at (96mm,-24mm)  {رطوبت و\\نقطه شبنم};
+  \node[blkC] (h) at (64mm,-24mm)  {آب در هوای\\فشرده};
+  \node[blkB] (i) at (32mm,-24mm)  {موازنه انرژی\\کمپرسور};
+  \node[blkD] (j) at (0,-24mm)     {هرات و\\کابل};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,f/g,g/h,h/i,i/j} \draw[flow] (\x)--(\y);
+  \draw[flow] (e.south) -- ++(0,-6.5mm) -| (i.north);
+\end{tikzpicture}}
+\end{document}

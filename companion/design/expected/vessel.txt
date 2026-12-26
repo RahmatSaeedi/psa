@@ -1,0 +1,120 @@
+Adsorber vessel, one of four; * = not calculated here
+vessel_design_pressure                            10* bar
+vessel_corrosion_allowance                         1* mm
+vessel_joint_efficiency                         0.85* 
+vessel_allowable_stress                          138* MPa
+vessel_yield                                     260* MPa
+vessel_tensile                                   485* MPa
+vessel_pipe_allowable_stress                     118* MPa
+vessel_port_outer_diameter                     168.3* mm
+vessel_port_wall                               10.97* mm
+vessel_wall                                        8* mm
+vessel_insert_wall                                12* mm
+vessel_insert_size                               360* mm
+vessel_head_plate                                 10* mm
+vessel_head_edge                                  40* mm
+vessel_temperature_max                            90* C
+vessel_temperature_min                           -30* C
+vessel_nozzle_outer_diameter                   114.3* mm
+vessel_nozzle_wall                              8.56* mm
+vessel_port_height                               300* mm
+vessel_nozzle_count                                3* 
+vessel_skirt_wall                                  6* mm
+vessel_base_height                               750* mm
+vessel_anchor_bolts                                8* 
+vessel_strainer_length                           130* mm
+vessel_strainer_length_top                        80* mm
+vessel_ball_low                                   13* mm
+vessel_ball_top                                    6* mm
+vessel_material                      SA-516 grade 70* 
+vessel_wall_needed                             2.579  mm
+vessel_head_needed                             2.568  mm
+vessel_mawp_shell                               26.9  bar
+vessel_mawp_head                                27.2  bar
+vessel_test_pressure                            14.3  bar
+vessel_test_stress                              55.1  MPa
+vessel_test_of_yield                           0.212  
+vessel_crown_area_ratio                         3.08  
+vessel_port_area_ratio                          5.07  
+vessel_pressure_range                          4.886  bar
+vessel_cycles_design                         3666977  
+vessel_hoop_range                              21.25  MPa
+vessel_life_crown                                 28  year
+vessel_life_crown_herat                         22.7  year
+vessel_pressure_range_herat                      5.1  bar
+vessel_life_port                                  85  year
+vessel_life_insert                                46  year
+vessel_life_seams                                 47  year
+vessel_life_closing                               74  year
+vessel_life_skirt                                182  year
+vessel_bed_load                                 32.1  kPa
+vessel_bed_load_force                           9.09  kN
+vessel_bed_drop_down                            13.2  kPa
+vessel_strainer_open_ratio                      2.05  
+vessel_strainer_open_ratio_top                  1.07  
+vessel_nozzle_velocity_blowdown                 33.9  m/s
+vessel_nozzle_velocity_equalise                 33.2  m/s
+vessel_shell_blank                            1910.1  mm
+vessel_head_blank                                782  mm
+vessel_ball_mass                               138.5  kg
+vessel_ball_mass_poured                        124.7  kg
+vessel_top_free_volume                           9.9  L
+vessel_zeolite_space                            1350  mm
+vessel_mass_steel                                372  kg
+vessel_mass_operating                            761  kg
+vessel_mass_test                                 852  kg
+vessel_centre_height                            1340  mm
+vessel_overturning_moment                          4  kN m
+vessel_skirt_stress                             3.91  MPa
+vessel_anchor_pull                              1.92  kN
+vessel_anchor_pull_herat                         3.5  kN
+vessel_weld_metal                               4.46  kg
+vessel_weld_length_pressure                     8.98  m
+
+Weld                       K   range MPa  allowed years
+crown nozzles N1 N2       2.00     42.5          28
+side port N3              2.50     34.0          85
+edge of the insert        1.81     38.5          46
+longitudinal seam         1.81     38.4          47
+girth seams               1.30     27.6         241
+closing seam C2 (class 71)  1.30     27.6          74
+skirt weld (class 71)     1.09     23.1         182
+
+Opening        d   needed  shell  nozzle mm2   ratio
+crown        99.2     221    467     214       3.08
+port        148.4     331   1281     398       5.07
+
+Support with a_e = 0.4 g, and with 0.62 g
+skirt, pressed side              3.91     5.70 MPa
+skirt, pulled side               2.61     4.40 MPa
+anchor bolt                     12.26    22.27 MPa
+on the concrete                  0.13     0.19 MPa
+bending of the base ring        10.23    14.71 MPa
+overturning moment               4.00     6.20 kN m
+
+hot day, Herat: air to the beds 43.2 C, hottest bed 78 C,
+design temperature 90 C
+
+strainer of N1: end plate 26.6 MPa, tube 1.67 MPa
+three 13 mm balls let 2.01 mm pass (alumina 3 mm),
+three 6 mm balls 0.93 mm (zeolite 1.2 mm and more)
+flange bolt at the test pressure: DN 100 3.7 kN, DN 150 6.7 kN
+
+Part                         number     kg
+shell plate                     1     170.3
+heads                           2      59.9
+insert plate, extra metal       1       1.9
+N1 neck and flange              1       6.8
+N2 neck and flange              1       6.8
+N3 neck and flange              1      12.3
+N3 blind flange                 1      11.0
+strainers                       2       2.4
+skirt                           1      64.9
+base ring                       1      35.4
+
+Filling                  litres       kg
+balls, lower head          28.3     39.6
+activated alumina          42.4     36.9
+zeolite                   339.3    214.2
+balls, top                 42.4     59.4
+balls, upper head          28.3     39.6

@@ -1,0 +1,9 @@
+depreciation 10 %, home inflation 5 %, dollar inflation 2 %: real 6.86 %
+30000 dollars today at 70 per dollar: 2100000; after 5 yr in constant afghani
+    2925749 factor 1.3932; after 10 1.9410
+nominal rate in dollars 10.16 %, in afghani 21.18 %; real in afghani 15.41 %
+present value of the year-5 part: dollars 20417.5, afghani 20417.5, constant
+    afghani 20417.5
+the same with real home rate 8 %: 28446
+budget 1 000 000 afghani today buys 14286; in 10 yr, if indexed to home
+    prices, 7360

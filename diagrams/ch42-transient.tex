@@ -1,0 +1,14 @@
+% Chapter 42, lesson j: purity of the tank after a leak starts and after its repair.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=68mm, xmin=0, xmax=360, ymin=89.5, ymax=94.6,
+      xtick={0,60,120,180,240,300,360}, ytick={90,91,92,93,94}, xlabel={زمان (دقیقه)}, ylabel={خلوص مخزن محصول (درصد)}]
+    \addplot[s1] table[col sep=comma, x=t, y=y] {data/ch42-transient.csv};
+    \draw[sLimit] (axis cs:0,90) -- (axis cs:360,90) node[pos=0.5, above, note] {حد تحویل نمونه};
+    \draw[cMuted, line width=0.5pt, dash pattern=on 2pt off 2pt] (axis cs:243.7,89.5) -- (axis cs:243.7,94.6);
+    \node[note, text=cInk, anchor=west] at (axis cs:14,93.6) {آغاز نشت در زمان صفر};
+    \node[note, text=cInk, anchor=east] at (axis cs:241,93.0) {تعمیر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

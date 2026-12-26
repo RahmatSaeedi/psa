@@ -1,0 +1,10 @@
+1 % time (s) of the zeolite bed
+   N    dt = 1.0   0.5     0.25
+  50         -   521.62        -
+ 100    553.78   556.29   557.55
+ 200         -   573.96   575.22
+ 400         -   582.81        -
+successive differences at 0.5 s: 34.7 17.7 8.8; ratios 1.96 2.00
+cells only: 2 t200 - t100 = 591.6; 2 t400 - t200 = 591.6
+step, 100 cells: 1 to 0.5 2.52; 0.5 to 0.25 1.26
+both removed: 594.2

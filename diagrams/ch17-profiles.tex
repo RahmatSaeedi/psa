@@ -1,0 +1,20 @@
+% Chapter 17: nitrogen and temperature along the bed at two moments (companion/ch17/base_cycle.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[name=a, bookplot, width=72mm, height=66mm, xmin=0, xmax=1.2, ymin=0, ymax=100, xtick={0,0.3,0.6,0.9,1.2}, ytick={0,20,40,60,80},
+      xlabel={فاصله از سر خوراک (متر)}, ylabel={نیتروژن در گاز (درصد)}]
+    \addplot[s1] table[col sep=comma, x=z, y=yN] {data/ch17-profile-ads.csv};
+    \addplot[s2] table[col sep=comma, x=z, y=yN] {data/ch17-profile-purge.csv};
+    \node[anchor=north, align=center] at (axis cs:0.45,73) {پایان جذب سطحی}; \node[anchor=south, align=center] at (axis cs:0.45,87) {پایان شست‌وشو};
+  \end{axis}
+  \begin{axis}[at={(82mm,0)}, bookplot, width=72mm, height=66mm, xmin=0, xmax=1.2, ymin=0, ymax=65, xtick={0,0.3,0.6,0.9,1.2}, ytick={0,15,25,40,55},
+      xlabel={فاصله از سر خوراک (متر)}, ylabel={دما (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=z, y=T] {data/ch17-profile-ads.csv};
+    \addplot[s2] table[col sep=comma, x=z, y=T] {data/ch17-profile-purge.csv};
+    \addplot[sLimit] coordinates {(0,25) (1.2,25)};
+    \node[anchor=south, align=center] at (axis cs:0.42,33) {پایان جذب سطحی}; \node[anchor=north, align=center] at (axis cs:0.42,15) {پایان شست‌وشو};
+    \node[anchor=south west, text=cInkB] at (axis cs:0.86,18) {هوای ورودی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

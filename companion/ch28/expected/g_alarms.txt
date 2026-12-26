@@ -1,0 +1,12 @@
+4-20 mA, range 0 to 100 %: 18.88 mA = 93.0 %; 4.0 mA = 0 %
+distance to limit 1.667 s; p(one reading low) = 0.0478
+expected alarms per day, one reading: 3932
+expected alarms per day, five in a row: 0.021
+one simulated day: band 0, 1 in a row: 3839 alarms
+one simulated day: band 0.6, 1 in a row: 3582 alarms
+one simulated day: band 0, 5 in a row: 0 alarms
+one simulated day: band 0.6, 5 in a row: 0 alarms
+p(reading above 90.6) = 0.3694; alarms per day with band 3656
+noise of time constant 10 s, five in a row, 100 days: 251 per day
+operator load, one alarm per 10 min, 4 min each: 0.4
+operator load, 10 alarms in 10 min, 4 min each: 4.0

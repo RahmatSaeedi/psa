@@ -1,0 +1,16 @@
+% Chapter 28: years between events
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=112mm, height=74mm, xbar, bar width=5.5mm, xmode=log, log origin=infty, xmin=3, xmax=2500, ymin=0.4, ymax=5.6,
+     ymajorgrids=false, xmajorgrids=true, xtick={10,100,1000}, xticklabels={10,100,1000}, ytick=\empty,
+     xlabel={میانگین فاصله دو رخداد (سال، مقیاس لگاریتمی)}, nodes near coords={}]
+    \addplot[draw=c1, fill=c1!30] coordinates {(9.0,5) (23.5,4) (58.1,3) (281.7,2) (762.6,1)};
+    \addplot[sharp plot, only marks, mark=*, mark size=2.6pt, color=c4] coordinates {(19.0,4) (36.7,3) (73.8,2) (88.4,1)};
+    \foreach \x/\y/\n in {19.0/4/19, 36.7/3/37, 73.8/2/74, 88.4/1/88} \edef\temp{\noexpand\node[anchor=east, xshift=-1mm] at (axis cs:\x,\y) {$\n$};}\temp;
+    \foreach \x/\y/\n in {9.0/5/9, 23.5/4/23, 58.1/3/58, 281.7/2/282, 762.6/1/763} \edef\temp{\noexpand\node[anchor=west] at (axis cs:\x,\y) {$\n$};}\temp;
+  \end{axis}
+  \foreach \y/\t in {5/{سنجنده مشترک، آزمون سالانه}, 4/{ایمنی جدا، آزمون سالانه}, 3/{ایمنی جدا، دو سنجنده، سالانه}, 2/{ایمنی جدا، آزمون ماهانه}, 1/{ایمنی جدا، دو سنجنده، ماهانه}}
+    \node[anchor=west, note] at (98mm,{(\y-0.4)*11.5mm-1mm}) {\t};
+\end{tikzpicture}}
+\end{document}

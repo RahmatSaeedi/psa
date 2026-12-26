@@ -1,0 +1,7 @@
+slope 0.98105; x = 92.0440 %
+only nitrogen (shift): 90.30; only span gas (ratio): 92.053
+only span gas (shift): 92.10
+calibration in air alone as span (20.95 reads 20.85), ratio: 91.02
+with +/-0.1 on the air reading: +0.87 points per 0.2; 0.1 -> 0.43
+drift in six months 1.44, per month 0.24; 0.3 allowed: 5.4 weeks
+raw 90.0 means 91.43 %

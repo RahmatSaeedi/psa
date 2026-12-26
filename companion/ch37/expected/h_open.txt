@@ -1,0 +1,16 @@
+area 19.63 cm2; one end, by diffusion 0.018 g/h; two ends of an empty vessel
+    0.58 m/s, 24.5 g/h; ratio 1388
+draught 0.40 Pa; through 1.2 m of bed 5.06e-05 m/s, 0.51 g/h; ratio 29; wind
+    of 2 m/s: 2.4 Pa = 6 times the draught
+60 h: 1.1 g and 31 g; bed 214 kg, 0.1 % = 214 g after 505 and 17 days
+no zeolite: 1.0 bar abs at 30 C -> 0.852 bar at -15 C; least filling pressure
+    for 0.95 bar at -15 C 1.116 bar abs at 30 C
+with zeolite (vessel of Ch 34): 1.12 bar at 30 C -> 0.24 bar at -15 C; least
+    filling pressure 3.3 bar abs, at 42 C 4.2 bar; 1.1 bar at 20 C -> 0.40 bar
+    at -10 C
+by hand: at 1.12 bar and 30 C 63 mol in the gas, 808 mol on the zeolite (93
+    %); b grows 5.13 times down to -15 C; with an unchanged loading 0.22 bar
+the same vessel, closed at 25 C to keep 1.10 bar at -15 C (rule of Ch 34):
+    3.26 bar; published by Ch 34 3.26
+blow with N2 at 1 bar, service O2 at 5 bar, same molar flow: C 4.38; least
+    flow ratio 0.48

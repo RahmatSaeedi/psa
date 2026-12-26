@@ -1,0 +1,37 @@
+% Chapter 31, lesson i: three shape faults that move the hoop force away from the wall (exaggerated).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % right: out of round
+  \begin{scope}[shift={(104,0)}]
+    \draw[sInk] (0,0) ellipse (19 and 13);
+    \draw[cInkB, line width=.6pt, densely dashed] (0,0) circle (16);
+    \draw[dimline] (-19,0)--(19,0) node[pos=.27, above] {$D_{\max}$};
+    \draw[dimline] (0,-13)--(0,13) node[pos=.75, right] {$D_{\min}$};
+    \node[note] at (0,-24) {ناگردی:\\فاصله حداکثر $o/4$ از دایره};
+  \end{scope}
+  % middle: offset edges
+  \begin{scope}[shift={(52,0)}]
+    \fill[cFill, draw=cInkB, line width=.6pt] (-17,-2) rectangle (0,4);
+    \fill[cFill, draw=cInkB, line width=.6pt] (0,-4) rectangle (17,2);
+    \fill[c5!45] (-1.4,-4)--(-.8,4)--(.8,4)--(1.4,-4)--cycle;
+    \draw[cInkB, line width=.5pt, densely dashed] (-17,1)--(12,1) (-6,-1)--(17,-1);
+    \draw[flow, draw=c1] (-17,1)--(-23,1); \draw[flow, draw=c1] (17,-1)--(23,-1);
+    \draw[cInkB, line width=.4pt] (12,5)--(12,1); \draw[cInkB, line width=.4pt] (12,-5)--(12,-1);
+    \draw[-{Stealth[length=1.4mm]}, cInkB, line width=.4pt] (9.5,6)--(9.5,1); \draw[-{Stealth[length=1.4mm]}, cInkB, line width=.4pt] (9.5,-6)--(9.5,-1);
+    \node[anchor=south] at (9.5,6) {$e_o$};
+    \node[anchor=south, text=cInk] at (-15,5) {$\sigma_h\,t_c$};
+    \node[note] at (0,-24) {ناهم‌ترازی:\\دو لبه به اندازه $e_o$ جابه‌جا};
+  \end{scope}
+  % left: peaked seam
+  \begin{scope}[shift={(0,-2)}]
+    \fill[cFill, draw=cInkB, line width=.6pt] (-18,-3)--(0,4)--(18,-3)--(18,1.4)--(0,8.4)--(-18,1.4)--cycle;
+    \fill[c5!45] (-1.2,3.6)--(0,4)--(1.2,3.6)--(1.2,8)--(0,8.4)--(-1.2,8)--cycle;
+    \draw[cInkB, line width=.6pt, densely dashed] (-18,-.8)--(18,-.8);
+    \draw[flow, draw=c1] (-18,-.8)--(-24,-.8); \draw[flow, draw=c1] (18,-.8)--(24,-.8);
+    \draw[dimline] (0,-.8)--(0,6.2); \node[anchor=west, fill=white, inner sep=.8pt] at (1.6,1.4) {$w_0$};
+    \node[anchor=south, text=cInk] at (-19,4) {$\sigma_h\,t_c$};
+    \node[note] at (0,-22) {نوک‌تیزی درز:\\نوک به اندازه $w_0$ بیرون زده};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

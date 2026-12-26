@@ -1,0 +1,8 @@
+1: F 123.3, W 113.3, y_W 0.1459; open flow 148.0 Nm3/h, 24.56 m3/h, bore 37.7
+   DN 40, 5.19 m/s
+2: P 40.5, Q 24.22, S 47.2, I 68.1 A; naive 58.5
+3: held 4.167 Nm3, V 5.95 m3
+ex 2: out 80.92 in 78.34 Nm3/h
+ex 3: gap 8 s, deficit 0.831 Nm3, V 3.22 m3
+ex 4: cycle 50 s, per year 630720; deficit 0.371, V 1.44 m3
+ex 8: cards 3, 3, 2, 1

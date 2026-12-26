@@ -1,0 +1,13 @@
+1 mol/s = 80.69 Nm3/h; 1 Nm3/h = 0.012393 mol/s
+1 mol/s at 20 C, 1 atm: 86.60 m3/h; at 15 C 85.12; at 35 C and 5 bar gauge: 
+    15.34 m3/h
+T ratios: 0/20 C 0.9318, 0/35 C 0.8864; P ratio offer A 5.9346
+0 C, 1 bar (100 kPa): molar volume 22.711 L/mol, 1.32 % more
+offer A: printed 12; 63.13 Nm3/h of gas; O2 58.71 Nm3/h = 0.7276 mol/s
+offer A, if 5 bar is absolute: printed 12; 52.49 Nm3/h of gas; O2 48.82 Nm3/h 
+    = 0.6050 mol/s
+offer B: printed 60; 55.91 Nm3/h of gas; O2 51.99 Nm3/h = 0.6444 mol/s
+offer C: printed 54; 54.00 Nm3/h of gas; O2 51.70 Nm3/h = 0.6407 mol/s
+offer C with 99.5 % oxygen: 53.73 Nm3/h of O2
+10 L/min at 20 C, 1 atm = 0.60 m3/h = 0.00693 mol/s = 9.32 NL/min
+offer B in kg/h: 80.4

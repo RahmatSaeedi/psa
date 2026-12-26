@@ -1,0 +1,13 @@
+% Chapter 16, lesson g: exact front and the simulator with 16 cells
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=74mm, xmin=80, xmax=320, ymin=0, ymax=1.08, ytick={0,0.25,0.5,0.75,1},
+      xlabel={زمان از ورود نیتروژن (ثانیه)}, ylabel={نسبت غلظت خروجی به ورودی، $C$}]
+    \addplot[s1, restrict x to domain=80:320] table[col sep=comma, x=t, y=exact] {data/ch16-exact.csv};
+    \addplot[only marks, mark=o, mark size=2.2pt, color=cInk, restrict x to domain=80:320] table[col sep=comma, x=t, y=lim] {data/ch16-points.csv};
+    \addplot[only marks, mark=square, mark size=2pt, color=c2, restrict x to domain=80:320] table[col sep=comma, x=t, y=up] {data/ch16-points.csv};
+    \legend{جواب دقیق,با شیب محدودشده,روش بالادست}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 3, lesson g: kindling chain, heat released by each layer (10 % passes on).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=31mm, minimum height=15mm}]
+  \node[blk]     (a) at (114mm,0) {گاز محبوس داغ\\$30\ \mathrm{J}$};
+  \node[blkB]    (b) at (66mm,0)  {$10$ میلی‌گرم گریس\\$434\ \mathrm{J}$};
+  \node[blkWarn] (c) at (8mm,17mm) {$41$ میلی‌گرم آلومینیم\\$1270\ \mathrm{J}$};
+  \node[blkA]    (d) at (8mm,-17mm){$64$ میلی‌گرم مس\\$158\ \mathrm{J}$};
+  \draw[flow] (a)--node[above, note]{لازم: $4\ \mathrm{J}$}(b);
+  \draw[flow] (b)--node[above, note, sloped=false, xshift=5mm, yshift=1mm]{$43\ \mathrm{J}$}(c);
+  \draw[flow] (b)--node[below, note, xshift=5mm, yshift=-1mm]{$43\ \mathrm{J}$}(d);
+  \node[note] at (8mm,31mm) {جرم ذوب‌شده در هر گام بیشتر می‌شود};
+  \node[note] at (8mm,-31mm) {جرم ذوب‌شده در هر گام کمتر می‌شود};
+\end{tikzpicture}}
+\end{document}

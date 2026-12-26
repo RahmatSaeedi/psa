@@ -1,0 +1,20 @@
+% Chapter 44, lesson i: the numbers that cross the borders between four people.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=32mm, minimum height=14mm}]
+  \node[blkA] (n) at (100mm,48mm) {نیلوفر\\بیمارستان و لوله‌کشی};
+  \node[blkB] (m) at (0,48mm)     {مهتاب\\فرایند و زئولیت};
+  \node[blkC] (e) at (0,0)        {ابراهیم\\مخزن و کمپرسور};
+  \node[blkD] (s) at (100mm,0)    {سامیار\\شیر، کنترل، برق};
+  \begin{scope}[<->, line width=0.8pt, draw=cInk]
+    \draw (n)--node[above, note, yshift=0.5mm]{تقاضا، خلوص}(m);
+    \draw (m)--node[left, note, align=center]{فشار،\\تعداد چرخه،\\جرم بستر}(e);
+    \draw (e)--node[below, note, yshift=-0.5mm]{توان موتور، جریان راه‌اندازی}(s);
+    \draw (s)--node[right, note, align=center]{مقدار تنظیم هشدار،\\برق اضطراری}(n);
+    \draw (m)--(s);
+    \draw (n)--(e);
+  \end{scope}
+  \node[note, fill=white] at (26mm,35.5mm) {زمان مرحله‌ها};
+  \node[note, fill=white] at (74mm,35.5mm) {فشار تحویل};
+\end{tikzpicture}}
+\end{document}

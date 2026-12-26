@@ -1,0 +1,6 @@
+offer A: 93.18 Nm3/h, O2 0.8999, pure O2 83.848 Nm3/h, electricity 92.022 kW
+  steps 0.8000, 0.8602, 0.9202, 0.9876, 1.0975
+offer B: 0.95 -> 1.0215 kWh/Nm3 O2; ratio A/B 1.0744; printed ratio 0.8421
+same oxygen 80 Nm3/h O2, 8000 h: A 702.4, B 653.8, difference 48.6 MWh
+A feed 1000 m3/h at 20 C: recovery 0.4296
+availability: 240 h down of 8760: 0.9726

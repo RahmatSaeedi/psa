@@ -1,0 +1,27 @@
+887 editions published, 14 withdrawn without a usable date and left out
+873 editions of 4 committees published 2000-2026, 377 ended
+age  0- 3:  16 ended / 2494.6 years = 0.0064 /y; in a year  0.6 %
+age  3- 6:  52 ended / 2119.0 years = 0.0245 /y; in a year  2.4 %
+age  6- 9: 131 ended / 1570.8 years = 0.0834 /y; in a year  8.0 %
+age  9-12:  83 ended /  987.5 years = 0.0841 /y; in a year  8.1 %
+age 12-16:  64 ended /  792.1 years = 0.0808 /y; in a year  7.8 %
+age 16-27:  31 ended /  700.7 years = 0.0442 /y; in a year  4.3 %
+one rate for all ages: 0.0435 /y
+still current at age  3: bands 0.981, Kaplan-Meier 0.981, one rate 0.878
+still current at age  6: bands 0.911, Kaplan-Meier 0.910, one rate 0.770
+still current at age  9: bands 0.710, Kaplan-Meier 0.709, one rate 0.676
+still current at age 12: bands 0.551, Kaplan-Meier 0.554, one rate 0.593
+still current at age 16: bands 0.399, Kaplan-Meier 0.404, one rate 0.498
+with amendments counted as a change too:
+age  0- 3:  38 changes / 2494.6 years = 0.0152 /y
+age  3- 6:  94 changes / 2119.0 years = 0.0444 /y
+age  6- 9: 150 changes / 1570.8 years = 0.0955 /y
+age  9-12:  90 changes /  987.5 years = 0.0911 /y
+age 12-16:  65 changes /  792.1 years = 0.0821 /y
+age 16-27:  32 changes /  700.7 years = 0.0457 /y
+interval for 5 %: age 0-3: 8.00 y
+interval for 5 %: age 3-6: 2.09 y
+interval for 5 %: age 6-9: 0.62 y
+interval for 5 %: age 9-12: 0.61 y
+interval for 5 %: age 12-16: 0.63 y
+interval for 5 %: age 16-27: 1.16 y

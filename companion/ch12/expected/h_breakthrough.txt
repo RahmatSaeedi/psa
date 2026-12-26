@@ -1,0 +1,30 @@
+t_st 30.58 s; t_b (y_N = 0.01) 28.02 s; difference 2.57 s
+  theta there 0.00704, X = 0.01281
+outlet N2 at 30 s: 0.476 (numerical 0.469); at 29 s 0.195; at 28 s 0.0093
+  k = 0.35: t_b 25.45, y at 30 s 0.531
+  k = 0.5: t_b 26.99, y at 30 s 0.509
+  k = 1.4: t_b 29.30, y at 30 s 0.328
+  k = 2.8: t_b 29.94, y at 30 s 0.025
+length of unused bed 0.084 m; used share 91.6 %; usable loading 1.71 of 1.87 
+    mol/kg
+length  t_st   t_b   share unused
+ 0.10   3.06   0.49   83.9 %
+ 0.25   7.65   5.08   33.6 %
+ 0.50  15.29  12.73   16.8 %
+ 1.00  30.58  28.02    8.4 %
+ 2.00  61.17  58.60    4.2 %
+bed for 30 s: 1.065 m; 10 s: 0.411; 3 s: 0.182; 0.3 s: 0.094 m; without zone 
+    0.981 0.327 0.098 0.0098
+zeolite per m2: 671 kg; 0.3 s 59 kg, without zone 6.2
+regenerated bed, working capacity 0.6616: speed 82.8 mm/s, t_st 12.1 s
+O2 out up to t_b 849 mol/m2 at 30.32 mol/(m2 s)
+mean N2 of all gas out until 30 s: 0.0161; until t_b 0.00007
+outlet N2 at 31, 32 s: 0.626, 0.699; mean until then 0.0401, 0.0697
+mean until 30 s by hand: xi 0.460, area 0.3668 s, mean 0.0155
+mean until 31 s by hand: xi 0.688, area 0.9494 s, mean 0.0389
+mean until 32 s by hand: xi 0.824, area 1.7116 s, mean 0.0680
+velocity 5 % higher: t_st 29.13, t_b 26.56 s, y at 28 s 0.340
+closed at 26 s: y 0.00000; with 5 % more flow 0.00094; with k halved 0.029
+area of 1 - c_out/c_F: 30.09 s
+loading from the area of the curve: with the flow out 1.870, with y only 
+    1.838, true 1.870 mol/kg

@@ -1,0 +1,6 @@
+5 bar gauge = 6.013 bar absolute at sea level, 5.901 in Herat, 5.816 in Kabul
+gauge 1 -> 2 bar: absolute ratio 1.497; 5 -> 10 bar: 1.831
+gauge 5 taken as absolute: ratio 0.831, amount 16.9 % too small
+cover of 0.5 m diameter: area 0.1963 m2; force at 5 bar gauge 98.2 kN = weight
+     of 10011 kg
+0.4 bar absolute = -0.613 bar gauge

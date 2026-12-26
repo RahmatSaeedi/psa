@@ -1,0 +1,8 @@
+investment: basement 37200, yard 64500, difference 27300 USD
+fans: basement 3313, yard 644 USD a year
+a year: basement 7102, yard 7213, difference 111 USD
+basement with the second fan 7713, yard minus this -500 USD
+oxygen of a year 155278 Nm3; difference 0.0007 USD/Nm3
+house price of equal cost 776 USD/m2
+at a rate of 3 %: factor 0.0672, difference -834 USD a year
+room for the difference 0.26 USD/Nm3 x 155278 = 40372 USD a year

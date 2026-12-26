@@ -1,0 +1,14 @@
+li100, 303 K: 40 N2 points to 24.5 bar, 28 O2 points 2.48 to 24.0 bar
+N2 one site  qmax 3.8782  b 0.3170  rms 0.0640
+O2 one site  qmax 5.1227  b 0.03485  rms 0.0161
+N2 two sites m 1.6617 b 0.8506; m 2.6282 b 0.1167  rms 0.0207
+shared sites m1 2.7800 m2 2.1817; N2 b1 0.5223 b2 0.03410;
+             O2 b 0.03659; rms N2 0.0266, O2 0.0172
+point: P 4.0 bar, y 0.818: pN 3.272, pO 0.728 bar
+Phi N2 at pN: 2.7599; Phi O2 at pO: 0.1284
+  Phi at   1.0 bar: N2 1.068  O2 0.175
+  Phi at   2.0 bar: N2 1.904  O2 0.345
+  Phi at   4.0 bar: N2 3.176  O2 0.669
+  Phi at   8.0 bar: N2 4.898  O2 1.260
+  Phi at  16.0 bar: N2 6.995  O2 2.270
+  Phi at  24.0 bar: N2 8.349  O2 3.114

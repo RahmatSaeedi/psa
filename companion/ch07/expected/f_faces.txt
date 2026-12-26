@@ -1,0 +1,4 @@
+50 cells, 5 s: central min 0.000, max 1.246; upwind min 7.0e-06, max 1.000
+upwind: dc/dt x dz/v for cells 1,0,0,0 = 0.00 1.00 0.00 0.00
+central: dc/dt x dz/v for cells 1,0,0,0 = 0.50 0.50 0.00 0.00
+upwind = central + diffusion, largest difference: 6.4e-16

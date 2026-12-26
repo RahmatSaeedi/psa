@@ -1,0 +1,18 @@
+% Chapter 37, lesson b: forces on the skid at the start of tipping.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[pattern=north east lines, pattern color=cRule] (-12mm,-5mm) rectangle (62mm,0); \draw[cInk, line width=0.9pt] (-12mm,0)--(62mm,0);
+  \draw[cInkB, fill=cFill, line width=0.8pt] (0,0) rectangle (40mm,5mm);
+  \draw[c1, fill=c1!9, line width=0.8pt, rounded corners=5mm] (9mm,5mm) rectangle (31mm,98mm);
+  \fill[cInk] (20mm,70mm) circle (1.1mm);
+  \draw[flow, line width=1.3pt, draw=c5] (20mm,70mm)--(-14mm,70mm); \node[anchor=south] at (-8mm,71mm) {\mbox{$F_h=k_hF_g$}};
+  \draw[flow, line width=1.3pt] (20mm,70mm)--(20mm,42mm); \node[anchor=west] at (21mm,48mm) {$F_g$};
+  \fill[c2] (0,0) circle (1.3mm); \node[anchor=east, align=right] at (-3mm,8mm) {لبه‌ای که\\روی کف می‌ماند};
+  \draw[flow, line width=1.3pt, draw=c4] (37.5mm,5mm)--(37.5mm,-16mm); \node[anchor=west] at (39mm,-12mm) {کشش پیچ $F_b$};
+  \draw[dimline] (52mm,0)--(52mm,70mm); \draw[cRule] (22mm,70mm)--(54mm,70mm); \node[anchor=west] at (53mm,35mm) {$h_g$};
+  \draw[dimline] (0,-20mm)--(20mm,-20mm); \node[anchor=north] at (10mm,-20.5mm) {$b/2$};
+  \draw[dimline] (0,-28mm)--(37.5mm,-28mm); \node[anchor=north] at (18.7mm,-28.5mm) {$d$};
+  \draw[cRule] (0,-2mm)--(0,-30mm) (20mm,-6mm)--(20mm,-21mm) (37.5mm,-17mm)--(37.5mm,-30mm);
+\end{tikzpicture}}
+\end{document}

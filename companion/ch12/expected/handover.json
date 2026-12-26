@@ -1,0 +1,50 @@
+{
+  "column_front_speed": {
+    "value": 0.0327,
+    "unit": "m/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "N2 front in the clean test column, feed air, 6.40 atm, 23 C",
+    "source": "companion/ch12/bed_waves.py"
+  },
+  "column_stoichiometric_time": {
+    "value": 30.58388,
+    "unit": "s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "test column, clean bed full of O2, isothermal",
+    "source": "companion/ch12/bed_waves.py"
+  },
+  "column_breakthrough_time": {
+    "value": 28.01749,
+    "unit": "s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same column, outlet N2 1 mol per cent, k = 0.7 1/s, no dispersion, isothermal",
+    "source": "companion/ch12/bed_waves.py"
+  },
+  "column_unused_length": {
+    "value": 0.08391,
+    "unit": "m",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same column and limit",
+    "source": "companion/ch12/bed_waves.py"
+  },
+  "column_zone_length": {
+    "value": 0.18219,
+    "unit": "m",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "loading from 5 to 95 per cent of the feed loading",
+    "source": "companion/ch12/bed_waves.py"
+  },
+  "column_outlet_velocity": {
+    "value": 0.11506,
+    "unit": "m/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "superficial velocity of O2 ahead of the front",
+    "source": "companion/ch12/bed_waves.py"
+  }
+}

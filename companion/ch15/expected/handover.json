@@ -1,0 +1,34 @@
+{
+  "recovery_ceiling_no_purge": {
+    "value": 0.6997,
+    "unit": "",
+    "note": "LiLSX, air at 6.40 atm total to 0.8 atm N2 + 0.2 atm O2, 93 % product, equilibrium, no purge; N2/O2 selectivity 11.3 at 23 C from pure-gas isotherms; with 5.1 the same calculation gives 0.56",
+    "tag": "computed",
+    "source": "companion/ch15/metrics.py",
+    "retrieved": "2026-12-24"
+  },
+  "void_oxygen_loss_share": {
+    "value": 0.1931,
+    "unit": "",
+    "note": "share of the feed oxygen lost with the gas in the voids, same cycle, same selectivity 11.3 (nearly the same at 5.1)",
+    "tag": "computed",
+    "source": "companion/ch15/metrics.py",
+    "retrieved": "2026-12-24"
+  },
+  "molar_density_reference": {
+    "value": 44.615,
+    "unit": "mol/m3",
+    "note": "ideal gas at 0 C and 101.325 kPa",
+    "tag": "computed",
+    "source": "companion/ch15/metrics.py",
+    "retrieved": "2026-12-24"
+  },
+  "specific_energy_example": {
+    "value": 1.313,
+    "unit": "kWh/Nm3",
+    "note": "of 93 % product; ratio 6.4, overall efficiency 0.65, recovery 0.40, auxiliaries 0.05: assumed inputs",
+    "tag": "computed",
+    "source": "companion/ch15/metrics.py",
+    "retrieved": "2026-12-24"
+  }
+}

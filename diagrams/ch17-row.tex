@@ -1,0 +1,26 @@
+% Chapter 17: two beds as one row of cells, and the exchange.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \i/\c in {0/60,1/55,2/46,3/30,4/14,5/6} \draw[cInkB, fill=c1!\c] (\i*10mm,0) rectangle +(10mm,13mm);
+  \foreach \i/\c in {0/5,1/7,2/10,3/16,4/24,5/34} \draw[cInkB, fill=c2!\c] (66mm+\i*10mm,0) rectangle +(10mm,13mm);
+  \draw[c3, line width=2pt] (63mm,-3mm)--(63mm,16mm); \draw[cInkB] (60mm,6.5mm)--(66mm,6.5mm);
+  \node[anchor=south, align=center] at (63mm,26mm) {شیر میان دو\\سر محصول};
+  \draw[decorate, decoration={brace, amplitude=2mm}] (0,15mm)--(60mm,15mm) node[midway, above=2mm] {بستر الف: خوراک می‌گیرد};
+  \draw[decorate, decoration={brace, amplitude=2mm}] (66mm,15mm)--(126mm,15mm) node[midway, above=2mm] {بستر ب: احیا می‌شود};
+  \draw[flow] (-13mm,6.5mm)--(-1mm,6.5mm); \node[anchor=south] at (-9mm,8mm) {هوا};
+  \draw[flow] (127mm,6.5mm)--(139mm,6.5mm); \node[anchor=south] at (135mm,8mm) {پسماند};
+  % exchange
+  \draw[flowinfo] (113mm,-3mm) to[bend left=22] (13mm,-3mm); \draw[flowinfo] (13mm,-3mm) to[bend right=22] (113mm,-3mm);
+  \node[fill=white, align=center] at (63mm,-15mm) {جابه‌جایی $S$: خواندن ردیف از انتها به آغاز};
+  % after
+  \begin{scope}[yshift=-40mm]
+  \foreach \i/\c in {0/34,1/24,2/16,3/10,4/7,5/5} \draw[cInkB, fill=c2!\c] (\i*10mm,0) rectangle +(10mm,13mm);
+  \foreach \i/\c in {0/6,1/14,2/30,3/46,4/55,5/60} \draw[cInkB, fill=c1!\c] (66mm+\i*10mm,0) rectangle +(10mm,13mm);
+  \draw[c3, line width=2pt] (63mm,-3mm)--(63mm,16mm); \draw[cInkB] (60mm,6.5mm)--(66mm,6.5mm);
+  \draw[flow] (-13mm,6.5mm)--(-1mm,6.5mm); \node[anchor=south] at (-9mm,8mm) {هوا};
+  \draw[flow] (127mm,6.5mm)--(139mm,6.5mm); \node[anchor=south] at (135mm,8mm) {پسماند};
+  \node at (30mm,-5mm) {بستر ب، اکنون در جای الف}; \node at (97mm,-5mm) {بستر الف، اکنون در جای ب};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

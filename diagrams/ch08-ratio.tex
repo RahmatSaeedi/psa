@@ -1,0 +1,16 @@
+% Chapter 8: two factors of the selectivity
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[->, cInkB, line width=0.6pt] (0,0)--(0,58mm) node[above, text=cInkB] {انرژی};
+  \draw[->, cInkB, line width=0.6pt] (0,0)--(116mm,0) node[right, text=cInkB, align=center] {جهت و\\مکان مولکول};
+  \draw[cInk, line width=1pt] (8mm,52mm)--(112mm,52mm); \node[anchor=south] at (60mm,52mm) {مولکول آزاد در گاز};
+  % parabolic wells: narrow for N2, wide for O2
+  \draw[c1, line width=1.3pt, domain=-13:13, samples=40, smooth, variable=\x] plot ({86mm+\x mm},{4mm+0.284*\x*\x*1mm});
+  \draw[c5, line width=1.3pt, domain=-26:26, samples=40, smooth, variable=\x] plot ({32mm+\x mm},{23mm+0.043*\x*\x*1mm});
+  \draw[dimline] (86mm,4mm)--(86mm,52mm) node[pos=0.5, left, fill=white, inner sep=1.5pt, xshift=-12mm] {$23.6\ \mathrm{kJ/mol}$};
+  \draw[dimline] (32mm,23mm)--(32mm,52mm) node[pos=0.75, right] {$14.1\ \mathrm{kJ/mol}$};
+  \node[align=center] at (86mm,-6mm) {نیتروژن: عمق بیشتر،\\جهت‌های مجاز کمتر};
+  \node[align=center] at (32mm,-6mm) {اکسیژن: عمق کمتر،\\جهت‌های مجاز بیشتر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 36, lesson i: every part is right, the chain is wrong.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=36mm, minimum height=15mm}]
+  \node[blk]  (a) at (110mm,0) {فشار واقعی در لوله\\ \mbox{$6.0\ \mathrm{bar}$}};
+  \node[blkA] (b) at (55mm,0)  {فرستنده فشار\\بازه ۰ تا ۱۰ بار};
+  \node[blkB] (c) at (0,0)     {کنترل‌کننده\\بازه ۰ تا ۱۶ بار};
+  \node[blkWarn] (d) at (0,-30mm) {نمایش روی صفحه\\ \mbox{$9.6\ \mathrm{bar}$}};
+  \draw[flow] (a)--(b); \draw[flow] (b)-- node[above=1pt] {$13.6\ \mathrm{mA}$} (c); \draw[flow] (c)--(d);
+  \draw[boundary] (34mm,-10mm) rectangle (76mm,10mm); \node[note, anchor=north] at (55mm,-11mm) {آزمون فرستنده: درست};
+  \draw[boundary] (-21mm,-10mm) rectangle (21mm,10mm); \node[note, anchor=south] at (0,11mm) {آزمون کنترل‌کننده: درست};
+  \draw[flowinfo, draw=c5] (110mm,-8mm) |- (18.5mm,-30mm);
+  \node[anchor=south, text=cInk] at (70mm,-29.5mm) {آزمون حلقه: نادرست};
+\end{tikzpicture}}
+\end{document}

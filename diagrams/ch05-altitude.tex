@@ -1,0 +1,16 @@
+% Chapter 5, lesson j: the same compressor at three heights.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ybar, width=130mm, height=74mm, bar width=9mm, xmin=-0.6, xmax=2.6, ymin=0, ymax=128,
+      xtick={0,1,2}, xticklabels={سالن آزمون,هرات,کابل}, ytick={0,25,50,75,100}, enlarge x limits=false,
+      ylabel={درصد مقدار در سالن آزمون}, nodes near coords={\pgfmathprintnumber[fixed, precision=0]{\pgfplotspointmeta}},
+      every node near coord/.append style={font=\footnotesize, text=cInk}, legend image code/.code={
+        \draw[#1] (0,-1mm) rectangle (4mm,1.6mm);}]
+    \addplot[draw=c1, fill=c1!35] table[col sep=comma, x=k, y=flow] {data/ch05-bars.csv};
+    \addplot[draw=c2, fill=c2!35] table[col sep=comma, x=k, y=power] {data/ch05-bars.csv};
+    \addplot[draw=c3, fill=c3!55] table[col sep=comma, x=k, y=energy] {data/ch05-bars.csv};
+    \legend{دبی مولی هوا, توان محور, کار هر مول}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

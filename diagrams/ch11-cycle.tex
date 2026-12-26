@@ -1,0 +1,14 @@
+% Chapter 11, lesson g: fraction of the equilibrium swing in a cycle of equal steps.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=78mm, xmode=log, xmin=0.001, xmax=1, ymin=0, ymax=1.05,
+      xtick={0.001,0.01,0.1,1}, xticklabels={0.001,0.01,0.1,1}, ytick={0,0.25,0.5,0.75,1}, yticklabels={0,0.25,0.5,0.75,1},
+      xlabel={زمان بی‌بعد هر مرحله $t^*=D_{\mathrm{app}}\,t/r_p^2$}, ylabel={کسر به‌کاررفته از ظرفیت کاری}]
+    \addplot[s1] table[col sep=comma, x=x, y=exact] {data/ch11-cycle.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=ldf] {data/ch11-cycle.csv};
+    \node[anchor=south east] at (axis cs:0.011,0.28) {پخش در کره};
+    \node[anchor=west] at (axis cs:0.035,0.19) {نیروی محرک خطی: $\tanh(k\,t/2)$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

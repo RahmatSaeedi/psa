@@ -1,0 +1,40 @@
+Herat line: ratio 9.32; one stage 7.21 % per bar, isothermal 5.33; per 2 psi 
+    0.99 and 0.74 %
+100 psig at the sea: ratio 7.80; one stage 8.14 % per bar, isothermal 6.15; 
+    per 2 psi 1.12 and 0.85 %
+dryer drop, same type and size 1115 m3/h: 28 mbar; the 486 one 145 mbar
+cooler and separator: new 0.05, end of life 0.05; after it 7.45 / 7.45 bar 
+    gauge
+coarse coalescing filter: new 0.08, end of life 0.25; after it 7.37 / 7.20 bar
+     gauge
+dryer: new 0.05, end of life 0.05; after it 7.32 / 7.15 bar gauge
+fine coalescing filter: new 0.08, end of life 0.35; after it 7.24 / 6.80 bar 
+    gauge
+carbon and dust filter: new 0.10, end of life 0.20; after it 7.14 / 6.60 bar 
+    gauge
+pipe to the receiver: new 0.05, end of life 0.05; after it 7.09 / 6.55 bar 
+    gauge
+sum 0.41 / 0.95 bar; price 7.21 % per bar; 54.1 kW: 2.11 kW for the extra 0.54
+     bar = 18456 kWh/yr
+set point 6.35 bar gauge (6 bar absolute at the beds = 5.10 gauge); work 
+    0.9126 of that at 7.5; dryer factor 0.954 against 1.025, plate 1198 m3/h
+   at 6.35 bar gauge: work 0.913
+   at 6.60 bar gauge: work 0.932
+   at 6.85 bar gauge: work 0.952
+dryer inlet 5.95 bar on the scale of the sheet: f_p 0.9265, factor 0.3525; 
+    plate for the beds 1234, with the lost air (448 m3/h) 1272, for all the 
+    air of the compressor (472 m3/h) 1339 m3/h
+project: dryer inlet 5.80 bar on the sheet, f_p 0.916; 387 m3/h needs 1109; 
+    all the air of the compressor 415 m3/h needs 1188; cooler and condenser 
+    fed from a room of 44 C: 1281 m3/h
+   published: 1110, 1189, 1280 m3/h; chosen 1200, with room air it dries 1200 
+    x 0.302 = 363 m3/h = 94 % of the need
+   air to the beds 52 - 8.75 = 43.25 C; approach in proportion to T1 - T3: 
+    13.4 K, 38.6 C
+   receiver: peak/mean 2.031; above the mean for 25.4 s, mean of that part 
+    1.549; (1.549 - 1) x 25.4 = 13.94 s of 4.278 mol/s at 316.4 K; V 5.23 m3; 
+    published 5.23; the pulse of the example gives 4.53
+   mean temperature 16.2 C: full product needs 431 of 510 m3/h, x 0.845; 
+    variable speed saves -0.20 kW there
+   mean use x 0.603, full power 47.3 kW: load/unload 0.7085, variable speed 
+    0.6568, saves 2.45 kW = 21437 kWh/yr; published 2.45

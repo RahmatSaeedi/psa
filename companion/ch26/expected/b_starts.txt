@@ -1,0 +1,8 @@
+moles between start and stop 60.51; plant 0.5577 mol/s
+demand 10.00: runs   2.33 min, idle  8.14 min, 5.73 starts/h
+demand 22.50: runs   3.62 min, idle  3.62 min, 8.29 starts/h
+demand 24.98: runs   4.06 min, idle  3.26 min, 8.19 starts/h
+demand 33.54: runs   7.10 min, idle  2.43 min, 6.30 starts/h
+demand 40.00: runs  16.28 min, idle  2.03 min, 3.28 starts/h
+most starts 8.29 per hour; V for 4: 6.22 m3
+or band with 3 m3: 1.04 bar

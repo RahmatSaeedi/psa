@@ -1,0 +1,73 @@
+% Chapter 16, lesson h: which test sees which fault (expected/faults.txt)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[align=center, font=\footnotesize] at (0mm,11mm) {موازنه\\مول};
+  \node[align=center, font=\footnotesize] at (17mm,11mm) {موازنه\\انرژی};
+  \node[align=center, font=\footnotesize] at (34mm,11mm) {بدون\\جذب سطحی};
+  \node[align=center, font=\footnotesize] at (51mm,11mm) {ظرفیت\\نیتروژن};
+  \node[align=center, font=\footnotesize] at (68mm,11mm) {شکل\\جبهه};
+  \node[align=center, font=\footnotesize] at (85mm,11mm) {گرم شدن\\بسته};
+  \node[align=center, font=\footnotesize] at (102mm,11mm) {افت\\فشار};
+  \node[anchor=west, font=\footnotesize] at (113mm,0mm) {گم شدن ۱ درصد گاز در وجه};
+  \draw[c5, fill=c5!30, line width=0.6pt] (-8mm,-4mm) rectangle (8mm,4mm);
+  \node[font=\footnotesize] at (0mm,0mm) {آشکار};
+  \draw[cRule, fill=cFill, line width=0.6pt] (9mm,-4mm) rectangle (25mm,4mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (26mm,-4mm) rectangle (42mm,4mm);
+  \node[font=\footnotesize] at (34mm,0mm) {آشکار};
+  \draw[c5, fill=c5!30, line width=0.6pt] (43mm,-4mm) rectangle (59mm,4mm);
+  \node[font=\footnotesize] at (51mm,0mm) {آشکار};
+  \draw[c5, fill=c5!30, line width=0.6pt] (60mm,-4mm) rectangle (76mm,4mm);
+  \node[font=\footnotesize] at (68mm,0mm) {آشکار};
+  \draw[cRule, fill=cFill, line width=0.6pt] (77mm,-4mm) rectangle (93mm,4mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (94mm,-4mm) rectangle (110mm,4mm);
+  \node[font=\footnotesize] at (102mm,0mm) {آشکار};
+  \node[anchor=west, font=\footnotesize] at (113mm,-9mm) {فراموش شدن گاز حفره‌ها};
+  \draw[cRule, fill=cFill, line width=0.6pt] (-8mm,-13mm) rectangle (8mm,-5mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (9mm,-13mm) rectangle (25mm,-5mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (26mm,-13mm) rectangle (42mm,-5mm);
+  \node[font=\footnotesize] at (34mm,-9mm) {آشکار};
+  \draw[c5, fill=c5!30, line width=0.6pt] (43mm,-13mm) rectangle (59mm,-5mm);
+  \node[font=\footnotesize] at (51mm,-9mm) {آشکار};
+  \draw[cRule, fill=cFill, line width=0.6pt] (60mm,-13mm) rectangle (76mm,-5mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (77mm,-13mm) rectangle (93mm,-5mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (94mm,-13mm) rectangle (110mm,-5mm);
+  \node[anchor=west, font=\footnotesize] at (113mm,-18mm) {چگالی دانه به جای چگالی بستر};
+  \draw[cRule, fill=cFill, line width=0.6pt] (-8mm,-22mm) rectangle (8mm,-14mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (9mm,-22mm) rectangle (25mm,-14mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (26mm,-22mm) rectangle (42mm,-14mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (43mm,-22mm) rectangle (59mm,-14mm);
+  \node[font=\footnotesize] at (51mm,-18mm) {آشکار};
+  \draw[c5, fill=c5!30, line width=0.6pt] (60mm,-22mm) rectangle (76mm,-14mm);
+  \node[font=\footnotesize] at (68mm,-18mm) {آشکار};
+  \draw[cRule, fill=cFill, line width=0.6pt] (77mm,-22mm) rectangle (93mm,-14mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (94mm,-22mm) rectangle (110mm,-14mm);
+  \node[anchor=west, font=\footnotesize] at (113mm,-27mm) {دو برابر شدن $k$};
+  \draw[cRule, fill=cFill, line width=0.6pt] (-8mm,-31mm) rectangle (8mm,-23mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (9mm,-31mm) rectangle (25mm,-23mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (26mm,-31mm) rectangle (42mm,-23mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (43mm,-31mm) rectangle (59mm,-23mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (60mm,-31mm) rectangle (76mm,-23mm);
+  \node[font=\footnotesize] at (68mm,-27mm) {آشکار};
+  \draw[cRule, fill=cFill, line width=0.6pt] (77mm,-31mm) rectangle (93mm,-23mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (94mm,-31mm) rectangle (110mm,-23mm);
+  \node[anchor=west, font=\footnotesize] at (113mm,-36mm) {وارونه شدن علامت گرما};
+  \draw[cRule, fill=cFill, line width=0.6pt] (-8mm,-40mm) rectangle (8mm,-32mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (9mm,-40mm) rectangle (25mm,-32mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (26mm,-40mm) rectangle (42mm,-32mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (43mm,-40mm) rectangle (59mm,-32mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (60mm,-40mm) rectangle (76mm,-32mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (77mm,-40mm) rectangle (93mm,-32mm);
+  \node[font=\footnotesize] at (85mm,-36mm) {آشکار};
+  \draw[cRule, fill=cFill, line width=0.6pt] (94mm,-40mm) rectangle (110mm,-32mm);
+  \node[anchor=west, font=\footnotesize] at (113mm,-45mm) {ضریب اصطکاک یک‌دهم مقدار درست};
+  \draw[cRule, fill=cFill, line width=0.6pt] (-8mm,-49mm) rectangle (8mm,-41mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (9mm,-49mm) rectangle (25mm,-41mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (26mm,-49mm) rectangle (42mm,-41mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (43mm,-49mm) rectangle (59mm,-41mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (60mm,-49mm) rectangle (76mm,-41mm);
+  \draw[cRule, fill=cFill, line width=0.6pt] (77mm,-49mm) rectangle (93mm,-41mm);
+  \draw[c5, fill=c5!30, line width=0.6pt] (94mm,-49mm) rectangle (110mm,-41mm);
+  \node[font=\footnotesize] at (102mm,-45mm) {آشکار};
+\end{tikzpicture}}
+\end{document}

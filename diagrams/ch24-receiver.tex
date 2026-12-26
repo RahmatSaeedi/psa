@@ -1,0 +1,22 @@
+% Chapter 24, lesson c: feed of the beds in one half cycle and the pressure of the receiver.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=top, width=125mm, height=54mm, xmin=0, xmax=43, ymin=0, ymax=2.2, xtick={0,10,20,30,40},
+      ytick={0,0.5,1,1.5,2}, xticklabels={}, ylabel={دبی / میانگین}]
+    \addplot[draw=none, fill=c2!18] coordinates {(0,1) (0,1.94) (6,1.932) (8,1.879) (10,1.769) (12,1.593) (14,1.353) (16.5,1)} -- cycle;
+    \addplot[s2] table[col sep=comma, x=t, y=flow] {data/ch24-feed.csv};
+    \addplot[s1] coordinates {(0,1) (43,1)};
+    \node[note] at (axis cs:6.5,1.45) {از مخزن};
+    \node[note, anchor=south west] at (axis cs:24,1.02) {کمپرسور، یکنواخت};
+    \node[note, anchor=west] at (axis cs:12.8,1.75) {مصرف بسترها};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, anchor=north west, yshift=-5mm, width=125mm, height=50mm, xmin=0, xmax=43,
+      ymin=-0.35, ymax=0.05, xtick={0,10,20,30,40}, ytick={0,-0.1,-0.2,-0.3}, xlabel={زمان از آغاز نیم‌چرخه، ثانیه},
+      ylabel={تغییر فشار، $\mathrm{bar}$}, yticklabel style={/pgf/number format/fixed}]
+    \addplot[s3] table[col sep=comma, x=t, y=p] {data/ch24-pressure.csv};
+    \draw[dimline] (axis cs:17,0) -- (axis cs:17,-0.30);
+    \node[note, anchor=west] at (axis cs:17.6,-0.12) {$\Delta P$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

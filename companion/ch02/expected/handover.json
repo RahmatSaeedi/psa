@@ -1,0 +1,34 @@
+{
+  "unit_cost_cylinder": {
+    "value": 1.5493,
+    "unit": "USD/Nm3 of oxygen",
+    "note": "cylinder: yearly cost over contained oxygen, teaching prices",
+    "tag": "computed",
+    "source": "companion/ch02/hospital.py",
+    "retrieved": "2026-12-24"
+  },
+  "unit_cost_lox": {
+    "value": 1.206,
+    "unit": "USD/Nm3 of oxygen",
+    "note": "lox: yearly cost over contained oxygen, teaching prices",
+    "tag": "computed",
+    "source": "companion/ch02/hospital.py",
+    "retrieved": "2026-12-24"
+  },
+  "unit_cost_psa": {
+    "value": 0.9451,
+    "unit": "USD/Nm3 of oxygen",
+    "note": "psa: yearly cost over contained oxygen, teaching prices",
+    "tag": "computed",
+    "source": "companion/ch02/hospital.py",
+    "retrieved": "2026-12-24"
+  },
+  "break_even_cylinder_psa": {
+    "value": 8.569,
+    "unit": "Nm3/h of oxygen",
+    "note": "mean demand at which the plant costs the same as cylinders",
+    "tag": "computed",
+    "source": "companion/ch02/hospital.py",
+    "retrieved": "2026-12-24"
+  }
+}

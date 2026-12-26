@@ -1,0 +1,21 @@
+% Chapter 30, lesson f: two pressure sensors and three places of a fault.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=18mm] (s) at (0,0) {منبع};
+  \node[circle, draw=c4, fill=c4!10, line width=0.8pt, inner sep=1.5pt] (p1) at (24mm,14mm) {$P_1$};
+  \node[circle, draw=c4, fill=c4!10, line width=0.8pt, inner sep=1.5pt] (p2) at (100mm,14mm) {$P_2$};
+  \draw[line width=1.8pt, c1] (s.east)--(120mm,0);
+  \draw[cInkB] (24mm,0)--(p1); \draw[cInkB] (100mm,0)--(p2);
+  \draw[fill=white, line width=0.8pt] (80mm,2.6mm)--(80mm,-2.6mm)--(88mm,2.6mm)--(88mm,-2.6mm)--cycle;
+  \node[note, anchor=south] at (84mm,3mm) {شیر قطع بخش};
+  \node[blkC, minimum width=20mm] (t) at (131mm,0) {خروجی\\دیواری};
+  \node[note, anchor=south] at (24mm,20mm) {هشدار منبع};
+  \node[note, anchor=south] at (100mm,20mm) {هشدار بخش};
+  \foreach \x/\l in {14/الف,54/ب,112/پ}{\node[text=c5, font=\large\bfseries] at (\x mm,0) {$\times$};
+     \node[text=c5, font=\small\bfseries, anchor=north] at (\x mm,-3mm) {\l};}
+  \node[note, anchor=north] at (14mm,-9mm) {خرابی منبع اول:\\هشدار منبع،\\شاید هشدار بخش};
+  \node[note, anchor=north] at (57mm,-9mm) {بسته شدن لوله یا شیر:\\فقط هشدار بخش};
+  \node[note, anchor=north] at (112mm,-9mm) {گرفتگی خروجی:\\هیچ هشداری};
+\end{tikzpicture}}
+\end{document}

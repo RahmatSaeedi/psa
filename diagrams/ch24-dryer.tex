@@ -1,0 +1,18 @@
+% Chapter 24, lesson e: inside a refrigerated dryer; the control volume of the balance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkB, minimum width=34mm, minimum height=22mm] (hx) at (88mm,0) {مبدل هوا به هوا};
+  \node[blkA, minimum width=34mm, minimum height=22mm] (ev) at (28mm,0) {تبخیرکن مبرد};
+  \node[blk, minimum width=34mm] (sep) at (28mm,-27mm) {جداکننده آب};
+  \draw[flow] (146mm,5mm) -- node[above, note, pos=0.42] {ورودی: $T_1,\ \omega_1$} (hx.east |- 0,5mm);
+  \draw[flow] (hx.west |- 0,5mm) -- (ev.east |- 0,5mm);
+  \draw[flow] (ev) -- node[left, note] {$T_3$} (sep);
+  \draw[flow] (sep.east) -| node[above, note, pos=0.27] {سرد و خشک: $T_3,\ \omega_3$} (hx.south);
+  \draw[flow] (hx.east |- 0,-5mm) -- node[below, note, pos=0.58] {خروجی: $T_2,\ \omega_3$} (146mm,-5mm);
+  \draw[flow] (sep.south) -- ++(0,-11mm) node[below, note] {آب چگالیده};
+  \draw[flow, draw=c5] (ev.north) -- ++(0,13mm) node[above, note] {$\dot Q$ به مبرد};
+  \draw[boundary] (-2mm,18mm) rectangle (109mm,-37mm);
+  \node[note, anchor=south east] at (108mm,18.5mm) {مرز موازنه};
+\end{tikzpicture}}
+\end{document}

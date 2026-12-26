@@ -1,0 +1,23 @@
+% Chapter 43: which costs lie inside the boundary
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{blk/.append style={minimum width=37mm, minimum height=12mm}}
+  \node[blkA] (a) at (94mm,0) {خرید، حمل و نصب};
+  \node[blkA] (b) at (94mm,-16mm) {تعویض قطعه بزرگ};
+  \node[blkA] (c) at (94mm,-32mm) {برق};
+  \node[blkA] (d) at (47mm,0) {نگه‌داری و خدمات};
+  \node[blkA] (e) at (47mm,-16mm) {توقف: گاز پشتیبان};
+  \node[blkA] (f) at (47mm,-32mm) {ارزش باقی‌مانده\\(کم می‌شود)};
+  \node[blk]  (g) at (0,0) {کاربر دستگاه};
+  \node[blk]  (h) at (0,-16mm) {اتاق و برق‌رسانی};
+  \node[blk]  (i) at (0,-32mm) {ذخیره سیلندر};
+  \node[boundary, fit=(a)(c)(g)(i), inner sep=5mm] (box) {};
+  \draw[cRule, line width=0.6pt] (23.5mm,4mm)--(23.5mm,-36mm);
+  \node[note, anchor=south] at (70.5mm,10.5mm) {در دو پیشنهاد متفاوت است};
+  \node[note, anchor=south] at (0,10.5mm) {در دو پیشنهاد یکسان است};
+  \node[blkWarn, minimum width=42mm] (s) at (94mm,-55mm) {پولی که پیش از امروز\\خرج شده است};
+  \node[blkWarn, minimum width=42mm] (p) at (24mm,-55mm) {ایمنی، خلوص و دبی لازم:\\شرط است، نه هزینه};
+  \node[note] at (59mm,-55mm) {بیرون مرز};
+\end{tikzpicture}}
+\end{document}

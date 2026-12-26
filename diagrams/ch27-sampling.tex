@@ -1,0 +1,29 @@
+% Chapter 27, lesson h: three sampling points; the fall of purity seen before and after the tank.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[blk/.append style={minimum height=12mm}]
+    \node[blk, minimum width=18mm] (bed) at (134mm,0) {بسترها};
+    \node[blkA, minimum width=24mm, minimum height=20mm] (tank) at (88mm,0) {مخزن محصول};
+    \node[blk, minimum width=20mm] (hos) at (30mm,0) {شبکه\\بیمارستان};
+    \draw[flow] (bed)--(tank); \draw[flow] (tank)--(hos);
+    \foreach \x/\n in {113/1, 62/2, 6/3}{\node[circle, draw=c2, fill=c2!12, line width=0.8pt, inner sep=1.4pt] (s\n) at (\x mm,-22mm) {$\n$};}
+    \draw[c2, line width=0.8pt] (113mm,0)--(s1) (62mm,0)--(s2);
+    \draw[flow] (hos.west)--(6mm,0); \draw[c2, line width=0.8pt] (6mm,0)--(s3);
+    \node[anchor=north, align=center] at (113mm,-26mm) {پیش از مخزن:\\هشدار زودهنگام};
+    \node[anchor=north, align=center] at (62mm,-26mm) {پس از مخزن:\\گاز تحویلی};
+    \node[anchor=north, align=center] at (6mm,-26mm) {خروجی دیواری:\\گاز نزدیک تخت};
+  \end{scope}
+  \begin{scope}[shift={(24mm,-98mm)}]
+  \begin{axis}[bookplot, width=112mm, height=62mm, xmin=-3, xmax=30, ymin=78, ymax=94, xtick={0,5,10,20,30}, ytick={80,90,92},
+      xlabel={زمان پس از خراب شدن گاز بسترها (دقیقه)}, ylabel={اکسیژن (درصد)}]
+    \addplot[s2] table[col sep=comma, x=t, y=inlet] {data/ch27-tank.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=tank] {data/ch27-tank.csv};
+    \addplot[sLimit] coordinates {(-3,90) (30,90)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(4.95,90)};
+    \node[anchor=south west] at (axis cs:5.4,90.1) {گاز پس از مخزن: پس از $5$ دقیقه به $90$ می‌رسد};
+    \node[anchor=south west] at (axis cs:6,80.1) {گاز پیش از مخزن};
+  \end{axis}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

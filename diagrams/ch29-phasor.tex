@@ -1,0 +1,23 @@
+% Chapter 29: voltage drop of a cable as a sum of two arrows (not to scale; phi = 35 degrees)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{vec/.style={line width=1.1pt, -{Stealth[length=2.6mm]}}}
+  \coordinate (O) at (0,0);
+  \coordinate (U) at (74mm,0);
+  \coordinate (R) at ($(U)+(-35:32mm)$);
+  \coordinate (X) at ($(R)+(55:34mm)$);
+  \draw[line width=0.5pt, draw=cRule] (O)--(134mm,0);
+  \draw[vec, draw=c1] (O)--(U) node[pos=0.62, below]{ولتاژ موتور $U_{ph}$};
+  \draw[vec, draw=c3] (O)--(-35:44mm) node[pos=1, below right]{جریان $I$};
+  \draw[line width=0.5pt] (15mm,0) arc[start angle=0, end angle=-35, radius=15mm]; \node at (-17.5:19mm) {$\varphi$};
+  \draw[vec, draw=c2] (U)--(R) node[midway, below left=-1mm]{$IR_c$};
+  \draw[vec, draw=c4] (R)--(X) node[pos=0.42, right=1mm]{$IX_c$};
+  \draw[line width=0.5pt] ($(R)+(145:3mm)$) -- ($(R)+(145:3mm)+(55:3mm)$) -- ($(R)+(55:3mm)$);
+  \draw[line width=0.8pt, dash pattern=on 3pt off 2pt, -{Stealth[length=2.4mm]}] (O)--(X) node[pos=0.62, above=1.5mm, sloped]{ولتاژ ابتدای کابل برق};
+  \draw[line width=1pt, draw=c5] (X)--(X |- U) node[midway, right=0.5mm, align=center]{مؤلفه عمود:\\کنار گذاشته می‌شود};
+  \draw[line width=0.4pt, draw=cMuted] (U)--(U |- 0,-37mm) (R)--(R |- 0,-37mm) (X |- U)--(X |- 0,-37mm);
+  \draw[dimline] (U |- 0,-34mm)--(R |- 0,-34mm) node[midway, below=1mm]{$IR_c\cos\varphi$};
+  \draw[dimline] (R |- 0,-34mm)--(X |- 0,-34mm) node[midway, below=1mm]{$IX_c\sin\varphi$};
+\end{tikzpicture}}
+\end{document}

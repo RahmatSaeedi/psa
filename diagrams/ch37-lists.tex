@@ -1,0 +1,14 @@
+% Chapter 37, lesson j: two independent lists.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInkB, line width=0.8pt, rounded corners=3pt] (-4mm,-4mm) rectangle (114mm,56mm);
+  \fill[c1!14] (38mm,26mm) circle (22mm); \fill[c2!14] (66mm,26mm) circle (20mm);
+  \begin{scope} \clip (38mm,26mm) circle (22mm); \fill[c3!30] (66mm,26mm) circle (20mm); \end{scope}
+  \draw[c1, line width=1pt] (38mm,26mm) circle (22mm); \draw[c2, line width=1pt] (66mm,26mm) circle (20mm);
+  \node at (30mm,26mm) {۹}; \node at (53mm,26mm) {۱۵}; \node at (74mm,26mm) {۵};
+  \node[anchor=south] at (30mm,48mm) {فهرست ابراهیم: ۲۴}; \node[anchor=south] at (76mm,48mm) {فهرست سامیار: ۲۰};
+  \node[align=center] at (100mm,18mm) {در هیچ فهرست:\\حدود ۳};
+  \node[anchor=north] at (55mm,-5mm) {همه نقص‌ها: برآورد ۳۲};
+\end{tikzpicture}}
+\end{document}

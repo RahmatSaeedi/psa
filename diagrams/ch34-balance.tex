@@ -1,0 +1,13 @@
+% Chapter 34, lesson j: bulk density of the two fillings with expanded uncertainty, between the packing limits.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=126mm, height=52mm, xmin=555, xmax=675, ymin=0, ymax=3.2, ytick={1,2}, yticklabels={۲۸ کیسه,۳۰ کیسه},
+     xtick={560,580,600,620,640,660}, xlabel={چگالی توده‌ای بستر (کیلوگرم بر متر مکعب)}, ymajorgrids=false, yticklabel style={text=cInk}]
+    \addplot[only marks, mark=*, color=c2, mark size=2.4pt, error bars/.cd, x dir=both, x explicit, error bar style={line width=1.1pt}] coordinates {(594.2,1) +- (6.2,0)};
+    \addplot[only marks, mark=*, color=c1, mark size=2.4pt, error bars/.cd, x dir=both, x explicit, error bar style={line width=1.1pt}] coordinates {(636.6,2) +- (6.6,0)};
+    \draw[sLimit] (axis cs:568,0)--(axis cs:568,2.7); \draw[sLimit] (axis cs:661,0)--(axis cs:661,2.7);
+    \node[anchor=south] at (axis cs:572,2.7) {چینش سست}; \node[anchor=south] at (axis cs:658,2.7) {چینش متراکم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

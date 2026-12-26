@@ -1,0 +1,15 @@
+granules at 23 C: b(N2) = 1.0023, b(O2) = 0.08882 1/atm; qmax = 2.29
+powder: b = 0.9869, qmax = 2.5971; ratio b 1.016, ratio qmax 0.882
+q(0.4 atm) = 0.6554   filled 0.286
+q(0.8 atm) = 1.0191   filled 0.445
+q(1 atm) = 1.1463   filled 0.501
+q(5 atm) = 1.9091   filled 0.834
+q(10 atm) = 2.0823   filled 0.909
+first proposal   5.0 to 0.8: 0.8900 (+0 %)
+high doubled    10.0 to 0.8: 1.0632 (+19 %)
+low halved       5.0 to 0.4: 1.2537 (+41 %)
+share left on the zeolite after regeneration: 53 % of q(5)
+best b = 1/sqrt(pH pL) = 0.500 1/atm; working/qmax there 0.4286, ours 0.3886
+  ours is 90.7 % of the best
+  b ten times ours: 0.0913; one tenth: 0.2596
+  limit of share for the best b: (sqrt(r)-1)/(sqrt(r)+1), r = 6.25: 0.4286

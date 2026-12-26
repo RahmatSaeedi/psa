@@ -1,0 +1,16 @@
+y_OP 0.934, recovery 0.4, ratio y_OP/y_OF     4.459
+enrichment with beta = 1           11.15
+argon, beta = psi: product         4.16 %
+nitrogen by difference             2.44 %
+CO read 4.2 for intake 7.0: beta     0.0538, ratio 0.600
+94 % as moles: ratio 0.669; product 4.68 ppm
+94 % as concentration: product 0.42 ppm, beta 0.00538
+allowed intake CO for A = 4.01     6.68 ppm
+allowed intake CO for 5 ppm        8.33 ppm
+CO2 427.35 ppm: beta = psi 1905 ppm; allowed beta 0.0630
+oil 0.01 mg/m3, beta = 1           0.111 mg/m3
+intake 2.0 ppm: product             1.20 ppm
+clean intake 0.9 ppm: product       0.54 ppm
+dryer -40 C at 7 bar abs: 18.4 ppm; beta = 1 gives 205 ppm; allowed beta 0.327
+dryer -20 C at 7 bar abs: 147.6 ppm; beta = 1 gives 1646 ppm; allowed beta 
+    0.041

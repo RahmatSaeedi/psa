@@ -1,0 +1,16 @@
+% Chapter 42, lesson g: slope of the nitrogen isotherm at the two ends of the cycle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=0, xmax=5.5, ymin=0, ymax=2.2,
+      ytick={0,0.5,1,1.5,2}, xlabel={فشار جزئی نیتروژن (بار)}, ylabel={بارگذاری تعادلی ($\mathrm{mmol/g}$)}]
+    \addplot[s1] table[col sep=comma, x=p, y=q] {data/ch42-drop.csv};
+    \addplot[s2] table[col sep=comma, x=p, y=low] {data/ch42-drop-low.csv};
+    \addplot[s3] table[col sep=comma, x=p, y=high] {data/ch42-drop-high.csv};
+    \fill[c2] (axis cs:0.8106,0.984) circle (1.1mm);
+    \fill[c3] (axis cs:4.6848,1.862) circle (1.1mm);
+    \node[note, anchor=west, text=cInk] at (axis cs:1.15,0.82) {پایان احیا، $p_L=0.81$:\\شیب زیاد};
+    \node[note, anchor=north, text=cInk] at (axis cs:4.55,1.72) {پایان جذب سطحی،\\$p_H=4.68$: شیب کم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

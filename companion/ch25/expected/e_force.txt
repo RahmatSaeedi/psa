@@ -1,0 +1,15 @@
+actuator 46 mm: DN20 12.8 bar -> 402 N, DN25 8.3 bar -> 407 N, DN32 4.4 bar ->
+    354 N; mean 388 N
+actuator 75 mm: DN25 23.0 bar -> 1129 N, DN32 13.5 bar -> 1086 N, DN40 9.3 bar
+    -> 1169 N, DN50 5.6 bar -> 1100 N; mean 1121 N
+actuator 90 mm: DN32 25.0 bar -> 2011 N, DN40 16.0 bar -> 2011 N, DN50 10.0
+    bar -> 1963 N, DN65 5.6 bar -> 1858 N; mean 1961 N
+piston 75 mm: 44.18 cm2; at 4.6 bar 2032 N, at 5 bar 2209 N, at 6 bar 2651 N
+seat 40 mm: 12.57 cm2; 5 bar gauge 628 N; 9.3 bar 1169 N
+seat 50 mm: 19.63 cm2; 5 bar 982 N; 7 bar 1374 N
+actuator volume 75 mm x 20 mm: 88 cm3; 0.0250 mol per stroke at 7 bar abs
+control air, 10 strokes of 75 x 20 mm and 2 of 90 x 26 mm per cycle: 0.343 mol
+    per 86 s = 0.32 Nm3/h = 0.09 % of the feed
+normally open, 90 mm: piston 63.6 cm2; chart: closes without gas at 2.1 bar
+    gauge = 1336 N; limit at 5 bar by the relation, seat = nominal bore: 9.4
+    bar (chart: about 12)

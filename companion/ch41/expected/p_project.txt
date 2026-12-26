@@ -1,0 +1,21 @@
+cycle 86 s; seals with the mean life of the example, 1000000 openings:
+1 opening(s) a cycle, train runs 1.0 of the year: mean 32.7 months, best age
+    15.2, 12 months 5 % more
+1 opening(s) a cycle, train runs 0.5 of the year: mean 65.4 months, best age
+    30.5, 12 months 73 % more
+2 opening(s) a cycle, train runs 1.0 of the year: mean 16.4 months, best age
+    7.6, 12 months 22 % more
+2 opening(s) a cycle, train runs 0.5 of the year: mean 32.7 months, best age
+    15.2, 12 months 5 % more
+best age in openings: 466024
+assumption of Ch 25: 10 % failed after 3 million openings, shape 2: valve with
+    733395 openings a year fails in the first year with probability 0.0063
+delivery booster: ratio 1.66
+delivery tank: 2 x 3.5 m3, empty in 17.1 min at the design peak, one alone in
+    8.6 min (11.5 at the design-day mean); restart 15 min
+one tank, 7 bar abs, 20 C: 22.53 Nm3; outdoor pressure 0.901 bar
+fill and vent to 0.1 points of 93 %: ratio 7.77, n = 3.21 -> 4; gas 78.5 Nm3
+spare product on the design day: one train 10.02, two trains 45.02 Nm3/h; time
+    7.8 h or 1.7 h
+outlet of the boosters on the hot day: delivery 103 C, filling 136 C; set
+    pressure without delivery booster 3.62 bar gauge

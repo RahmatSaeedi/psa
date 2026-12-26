@@ -1,0 +1,23 @@
+idle share of GA 250: 0.2654
+VSD line: 0.0704 + 0.9212 x; sum 0.9915
+ 284 acfm 483 m3/h  58.0 kW  x 1.000 VSD 1.000 load/unload 1.000  e/e1 VSD 
+    1.000 LU 1.000
+ 270 acfm 459 m3/h  55.3 kW  x 0.951 VSD 0.953 load/unload 0.964  e/e1 VSD 
+    1.003 LU 1.014
+ 225 acfm 382 m3/h  45.8 kW  x 0.792 VSD 0.790 load/unload 0.847  e/e1 VSD 
+    0.997 LU 1.070
+ 178 acfm 302 m3/h  36.8 kW  x 0.627 VSD 0.634 load/unload 0.726  e/e1 VSD 
+    1.012 LU 1.158
+ 107 acfm 182 m3/h  24.1 kW  x 0.377 VSD 0.416 load/unload 0.542  e/e1 VSD 
+    1.103 LU 1.439
+  55 acfm 93 m3/h  15.0 kW  x 0.194 VSD 0.259 load/unload 0.408  e/e1 VSD 
+    1.335 LU 2.105
+x 0.4: VSD 0.4388, LU 0.5593
+x 0.6: VSD 0.6231, LU 0.7062
+x 0.66: VSD 0.6783, LU 0.7503
+x 0.9: VSD 0.8994, LU 0.9265
+VSD 0 % worse at full flow: equal at x = 1.000
+VSD 4 % worse at full flow: equal at x = 0.827
+VSD 10 % worse at full flow: equal at x = 0.652
+at x 0.6, full power 50 kW, VSD 4 % worse: LU 35.31 kW, VSD 32.68 kW, saves 
+    2.63 kW = 23064 kWh/yr = 2306 a year

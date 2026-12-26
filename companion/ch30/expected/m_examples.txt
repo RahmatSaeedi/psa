@@ -1,0 +1,21 @@
+example 1: 36 beds, a = 0.25, 8 L/min; branch 70 m, 22 mm
+  mean 72.0, s 20.785, level 120.35; G 8.381, Re 8340, f 0.03253
+  rho 6.610; drop 778.7 Pa; 15 mm: 5086 Pa
+example 2: ring 60, 80, 100 m of 28 mm; loads 200 and 300
+  flows 276.76 76.76 -223.24; p 4.1418 4.1406
+  with n = 2: check sum of L q|q|: 250: -2300000, 260: -1416000, 270:
+    -524000, 280: 376000, 290: 1284000, 300: 2200000
+  cut 0: 4.1049 4.1112
+  cut 1: 4.1453 4.1342
+  cut 2: 4.1267 4.1141
+example 3: V 66.40 L; leak 0.0296 L/h; expected tight 994.88 kPa gauge
+  corrected loss 1.09 kPa in 24 h; 0.2 K of doubt = 0.74 kPa
+exercises
+ 2: 32 beds a .2 v 6: mean 38.4 s 13.58 level 70.0
+ 3: 28 to 35: 0.335; to 22: 3.67
+ 4: 300 L/min 40 Pa/m: 21.49 mm; 22 mm gives 53.8, 28 gives 15.6 Pa/m
+ 5: sides 90 and 160 m: share 0.571; of 420: 240
+ 6: loss .12: N=2 4.17; N=3 4.37
+ 7: 80 L zone 200 L/min 4.0 to 3.7: 7.1 s
+ 8: 300 L, 450+90 kPa, +1.5 K at 291: 2.78 kPa; leak hidden 4.13 L/h
+ 9: purge N2 to 0.92 of 0.93: 4.53; cycles 5.0/1.2: 3.18

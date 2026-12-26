@@ -1,0 +1,4 @@
+no inspection 4.000; inspection 1.490
+value of the inspection p d (late - now) = 3.510
+break-even probability 0.00570
+exercise: p 0.005, late 60: 0.2475, break-even 0.0202

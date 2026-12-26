@@ -1,0 +1,17 @@
+section 0.7854 m2, chamber 1.1781 m3
+28 bags: 700 kg, 594.2 kg/m3, solid 0.5752, void 0.425
+30 bags: 750 kg, 636.6 kg/m3, solid 0.6163, void 0.384
+loose limit 568, close limit 661 kg/m3 -> 669 to 779 kg
+pellet mass 2.22 mg; terminal speed 5.89 m/s, Re 608, Cd 0.52
+fall 0.25 m: 2.14 m/s with drag, 2.21 without
+fall 0.5 m: 2.92 m/s with drag, 3.13 without
+fall 1.0 m: 3.87 m/s with drag, 4.43 without
+fall 2.0 m: 4.85 m/s with drag, 6.26 without
+fall 3.0 m: 5.32 m/s with drag, 7.67 without
+time to fall one diameter 18.1 ms
+sock 0.10 m, 0.5 kg/s: flux 64 kg/m2/s, quiet 13.6 ms
+spread on the section, 0.5 kg/s: flux 0.637, quiet 1.36 s; 750 kg in 25 min;
+    surface rises 1.00 mm/s
+flux at which both times are equal: 48 kg/m2/s
+share of the bed within 2 d of the wall 1.3 %
+Ergun viscous factor (1-e)^2/e^3, loose over dense: 0.64

@@ -1,0 +1,8 @@
+heat of adsorption from the isotherms between 15 and 25 C, kJ/mol
+mol/kg     5A   alumina
+   1.0     62       57
+   2.0     59       52
+   3.0     57       50
+   4.9     53       47
+  10.0     45      nan
+  12.9     41      nan

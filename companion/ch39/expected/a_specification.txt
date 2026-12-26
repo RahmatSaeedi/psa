@@ -1,0 +1,2 @@
+5 ppm CO at 20 C, 1 atm            5.82 mg/m3
+loss of O2 reading from 5 ppm      0.00047 percentage points

@@ -1,0 +1,24 @@
+% Appendix G, lesson f: categories of Directive 2014/68/EU for a vessel with a gas of group 2 (Annex II, table 2).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=82mm, xmode=log, ymode=log, xmin=5, xmax=6000, ymin=0.5, ymax=60,
+      xtick={10,100,1000}, xticklabels={10,100,1000}, ytick={0.5,1,4,10,50}, yticklabels={0.5,1,4,10,50},
+      xlabel={حجم $V$ (لیتر)}, ylabel={فشار مجاز $P_S$ (بار نسبی)}, clip=true]
+    \addplot[s1, domain=5:100, samples=2] {50/x};
+    \addplot[s2, domain=5:400, samples=2] {200/x};
+    \addplot[s3, domain=16:2000, samples=2] {1000/x};
+    \addplot[s5, domain=50:750, samples=2] {3000/x};
+    \addplot[s5, domain=750:6000, samples=2] {4};
+    \node[note] at (axis cs:9.5,1.4) {زیر رده‌ها};
+    \node[note] at (axis cs:20,4.9) {۱};
+    \node[note] at (axis cs:32,14) {۲};
+    \node[note] at (axis cs:87,20) {۳};
+    \node[note] at (axis cs:1100,25) {۴};
+    \node[note] at (axis cs:2300,2) {۳};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(800,8) (100,8)};
+    \node[anchor=west] at (axis cs:880,8) {۸۰۰ لیتر};
+    \node[anchor=east] at (axis cs:92,8) {۱۰۰ لیتر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,28 @@
+% Chapter 37, lesson i: (a) one line under pressure, every end read; (b) the last piece stays out.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % (a) test of the new lines up to their capped ends
+  \node[blkA, minimum height=44mm, minimum width=22mm] (p) at (128mm,-21mm) {سوی\\منبع‌ها};
+  \foreach \y/\t in {-5/اکسیژن,-16/هوای پزشکی,-27/خلأ,-38/تخلیه گاز بیهوشی} {
+    \draw[cInkB, line width=1.1pt] (117mm,\y mm)--(40mm,\y mm); \draw[cInk, line width=2pt] (40mm,\y mm-2.6mm)--(40mm,\y mm+2.6mm);
+    \node[anchor=south, inner sep=1pt] at (96mm,\y mm+1mm) {\t};}
+  \draw[c1, line width=2.6pt] (117mm,-5mm)--(40.5mm,-5mm);
+  \foreach \y in {-5,-16,-27,-38} {\draw[cInkB] (50mm,\y mm)--(50mm,\y mm+2mm); \draw[cInkB, fill=white] (50mm,\y mm+4.6mm) circle (2.8mm);}
+  \draw[c5, line width=1.1pt] (50mm,-0.4mm)--(51.8mm,1.2mm);
+  \foreach \y in {-16,-27,-38} {\draw[cInkB, line width=0.8pt] (50mm,\y mm+4.6mm)--++(-1.7mm,-1.3mm);}
+  \node[anchor=east] at (37mm,-5mm) {زیر فشار}; \foreach \y in {-16,-27,-38} {\node[anchor=east] at (37mm,\y mm) {در فشار جو};}
+  \node at (70mm,-50mm) {(الف) آزمون: یک لوله زیر فشار، فشارسنج در همه انتها};
+  % (b) the oxygen line until release
+  \begin{scope}[yshift=-72mm]
+    \node[blkA, minimum height=14mm, minimum width=22mm] at (128mm,0) {دستگاه};
+    \node[blkC, minimum height=14mm, minimum width=22mm] at (12mm,0) {شبکه\\بیمارستان};
+    \draw[c1, line width=2.6pt] (117mm,0)--(82mm,0); \draw[c1, line width=2.6pt] (58mm,0)--(23mm,0);
+    \draw[cInk, line width=2pt] (82mm,-3mm)--(82mm,3mm) (58mm,-3mm)--(58mm,3mm);
+    \draw[c1, densely dashed, line width=0.8pt] (60mm,-1.4mm) rectangle (80mm,1.4mm);
+    \node[anchor=south] at (70mm,4mm) {جدایی فیزیکی تا زمان آزادسازی};
+    \node[anchor=north] at (100mm,-2mm) {اکسیژن};
+    \node at (70mm,-15mm) {(ب) پس از آزمون: تکه آخر هنوز نصب نشده است};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

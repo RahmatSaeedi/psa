@@ -1,0 +1,53 @@
+59 rows, 28 current ISO standards, mean age 10.8 y
+opened at the publisher 56, second hand 2, not opened 1
+  ISO 7396-1:2016         10.9 y  rate 0.084
+  ISO 80601-2-69:2026      0.7 y  rate 0.006
+  ISO 9170-1:2017          9.4 y  rate 0.084
+  ISO 10524-2:2018         8.9 y  rate 0.083
+  ISO 10524-1:2018         8.9 y  rate 0.083
+  ISO 5359:2014           12.2 y  rate 0.081
+  ISO 21969:2009          17.2 y  rate 0.044
+  ISO 15001:2010          16.6 y  rate 0.044
+  ISO 8573-1:2010         16.7 y  rate 0.044
+  ISO 16528-1:2007        19.4 y  rate 0.044
+  ISO 4126-1:2013         13.5 y  rate 0.081
+  ISO 9809-1:2019          7.3 y  rate 0.083
+  ISO 5145:2017            9.1 y  rate 0.084
+  ISO 32:1977             49.6 y  rate 0.044
+  ISO 15609-1:2019         7.4 y  rate 0.083
+  ISO 15614-1:2017         9.6 y  rate 0.084
+  ISO 9606-1:2012         14.4 y  rate 0.081
+  ISO 5817:2023            3.8 y  rate 0.025
+  ISO 17636-1:2022         4.4 y  rate 0.025
+  ISO 9712:2021            5.0 y  rate 0.025
+  ISO 3834-2:2021          5.7 y  rate 0.025
+  ISO 13585:2021           5.0 y  rate 0.025
+  ISO 17672:2024           2.7 y  rate 0.006
+  ISO 14971:2019           7.0 y  rate 0.083
+  ISO 13485:2016          10.8 y  rate 0.084
+  ISO 9001:2026            0.3 y  rate 0.006
+  ISO/IEC 17025:2017       9.1 y  rate 0.084
+  ISO 1217:2009           17.5 y  rate 0.044
+rows in each age band: 0-3: 3, 3-6: 5, 6-9: 5, 9-12: 6, 12-16: 3, 16-27: 6
+sum of rates 1.571 /y: a new edition in a year 79 %, in 3 months 32 %
+interval for 10 % on the whole list 24 days
+rates that change with age: in a year 80 %, in 3 months 32 %
+with amendments counted: sum 1.812 /y, in a year 84 %, 10 % after 21 days
+published amendments and corrigenda of register rows:
+  ISO 9606-1:2012/Cor 1:2012
+  ISO 9606-1:2012/Cor 2:2013
+  ISO 1217:2009/Amd 1:2016
+  ISO 5359:2014/Amd 1:2017
+  ISO 4126-1:2013/Amd 1:2016
+  ISO 7396-1:2016/Amd 1:2017
+  ISO 15614-1:2017/Amd 1:2019
+  ISO 10524-1:2018/Amd 1:2023
+revision already announced: 8 of 28:
+  ISO 7396-1:2016
+  ISO 5359:2014
+  ISO 8573-1:2010
+  ISO 9809-1:2019
+  ISO 15614-1:2017
+  ISO 9606-1:2012
+  ISO 13585:2021
+  ISO 1217:2009

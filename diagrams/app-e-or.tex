@@ -1,0 +1,11 @@
+% Appendix E: OR logic of the matrix
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm, blk/.append style={minimum width=36mm, minimum height=11mm}]
+  \node[blkWarn] (a) at (120,0) {خلوص کم}; \node[blkWarn] (b) at (120,-18) {دما یا فشار زیاد}; \node[blkWarn] (c) at (120,-36) {فشار کم مخزن محصول};
+  \foreach \n/\y in {o1/0,o2/-18,o3/-36} \node[circle, draw=cInk, line width=0.8pt, fill=white, minimum size=12mm] (\n) at (62,\y) {یا};
+  \node[blkA] (x) at (15,0) {بستن شیر محصول}; \node[blkA] (y) at (15,-18) {توقف کمپرسور}; \node[blkA] (z) at (15,-36) {ورود پشتیبان};
+  \draw[flowinfo] (a.west)--(o1); \draw[flowinfo] (a.west)--(o3); \draw[flowinfo] (b.west)--(o1); \draw[flowinfo] (b.west)--(o2); \draw[flowinfo] (b.west)--(o3); \draw[flowinfo] (c.west)--(o3);
+  \draw[flow] (o1)--(x); \draw[flow] (o2)--(y); \draw[flow] (o3)--(z);
+\end{tikzpicture}}
+\end{document}

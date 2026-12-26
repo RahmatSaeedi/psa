@@ -1,0 +1,20 @@
+Base case: two beds, LiLSX, dry air, feed 25 C, adiabatic
+bed 1.2 m high; half cycle: pressurise 7 s, adsorb 33 s, equalise 3 s
+cycle 86 s; feed 6.0 bar, waste 1.013 bar (absolute)
+
+product            93.00 % O2, 4.15 % Ar, 2.85 % N2
+recovery of O2     61.1 %
+productivity       1.301 mmol O2/(kg s)
+specific feed      7.26 mol air / mol product
+bed size factor    8.9 kg zeolite per Nm3/h of product
+energy             0.84 kWh/Nm3 (assumed: 1 stage, efficiency 0.65)
+product flow       2.119 mol/s per m2 of one bed = 171 Nm3/(h m2)
+zeolite            1515 kg per m2 in both beds
+with D = 0.5 m     33.6 Nm3/h from 298 kg
+mean bed pressure  1.04 to 5.93 bar; after equalising 4.01 bar
+temperature        16 to 57 C somewhere in the bed
+velocity (empty)   up to 0.35 m/s upwards, 0.81 m/s downwards
+purge/feed volume  0.31
+moles lost by the program   3e-16 of the feed
+energy lost by the program  4e-15 of the heat of the swing
+steady: True; hottest change 0.01 K per cycle

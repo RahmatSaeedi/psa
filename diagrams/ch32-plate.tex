@@ -1,0 +1,22 @@
+% Chapter 32, lesson b: stress of the round plate against its thickness, one cause at a time.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=126mm, height=76mm, xmin=5, xmax=30, ymin=0, ymax=620, restrict y to domain=0:620,
+      xtick={5,8,14.4,20,25,30}, xticklabels={5,8,14.4,20,25,30}, ytick={0,150,300,450,600},
+      xlabel={ضخامت صفحه (میلی‌متر)}, ylabel={بزرگ‌ترین تنش (مگاپاسکال)}]
+    \addplot[s3] table[col sep=comma, x=t, y=solid] {data/ch32-plate.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=gas] {data/ch32-plate.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=holes] {data/ch32-plate.csv};
+    \draw[sLimit] (axis cs:5,150)--(axis cs:30,150);
+    \draw[cRule, densely dashed] (axis cs:14.35,0)--(axis cs:14.35,150) (axis cs:8,0)--(axis cs:8,483);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c3] coordinates {(8,50.7)};
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c1] coordinates {(8,483) (14.35,150)};
+    \node[anchor=west] at (axis cs:8.4,490) {وزن، نیروی گاز و سوراخ‌ها: $483$};
+    \node[anchor=south west] at (axis cs:22,155) {تنش مجاز};
+    \draw[cRule] (axis cs:9,109)--(axis cs:10.6,205); \node[anchor=south, fill=white, inner sep=1pt] at (axis cs:9.8,205) {وزن و گاز};
+    \node[anchor=west, inner sep=1pt] at (axis cs:5.1,20) {فقط وزن}; \node[anchor=south west, inner sep=1.5pt] at (axis cs:8.05,48) {$51$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+product  purity % (fast grid)
+1.20     95.65
+1.50     95.71
+1.70     95.73
+1.85     95.59
+1.95     94.72
+2.06     93.00
+2.15     91.40
+2.25     89.10
+2.40     85.08
+2.70     77.95
+halves 1.05 and 0.95 of 2.06: purities 91.1 and 94.6, together 92.77 %
+halves 1.10 and 0.90 of 2.06: purities 88.7 and 95.6, together 91.77 %
+halves 1.20 and 0.80 of 2.06: purities 83.4 and 95.7, together 88.31 %

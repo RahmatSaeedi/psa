@@ -1,0 +1,16 @@
+bore 50 mm: v1 21.2 G 147.5 f 0.01994 total 13.26 simple 0.207 bar
+    isothermal drop 0.212 bar, P2 5.788, without log 0.211; error 2.3 %; v2
+    21.9
+bore 40 mm: v1 33.1 G 230.5 f 0.02076 total 15.83 simple 0.603 bar
+    isothermal drop 0.647 bar, P2 5.353, without log 0.637; error 6.7 %; v2
+    37.1
+bore 32 mm: v1 51.7 G 360.1 f 0.02175 total 19.23 simple 1.790 bar
+    isothermal drop 2.337 bar, P2 3.663, without log 2.189; error 23.4 %; v2
+    84.7
+bore 25 mm: v1 84.7 G 590.1 f 0.02303 total 24.30 simple 6.071 bar
+    impossible: this flow cannot leave the pipe
+largest flow of the 25 mm line at 6 bar: 6.46 mol/s
+25 mm: P1^2 needed without outlet pressure 7.286e+11, available 3.60e+11;
+    bound 7.03 mol/s; at the limit P1/P2 5.353 P2 1.121 bar G 382 flow 6.47
+    mol/s
+cooling of the gas in the 32 mm line without heat from the room: 2.24 K

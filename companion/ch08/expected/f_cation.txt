@@ -1,0 +1,33 @@
+free cation: r, quadrupole, induction, sum (kJ/mol)
+Li N2 r 0.258:  -23.5  -27.8  -51.2
+Li O2 r 0.249:   -5.8  -28.6  -34.4
+Na N2 r 0.284:  -17.6  -18.9  -36.5
+Na O2 r 0.275:   -4.3  -19.2  -23.5
+K  N2 r 0.320:  -12.3  -11.7  -24.0
+K  O2 r 0.311:   -3.0  -11.7  -14.7
+measured Na+ N2: 33.0 kJ/mol
+negative charge 0.15 nm behind:
+  Li N2  -17.5 -10.0 =  -27.5; O2   -4.4 -10.7 =  -15.0; difference  12.5
+  Na N2  -12.7  -6.2 =  -18.9; O2   -3.1  -6.5 =   -9.6; difference   9.2
+  K  N2   -8.4  -3.4 =  -11.8; O2   -2.1  -3.5 =   -5.6; difference   6.2
+negative charge 0.20 nm behind:
+  Li N2  -19.3 -12.9 =  -32.2; O2   -4.8 -13.7 =  -18.5; difference  13.7
+  Na N2  -14.0  -8.1 =  -22.2; O2   -3.5  -8.5 =  -12.0; difference  10.2
+  K  N2   -9.4  -4.5 =  -14.0; O2   -2.3  -4.7 =   -7.0; difference   7.0
+negative charge 0.25 nm behind:
+  Li N2  -20.4 -15.3 =  -35.7; O2   -5.1 -16.1 =  -21.2; difference  14.5
+  Na N2  -15.0  -9.7 =  -24.7; O2   -3.7 -10.1 =  -13.8; difference  10.9
+  K  N2  -10.1  -5.5 =  -15.6; O2   -2.5  -5.6 =   -8.1; difference   7.5
+heats measured 23.6 and 14.1: difference 9.57 kJ/mol
+  -U from the heats, Q - RT: 21.2 and 11.6; second laboratory: difference 10.5
+  free Na+ and N2: heat - RT = 30.5, model 36.5: +20 %
+polarizability along the axis, negative charge 0.20 nm behind:
+  N2 beta 1.770 -> 2.231e-3 nm3
+  O2 beta 1.581 -> 2.301e-3 nm3
+  Li N2  -19.3 -16.3 =  -35.6; O2   -4.8 -19.9 =  -24.8; difference  10.8
+  Na N2  -14.0 -10.2 =  -24.3; O2   -3.5 -12.4 =  -15.8; difference   8.5
+  K  N2   -9.4  -5.7 =  -15.1; O2   -2.3  -6.8 =   -9.1; difference   6.1
+  free Na+ and N2: -41.4
+Li, second value of the O2 moment: O2 -6.1, difference 12.5
+Li N2: ratio r/(r+s) 0.5633; left of 1/r3 0.821, of 1/r2 0.683
+Li O2: ratio r/(r+s) 0.5546; left of 1/r3 0.829, of 1/r2 0.692

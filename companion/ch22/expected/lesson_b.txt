@@ -1,0 +1,9 @@
+The same product with any recovery (Nm3/h, 35 of product)
+psi     F      W    y_W O2   sum of errors
+0.200  776.7  741.7   0.1755  0.0e+00  Ar waste 5.81 N2 waste 605.7
+0.300  517.8  482.8   0.1573  0.0e+00  Ar waste 3.39 N2 waste 403.4
+0.450  345.2  310.2   0.1283  0.0e+00  Ar waste 1.77 N2 waste 268.6
+0.611  254.0  219.0   0.0944  0.0e+00  Ar waste 0.92 N2 waste 197.4
+0.800  194.2  159.2   0.0511  0.0e+00  Ar waste 0.36 N2 waste 150.7
+0.950  163.5  128.5   0.0133  0.0e+00  Ar waste 0.08 N2 waste 126.7
+1.000  155.3  120.3   0.0000  0.0e+00  Ar waste -0.00 N2 waste 120.3

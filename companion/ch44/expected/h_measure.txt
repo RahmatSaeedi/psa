@@ -1,0 +1,15 @@
+u of the demand after a winter of records: 3.62 Nm3/h = 10.8 %
+s of ln capacity: now 0.2634, after the factory test 0.0522
+case                s of ln(V_D/V_C)  F 95 %   area factor   D m
+order now               0.3262       1.782     2.871       0.847
+record the demand       0.2848       1.690     2.705       0.822
+factory test            0.1992       1.388     2.206       0.743
+both                    0.1199       1.217     1.935       0.695
+median capacity 21.06 Nm3/h; area factor for 50 % 1.611
+update: 0.3 with 0.03 -> 0.0299
+update: 0.2 with 0.1 -> 0.0894
+D 0.5 m: P(enough) 5.7 %, after both 0.0 %
+D 0.6 m: P(enough) 36.5 %, after both 20.6 %
+D 0.7 m: P(enough) 71.5 %, after both 96.0 %
+D 0.8 m: P(enough) 90.6 %, after both 100.0 %
+D 0.9 m: P(enough) 97.7 %, after both 100.0 %

@@ -1,0 +1,8 @@
+ex1: area 0.2827, weight 6.24 kPa, L 1.008, U 0.481, terms 3265 16633, drop
+    7.24, load 13.48 kPa; t solid 2.95, perforated 5.52 mm; with half as much
+    again 6.77
+ex2: u 0.1470 v 19.20 q 1285 bed 2714 slope 1.629 excess 0.291; ratio for 2 %
+    3.81; height with 150 mm deflector 17.5 mm; for 1 % 24.8
+ex3: vessel 600, plate 584 +-3, girth +-4, oval 1 %: worst +-7.27, rss 4.43;
+    clearance 8.73 to 23.27; ring at least 33.3 for 10 mm overlap; statistical
+    30.4

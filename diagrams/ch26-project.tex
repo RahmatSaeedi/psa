@@ -1,0 +1,25 @@
+% Chapter 26, lesson j: pressure of the project tank from its start pressure, three cases.
+\input{_preamble}
+\begin{document}
+\input{data/ch26-project-marks}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=76mm, xmin=0, xmax=20, ymin=5.0, ymax=7.3,
+      xtick={0,5,10,\tankRestart,20}, ytick={5,\tankNeed,6,7},
+      xlabel={زمان (دقیقه)}, ylabel={فشار مطلق مخزن پروژه (بار)}]
+    \addplot[sLimit] coordinates {(0,\tankNeed) (20,\tankNeed)};
+    \addplot[cRule, line width=0.8pt] coordinates {(\tankRestart,5.0) (\tankRestart,6.95)};
+    \addplot[s1] table[col sep=comma, x=t, y=one] {data/ch26-project-event.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=none] {data/ch26-project.csv};
+    \addplot[s4] table[col sep=comma, x=t, y=p] {data/ch26-project-cool.csv};
+    \fill[cInk] (axis cs:\tankWarm,\tankNeed) circle (1.6pt);
+    \fill[cInk] (axis cs:\tankCool,\tankNeed) circle (1.6pt);
+    \node[anchor=south west] at (axis cs:\tankWarm,\tankNeed) {\mbox{$\tankWarm$}};
+    \node[anchor=north east, fill=white, inner sep=1.5pt] at (axis cs:\tankCool,5.35) {\mbox{$\tankCool$}};
+    \node[anchor=south west] at (axis cs:7.6,6.80) {رویداد کوتاه، یک خط روشن};
+    \node[anchor=south west, align=center] at (axis cs:8.9,6.17) {قطع برق،\\گاز هم‌دما};
+    \node[anchor=north east, align=center] at (axis cs:7.0,6.22) {قطع برق،\\گاز سرد می‌شود};
+    \node[anchor=north west, text=cInkB] at (axis cs:0.15,5.38) {کمترین فشار مفید: \mbox{$\tankNeed$}};
+    \node[anchor=south, text=cInkB] at (axis cs:\tankRestart,6.95) {بازگشت خط};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

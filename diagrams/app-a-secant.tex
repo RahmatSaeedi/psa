@@ -1,0 +1,20 @@
+% Appendix A, lesson a: secant slopes approach the tangent slope.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=72mm, xmin=0, xmax=42, ymin=2.5, ymax=6.4,
+      xtick={0,10,20,30,40}, ytick={3,4,5,6}, xlabel={زمان (دقیقه)}, ylabel={فشار مطلق (بار)}]
+    \addplot[s1, domain=0:41] table[col sep=comma, x=t, y=p, restrict x to domain=0:41] {data/app-a-vessel.csv};
+    \addplot[s2, domain=2:38] {5-0.07639*(x-10)};
+    \addplot[sInk, domain=0:32] {5-0.09116*(x-10)};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(10,5) (30,3.4722)};
+    \node[anchor=south west] at (axis cs:10,5.02) {$t=10$};
+    \draw[cInkB, line width=0.5pt] (axis cs:10,5)--(axis cs:10,3.4722)--(axis cs:30,3.4722);
+    \node[anchor=east] at (axis cs:9.7,4.05) {$\Delta P$};
+    \node[anchor=north] at (axis cs:19,3.44) {$h$};
+    \node[anchor=west] at (axis cs:33,3.62) {خط قاطع};
+    \node[anchor=north east] at (axis cs:32,2.95) {خط مماس};
+    \node[anchor=west] at (axis cs:1.6,6.05) {منحنی فشار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 29: output of a motor against altitude
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=72mm, xmin=1000, xmax=4000, ymin=70, ymax=101, xlabel={ارتفاع (متر)}, ylabel={توان مجاز موتور (درصد پلاک)}]
+    \addplot[draw=c2!50, line width=0.6pt, name path=a] table[col sep=comma, x=h, y=low] {data/ch29-altitude.csv};
+    \addplot[draw=c2!50, line width=0.6pt, name path=b] table[col sep=comma, x=h, y=high] {data/ch29-altitude.csv};
+    \addplot[c2!16] fill between[of=a and b];
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=h, y=abb] {data/ch29-altitude.csv};
+    \node[anchor=west] at (axis cs:3150,91) {مدل خنک‌کاری};
+    \node[anchor=east] at (axis cs:2900,83) {جدول سازنده};
+    \draw[sLimit] (axis cs:1790,70)--(axis cs:1790,100.5); \node[anchor=west] at (axis cs:1810,72) {کابل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

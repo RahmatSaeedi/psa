@@ -1,0 +1,19 @@
+% Chapter 32, lesson a: load on the support against the outlet velocity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{axis}[bookplot, width=124mm, height=70mm, xmin=0, xmax=0.82, ymin=0, ymax=45,
+      xtick={0,0.2,0.4,0.577,0.8}, xticklabels={0,0.2,0.4,0.58,0.8}, ytick={0,11.6,20,31.6,40}, yticklabels={0,11.6,20,31.6,40},
+      xlabel={سرعت ظاهری در پایین بستر هنگام تخلیه (متر بر ثانیه)}, ylabel={بار بر واحد سطح (کیلوپاسکال)}]
+    \addplot[s2] table[col sep=comma, x=u, y=weight] {data/ch32-load.csv};
+    \addplot[s1] table[col sep=comma, x=u, y=total] {data/ch32-load.csv};
+    \draw[sLimit] (axis cs:0,31.6)--(axis cs:0.82,31.6);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=c1] coordinates {(0.577,27.5)};
+    \node[anchor=south west] at (axis cs:0.01,31.8) {بار طراحی};
+    \node[anchor=north] at (axis cs:0.4,11.2) {وزن};
+    \node[anchor=south east] at (axis cs:0.42,20.2) {وزن و نیروی گاز};
+    \node[anchor=north west] at (axis cs:0.585,27) {آغاز تخلیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

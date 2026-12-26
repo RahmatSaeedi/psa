@@ -1,0 +1,12 @@
+50 m3, 6 changes per hour, leak 5 m3/h of 93 %: 22.13 %
+  time constant 9.8 min; largest leak for 23.5 %: 11.0 m3/h
+0.5 change per hour, leak 5: steady 33.0 %, time constant 100 min, 23.5 % 
+    after 23.9 min; largest leak 0.92 m3/h
+no ventilation, leak 5: 23.5 % after 21.6 min
+  simple slope: 21.3 min
+cylinder 40 L at 150 bar gauge, 20 C, into the room at 20 C: 5.92 m3, ideal 
+    gas; O2 29.8 %
+  300 m3/h then brings it to 23.5 % in 12.4 min
+waste gas 13 % O2: largest flow for 19.5 % with 300 m3/h: 67 m3/h
+exercise: 30 m3, 60 m3/h, leak 3 of 93 %: 24.38 %, limit leak 2.20, 23.5 % 
+    after 38.9 min, ventilation needed 82 m3/h

@@ -1,0 +1,31 @@
+% Chapter 32, lesson b: bending of a strip and the stress through its thickness; pattern of holes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \foreach \x in {6,16,...,86}{\draw[flow, draw=c1] (\x mm,24mm)--({\x mm},{12.6mm-6mm*(1-(\x-46)*(\x-46)/2116)+3.4mm});}
+  \node[anchor=south] at (46mm,24.5mm) {بار یکنواخت $p_{bed}$};
+  \draw[draw=cInk, fill=cInkB!25, line width=0.6pt] (0,12mm) .. controls (30mm,4.5mm) and (62mm,4.5mm) .. (92mm,12mm)--(92mm,15mm) .. controls (62mm,7.5mm) and (30mm,7.5mm) .. (0,15mm)--cycle;
+  \fill[cInkB!60] (2mm,11.2mm)--(-1mm,5mm)--(5mm,5mm)--cycle (90mm,11.2mm)--(87mm,5mm)--(93mm,5mm)--cycle;
+  \draw[dimline] (2mm,0.5mm)--(90mm,0.5mm) node[midway, fill=white] {دهانه $s$};
+  \node[note, anchor=west] at (94mm,14.6mm) {فشار}; \node[note, anchor=west] at (94mm,10.4mm) {کشش};
+  \begin{scope}[shift={(128mm,13mm)}]
+    \draw[cInkB, fill=cInkB!20] (-3mm,-12mm) rectangle (3mm,12mm);
+    \draw[s2] (3mm,0)--(16mm,-12mm) (3mm,0)--(-10mm,12mm);
+    \draw[cRule,line width=0.6pt] (-14mm,0)--(20mm,0);
+    \draw[flow, draw=c2] (3mm,-12mm)--(16mm,-12mm) node[right] {$+\sigma$};
+    \draw[flow, draw=c2] (-3mm,12mm)--(-10mm,12mm) node[left] {$-\sigma$};
+    \draw[dimline] (24mm,-12mm)--(24mm,12mm) node[midway, right] {$t$};
+  \end{scope}
+  \node[note, anchor=north] at (128mm,-2mm) {تنش در ضخامت};
+  \begin{scope}[shift={(20mm,-28mm)}]
+    \fill[cInkB!20] (-13mm,-13mm) rectangle (69mm,13mm);
+    \foreach \x in {0,14,28,42,56}{\fill[white, draw=cInk] (\x mm,6mm) circle (5mm);}
+    \foreach \x in {-7,7,21,35,49,63}{\fill[white, draw=cInk] (\x mm,-6.12mm) circle (5mm);}
+    \draw[dimline] (14mm,16mm)--(28mm,16mm) node[midway, above] {گام $P_h=14$};
+    \draw[dimline] (37mm,6mm)--(47mm,6mm) ;
+    \draw[c5, line width=1.6pt] (5mm,6mm)--(9mm,6mm); \draw[cInkB, line width=0.4pt] (7mm,7mm)--(-2mm,17mm);
+    \node[anchor=south] at (-4mm,16.5mm) {بند $4$}; \draw[cInkB, line width=0.4pt] (42mm,7mm)--(50mm,17mm); \node[anchor=south] at (52mm,16.5mm) {$d_h=10$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

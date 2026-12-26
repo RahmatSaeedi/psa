@@ -1,0 +1,48 @@
+offer, 22 mm
+M1   120 m  22 mm q  976.6 v 10.09 m/s Re   67683 f 0.0199 drop 0.5567
+    (0.5263) p 3.6433
+M2    45 m  22 mm q  837.4 v  9.71 m/s Re   58032 f 0.0205 drop 0.1714
+    (0.1681) p 3.4720
+M3    45 m  22 mm q  814.8 v  9.82 m/s Re   56471 f 0.0206 drop 0.1697
+    (0.1664) p 3.3023
+M4    60 m  22 mm q  700.0 v  8.78 m/s Re   48512 f 0.0213 drop 0.1797
+    (0.1759) p 3.1226
+B     25 m  22 mm q  600.0 v  7.86 m/s Re   41581 f 0.0220 drop 0.0586
+    (0.0582) p 3.0640
+last 5 m, 15 mm: 0.0014; at the bed 3.0626 bar gauge
+28 mm
+M1   120 m  28 mm q  976.6 v  6.00 m/s Re   52183 f 0.0209 drop 0.1532
+    (0.1509) p 4.0468
+M2    45 m  28 mm q  837.4 v  5.30 m/s Re   44743 f 0.0216 drop 0.0445
+    (0.0443) p 4.0022
+M3    45 m  28 mm q  814.8 v  5.21 m/s Re   43538 f 0.0217 drop 0.0428
+    (0.0426) p 3.9594
+M4    60 m  28 mm q  700.0 v  4.51 m/s Re   37402 f 0.0225 drop 0.0440
+    (0.0438) p 3.9155
+B     25 m  28 mm q  600.0 v  3.90 m/s Re   32059 f 0.0233 drop 0.0140
+    (0.0140) p 3.9015
+last 5 m, 15 mm: 0.0011; at the bed 3.9003 bar gauge
+choice
+M1   120 m  42 mm q  976.6 v  2.63 m/s Re   34525 f 0.0228 drop 0.0209
+    (0.0209) p 4.1791
+M2    45 m  35 mm q  837.4 v  3.34 m/s Re   35959 f 0.0227 drop 0.0152
+    (0.0152) p 4.1639
+M3    45 m  35 mm q  814.8 v  3.26 m/s Re   34991 f 0.0228 drop 0.0145
+    (0.0145) p 4.1493
+M4    60 m  35 mm q  700.0 v  2.80 m/s Re   30059 f 0.0236 drop 0.0148
+    (0.0148) p 4.1345
+B     25 m  28 mm q  600.0 v  3.73 m/s Re   32059 f 0.0233 drop 0.0134
+    (0.0134) p 4.1211
+last 5 m, 15 mm: 0.0011; at the bed 4.1200 bar gauge
+path 295 m; allowed 67.8 Pa per metre of path, 52.2 per metre of equivalent
+    length
+  M1: 29.81 mm
+  M2: 28.15 mm
+  M3: 27.86 mm
+  M4: 26.34 mm
+  B: 24.87 mm
+  M1 with 25 %: 32.39 mm
+M1 in 22 mm: 52630 Pa; 28: 15091; 35: 5297; 42: 2090
+all flows of the choice times 1.670 use the whole 0.2 bar: main 1631 L/min
+offer keeps 3.7 bar up to 0.655 of the design flows: main 640 L/min
+sum of L D: best rule / equal gradient 0.99967

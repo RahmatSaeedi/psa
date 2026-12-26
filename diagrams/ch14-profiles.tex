@@ -1,0 +1,16 @@
+% Chapter 14: nitrogen loading along the bed after each step, steady cycle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=1, ymin=0, ymax=2.05, xtick={0,0.5,1}, xticklabels={0,0.5,1},
+      ytick={0,0.5,1,1.5,2}, yticklabel style={/pgf/number format/fixed},
+      xlabel={فاصله از سر خوراک، تقسیم بر طول بستر}, ylabel={بارگذاری نیتروژن ($\mathrm{mol/kg}$)}, legend columns=4]
+    \addplot[s1] table[col sep=comma, x=z, y=ads] {data/ch14-profiles.csv}; \addlegendentry{پس از جذب سطحی}
+    \addplot[s2] table[col sep=comma, x=z, y=blow] {data/ch14-profiles.csv}; \addlegendentry{پس از تخلیه}
+    \addplot[s3] table[col sep=comma, x=z, y=purge] {data/ch14-profiles.csv}; \addlegendentry{پس از شست‌وشو}
+    \addplot[s4] table[col sep=comma, x=z, y=press] {data/ch14-profiles.csv}; \addlegendentry{پس از فشارگیری}
+    \node[anchor=south] at (axis cs:0.3,1.87) {۲}; \node[anchor=north] at (axis cs:0.08,1.12) {۳};
+    \node[anchor=north] at (axis cs:0.42,0.77) {۴}; \node[anchor=west] at (axis cs:0.69,1.4) {۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

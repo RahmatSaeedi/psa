@@ -1,0 +1,20 @@
+% Chapter 2: lesson a, the same boundary around three sources
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=31mm, minimum height=12mm}}
+  \node[blkA,b] (c1) at (118mm,0) {کارخانه گاز};
+  \node[blkA,b] (c2) at (78mm,0) {کامیون سیلندر};
+  \node[blkD,b] (l1) at (118mm,-19mm) {کارخانه\\اکسیژن مایع};
+  \node[blkD,b] (l2) at (78mm,-19mm) {تانکر و مخزن};
+  \node[blkC,b] (p1) at (118mm,-38mm) {هوا و برق};
+  \node[blkC,b] (p2) at (78mm,-38mm) {دستگاه بیمارستان};
+  \node[blk,minimum width=25mm,minimum height=30mm] (h) at (24mm,-19mm) {ورودی شبکه\\بیمارستان\\[2mm]\footnotesize همان اکسیژن\\\footnotesize همان ذخیره};
+  \foreach \a/\b in {c1/c2,l1/l2,p1/p2} \draw[flow] (\a)--(\b);
+  \draw[flow] (c2.west)-- ++(-9mm,0) |- ([yshift=8mm]h.east);
+  \draw[flow] (l2)--(h);
+  \draw[flow] (p2.west)-- ++(-9mm,0) |- ([yshift=-8mm]h.east);
+  \draw[sLimit] (46mm,12mm)--(46mm,-47mm);
+  \node[note] at (46mm,16mm) {مرز مقایسه: همه هزینه‌های سمت راست این خط شمرده می‌شود};
+\end{tikzpicture}}
+\end{document}

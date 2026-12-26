@@ -1,0 +1,7 @@
+line 10 m x 4 mm: 125.7 mL
+delay at 5 bar abs 69 s; at 1.05 bar abs 15 s
+room air 20 C, 40 % humidity       9234 ppm water
+volumes to leave 5 ppm of it       7.52
+O2 reading 92.65 %: leaked air 0.0104; water 20 -> 115.4 ppm
+O2 reading 92.70 %: leaked air 0.0097; water 20 -> 109.0 ppm
+O2 reading 92.75 %: leaked air 0.0090; water 20 -> 102.7 ppm

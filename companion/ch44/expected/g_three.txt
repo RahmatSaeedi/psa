@@ -1,0 +1,22 @@
+herat: P(enough) 5.6 %, capacity mean 21.142, s 5.307, median 21.011, 5 %
+    12.743, 95 % 30.185
+   energy mean 1.516, s 0.423, median 1.430, 5 % 0.991, 95 % 2.337
+   compressor 320.7 m3/h, smaller in 4.1 %
+kabul: P(enough) 7.0 %, capacity mean 21.980, s 5.319, median 21.837, 5 %
+    13.555, 95 % 31.053
+   energy mean 1.547, s 0.420, median 1.463, 5 % 1.018, 95 % 2.361
+   compressor 346.0 m3/h, smaller in 9.4 %
+   with the compressor chosen for Herat (320.7 m3/h): mean 21.567
+capacity, Kabul
+  input      S_i      T_i
+  f_o        0.661    0.671
+  m          0.258    0.264
+  f_k        0.048    0.048
+  t_out      0.011    0.012
+  a          0.003    0.008
+  p_gauge    0.001    0.001
+  sum        0.982    1.005
+spare part after 90 days: availability 51.1 %
+t_wait halved: mean down 177.5 h/yr (before 281.0)
+lam halved: mean down 164.0 h/yr (before 281.0)
+p_d halved: mean down 263.6 h/yr (before 281.0)

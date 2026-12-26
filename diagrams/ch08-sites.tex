@@ -1,0 +1,16 @@
+% Chapter 8: published loadings against the number of lithium ions, with the counted threshold
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=78mm, xmin=58, xmax=88, ymin=0, ymax=3.1, xtick={60,64,70,75,80,86}, ytick={0,1,2,3},
+     xlabel={تعداد یون لیتیم در هر یاخته واحد (از ۸۶ کاتیون)}, ylabel={بارگذاری نیتروژن (درصد جرمی)}]
+    \addplot[only marks, mark=*, mark size=1.9pt, color=c1] table[col sep=comma, x=li, y=q] {data/ch08-lithium.csv};
+    \addplot[sInk] coordinates {(58,0.88) (64,0.88) (86,2.6987)};
+    \addplot[c2, line width=0.9pt, dash dot] coordinates {(58,1.24) (88,1.24)};
+    \node[anchor=north east] at (axis cs:87.6,1.20) {نمونه سدیمی، بدون لیتیم};
+    \draw[c5, densely dashed, line width=0.9pt] (axis cs:64,0)--(axis cs:64,2.6);
+    \node[anchor=south, align=center] at (axis cs:64,2.6) {۶۴ جای شش‌ضلعی};
+    \node[anchor=west, align=right] at (axis cs:65,0.35) {لیتیم تازه به جای سوم می‌رود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

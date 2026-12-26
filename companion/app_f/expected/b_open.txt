@@ -1,0 +1,2 @@
+rate 0.25 /d, mean life 6.4 d, mean open 1.6
+12 open, 3 a week: 4.0 weeks; clear in 2 weeks: 9.0 a week

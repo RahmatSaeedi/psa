@@ -1,0 +1,7 @@
+1: p/q 0.8333 and 2.0000; slope 0.3889, intercept 0.4444; qmax 2.571, b 0.875;
+     3 to 0.6 atm: 0.977
+2: Kabul 1790 m: 0.8052 atm; low 0.644; working 1.0106 (+14 %); same gauge 
+    pressure: high 4.848, working 1.0007 (+12 %)
+3: cycle 5 to 0.4: best b 0.7071; T = 307.3 K = 34.2 C; working 1.2802 against
+     1.2537
+   same for 5 to 0.8: T = 46.1 C

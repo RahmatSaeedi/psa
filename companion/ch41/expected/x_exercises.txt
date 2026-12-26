@@ -1,0 +1,16 @@
+1: window 6 h, every 4 h, p 0.9: 0.9450; every 2 h 0.9990
+2: 0.30 bar at 120 %: 0.2083; with density ratio 0.9: 0.1875
+3: C = 0.05 0.00 0.25 0.40 0.75
+4: 2-of-3 beyond 2 s: p = 0.00153
+5: exponential 40 months: F(40) 0.632, F(10) 0.221
+6: mean 30, shape 2.5: scale 33.81, F(30) 0.524, 10 % at 13.7
+7: same, kappa 6: short 15.1, exact 15.2
+8: 20 parts, 1 per 100 months, lead 5: nu 1: 1: 0.368, 2: 0.736, 3: 0.920, 4:
+    0.981, 5: 0.996
+9: 1 m3 at 6 bar abs, 20 C: 5.52 Nm3, 20 Nm3/h: tau 16.6 min; from 60 % to 93
+    % (94 fed): 58 min
+4: ten charts: one false alarm in 75 days
+10: F at the best age 0.0695 against 1/14 = 0.0714
+11: two seals, kappa 8
+  mean 22.8, shape 3: best age 10.6, cost 0.142, only after failure 0.351
+  mean 27, shape 1.3: best age 18.0, cost 0.269, only after failure 0.296

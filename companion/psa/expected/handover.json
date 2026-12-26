@@ -1,0 +1,74 @@
+{
+  "recovery": {
+    "value": 0.61146,
+    "unit": "",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: O2 in product / O2 in feed",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "argon_in_product": {
+    "value": 0.041467,
+    "unit": "",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: mole fraction of Ar",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "productivity": {
+    "value": 0.0013005,
+    "unit": "mol/(kg s)",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: O2 per kg",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "specific_feed": {
+    "value": 7.2584,
+    "unit": "",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: mol air / mol product",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "bed_size_factor": {
+    "value": 8.8625,
+    "unit": "kg h/Nm3",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: zeolite of both beds per Nm3/h of product",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "specific_energy": {
+    "value": 0.84135,
+    "unit": "kWh/Nm3",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: compressor only, one stage, assumed efficiency",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "product_flow": {
+    "value": 2.1189,
+    "unit": "mol/(m2 s)",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: per m2 of one bed",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "temperature_high": {
+    "value": 329.7,
+    "unit": "K",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: hottest cell",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  },
+  "temperature_low": {
+    "value": 289.08,
+    "unit": "K",
+    "tag": "computed",
+    "note": "base case of the simulator, 93 % O2: coldest cell",
+    "source": "companion/psa/base_case.py",
+    "retrieved": "2026-12-24"
+  }
+}

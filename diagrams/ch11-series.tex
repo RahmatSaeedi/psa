@@ -1,0 +1,21 @@
+% Chapter 11, lesson f: gas concentration through film, macropores and crystal.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!10] (24mm,0) rectangle (44mm,46mm);
+  \fill[c4!12] (44mm,0) rectangle (92mm,46mm);
+  \draw[cInkB, line width=0.6pt] (0,0)--(92mm,0); \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(0,50mm);
+  \draw[cInk, line width=0.9pt] (44mm,0)--(44mm,46mm);
+  \draw[cInkB, line width=0.6pt, dash pattern=on 4pt off 2.5pt] (24mm,0)--(24mm,46mm) (92mm,0)--(92mm,46mm);
+  \draw[s1, line width=1.4pt] (0,41mm)--(24mm,41mm)--(44mm,36mm) .. controls (56mm,22mm) and (70mm,12mm) .. (92mm,10mm);
+  \draw[sLimit] (44mm,19mm)--(92mm,19mm);
+  \node[anchor=south] at (12mm,41.5mm) {$c_g$}; \node[anchor=south west] at (44.5mm,36mm) {$c_{\text{surf}}$};
+  \node[anchor=south east] at (91.5mm,19.3mm) {میانگین: $\bar c$};
+  \node[anchor=north, align=center] at (12mm,-1mm) {گاز\\میان دانه‌ها}; \node[anchor=north, align=center] at (34mm,-1mm) {لایه\\مرزی};
+  \node[anchor=north, align=center] at (68mm,-1mm) {حفره‌های درشت دانه}; \node[anchor=north] at (92mm,-7mm) {مرکز دانه};
+  \draw[dimline] (110mm,36mm)--(110mm,41mm); \draw[dimline] (110mm,19mm)--(110mm,36mm);
+  \draw[cRule, line width=0.5pt] (24mm,41mm)--(112mm,41mm) (52mm,36mm)--(112mm,36mm) (92mm,19mm)--(112mm,19mm);
+  \node[anchor=west] at (112mm,38.5mm) {سهم لایه مرزی}; \node[anchor=west] at (112mm,27.5mm) {سهم حفره‌ها};
+  \node[anchor=south, rotate=90, text=cInkB] at (-1mm,23mm) {غلظت نیتروژن در گاز};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,24 @@
+% Chapter 26, lesson c: gas in the 3 m3 tank as a bar; moles are proportional to pressure.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % 1 bar = 9 mm; 6 bar = 54 mm
+  \fill[cFill] (0,0) rectangle (34mm,46.8mm);
+  \fill[c2!35] (0,46.8mm) rectangle (34mm,49.5mm);
+  \fill[c1!45] (0,49.5mm) rectangle (34mm,54mm);
+  \draw[cInk, line width=1pt, rounded corners=4pt] (0,0) rectangle (34mm,54mm);
+  \foreach \y/\t in {0/0, 46.8/5.2, 49.5/5.5, 54/6.0}{\draw[cInkB] (-1.5mm,\y mm)--(0,\y mm);}
+  \node[anchor=east] at (-2mm,0) {$0$};
+  \node[anchor=east] at (-2mm,45.6mm) {$5.2$};
+  \node[anchor=east] at (-2mm,50mm) {$5.5$};
+  \node[anchor=east] at (-2mm,54.4mm) {$6.0$};
+  \node[align=center, anchor=south] at (8mm,58mm) {فشار مطلق (بار)};
+  \node[align=center] at (17mm,23mm) {گازی که با فشار\\کافی به شبکه گاز\\نمی‌رسد};
+  \draw[cInkB] (34mm,51.7mm)--(42mm,54mm);
+  \node[anchor=west, align=right] at (42mm,54mm) {میان خاموش و روشن شدن دستگاه: ۲٫۴ دقیقه};
+  \draw[cInkB] (34mm,48.1mm)--(42mm,43mm);
+  \node[anchor=west, align=right] at (42mm,43mm) {زیر فشار روشن شدن: ۱٫۵ دقیقه};
+  \draw[cInkB] (34mm,23mm)--(42mm,23mm);
+  \node[anchor=west, align=right] at (42mm,23mm) {۸۷ درصد گاز مخزن};
+\end{tikzpicture}}
+\end{document}

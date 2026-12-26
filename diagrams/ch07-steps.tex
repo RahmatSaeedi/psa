@@ -1,0 +1,22 @@
+% Chapter 7, lesson d: explicit and implicit steps with a small and a large step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=l, width=72mm, height=66mm, xmin=0, xmax=5, ymin=-0.05, ymax=1.05, xtick={0,1,2,3,4,5}, ytick={0,0.5,1},
+      title={گام: نصف ثابت زمانی}, xlabel={زمان تقسیم بر ثابت زمانی}, ylabel={انحراف از مقدار پایانی}]
+    \addplot[sInk, domain=0:5, samples=80] {exp(-x)};
+    \addplot[s2, mark=square*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=k, y=e] {data/ch07-steps-small.csv};
+    \addplot[s1, dash pattern=on 1.4pt off 1.8pt, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=k, y=i] {data/ch07-steps-small.csv};
+    \node[anchor=west] at (axis cs:1.6,0.45) {ضمنی: بالاتر از جواب دقیق};
+    \node[anchor=west] at (axis cs:0.1,0.045) {صریح: پایین‌تر};
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.south east)}, xshift=17mm, width=72mm, height=66mm, xmin=0, xmax=10.5, ymin=-4, ymax=5.4, xtick={0,2.5,5,7.5,10}, ytick={-4,-2,0,2,4},
+      title={گام: ۲٫۵ برابر ثابت زمانی}, xlabel={زمان تقسیم بر ثابت زمانی}]
+    \addplot[sInk, domain=0:10, samples=80] {exp(-x)};
+    \addplot[s2, mark=square*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=k, y=e] {data/ch07-steps.csv};
+    \addplot[s1, dash pattern=on 1.4pt off 1.8pt, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=k, y=i] {data/ch07-steps.csv};
+    \node[anchor=east] at (axis cs:9.2,4.2) {صریح: ناپایدار};
+    \node[anchor=south east] at (axis cs:10.5,0.15) {ضمنی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,25 @@
+example 1
+P1 39.36 Q1 25.43 Q2 3.75; P 45.36 Q 29.18 S 53.93; motor I 67.6 A
+ka 0.928 ke 0.662; alternator 58.1, engine 85.7; start 351.4, star 117.1
+limits: star 70.3, direct 210.9 kVA; dip on 100 kVA star 14.9 %
+torque share 0.241 of direct
+example 2
+25 mm2: r 0.870; running 8.64 V 2.16 %; start 26.1 V 6.52 %; loss 966 W;
+    torque x 0.874
+35 mm2: r 0.627; running 6.35 V 1.59 %; start 20.5 V 5.11 %; loss 696 W;
+    torque x 0.900
+example 3
+p 84.56 kPa, rho 0.947; 2.52 m3/s, 0.63 m2 at 4 m/s; at 5 C out 2.26 m3/s
+exercises
+1: 22 kW, eta .92, cos .82: P 23.91, S 29.16, I 42.1 A, Q 16.69
+2: 40 kW cos .75 + 20 kW cos 1: Q 35.28, S 69.60; cos 0.862; to .95: 15.6
+    kvar
+3: torque x at 0.85 U star 0.241; times 3 Tn 0.722
+4: J 3.0, 1500 rpm: E 37.0 kJ; t with mean 200 N m 2.36 s
+5: dip 300 kVA start on 200 kVA x .16: 19.4 %; set for 20 %: 192
+6: loop: Z .35 ohm -> 657 A; 63 A x 10; PE part .20 -> 131 V
+7: receiver 2 m3 7 -> 4.5 bar, 12 Nm3/h, 20 C: 4.60 Nm3, 23.0 min
+8: LW 90: at 30 m 52.5; r for 45: 71 m; two machines 93.0
+9: Kabul winter -17 C against summer 35 C, same volume: x 1.203; work per
+    mole x 0.831
+10: 100 A cable 80 m, 50 mm2, cos .85: 6.04 V, 1.51 %

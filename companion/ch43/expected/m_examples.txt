@@ -1,0 +1,23 @@
+1 a(8) 5.7466: buy 24000 + 1500 a = 32620; rent 6000 a = 34480; equal rent
+    5676
+  equal life: a(n) = 5.3333, n = 7.23 yr; a(5) 3.9927
+  only 5 yr: buy 29989 - residual 6125 = 23864; rent 23956
+2 dryer 9000, 6 yr, 1900/yr: a 4.6229, 1947 + 1900 = 3847
+2 dryer 14000, 12 yr, 1500/yr: a 7.5361, 1858 + 1500 = 3358
+  equal price of the first dryer 6739
+3 leak 0.6 kW: 631 USD/yr; g 2 %, 10 yr, 8 %: a_g 7.4013, limit 4668; without
+    growth 4232
+  equal price of electricity for 2500 dollars: 0.0643
+ex1 5000 in 7 yr at 8 %: 2917; at 3 %: 4065
+ex2 a(.06,12) 8.3838; 40000/a 4771
+ex3 i 20 %, j 12 %: real 7.14 %
+ex4 zeolite 18000 yr 8, life 10, N 15: 9725 - 1702 = 8023
+ex5 lambda 2, T 10: U 0.05195, 19.0 d
+ex5 lambda 0.5, T 40: U 0.05195, 19.0 d
+ex6 invest 12000 save 2600, 10 yr: ratio 4.6154; irr 0.1726; a(.15) 5.0188,
+    a(.18) 4.4941; NPV 8 % 5446
+ex7 12 h/day 1.150; 16 h 300 days 10 yr 1.250
+ex9 repair 20 d and upkeep of 1 +4000: -4339 -> 29899
+  saving 11171/yr for 4000/yr; U 0.05195 0.10976
+ex10 flow 10: -9397; downtime 1-2 PV 79308
+self: a_g with g = r: 15.0; 2x life test 0.2505 0.1490

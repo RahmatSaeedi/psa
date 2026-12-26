@@ -1,0 +1,24 @@
+% Chapter 20, lesson d: states of a ward (number of users) and the rates between them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    st/.style={circle, draw=c1, fill=c1!10, line width=0.7pt, minimum size=13mm}]
+  \node[st] (a) at (0,0) {$0$};
+  \node[st] (b) at (27mm,0) {$1$};
+  \node (dots) at (50mm,0) {$\cdots$};
+  \node[st] (c) at (73mm,0) {$j-1$};
+  \node[st] (d) at (106mm,0) {$j$};
+  \node (e) at (128mm,0) {$\cdots$};
+  \foreach \x/\y/\r in {a/b/1, b/dots/2, dots/c/{(j-1)}, c/d/j, d/e/{(j+1)}}{
+    \draw[flow, color=c2] (\x) to[bend left=32] node[above, pos=0.3] {$\lambda$} (\y);}
+  \draw[flow, color=c3] (b) to[bend left=32] node[below] {$1/\tau$} (a);
+  \draw[flow, color=c3] (dots) to[bend left=32] node[below] {$2/\tau$} (b);
+  \draw[flow, color=c3] (d) to[bend left=32] node[below, pos=0.3] {$j/\tau$} (c);
+  \draw[flow, color=c3] (c) to[bend left=32] (dots);
+  \draw[flow, color=c3] (e) to[bend left=32] (d);
+  \draw[boundary] (89.5mm,-15mm) -- (89.5mm,15mm);
+  \node[note, anchor=south] at (89.5mm,15mm) {تعداد تغییر وضعیت‌ها از این مرز در دو جهت برابر است};
+  \node[anchor=north, align=center] at (52mm,-19mm) {عدد درون دایره: تعداد بیمارانی که هم‌زمان اکسیژن می‌گیرند\\
+     پیکان بالا: آغاز مصرف یک بیمار تازه؛ پیکان پایین: پایان مصرف یکی از بیماران};
+\end{tikzpicture}}
+\end{document}

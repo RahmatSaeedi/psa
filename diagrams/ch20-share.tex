@@ -1,0 +1,15 @@
+% Chapter 20, lesson c: the 1 % level per bed against the number of beds, a = 1/4.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=62mm, xmode=log, xmin=3.5, xmax=1200, ymin=0, ymax=0.85,
+      xtick={4,10,28,100,200,1000}, xticklabels={$4$,$10$,$28$,$100$,$200$,$1000$}, minor tick style={draw=none},
+      ytick={0,0.25,0.5,0.75}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={تعداد تخت (مقیاس لگاریتمی)}, ylabel={نسبت به کل تخت‌ها}]
+    \addplot[s1, mark=*, mark size=1.5pt, mark options={solid}] table[col sep=comma, x=beds, y=ratio] {data/ch20-share.csv};
+    \addplot[s2] coordinates {(3.5,0.25) (1200,0.25)};
+    \node[anchor=west, align=right] at (axis cs:16,0.62) {سطح گذر ۱ درصد\\تقسیم بر تعداد تخت‌ها};
+    \node[anchor=north west] at (axis cs:4,0.235) {میانگین: $0.25$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

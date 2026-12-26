@@ -1,0 +1,29 @@
+runs: 72 for the fit, 12 kept for the test; not fully steady: 0, purity off
+    by more than 0.1 point: 0
+terms 1 + 6 + 6 + 15 = 28
+
+product: runs from 0.679 to 2.343
+  rms error, fit runs 1.16 %, test runs 1.58 %, largest 4.74 %
+  straight line only (7 terms): test 4.65 %, largest 10.22 %
+  base case: simulator 2.0600, surrogate 2.0682
+  c0 +1.4794; first degree: a +0.0393, f_o -0.5832, f_k -0.2258
+     t_feed +0.1395, p_amb -0.1041, p_gauge +0.0735
+  largest of second degree: t_feed*t_feed -0.1424, a*f_o -0.1097
+     a*f_k -0.0585, f_o*t_feed -0.0540
+recovery: runs from 0.203 to 0.642
+  rms error, fit runs 0.95 %, test runs 1.26 %, largest 3.62 %
+  straight line only (7 terms): test 3.25 %, largest 6.67 %
+  base case: simulator 0.5940, surrogate 0.5962
+  c0 +0.4287; first degree: a -0.0284, f_o -0.1681, f_k -0.0634
+     t_feed +0.0271, p_amb -0.0140, p_gauge -0.0019
+  largest of second degree: a*f_o -0.0184, t_feed*t_feed -0.0162
+     f_k*f_k -0.0118, a*f_k -0.0114
+product, diffusion entered as f_k: rms error fit 2.44 %, test 3.07 %
+product, diffusion entered as ln f_k: rms error fit 1.34 %, test 1.72 %
+product, diffusion entered as 1/f_k: rms error fit 1.16 %, test 1.58 %
+
+fine grid / fast grid, base case: product 1.0286, recovery 1.0294
+51 runs unsteady after 160 half cycles, purity within 0.0011 of 0.93; longer
+    runs / short runs:
+  product: median change 1.7 %, above 3 %: 17, largest 31.8 %
+  recovery: median change 1.4 %, above 3 %: 10, largest 26.3 %

@@ -1,0 +1,19 @@
+% Chapter 31, lesson e: hoop stress beside a small round hole, from the Kirsch solution.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=72mm, xmin=0, xmax=5, ymin=0, ymax=2.75, xtick={0,1,2,3,4,5}, ytick={0,1,2,2.5},
+      xlabel={فاصله از مرکز سوراخ، تقسیم بر شعاع سوراخ}, ylabel={تنش، تقسیم بر تنش محیطی بدنه}]
+    \fill[cRule!45] (axis cs:0,0) rectangle (axis cs:1,1);
+    \node[align=center, text=cInk] at (axis cs:.5,.5) {فولاد\\بریده‌شده};
+    \addplot[sLimit] coordinates {(0,1) (5,1)};
+    \addplot[s1] table[col sep=comma, x=k, y=shell] {data/ch31-hole.csv};
+    \addplot[s2] table[col sep=comma, x=k, y=crown] {data/ch31-hole.csv};
+    \draw[cInkB, line width=.5pt, densely dotted] (axis cs:2,0)--(axis cs:2,2.2);
+    \node[anchor=south, text=cInkB] at (axis cs:2.15,2.2) {مرز جبران};
+    \node[anchor=west, text=cInk] at (axis cs:1.12,2.27) {بدنه: $2.5$};
+    \draw[flowinfo] (axis cs:2.1,.62)--(axis cs:1.22,1.60);
+    \node[anchor=west, text=cInk] at (axis cs:2.1,.62) {قله عدسی: $2$ در لبه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

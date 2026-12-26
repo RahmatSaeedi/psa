@@ -1,0 +1,28 @@
+% Appendix D, lesson g: gravity on the molten metal in four positions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \newcommand{\Down}[2]{\draw[-{Stealth[length=2.4mm]}, c1, line width=1.2pt] (#1,#2)--++(0,-7mm);}
+  \begin{scope}[shift={(108mm,0)}]
+    \foreach \m in {-1,1} \draw[fill=cInk!18, draw=cInk] (\m*1mm,0)--(\m*5mm,6mm)--(\m*14mm,6mm)--(\m*14mm,0)--cycle;
+    \fill[c2!70] (-1mm,0)--(-4mm,4.5mm)..controls (-1mm,3.6mm) and (1mm,3.6mm)..(4mm,4.5mm)--(1mm,0)--cycle; \Down{0}{14mm}
+    \node[align=center] at (0,-8mm) {تخت\\فلز در شیار می‌ماند};
+  \end{scope}
+  \begin{scope}[shift={(72mm,0)}]
+    \foreach \m in {-1,1} \draw[fill=cInk!18, draw=cInk] (-3mm,3mm+\m*1mm)--(3mm,3mm+\m*5mm)--(3mm,3mm+\m*13mm)--(-3mm,3mm+\m*13mm)--cycle;
+    \fill[c2!70] (-3mm,2mm)--(-3mm,4mm)--(2mm,7mm)..controls (3mm,3mm) and (6mm,1mm)..(2mm,-1.2mm)--cycle; \Down{8mm}{10mm}
+    \node[align=center] at (0,-18mm) {افقی\\به لبه پایین می‌ریزد};
+  \end{scope}
+  \begin{scope}[shift={(36mm,0)}]
+    \draw[fill=cInk!18, draw=cInk] (-13mm,-10mm) rectangle (13mm,16mm);
+    \fill[c2!55] (-2.5mm,-10mm) rectangle (2.5mm,3mm); \draw[flow, dashed] (6mm,-6mm)--(6mm,8mm); \Down{-7mm}{8mm}
+    \node[align=center] at (0,-18mm) {قائم\\جهت پیشروی رو به بالا};
+  \end{scope}
+  \begin{scope}[shift={(0,0)}]
+    \foreach \m in {-1,1} \draw[fill=cInk!18, draw=cInk] (\m*1mm,8mm)--(\m*5mm,2mm)--(\m*14mm,2mm)--(\m*14mm,8mm)--cycle;
+    \fill[c2!70] (-1mm,8mm)--(-4mm,3.5mm)..controls (-1mm,1mm) and (1mm,1mm)..(4mm,3.5mm)--(1mm,8mm)--cycle; \Down{0}{0mm}
+    \node[align=center] at (0,-15mm) {سقفی\\می‌خواهد بیفتد};
+  \end{scope}
+  \draw[-{Stealth[length=2.4mm]}, c1, line width=1.2pt] (43mm,-31mm)--++(0,-7mm); \node[anchor=west] at (45mm,-34.5mm) {جهت نیروی وزن};
+\end{tikzpicture}}
+\end{document}

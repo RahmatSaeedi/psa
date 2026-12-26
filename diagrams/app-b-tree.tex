@@ -1,0 +1,16 @@
+% Appendix B: which file reads what.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=40mm] (my) at (0,0) {پرونده شما\\\babelsublr{\texttt{my\_case.py}}};
+  \node[blk, minimum width=40mm] (cy) at (-58mm,0) {چرخه و خروجی\\\babelsublr{\texttt{psa/cycle.py}}};
+  \node[blk, minimum width=40mm] (co) at (-116mm,0) {گام زمانی بستر\\\babelsublr{\texttt{psa/column.py}}};
+  \node[blk, minimum width=40mm] (pa) at (-58mm,-28mm) {ورودی‌ها و پیش‌فرض‌ها\\\babelsublr{\texttt{psa/parameters.py}}};
+  \node[blk, minimum width=40mm] (ph) at (-116mm,-28mm) {هم‌دما، سرعت، شیر\\\babelsublr{\texttt{psa/physics.py}}};
+  \node[blkC, minimum width=40mm] (st) at (0,-28mm) {حالت پایای ذخیره‌شده\\\babelsublr{\texttt{psa/start.npz}}};
+  \node[blkC, minimum width=40mm] (da) at (-87mm,-54mm) {ثابت‌ها، همراه با منبع\\\babelsublr{\texttt{data/constants.yml}}};
+  \draw[flow] (my)--(cy) node[midway, above, note] {ورودی}; \draw[flow] (cy)--(co);
+  \draw[flow] (pa)--(cy); \draw[flow] (ph)--(co); \draw[flow] (st.north west)--(cy.south east);
+  \draw[flow] (da.north)-- ++(0,6mm) -| (pa.south); \draw[flow] (da.north)-- ++(0,6mm) -| (ph.south);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,16 @@
+product 2.1189 mol/(s m2), feed 15.380, purity 93.00 %, Ar 4.15 %, N2 2.85 %
+recovery 61.15 %, mol feed / mol product 7.258
+D = 0.5 m: area 0.1963 m2, product 0.4160 mol/s = 33.57 Nm3/h, zeolite 298
+  kg
+feed of the pair 244 Nm3/h of dry air
+tank 2.40 m3/m2: falling 2189 Pa/s by hand, 2188 Pa/s in the program (1 to
+  10 s)
+O2 in the waste from the balance 9.44 %
+purity from N2 and recovery, Ar like O2: 93.00 %
+thermal: bed 757.6 kg/m2, C 923 kJ/(K m2), product 91.1 mol/m2 per bed and
+  cycle, 345 cycles
+swing of loading 0.568 N2, 0.0729 O2 mol/kg; warming by hand 12.4 K, program
+  12.2 K
+purge/feed volume 0.311; largest closure 3.4e-16, energy 4.0e-15
+stored in the last half cycle / fed 1.5e-05 6.2e-06 2.8e-07
+steady True, drift 0.009 K per cycle, T 15.9 to 56.6 C

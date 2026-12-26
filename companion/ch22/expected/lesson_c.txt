@@ -1,0 +1,20 @@
+head 0.02827 m3, area 0.2827 m2
+lower gas 0.0410 m3, upper gas 0.0283 m3
+pressure 3.973 -> 1.043 bar
+n_low 4.85, n_top 3.34, n_F 135.4, n_P 18.65 mol
+x_low 0.0358, x_top 0.1792, f_dead 0.8790
+f_model: equal flows 0.921; equal purity 92.6 %: 0.313/0.371 = 0.845
+flows of the 0.60 m bed itself: n_F 179.1, n_P 20.32, f_dead 0.894
+upper head without balls 9.92 L; then n_top 4.05, n_P 20.67, f_dead 0.878
+with it psi 0.458 and 0.420
+psi: sim 0.6115 age 0.91 -> 0.450 (equal flows), 0.413 (equal purity)
+data: air factor 11 -> 0.403; pilot 0.39
+psi 0.450: air 345.2 Nm3/h for 35; 345.2 of air gives 35.0; 0.60 m bed gives
+    35.6; D for 35: 0.595, for 33.5: 0.583
+psi 0.413: air 376.0 Nm3/h for 35; 345.2 of air gives 32.1; 0.60 m bed gives
+    32.7; D for 35: 0.621, for 33.5: 0.608
+psi 0.403: air 385.0 Nm3/h for 35; 345.2 of air gives 31.4; 0.60 m bed gives
+    31.9; D for 35: 0.628, for 33.5: 0.615
+psi 0.390: air 398.3 Nm3/h for 35; 345.2 of air gives 30.3; 0.60 m bed gives
+    30.8; D for 35: 0.639, for 33.5: 0.626
+flux chosen bed 15.13, simulator 15.38 mol/(s m2)

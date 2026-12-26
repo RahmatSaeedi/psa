@@ -1,0 +1,18 @@
+% Chapter 6, lesson f: flow through a valve of Kv = 40, gas against constant density.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=72mm, xmin=0, xmax=1.02, ymin=0, ymax=72, unbounded coords=jump,
+      xtick={0,0.2,0.4,0.6,0.7,0.8,1}, xticklabels={0,0.2,0.4,0.6,0.7,0.8,1}, ytick={0,10,20,30,40,50,60,70},
+      xlabel={نسبت افت فشار به فشار ورودی، $x$}, ylabel={دبی مولی (مول بر ثانیه)}]
+    \addplot[s2] table[col sep=comma, x=x, y=liq] {data/ch06-valve.csv};
+    \addplot[s1] table[col sep=comma, x=x, y=gas] {data/ch06-valve.csv};
+    \draw[sLimit] (axis cs:0.7,0)--(axis cs:0.7,43.7);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c5] coordinates {(0.0165,10)};
+    \node[anchor=west] at (axis cs:0.06,9) {مرحله خوراک};
+    \node[anchor=south, align=center] at (axis cs:0.87,44.5) {جریان خفه};
+    \node[anchor=south east] at (axis cs:0.40,53) {اگر چگالی ثابت بود};
+    \node[anchor=north west] at (axis cs:0.36,34) {گاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

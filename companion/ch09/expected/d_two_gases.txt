@@ -1,0 +1,11 @@
+air with p(N2) = 5.0 atm: p(O2) = 1.341, total (with Ar) 6.40 atm
+loadings: N2 1.8720 (alone 1.9091, -1.9 %), O2 0.0445 (alone 0.2438)
+b p: N2 5.012, O2 0.1191; selectivity 11.29
+adsorbed N2/O2 42.1; gas N2/O2 3.73; ratio 11.29
+regenerated at (0.8, 0.2): N2 1.0091, O2 0.0224
+working N2 0.8628, O2 0.0221
+O2 fed with the removed N2: 0.2315; O2 held at the end of adsorption 0.0445 = 
+    19 %
+  selectivity 3: O2 held 0.1589
+  selectivity 6: O2 held 0.0823
+  selectivity 20: O2 held 0.0253

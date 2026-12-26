@@ -1,0 +1,21 @@
+% Chapter 41, lesson e: fraction failed against age, Weibull and exponential with the same mean.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=72mm, xmin=0, xmax=50, ymin=0, ymax=1.15,
+      ytick={0,0.25,0.5,0.75,1}, yticklabel style={/pgf/number format/fixed},
+      xlabel={سن قطعه (ماه)}, ylabel={کسر قطعه‌های خراب‌شده $F(t)$}]
+    \addplot[s1] table[col sep=comma, x=t, y=w] {data/ch41-life.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=e] {data/ch41-life.csv};
+    \draw[sLimit] (axis cs:22.82,0) -- (axis cs:22.82,1.07);
+    \node[note, anchor=south] at (axis cs:22.82,1.07) {عمر میانگین: $22.8$ ماه};
+    \fill[c1] (axis cs:22.82,0.5094) circle (1.2mm); \fill[c2] (axis cs:22.82,0.6321) circle (1.2mm);
+    \node[anchor=west, font=\footnotesize] at (axis cs:23.8,0.49) {$0.51$};
+    \node[anchor=south east, font=\footnotesize] at (axis cs:22.4,0.63) {$0.63$};
+    \node[anchor=south east] at (axis cs:34,0.92) {ویبول، $\beta=3$};
+    \node[anchor=west] at (axis cs:35,0.71) {نمایی};
+    \fill[c1] (axis cs:12,0.0984) circle (1.2mm);
+    \node[anchor=north west, font=\footnotesize] at (axis cs:12.4,0.1) {$0.10$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

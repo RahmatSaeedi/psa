@@ -1,0 +1,18 @@
+% Chapter 33: the questions of the chapter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=14mm}]
+  \node[blkA] (a) at (117mm,0) {گرمای ورودی\\قوس};
+  \node[blkA] (b) at (78mm,0) {پخش گرما\\در فولاد};
+  \node[blkA] (c) at (39mm,0) {زمان سرد شدن\\و ضخامت};
+  \node[blkB] (d) at (0,0) {ترکیب فولاد\\و سختی};
+  \node[blkB] (e) at (0,-25mm) {هیدروژن و\\پیش‌گرمایش};
+  \node[blkC] (f) at (39mm,-25mm) {انقباض و\\اعوجاج};
+  \node[blkC] (g) at (78mm,-25mm) {طراحی\\اتصال};
+  \node[blkD] (h) at (117mm,-25mm) {دستورالعمل\\جوش};
+  \node[blkD] (i) at (117mm,-50mm) {تأیید دستورالعمل\\و جوشکار};
+  \node[blkD] (j) at (78mm,-50mm) {آزمون\\غیرمخرب};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+\end{tikzpicture}}
+\end{document}

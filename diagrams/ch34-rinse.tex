@@ -1,0 +1,12 @@
+% Chapter 34, lesson c: the same 60 litres in one to six rinses.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, ymode=log, width=118mm, height=70mm, xmin=0.6, xmax=6.4, ymin=1e-7, ymax=0.1,
+     xtick={1,2,3,4,5,6}, ytick={1e-6,1e-4,1e-2}, xlabel={تعداد آبکشی با ۶۰ لیتر آب در مجموع}, ylabel={کسر باقی‌مانده شوینده}]
+    \addplot[s1, mark=*, mark options={solid}, mark size=2.2pt] table[col sep=comma, x=n, y=factor] {data/ch34-rinse.csv};
+    \node[anchor=west] at (axis cs:1.12,0.022) {یک آبکشی: $1/61$};
+    \node[anchor=west] at (axis cs:3.12,1.7e-4) {سه آبکشی: $1/9261$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

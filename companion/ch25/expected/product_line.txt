@@ -1,0 +1,11 @@
+product valve passes gas from 20.1 to 39.0 s of the half cycle = 18.9 s; peak
+    at 24.2 s, bed 5.60 bar
+mean while it flows 0.989 mol/s; peak / mean 1.22; peak 1.20 mol/s
+peak of the simulator itself, with its larger product: 1.71 mol/s
+bore 15.7 mm: mean 22.6, peak 27.5 m/s, dP 0.29 bar, zeta 11.52; with the
+    product of the simulator 39.0 m/s
+bore 21.0 mm: mean 12.7, peak 15.4 m/s, dP 0.07 bar, zeta 9.35; with the
+    product of the simulator 21.8 m/s
+least bore for 30 m/s at the peak: 15.0 mm
+product tank of the project, 2.95 beds instead of 2: peak 1.19 mol/s at 5.67
+    bar, 15.0 m/s

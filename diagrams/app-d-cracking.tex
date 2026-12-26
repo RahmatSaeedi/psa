@@ -1,0 +1,16 @@
+% Appendix D, lesson d: three conditions that must meet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[draw=c1, line width=1pt, fill=c1, fill opacity=0.12] (0,0) circle (23mm);
+  \draw[draw=c2, line width=1pt, fill=c2, fill opacity=0.12] (30mm,0) circle (23mm);
+  \draw[draw=c3, line width=1pt, fill=c3, fill opacity=0.12] (15mm,-26mm) circle (23mm);
+  \node[align=center] at (-6mm,5mm) {هیدروژن}; \node[align=center] at (36mm,5mm) {ساختار\\سخت};
+  \node[align=center] at (15mm,-36mm) {تنش کششی};
+  \node[font=\small\bfseries] at (15mm,-9mm) {ترک};
+  \node[note, anchor=east, align=right] (a) at (-34mm,8mm) {الکترود خشک کم‌هیدروژن\\لبه خشک و بی‌روغن};
+  \node[note, anchor=west, align=right] (b) at (64mm,8mm) {کربن معادل کم\\سرد شدن آهسته‌تر};
+  \node[note, anchor=west, align=right] (c) at (56mm,-32mm) {ترتیب درست جوش‌ها\\نبستن قطعه از همه سو};
+  \draw[flowinfo] (a.east)--(-23.5mm,5mm); \draw[flowinfo] (b.west)--(53.5mm,5mm); \draw[flowinfo] (c.west)--(38.5mm,-29mm);
+\end{tikzpicture}}
+\end{document}

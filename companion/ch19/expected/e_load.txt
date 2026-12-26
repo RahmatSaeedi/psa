@@ -1,0 +1,20 @@
+own weight 6191 Pa/m; 1.2 m: 7430 Pa
+simulator, base case: worst in step equalise B at 40.5 s: gas 7856 Pa
+  sum 15286 Pa; steepest gradient 12271 Pa/m
+largest upward gradient over the weight, from Ergun with the local velocity |
+    from the pressures of two cells:
+  20 cells, step 0.002 s: pressurise A 0.85 | pressurise A 0.85; Ergun,
+    equalise 0.69; stress 15286 Pa
+  40 cells, step 0.002 s: pressurise A 0.90 | pressurise A 0.90; Ergun,
+    equalise 0.74; stress 15607 Pa
+  20 cells, step 0.01 s: pressurise A 0.84 | pressurise A 0.85; Ergun,
+    equalise 0.69; stress 15305 Pa
+  20 cells, step 0.1 s: pressurise A 0.84 | equalise A 1.14; Ergun, equalise
+    0.69; stress 15357 Pa
+force per bead without wall 0.0336 N, crush strength 4.45 N: ratio 132
+beads in 1000 kg 4.505e+08, ln 19.9; largest of them 0.67 N
+  share broken, exponential forces, m = 3: 1.84e-06
+    = 829 beads, 1.8 g in 1000 kg
+D 0.5 m: at the bottom 8407 Pa = 0.55 of the value without wall
+D 1.0 m: at the bottom 11130 Pa = 0.73 of the value without wall
+D 2.0 m: at the bottom 12983 Pa = 0.85 of the value without wall

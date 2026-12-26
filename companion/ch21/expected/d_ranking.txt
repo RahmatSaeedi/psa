@@ -1,0 +1,9 @@
+air drawn in: 577.2 m3/h at 42 C, 90.1 kPa (444.8 Nm3/h)
+relative sensitivity by 1 % steps: temperature +1.000, recovery -0.990
+oxygen       u = 15.00 %  share  69.1 %  if halved: 12.52 %
+recovery     u = 10.00 %  share  30.7 %  if halved: 15.83 %
+temperature  u =  0.63 %  share   0.1 %  if halved: 18.04 %
+pressure     u =  0.45 %  share   0.1 %  if halved: 18.04 %
+for the ordered flow 72.6 Nm3/h of product: 806 Nm3/h, 1046 m3/h at site
+combined 18.04 %; plain sum 26.1 %
+forgetting site conditions (sea level, 20 C): 1.209 times too little

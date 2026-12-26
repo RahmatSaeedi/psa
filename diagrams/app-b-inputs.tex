@@ -1,0 +1,15 @@
+% Appendix B: effect of six inputs on the product.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xbar, height=74mm, bar width=5.5mm, xmin=-2, xmax=2, ymin=-0.6, ymax=5.6, ymajorgrids=false, xmajorgrids=true,
+      xlabel={تغییر محصول ($\mathrm{Nm^3/h}$)}, ytick={0,1,2,3,4,5}, y axis line style={draw=none}, ytick style={draw=none},
+      yticklabels={ثابت لانگمویر نیتروژن,عدد پکله,شعاع حفره,کسر فضای خالی,ظرفیت,قطر دانه}, yticklabel style={font=\small, text=cInk},
+      legend style={at={(0.5,-0.22)}}]
+    \addplot[bar shift=0pt, draw=c1, fill=c1!55] table[col sep=comma, x=low, y=i] {data/app-b-inputs.csv};
+    \addplot[bar shift=0pt, draw=c2, fill=c2!55, postaction={pattern=north east lines, pattern color=c2}] table[col sep=comma, x=high, y=i] {data/app-b-inputs.csv};
+    \legend{مقدار کمتر ورودی, مقدار بیشتر ورودی}
+    \draw[cInkB] (axis cs:0,-0.6)--(axis cs:0,5.6);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

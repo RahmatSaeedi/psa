@@ -1,0 +1,17 @@
+% Chapter 12, lesson b: path of one molecule: moves in the gas, rests on the zeolite (schematic).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(0,58mm);
+  \draw[flow, draw=cInkB, line width=0.6pt] (0,0)--(112mm,0);
+  \node[anchor=north, text=cInkB] at (56mm,-2mm) {زمان};
+  \node[anchor=south, rotate=90, text=cInkB] at (-1mm,29mm) {فاصله از ورودی};
+  \draw[sInk] (0,0)--(24mm,54mm);
+  \draw[s1] (0,0)--(4mm,9mm)--(18mm,9mm)--(20mm,13.5mm)--(38mm,13.5mm)--(43mm,24.75mm)--(56mm,24.75mm)--(59mm,31.5mm)--(78mm,31.5mm)--(82mm,40.5mm)--(98mm,40.5mm)--(100mm,45mm);
+  \draw[s2] (0,0)--(104mm,46.8mm);
+  \node[anchor=west, align=right] at (26mm,52mm) {گازی که جذب سطحی نمی‌شود: شیب $v$};
+  \node[anchor=west, align=right] at (62mm,18mm) {میانگین: شیب $w$};
+  \draw[cRule, line width=0.5pt] (62mm,19mm)--(56mm,25mm);
+  \node[anchor=south, font=\footnotesize] at (47mm,25.5mm) {روی زئولیت};
+\end{tikzpicture}}
+\end{document}

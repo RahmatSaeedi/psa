@@ -1,0 +1,26 @@
+% Chapter 9, lesson e: pure nitrogen isotherms at 3, 23 and 43 C, with the two ends of the cycle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=76mm, xmin=0, xmax=6.9, ymin=0, ymax=2.4,
+      xtick={0.8,2,3,4,5}, xticklabels={0.8,2,3,4,5}, ytick={0,0.5,1,1.5,2}, yticklabel style={/pgf/number format/fixed},
+      xlabel={فشار جزئی نیتروژن (اتمسفر)}, ylabel={بارگذاری تعادلی (میلی‌مول بر گرم)}]
+    \addplot[s4, restrict x to domain=0:5.6] table[col sep=comma, x=p, y=t3] {data/ch09-temperature.csv};
+    \addplot[s1, restrict x to domain=0:5.6] table[col sep=comma, x=p, y=t23] {data/ch09-temperature.csv};
+    \addplot[s2, restrict x to domain=0:5.6] table[col sep=comma, x=p, y=t43] {data/ch09-temperature.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c4] coordinates {(0.8,1.412) (5,2.083)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(0.8,1.019) (5,1.909)};
+    \addplot[only marks, mark=*, mark size=2pt, color=c2] coordinates {(0.8,0.696) (5,1.676)};
+    \draw[cRule, line width=0.6pt, densely dashed] (axis cs:0.8,0)--(axis cs:0.8,1.412) (axis cs:5,0)--(axis cs:5,2.083);
+    \node[anchor=west] at (axis cs:5.7,2.13) {$3$ درجه};
+    \node[anchor=west] at (axis cs:5.7,1.95) {$23$ درجه};
+    \node[anchor=west] at (axis cs:5.7,1.74) {$43$ درجه};
+    \draw[dimline] (axis cs:0.92,0.71)--(axis cs:0.92,1.4);
+    \node[anchor=west, note] at (axis cs:1.75,0.72) {کاهش در فشار پایین: $0.72$};
+    \draw[cRule, line width=0.4pt] (axis cs:1.75,0.74)--(axis cs:0.97,0.85);
+    \draw[dimline] (axis cs:4.88,1.69)--(axis cs:4.88,2.07);
+    \node[anchor=east, note] at (axis cs:4.8,1.3) {کاهش در فشار بالا: $0.41$};
+    \draw[cRule, line width=0.4pt] (axis cs:4.4,1.4)--(axis cs:4.84,1.75);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,36 @@
+mean difference +2.80, rms 3.06 points
+same purity:  flow L/min          recovery %
+purity  measured  computed ratio  measured computed ratio
+93.3     1.0      1.81     1.81    30.2     36.9    1.22
+92.6     1.2      1.86     1.55    31.4     37.1    1.18
+91.8     1.4      1.91     1.37    33.2     37.2    1.12
+91.0     1.6      1.97     1.23    34.4     37.4    1.09
+
+product  measured  feed implied  difference  feed 16  difference
+0.8      93.6       93.70        +0.10        95.72   +2.12
+1.0      93.3       95.38        +2.08        95.69   +2.39
+1.2      92.6       95.43        +2.83        95.29   +2.69
+1.4      91.8       95.24        +3.44        94.33   +2.53
+1.6      91.0       94.44        +3.44        92.12   +1.12
+1.8      89.5       93.43        +3.93        89.24   -0.26
+2.0      86.8       90.57        +3.77        85.80   -1.00
+feed 16: mean +1.37, rms 1.93
+
+measured / computed product at equal purity and equal air
+purity  measured  feed 16: computed ratio   feed implied: feed computed ratio
+93.3    1.0                1.49   0.67                14.7  1.27   0.79
+92.6    1.2                1.56   0.77                16.9  1.68   0.71
+91.8    1.4                1.62   0.86                18.4  1.93   0.73
+91.0    1.6                1.68   0.95                20.2  2.11   0.76
+93.0    1.09               1.52   0.71                15.6  1.45   0.75
+
+feed 16, product 1.2: purity, recovery, N2, O2, Ar %
+as stored  95.29  34.10   0.46  95.29   4.25
+37 C       95.28  34.09   0.47  95.28   4.25
+no argon   99.35  35.48   0.65  99.35   0.00
+
+steadiness, tested as in psa/validate_sun.py
+sun_cases: 112 runs, not steady 0, at most 230 half cycles
+  stored in a cycle: at most 4.6e-05 of the feed
+sun_feed: 139 runs, not steady 0, at most 200 half cycles
+  stored in a cycle: at most 4.6e-05 of the feed

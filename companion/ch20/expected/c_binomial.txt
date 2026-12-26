@@ -1,0 +1,31 @@
+normal level per bed, 200 beds: 0.321
+P(14), Poisson of mean 7: 0.0071
+approximate error of a 14-day mean, m = 38, tau = 4 d: 0.123
+normal tail beyond 1.645, 2, 2.326: 0.0500, 0.0228, 0.0100
+28 beds, exact P(j)/P(j-1) at j = 9: 0.741, normal exp(-1.5/s^2): 0.751
+5 beds, a = 1/4: P(X > 3) = 0.0156, level 4
+ward rule of 2026: 15 + 27*6 = 177 L/min, 3.5 times the rule of 2012; all 
+    beds 168
+3 beds, a = 1/4: [0.4219, 0.4219, 0.1406, 0.0156]
+28 beds, a = 1/4: mean 7.000, variance 5.250, sd 2.291
+P(7) 0.172; P(28) 1.4e-17
+P(X > 6) = 0.5721
+P(X > 7) = 0.4003
+P(X > 8) = 0.2499
+P(X > 9) = 0.1385
+P(X > 10) = 0.0679
+P(X > 11) = 0.0294
+P(X > 12) = 0.0112
+P(X > 13) = 0.0038
+P(X > 14) = 0.0011
+level exceeded at most 1 %: 13 beds = 78 L/min
+ward rule 10 + 27*6/4 = 50.5 L/min = 8.42 beds at 6 L/min; exceeded with X >
+     8: 0.250
+largest a for which X > 8 has at most 1 %: 0.136
+beds   mean   1% level   level/beds   level/mean
+    4    1.0        3       0.750        3.00
+   10    2.5        6       0.600        2.40
+   28    7.0       13       0.464        1.86
+   60   15.0       23       0.383        1.53
+  200   50.0       65       0.325        1.30
+ 1000  250.0      282       0.282        1.13

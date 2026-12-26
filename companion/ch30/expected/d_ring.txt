@@ -1,0 +1,12 @@
+node 0 (J1) 4.1791 bar; loads 35.4 114.8 700.0
+cut None: flows   423.5   388.1   273.2  -426.8  p 4.1745 4.1706 4.1678
+cut 0: flows     0.0   -35.4  -150.2  -850.2  p 4.1397 4.1398 4.1408
+cut 1: flows    35.4     0.0  -114.8  -814.8  p 4.1790 4.1429 4.1436
+cut 2: flows   150.2   114.8     0.0  -700.0  p 4.1783 4.1778 4.1520
+cut 3: flows   850.2   814.8   700.0     0.0  p 4.1634 4.1489 4.1341
+at the bed: 4.1534 4.1263 4.1291 4.1375 4.1196
+ring of 28 mm, cut None: bed 4.1325
+ring of 28 mm, cut 0: bed 4.0547
+ring of 28 mm, cut 3: bed 4.0353
+one load half way: each side 350; drop 0.295 of the single pipe
+one load of 700, sides 150 and 110 m: 319.1 and 380.9

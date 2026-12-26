@@ -1,0 +1,16 @@
+straight line says 30.0 min; exponential says 38.018 min; pressure at 30 min 
+    3.472 bar
+valve constant G = V/(R T tau) = 6.2335e-08 mol/(s Pa) = 0.00623 mol/(s bar)
+choked down to 1.918 bar (critical ratio 0.5283)
+valve with x_T = 0.70 (chapter 6): choked down to 3.377 bar; flow below 
+    proportional at 3 bar 0.11 %, at 2 bar 3.66 %; time to 3 bar 38.02 min, to
+     2 bar 60.56 min
+  at 3 bar: x = 0.6623, flow / proportional flow = 0.9989
+  at 2 bar: x = 0.4934, flow / proportional flow = 0.9634
+straight line reaches 0 bar at 60 min; exponential then 2.009 bar
+Euler, step 10 min: 6.000, 4.906, 4.012, 3.280, 2.682; exact at 40 2.8935
+  step 10 min: P(40) = 2.6821, error -0.2114
+  step  5 min: P(40) = 2.7929, error -0.1007
+  step  1 min: P(40) = 2.8741, error -0.0194
+filling with 0.030 mol/s: final pressure 4.813 bar
+  from 1 bar, at 60 min: 3.536 bar

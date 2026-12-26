@@ -1,0 +1,18 @@
+% Chapter 33: lesson i: contrast of a crack against its tilt.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[shift={(-62mm,6mm)}]
+    \fill[c1!14] (0,14mm) rectangle (44mm,34mm); \draw[cInkB, line width=0.7pt] (0,14mm) rectangle (44mm,34mm);
+    \draw[c5, line width=1.4pt] (12mm,19mm)--(12mm,29mm); \draw[c5, line width=1.4pt] (29mm,20.5mm)--(36mm,27.5mm);
+    \foreach \x in {6,12,18,26,32.5,39} \draw[flow] (\x mm,46mm)--(\x mm,36mm);
+    \draw[flowinfo] (12mm,12mm)--(12mm,5mm); \draw[flowinfo] (32.5mm,12mm)--(32.5mm,5mm);
+    \fill[cRule] (0,0) rectangle (44mm,3mm); \fill[cInk] (11mm,0) rectangle (13mm,3mm); \fill[cMuted] (29mm,0) rectangle (36mm,3mm);
+    \node[anchor=south] at (22mm,46mm) {پرتو}; \node[anchor=north] at (22mm,-1mm) {فیلم};
+  \end{scope}
+  \begin{axis}[bookplot, width=92mm, height=66mm, xmin=0, xmax=31, ymin=0, ymax=32, xtick={0,5,10,20,30}, xlabel={زاویه صفحه ترک با پرتو (درجه)}, ylabel={کاهش روشنایی نسبی (درصد)}, ylabel={تغییر نسبی شدت پرتو (درصد)}]
+    \addplot[s1] table[col sep=comma, x=tilt, y=crack] {data/ch33-contrast.csv};
+    \node[anchor=west, align=right] at (axis cs:7,17) {ترک به ارتفاع $3\ \mathrm{mm}$\\و پهنای $0.05\ \mathrm{mm}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

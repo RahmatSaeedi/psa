@@ -1,0 +1,4 @@
+no change of temperature   t_st 96.4 s, 5 % N2 at 92.9 s, hottest gas at the 
+        outlet 25.0 C
+real heat capacity         t_st 80.8 s, 5 % N2 at 77.1 s, hottest gas at the 
+        outlet 46.2 C

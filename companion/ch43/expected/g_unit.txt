@@ -1,0 +1,20 @@
+offer 1: price 200000, upkeep 77035, electricity 370406, parts 34313,
+    downtime 181546, common 162714
+  total 1026014; unit 0.7357 USD/Nm3 O2; purchase share 25.3 %, electricity
+    36.1 %
+offer 2: price 275000, upkeep 128392, electricity 327667, parts 18031,
+    downtime 22930, common 162714
+  total 934734; unit 0.6702 USD/Nm3 O2; purchase share 35.8 %, electricity
+    35.1 %
+oxygen 162936 Nm3/yr, times a 1394647; undiscounted oxygen would give 0.3825
+mean flow 10: 1.0756, 1.0891
+mean flow 20: 0.7357, 0.6702
+mean flow 40: 0.5657, 0.4608
+offer 2: fixed 68244 USD/yr, variable 0.2514 USD/Nm3 O2
+published reference case (PATH 2023), relative unit cost:
+  24 h/day, 350 days, 15 yr: 0.850
+  16 h/day, 350 days, 15 yr: 1.000
+  8 h/day, 350 days, 15 yr: 1.450
+  16 h/day, 150 days, 6 yr: 2.650
+  24 h/day, 365 days, 15 yr: 0.838
+  last-but-one with discounting 8 %: 2.196 (a ratio 1.852)

@@ -1,0 +1,13 @@
+% Appendix H, lesson d: one number, two papers, and the condition that was lost on the way.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=35mm, minimum height=21mm}]
+  \node[blkC] (a) at (98mm,0) {گزارش اندازه‌گیری\\۲۴۹۰ با تنظیم کارخانه\\۱۳۳۰ تا ۱۵۴۰ پس از تنظیم};
+  \node[blkB] (b) at (49mm,0) {مقاله نقل‌کننده\\۱۴۵۰ تا ۱۵۳۰};
+  \node[blk] (c) at (0,0) {پرونده طرح\\«مولد اکسیژن کوچک:\\۲٫۰۷ تا ۲٫۱۸»};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c);
+  \node[note, text=cInk] at (73.5mm,-19mm) {شرط «پس از تنظیم»\\نیامده است};
+  \node[note, text=cInk] at (24.5mm,-19mm) {یکا تبدیل شده است};
+  \draw[flowinfo] (73.5mm,-14mm)--(73.5mm,-2mm); \draw[flowinfo] (24.5mm,-15.5mm)--(24.5mm,-2mm);
+\end{tikzpicture}}
+\end{document}

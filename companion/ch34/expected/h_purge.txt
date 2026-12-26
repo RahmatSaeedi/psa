@@ -1,0 +1,36 @@
+factor 100: flow purge 4.61 volumes = 8.7 m3, 8.7 min
+pressure purge r = 4: n = 3.32 -> 4; gas 22.8 m3 at P_L
+r 1.5: (r-1)/ln r = 1.233
+r 2: (r-1)/ln r = 1.443
+r 4: (r-1)/ln r = 2.164
+r 7: (r-1)/ln r = 3.083
+dead end 0.30 m, oxygen in nitrogen: t = 8732 s = 2.43 h (D 20.25 mm2/s)
+dead end by pressure, ideal mixing, 4 cycles 1/256
+dead end by pressure, piston and diffusion, 4 cycles 1 to 4 bar: hold 0 min
+    100.0 %, hold 1 min 84.2 %, hold 10 min 14.6 %, hold 30 min 2.8 %, hold 50
+    min 1.1 %
+time scale (l/r)^2/(D/r) = 19 min
+gas volume with the bed in: 1.414 m3 (pellet pores counted)
+bed diffusivity 2.68e-07 m2/s; R^2/alpha 10.8 days; depth sqrt(pi alpha t)
+    after 12 h 0.19 m
+bed of 25 C, wall at 0 C, mean temperature: 0.5 d 14.1 C, 1 d 10.3 C, 2 d 5.9
+    C, 5 d 1.2 C, 10 d 0.1 C
+same after 5 d with k = 0.13 and 0.30: 3.0, 0.3 C; after 12 h 16, 12 C
+time until 5 % of the difference is left: 4.9 days
+sealed at 1.5 bar abs, 25 C: 0 C 0.694, -10 C 0.481, 40 C 2.188; empty vessel
+    at 0 C 1.374, -10 C 1.324
+sealed at 2.0 bar abs, 25 C: 0 C 0.963, -10 C 0.677, 40 C 2.850; empty vessel
+    at 0 C 1.832, -10 C 1.765
+sealed at 2.5 bar abs, 25 C: 0 C 1.257, -10 C 0.900, 40 C 3.482; empty vessel
+    at 0 C 2.290, -10 C 2.207
+25 C, 1.5 bar: gas 86 mol, loading 1.332 mol/kg, 999 mol on the zeolite
+0 C, 0.694 bar: gas 43 mol, loading 1.389, 1042 mol
+exercise factor 50: flow 3.91; r = 5: 2.43
+one pressure cycle 1 to 4 bar abs with the bed in, 25 C: gas 171 mol, zeolite
+    526 mol; empty vessel 230 mol
+first filling with nitrogen to 1.5 bar, no heat loss: 1.33 x 23.6 / 1.172 = 27
+    K (upper estimate)
+b of nitrogen: 25 C 0.928, 0 C 2.220 1/bar; loadings at 25 C: 1 bar 1.10, 4
+    bar 1.80 mol/kg
+seal at 25 C so that -15 C keeps 1.10 bar: 3.26 bar abs = 2.24 gauge; at 42 C
+    4.55; loading at closing 1.72 mol/kg, heats by at most 35 K

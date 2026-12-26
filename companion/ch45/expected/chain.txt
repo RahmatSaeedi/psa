@@ -1,0 +1,149 @@
+Demand (Nm3/h, winter, year 10)
+area               beds      p  flow  w(13 h)    mean  variance
+emergency            10  0.332    10    1.078    35.7     221.6
+intensive care       10  0.850    15    1.025   130.7     286.9
+high dependency      10  0.680    10    1.025    69.7     217.6
+neonatal             15  0.229     1    1.025     3.5       2.6
+children             35  0.154     2    1.050    11.3      18.3
+medicine             50  0.221     5    1.050    58.0     215.2
+surgery              45  0.085     5    1.050    20.1      87.5
+maternity            25  0.043     5    1.050     5.6      25.4
+sum 334.6, 1075; theatres 13 h 84, day 25.7; usual day mean 322.6; growth
+    1.2190
+mean day 24.98, outbreak 58.45, short event 11.18 Nm3/h
+200 beds, 10 intensive care: 33.54; 20 intensive care and 35 surgery: 43.00; x
+    1.282
+200 x 10 L/min: 111.8; over basis 3.33, 2.60
+one bed: intensive care 0.713, surgery 0.0238, ratio 30
+
+Capacity
+2 trains: one out 33.54, surge 29.23; installed 67.1
+3 trains: one out 16.77, surge 19.48; installed 58.5
+4 trains: one out 11.18, surge 14.61; installed 58.5
+load 0.714 0.958 0.835; one train misses in surge 23.45
+demand uncertain by 6.46: z 0.226, chance above one train 0.411; above two
+    8.3e-09
+short event 9.72 Nm3/h, 2.43 Nm3
+
+Air, Herat
+F 345.3 Nm3/h, 4.279 mol/s, factor 9.87; beta 1.3163; free air 454.5 m3/h
+plate needed 501.6, really sucked 476.5, measured from 484.5; chosen 510
+power of the chosen plate 53.8 kW; pressure ratio 9.483, bracket 0.9016
+service: x 0.846, plate 47.3 kW, mean 41.9, rest 7.1; 1.401 kWh/Nm3
+recovery at equal purity 0.413, maker 0.404: product of 345 Nm3/h air 32.1,
+    31.4; D 0.621
+
+Bed
+g_F 15.38 mol/(s m2), area 0.2782, D 0.595 m
+nitrogen (Nm3/h) 269.63 - 1.0; used 0.724
+lifting, first valve: bed at opening (bar), formula, simulator, largest valve
+    (1e-5 mol/(s m2 Pa))
+  sea level          1.962  0.686  0.61  3.47
+  Herat              1.809  0.722  0.64  3.30
+  Kabul              1.719  0.746  0.66  3.19
+
+Vessel: plate for pressure 3.58 mm; 366698 cycles a year
+plate  5: side  92.53 MPa    2.04 y; crown  74.02 MPa    3.98 y
+plate  6: side  74.15 MPa    3.96 y; crown  59.32 MPa    7.74 y
+plate  7: side  61.89 MPa    6.82 y; crown  49.51 MPa   13.31 y
+plate  8: side  53.14 MPa   10.77 y; crown  42.51 MPa   28.09 y
+plate  9: side  46.57 MPa   17.80 y; crown  37.26 MPa   54.33 y
+plate 10: side  41.46 MPa   31.82 y; crown  33.17 MPa   97.10 y
+plate 12: side  34.04 MPa   85.37 y; crown  27.23 MPa  260.53 y
+swing 4.886 bar: plate for 10 years crown 6.45, side 7.83 mm; plate 8 side
+    53.1 MPa 3.95e6, 10.8 y; crown 42.5 MPa 10.3e6, 28.1 y
+swing 5.100 bar: plate for 10 years crown 6.69, side 8.13 mm; plate 8 side
+    55.5 MPa 3.47e6, 9.5 y; crown 44.4 MPa 8.3e6, 22.7 y
+
+Reserve
+U terms 0.00234 0.00044 0.00054 0.00100; 37.9 h/year
+24 h x mean 599.5; 12 h x surge 701.4; cylinders 107.27
+lasts 28.8, 12.3, 30.7 h
+Herat: tank of the train 4.82 bar, needed 5.40, holds 3.62 gauge; booster
+    ratio 1.66, 1.03 kW
+Kabul: tank of the train 4.59 bar, needed 5.32, holds 3.47 gauge; booster
+    ratio 1.74, 1.14 kW
+delivery tank: 5.988 Nm3 per bar; from 7.0 bar 9.57 Nm3; event ends at 6.59
+    bar; least volume 1.78 m3
+restart after a grid cut: 8.38 Nm3, least volume 6.13 m3; the tank holds the
+    peak for 17.1 min, cooling 15.7, no heat 12.7; first tank 7.3 min; after
+    the event 12.8 min
+one train wins the gas of a restart back in 37 min at the mean flow (published
+    37), in 5.7 h at the design peak
+
+Kabul, the same machine
+                          Herat    Kabul   ratio
+beta                      1.316    1.420  1.0786
+air                     345.306  320.136  0.9271
+product                  35.000   32.449  0.9271
+ratio                     9.483   10.383  1.0950
+missing to basis 1.09; two trains 64.9 against 58.45
+summer basis after 10 years 31.56: margin 0.028
+free air needed 490.3; plate 542.0, with the gain 1.0089 537.2; plate 510
+    gives 32.9, with the gain 33.2
+really sucked 514.9, measured from 523.5
+power of the needed plates 52.9 54.6 kW, x 1.0309; shaft Kabul 50.1 of 53.3
+    kW; ratio 10.383, bracket 0.9516
+engine factor 0.8360 0.7215; generator limit 91.1 106.8 kVA, x 1.173; start
+    limit 108; load of the engine 0.728 0.855; sizes 125 125
+pressure swing same gauge x 1.0000, same absolute x 1.0167, life x 0.921
+    (slope 5)
+cold day beta 1.0629 1.1646; air of the same machine 427.6 390.3 Nm3/h
+the same patient in Kabul: airways 6.27 kPa, r 1.1129, volume 0.9056, inhaled
+    in Herat 26.7 reference L/min
+  6 L/min in Herat: x 1.140; basis 38.2, outbreak 66.6 Nm3/h; plate for that
+    basis 592 m3/h
+  15 L/min in Herat: x 1.061; basis 35.6, outbreak 62.0 Nm3/h; plate for that
+    basis 551 m3/h
+earthquake, bed vessel: teaching value 0.4 g, bolt 1.9 kN; deep anchor herat
+    0.322 g 1.4 kN, kabul 0.475 g 2.5 kN
+
+Factory test
+beta factory 1.0915
+herat: suction 455 m3/h gives 416 Nm3/h in the factory; if all is used product
+    42.2
+kabul: suction 490 m3/h gives 449 Nm3/h in the factory; if all is used product
+    45.5
+feed of the bed 15 to 45 C: recovery 0.577 to 0.632, 0.30 % per K
+accept from 35.59 for 35, 34.10 for 33.54
+a Herat train that shows 40 in the factory without throttle: 33.2 in Herat,
+    30.8 in Kabul
+
+Alternatives (Herat, mean flow of the design day)
+1 x 35: no train 311.0 h; below mean 311.0 h, 7769 Nm3; below peak 311.0 h;
+    installed 35, surge margin -0.401, Kabul -0.445
+2 x 35: no train 37.3 h; below mean 37.3 h, 931 Nm3; below peak 37.3 h;
+    installed 70, surge margin +0.198, Kabul +0.110
+3 x 20: no train 29.5 h; below mean 52.8 h, 853 Nm3; below peak 52.8 h;
+    installed 60, surge margin +0.027, Kabul -0.048
+chance of 2 trains ready ... 0: 0.93325 0.06249 0.00425
+chance of 3 trains ready ... 0: 0.90289 0.09107 0.00267 0.00337
+repairs a year 8.6 and 12.8; beds 4 and 6; zeolite 857 and 734 kg
+cost of 3 x 20 over 2 x 35: 1.072
+least share of the rated flow: one of 35 for the peak 0.958, two of 20 0.839;
+    surge 0.835, 0.974; mean 0.714
+pessimistic share 0.863: one train of 35 lacks 3.34 Nm3/h, in one repair of 48
+    h 160 Nm3; two give 60.4
+  three of 20 give 51.8, lack 6.68, in 14 days 2244 Nm3; two of 20 give 34.5
+outbreak, one train out for 48 h, rated: two of 35 lack 1126, three of 20 886
+    Nm3; share 0.863: 1356, 1149
+chance of a failure in the outbreak: two trains 0.29, three 0.40
+cost of oxygen (USD/Nm3): plant 0.982, liquid 1.191, cylinders 1.588; liquid
+    without our added road 1.091; all payments 1106623 over 1126888 Nm3
+the Herat machine meets 33.54 in Kabul below 25.0 C
+
+Examples
+clinic, Kabul: free air 336.2, plate 371.7, 37.4 kW; bed 0.50 m: area 0.1963,
+    zeolite 148.8 kg, N2 used 0.715
+psi .40: free air 551.5, plate 609.7, 61.4 kW, shaft 56.6; D 0.631
+20 Nm3/h train in Kabul: suction 280
+
+Exercises
+1 beds: basis with 15 intensive care, 40 surgery 38.28
+2 clinic 24 Nm3/h: F 236.8, suction Herat 312, Kabul 336, D 0.493
+3 psi .40: F 388.5, suction Kabul 552
+4 7 mm side 61.89 MPa; swing 10 % less: 9.35 y, crown 22.19
+5 delay 24 h: 899 Nm3, 134 cylinders
+6 beta 0.05: U 0.00321
+7 test 37.0, u 1 %: lower 36.39
+8 Kabul 40 C: beta 1.4428, product 31.93

@@ -1,0 +1,15 @@
+% Chapter 7, lesson i: pressure rise along a closed bed after the inlet has been opened.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=68mm, xmin=0, xmax=1, ymin=0, ymax=1.05, xtick={0,0.25,0.5,0.75,1}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={فاصله از ورودی (متر)}, ylabel={افزایش فشار تقسیم بر افزایش پایانی}]
+    \addplot[s1] table[col sep=comma, x=z, y=a] {data/ch07-pressure.csv};
+    \addplot[s2] table[col sep=comma, x=z, y=b] {data/ch07-pressure.csv};
+    \addplot[s3] table[col sep=comma, x=z, y=c] {data/ch07-pressure.csv};
+    \node[anchor=west] at (axis cs:0.30,0.30) {پس از ۱ میلی‌ثانیه};
+    \node[anchor=west] at (axis cs:0.60,0.47) {پس از ۵ میلی‌ثانیه};
+    \node[anchor=south east] at (axis cs:1,0.75) {پس از ۲۰ میلی‌ثانیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

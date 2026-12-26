@@ -1,0 +1,21 @@
+% Chapter 30, lesson c: gauge pressure along the path from the plant to intensive care.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=80mm, xmin=0, xmax=300, ymin=2.9, ymax=4.35,
+      xtick={0,120,165,210,270,295}, xticklabels={$0$,$120$,$165$,$210$,$270$,$295$}, ytick={3.0,3.2,3.4,3.6,3.8,4.0,4.2},
+      yticklabel style={/pgf/number format/.cd, fixed, fixed zerofill, precision=1},
+      xlabel={فاصله از نقطه تحویل (متر)}, ylabel={فشار نسبی (بار)}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[col sep=comma, x=x, y=choice] {data/ch30-path.csv};
+    \addplot[s2, mark=*, mark size=1.4pt] table[col sep=comma, x=x, y=mid] {data/ch30-path.csv};
+    \addplot[s5, mark=*, mark size=1.4pt] table[col sep=comma, x=x, y=offer] {data/ch30-path.csv};
+    \addplot[sLimit] coordinates {(0,4.0) (300,4.0)};
+    \addplot[sLimit, draw=c5] coordinates {(0,3.7) (300,3.7)};
+    \node[anchor=south east] at (axis cs:298,4.18) {لوله‌های $42$، $35$ و $28$};
+    \node[anchor=south east] at (axis cs:299,3.995) {حد افت $5$ درصد};
+    \node[anchor=north] at (axis cs:240,3.92) {همه $28$ میلی‌متر};
+    \node[anchor=south east] at (axis cs:90,3.7) {کمترین فشار تخت};
+    \node[anchor=east] at (axis cs:150,3.45) {همه $22$ میلی‌متر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,14 @@
+M = 32.214 g/mol, density at 20 C, 101.325 kPa: 1.3392 kg/m3
+medicine+surgery                                             74.4  114.8
+neonatal+children+maternity                                  19.5   35.4
+emergency                                                    33.2   67.8
+medicine+surgery+neonatal+children+maternity                 93.9  137.4
+medicine+surgery+neonatal+children+maternity+emergency      127.1  182.6
+the same for two wards apart: medicine 89.4, surgery 40.9
+M1    976.6 L/min   54.6 Nm3/h
+M2    837.4 L/min   46.8 Nm3/h
+M3    814.8 L/min   45.6 Nm3/h
+M4    700.0 L/min   39.1 Nm3/h
+B     600.0 L/min   33.5 Nm3/h
+sum of the design flows of the branches 1012.0, main 976.6
+supply line with 25 %: 1221 L/min

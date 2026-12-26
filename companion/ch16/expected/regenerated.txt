@@ -1,0 +1,22 @@
+start 0.8 atm N2 + 0.2 atm O2; purge with O2; filled with O2; then fed. 240 
+    cells
+ purge  filling    q_N   c_N  y start  t(1 %)  t(10 %)  t(half)  made  T min  
+    T max
+     0      349  0.986  58.2   0.0050    0.05    10.50    12.95     2   -7.4
+        9.4
+   100      398  0.732  35.5   0.0000    6.06    15.51    16.80   235   -9.6
+        7.3
+   200      426  0.588  24.8   0.0000   12.31    17.90    19.09   451   -9.6
+        4.6
+   400      455  0.430  15.5   0.0000   17.78    20.46    21.59   639   -9.7
+        4.5
+by hand from q_N and c_N, hot bed: 13.1 17.3 19.6 22.2 s
+by hand, state behind the front: q_N 1.009 -> 1.707, q_O 0.022 -> 0.051 
+    mol/kg, rise 14.4 K, c_N 196.3 mol/m3
+simulator there: rise 14.4 14.5 14.5 14.6 K, q_N 1.708 1.707 1.706 1.704
+purge, filling and O2 made until t(1 %) in mol/m2, q_N in mol/kg and 
+    temperatures (K from 23 C) when the feed starts
+largest N2 fraction at the outlet in the first 2 s: 0.0340 0.0094 0.0051 
+    0.0024
+by hand, no heat, no zone: dq 0.861 mol/kg, t_st 15.16 s, with gas in pores 
+    16.17 s

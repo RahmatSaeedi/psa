@@ -1,0 +1,17 @@
+% Chapter 15, lesson e: nitrogen at the bed outlet and the moment the step is stopped.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=64mm, xmin=8, xmax=40.5, ymin=0, ymax=90,
+      xtick={9,20,26.6,30,40}, xticklabels={$9$,$20$,$26.6$,$30$,$40$}, ytick={0,20,40,60,78},
+      xlabel={زمان از آغاز جذب سطحی (ثانیه)}, ylabel={نیتروژن در گاز خروجی (درصد مولی)}]
+    \addplot[s1] table[col sep=comma, x=t, y=yn] {data/ch15-exit.csv};
+    \addplot[sLimit] coordinates {(8,78.1) (40,78.1)};
+    \node[anchor=south west] at (axis cs:9,78.5) {نیتروژن در هوای خوراک};
+    \addplot[s2] coordinates {(26.56,0) (26.56,68)};
+    \node[anchor=east, align=right] at (axis cs:26.2,52) {پایان جذب سطحی در $t_a=26.6$:\\خلوص میانگین $93$ درصد};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(30,64.08)};
+    \node[anchor=west, align=right] at (axis cs:30.6,60) {$t_s=30$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

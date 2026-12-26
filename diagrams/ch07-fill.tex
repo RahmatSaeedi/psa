@@ -1,0 +1,16 @@
+% Chapter 7, lesson b: temperature after adiabatic filling.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=1, xmax=10.4, ymin=0, ymax=160, xtick={1,2,4,6,8,10}, ytick={0,25,50,75,100,125,150},
+      xlabel={نسبت فشار پایانی به فشار آغازین، $P/P_0$}, ylabel={دمای گاز درون مخزن (درجه سلسیوس)}]
+    \addplot[sLimit] coordinates {(1,144.3) (10,144.3)};
+    \node[anchor=south east, text=cInkB] at (axis cs:10,144.8) {حد: $\gamma T_{\mathrm{in}}$};
+    \addplot[s1] table[col sep=comma, x=r, y=T] {data/ch07-fill.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(6,118.2)};
+    \node[anchor=north west, align=right] at (axis cs:6,114) {فشار مطلق از ۱ به ۶ بار: ۱۱۸ درجه};
+    \addplot[s3] coordinates {(1,25) (10,25)};
+    \node[anchor=south east, align=right] at (axis cs:10,26) {دمای گاز ورودی: ۲۵ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

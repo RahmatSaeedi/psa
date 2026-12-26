@@ -1,0 +1,20 @@
+% Chapter 2: lesson d, road cost per Nm3 against one-way distance
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=72mm, xmin=0, xmax=1080, ymin=0, ymax=2.1,
+      xtick={0,100,370,600,800,1000}, ytick={0,0.5,1,1.5,2}, yticklabel style={/pgf/number format/fixed},
+      xlabel={فاصله یک‌طرفه (کیلومتر)}, ylabel={هزینه راه (دلار بر $\mathrm{Nm^3}$)}]
+    \addplot[s1] table[col sep=comma, x=km, y=cylinder] {data/ch02-distance.csv};
+    \addplot[s4] table[col sep=comma, x=km, y=lox] {data/ch02-distance.csv};
+    \addplot[sLimit] coordinates {(0,1.448) (1000,1.448)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(100,0.193) (370,0.716)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c4] coordinates {(370,0.0998)};
+    \node[anchor=east] at (axis cs:880,1.78) {سیلندر با کامیون};
+    \node[anchor=south] at (axis cs:800,0.27) {اکسیژن مایع با تانکر};
+    \node[anchor=south west, note] at (axis cs:10,1.47) {قیمت هر $\mathrm{Nm^3}$ گاز سیلندر: $1.45$};
+    \node[anchor=south east] at (axis cs:365,0.72) {$0.72$};
+    \node[anchor=south] at (axis cs:370,0.12) {$0.10$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,11 @@
+1: 12 m3/h at 5 atm abs, 35 C = 53.185 Nm3/h
+2: O2 0.95 -> 100-N2 0.9924; 0.957 -> 1.0000
+3: 40 Nm3/h 93 %, recovery .38: feed 467.33 Nm3/h, waste O2 0.1420
+4: psi .35 -> .42: feed change -16.67 %
+5: 30 Nm3/h 93 % on 400 kg: Pi 0.000864, BSF 418.4
+6: Sun recovery .331 against .314: 5.3 %
+7: idle .3, x .5: 1.3000
+8: ideal ceiling y_P=y_max, dO/dN .05: 0.8136
+8b: void gas halved: 0.7734, exact 0.7748; dN_N 0.7400, dN_O 0.0450
+9: C 1.05/.90 = 1.1667; D 1.10/.95 = 1.1579
+10: e at Kabul ratio 6.4/.805=7.950: isentropic 6894.8, factor 1.1553

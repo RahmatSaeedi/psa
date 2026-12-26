@@ -1,0 +1,14 @@
+% Chapter 14: net product at 93 per cent purity against the purge.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0, xmax=0.31, ymin=0, ymax=0.21, xtick={0,0.1,0.16,0.2,0.3}, ytick={0,0.05,0.1,0.15,0.2},
+      xticklabel style={/pgf/number format/fixed}, yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={گاز شست‌وشو در هر چرخه ($\mathrm{mol/kg}$)}, ylabel={محصول تحویلی \mbox{$n_P$} ($\mathrm{mol/kg}$)}]
+    \addplot[s2] table[col sep=comma, x=purge, y=net] {data/ch14-purge.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(0.16,0.1805)};
+    \node[anchor=south] at (axis cs:0.16,0.185) {۴۷ درصد گاز خروجی بازمی‌گردد};
+    \node[note] at (axis cs:0.045,0.15) {نیتروژن در سر محصول\\باقی می‌ماند}; \node[note] at (axis cs:0.265,0.085) {گاز خروجی بیش از اندازه\\صرف شست‌وشو می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

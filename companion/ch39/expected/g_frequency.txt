@@ -1,0 +1,10 @@
+10 clean tests: share of days out of limits up to 25.9 %; 3/n 30.0 %
+12 clean tests: share of days out of limits up to 22.1 %; 3/n 25.0 %
+30 clean tests: share of days out of limits up to 9.5 %; 3/n 10.0 %
+100 clean tests: share of days out of limits up to 3.0 %; 3/n 3.0 %
+300 clean tests: share of days out of limits up to 1.0 %; 3/n 1.0 %
+monthly, p 0.95, 24 h answer: 422 h
+daily, p 0.95, 1 h answer: 14.3 h
+every 1 min, p 0.95: 0.55 min
+2 h event, one test in 720 h: 0.26 %
+false alarm k=3: 0.00135; per day 1.94; three in a row, per year 0.0013

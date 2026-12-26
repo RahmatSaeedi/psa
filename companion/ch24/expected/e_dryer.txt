@@ -1,0 +1,52 @@
+QX486S: 5.539 mol/s, removes 3180 W = 574.1 J/mol, latent 271.0, approach 
+    10.41 K
+QX630S: 7.180 mol/s, removes 3770 W = 525.1 J/mol, latent 271.0, approach 8.72
+     K
+rated: omega 35 C 0.00707, 3 C 0.000948, latent heat at 19 C 44248
+inlet 30 C: sheet 1.11, fixed approach 1.155, fixed share 1.276; heat 497 
+    J/mol
+inlet 35 C: sheet 1.00, fixed approach 1.000, fixed share 1.000; heat 574 
+    J/mol
+inlet 40 C: sheet 0.81, fixed approach 0.854, fixed share 0.798; heat 672 
+    J/mol
+inlet 45 C: sheet 0.67, fixed approach 0.722, fixed share 0.645; heat 796 
+    J/mol
+inlet 50 C: sheet 0.55, fixed approach 0.604, fixed share 0.525; heat 951 
+    J/mol
+inlet 55 C: sheet 0.45, fixed approach 0.502, fixed share 0.430; heat 1144 
+    J/mol
+inlet 4 bar gauge: sheet 0.77, model 0.777
+inlet 5 bar gauge: sheet 0.86, model 0.863
+inlet 6 bar gauge: sheet 0.93, model 0.936
+inlet 7 bar gauge: sheet 1.00, model 1.000
+inlet 8 bar gauge: sheet 1.05, model 1.056
+inlet 10 bar gauge: sheet 1.14, model 1.149
+inlet 12 bar gauge: sheet 1.21, model 1.223
+inlet 14 bar gauge: sheet 1.27, model 1.284
+inlet 16 bar gauge: sheet 1.33, model 1.335
+room 25 C: sheet 1.00, Carnot with 15 K at the condenser 1.000
+room 30 C: sheet 0.95, Carnot with 15 K at the condenser 0.889
+room 35 C: sheet 0.88, Carnot with 15 K at the condenser 0.800
+room 40 C: sheet 0.79, Carnot with 15 K at the condenser 0.727
+room 45 C: sheet 0.68, Carnot with 15 K at the condenser 0.667
+need 400 Nm3/h = 435.0 m3/h at 20 C and 1 bar
+factors at 52 C, room 42 C, 7.5 bar: 0.510 x 0.746 x 1.025 = 0.3900; the 486 
+    dryer carries 189.5 m3/h = 43.6 % of the need; plate needed 1115 m3/h
+real inlet omega 0.01441 against saturated 0.01651: the load is 1.103 times 
+    smaller; plate 1011
+heat J/mol: rated 574, here 896 (dry part 303); ratio 1.561
+heat of the line 4.44 kW
+inlet cooled to 47.0 C: factor 0.622, plate 915 m3/h
+inlet cooled to 42.0 C: factor 0.754, plate 754 m3/h
+room 2 K above outdoors and cooler fed from the room: inlet 54 C 0.470, room 
+    44 C 0.702, plate 1286 m3/h
+dew point 10 C allowed: plate 814 m3/h
+heat at 52 C saturated, 8 bar: 1023 J/mol; omega 0.01736
+night, 25 C outside, inlet 35 C: capacity 498 m3/h
+486 dryer on the line, duty falls with the room factor: 479 J/mol, dew point 
+    35.6 C, water 0.00696 mol/mol, 7.7 times that at 3 C
+486 dryer on the line, duty as rated: 641 J/mol, dew point 28.7 C, water 
+    0.00471 mol/mol, 5.2 times that at 3 C
+   the same with a fixed approach of 10.4 K: dew point 43.0 C
+   at 35.6 C: air 155 J/mol, water 323 J/mol; part of the vapour that stays 
+    0.48

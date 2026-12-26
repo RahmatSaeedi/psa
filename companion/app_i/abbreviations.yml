@@ -1,0 +1,23 @@
+# Abbreviations that are printed in the book but are no rows of the glossary: organisations, codes and names of
+# materials. a: abbreviation; en: full name; fa: Persian. Terms with an abbreviation come from the glossary itself.
+- {a: ANSI, en: American National Standards Institute, fa: مؤسسه استاندارد ملی آمریکا}
+- {a: ASME, en: American Society of Mechanical Engineers, fa: انجمن مهندسان مکانیک آمریکا}
+- {a: ASQA, en: Afghanistan Standard and Quality Authority, fa: اداره ملی استاندارد و کیفیت افغانستان}
+- {a: ASTM, en: ASTM International, fa: سازمان استاندارد مواد و آزمون}
+- {a: BPVC, en: Boiler and Pressure Vessel Code, fa: آیین‌نامه دیگ و مخزن تحت فشار}
+- {a: CGA, en: Compressed Gas Association, fa: انجمن گاز فشرده آمریکا}
+- {a: EIGA, en: European Industrial Gases Association, fa: انجمن اروپایی گازهای صنعتی}
+- {a: EN, en: European Standard, fa: استاندارد اروپایی}
+- {a: EU, en: European Union, fa: اتحادیه اروپا}
+- {a: HTM, en: Health Technical Memorandum, fa: یادداشت فنی خدمات درمان بریتانیا}
+- {a: HV, en: Vickers hardness, fa: سختی ویکرز}
+- {a: IEC, en: International Electrotechnical Commission, fa: کمیسیون بین‌المللی الکتروتکنیک}
+- {a: ISA, en: International Society of Automation, fa: انجمن بین‌المللی خودکارسازی}
+- {a: ISO, en: International Organization for Standardization, fa: سازمان بین‌المللی استانداردسازی}
+- {a: LSX, en: low-silica X zeolite, fa: زئولیت ایکس کم‌سیلیس}
+- {a: LiLSX, en: lithium form of low-silica X zeolite, fa: زئولیت ایکس کم‌سیلیس با کاتیون لیتیم}
+- {a: LTA, en: Linde type A framework, fa: چارچوب زئولیت نوع آ}
+- {a: NIST, en: National Institute of Standards and Technology, fa: مؤسسه ملی استاندارد و فناوری آمریکا}
+- {a: SI, en: International System of Units, fa: دستگاه بین‌المللی یکاها}
+- {a: UNDP, en: United Nations Development Programme, fa: برنامه توسعه سازمان ملل}
+- {a: WHO, en: World Health Organization, fa: سازمان جهانی بهداشت}

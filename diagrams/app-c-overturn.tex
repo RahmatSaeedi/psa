@@ -1,0 +1,31 @@
+% Appendix C: pull of the anchor bolts from moment and weight
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[cInk, line width=0.7pt, fill=cFill] (30mm,20mm) rectangle (50mm,72mm);
+  \draw[cInk, line width=0.7pt, fill=cFill] (26mm,17mm) rectangle (54mm,20mm);
+  \path[fill=cGridline] (18mm,12mm) rectangle (62mm,17mm);
+  \fill[cInk] (40mm,50mm) circle (0.8mm);
+  \draw[flow, draw=c1] (40mm,50mm)--(40mm,31mm) node[anchor=west, pos=0.8] {$W$};
+  \draw[flow, draw=c5] (40mm,50mm)--(20mm,50mm) node[anchor=south, pos=0.7] {$H$};
+  \draw[dimline] (58mm,17mm)--(58mm,50mm) node[midway, fill=white] {$h_c$};
+  \draw[flow, draw=c4] (52mm,17mm)--(52mm,6mm) node[anchor=west, xshift=1mm] {کشش پیچ};
+  \draw[flow, draw=c3] (28mm,5mm)--(28mm,17mm) node[anchor=east, pos=0.2] {فشار پی};
+  \begin{scope}[shift={(112mm,48mm)}]
+    \draw[cInkB, line width=0.6pt, dash pattern=on 5pt off 3pt] (0,0) circle (17mm);
+    \draw[cMuted, line width=0.4pt] (0,-21mm)--(0,21mm);
+    \foreach \a in {22.5,67.5,...,337.5} \draw[cInk, line width=0.6pt, fill=white] (\a:17mm) circle (1.5mm);
+    \draw[cInkB, line width=0.4pt] (0,0)--(22.5:15.5mm);
+    \node[fill=white, inner sep=1pt] at (22.5:9mm) {$D_k/2$};
+    \draw[dimline] (0,-20.5mm)--(22.5:17mm |- 0,-20.5mm) node[midway, below] {$x_i$};
+    \draw[cMuted, line width=0.4pt] (22.5:17mm)--(22.5:17mm |- 0,-21.5mm);
+  \end{scope}
+  \begin{scope}[shift={(112mm,8mm)}]
+    \draw[cInkB, line width=0.5pt] (-22mm,0)--(22mm,0);
+    \draw[c4, line width=0.9pt] (-17mm,-10mm)--(17mm,10mm);
+    \foreach \x in {15.7,6.5} \draw[-{Stealth[length=1.6mm]}, c4, line width=0.7pt] (\x mm,0)--(\x mm,{\x*10/17*1mm});
+    \foreach \x in {-15.7,-6.5} \draw[-{Stealth[length=1.6mm]}, c3, line width=0.7pt] (\x mm,0)--(\x mm,{\x*10/17*1mm});
+    \node[anchor=north, align=center] at (0,-11mm) {نیروی ناشی از گشتاور:\\متناسب با $x_i$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

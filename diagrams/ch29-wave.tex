@@ -1,0 +1,22 @@
+% Chapter 29: voltage, current and power in one phase
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=62mm, xmin=0, xmax=20, ymin=-1.15, ymax=1.15, ytick={-1,0,1}, xticklabels={},
+     ylabel={ولتاژ و جریان (مقیاس دلخواه)}]
+    \addplot[s1] table[col sep=comma, x=t, y=u] {data/ch29-wave.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=i] {data/ch29-wave.csv};
+    \node[anchor=south] at (axis cs:5,1.0) {ولتاژ};
+    \node[anchor=south west] at (axis cs:9.6,0.42) {جریان، دیرتر};
+  \end{axis}
+  \begin{axis}[bookplot, yshift=-62mm, width=130mm, height=66mm, xmin=0, xmax=20, ymin=-0.7, ymax=2.05, ytick={0,1,2},
+     xlabel={زمان (میلی‌ثانیه)}, ylabel={توان نسبت به $UI$}]
+    \addplot[s3, name path=w] table[col sep=comma, x=t, y=w] {data/ch29-wave.csv};
+    \addplot[draw=none, name path=z] table[col sep=comma, x=t, y=r] {data/ch29-wave.csv};
+    \addplot[c5!40] fill between[of=w and z, split, every segment no 0/.style={c5!40}, every even segment/.style={c5!40}, every odd segment/.style={c3!16}];
+    \draw[sLimit] (axis cs:0,0.83)--(axis cs:20,0.83);
+    \node[anchor=west] at (axis cs:20.2,0.83) {میانگین توان: $\cos\varphi$};
+    \node[anchor=north] at (axis cs:11,-0.2) {انرژی بازمی‌گردد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

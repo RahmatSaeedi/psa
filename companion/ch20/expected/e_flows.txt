@@ -1,0 +1,17 @@
+one patient: 5 L/min (60 %), 10 (30 %), 30 (10 %)
+  mean 9.0 L/min, mean square 135.0, rms 11.62
+  m = 7: mean 63.0, sd 30.7 L/min; equal flows would give 23.8
+  share of variance: 5 L/min 11 %, 10 L/min 22 %, 30 L/min 67 %
+  exact 1% level 150 L/min; normal 135; (level-mean)/sd 2.83
+five such wards: mean 315, sd 69, exact 1% 490, normal 475; sum of five 
+    levels 750; diversity factor 1.53, coincidence 0.65
+normal diversity factor of five wards: 134.5 / 95.0 = 1.42
+relative sd of one ward 0.488 (r = 1.291)
+wards   independent   with common factor 15 %
+    1        0.488            0.510
+    2        0.345            0.376
+    5        0.218            0.265
+   10        0.154            0.215
+   20        0.109            0.185
+   50        0.069            0.165
+  100        0.049            0.158

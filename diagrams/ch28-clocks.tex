@@ -1,0 +1,20 @@
+% Chapter 28: two time stamps with their error
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=26mm, y=1mm]
+  \foreach \yy/\t in {0/ساعت‌های هم‌زمان, 34/ساعت‌های تنظیم‌نشده} {
+    \begin{scope}[yshift=\yy mm]
+      \node[anchor=west] at (4.25,7) {\textbf{\t}};
+      \draw[cRule] (0,0)--(4.1,0) (0,14)--(4.1,14);
+    \end{scope} }
+  \foreach \x in {0,1,2,3,4} { \draw[cRule] (\x,-6)--(\x,-8); \node[anchor=north] at (\x,-8) {$\x$}; }
+  \node at (2,-16) {زمان ثبت‌شده (ثانیه)};
+  % upper: drifted 0.9 s; lower: 0.05 s
+  \draw[c1, line width=3pt] (0.6,48)--(2.4,48); \fill[cInk] (1.5,48) circle (1.2pt);
+  \draw[c2, line width=3pt] (1.5,34)--(3.3,34); \fill[cInk] (2.4,34) circle (1.2pt);
+  \draw[c1, line width=3pt] (1.45,14)--(1.55,14); \fill[cInk] (1.5,14) circle (1.2pt);
+  \draw[c2, line width=3pt] (2.35,0)--(2.45,0); \fill[cInk] (2.4,0) circle (1.2pt);
+  \node[above] at (1.5,49) {بسته شدن شیر}; \node[above] at (2.4,35) {هشدار خلوص};
+  \node[above] at (1.5,15) {بسته شدن شیر}; \node[above] at (2.4,1) {هشدار خلوص};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,35 @@
+compressor work 9353 J/mol; feed 4.717 mol/s for 39 s; f 0.02
+D    15 mm: friction  66458.3 J, lost gas   199.1 J, sum  66657.4; v 110.3
+    m/s; volume 0.18 L/m
+D    20 mm: friction  15770.9 J, lost gas   354.0 J, sum  16124.9; v 62.0 m/s;
+    volume 0.31 L/m
+D    25 mm: friction   5167.8 J, lost gas   553.2 J, sum   5721.0; v 39.7 m/s;
+    volume 0.49 L/m
+D    32 mm: friction   1504.0 J, lost gas   906.3 J, sum   2410.3; v 24.2 m/s;
+    volume 0.80 L/m
+D    40 mm: friction    492.8 J, lost gas  1416.1 J, sum   1908.9; v 15.5 m/s;
+    volume 1.26 L/m
+D    50 mm: friction    161.5 J, lost gas  2212.7 J, sum   2374.2; v 9.9 m/s;
+    volume 1.96 L/m
+D    80 mm: friction     15.4 J, lost gas  5664.4 J, sum   5679.8; v 3.9 m/s;
+    volume 5.03 L/m
+D   100 mm: friction      5.0 J, lost gas  8850.7 J, sum   8855.7; v 2.5 m/s;
+    volume 7.85 L/m
+best D 39.2 mm: friction 544.4 J, lost 1360.9 J, ratio 2.50; work of the feed
+    1721 kJ per half cycle
+1 m of 65 mm pipe: 3.32 L, lost 0.400 mol = 0.22 % of the feed
+loss per litre 0.1205 mol = 0.065 % of the feed
+feed valve at 6 bar: Kv 5.3 loses 1.653 bar; Kv 7.7 loses 0.642 bar; Kv 13.3
+    loses 0.202 bar; Kv 22.6 loses 0.069 bar
+first moment of the blowdown 29.6 mol/s: in 65 mm 55 m/s at 4 bar, behind the
+    silencer (154 mm, 1.013 bar) 39 m/s; at 1.2 bar 5.81 mol/s, 36 m/s
+0.5 m of 65 mm pipe: 0.11 % of the feed
+adiabatic instead of isothermal work of friction: a x 1.66, D x 1.075
+pipe feed: bore 53.0 mm, 6.0 m, 4 elbows, 8.687 mol/s, 6.00 bar; v 16.3 m/s,
+    dP 0.057 bar, f 0.0199, zeta 6.13; 25 C
+pipe equalise: bore 41.0 mm, 3.0 m, 3 elbows, 7.634 mol/s, 6.00 bar; v 23.9
+    m/s, dP 0.098 bar, f 0.0208, zeta 4.90; 25 C
+pipe product: bore 21.0 mm, 4.0 m, 4 elbows, 0.478 mol/s, 6.00 bar; v 5.7 m/s,
+    dP 0.011 bar, f 0.0271, zeta 9.90; 25 C
+pipe product_peak: bore 21.0 mm, 4.0 m, 4 elbows, 1.203 mol/s, 5.60 bar; v
+    15.4 m/s, dP 0.072 bar, f 0.0253, zeta 9.35; 25 C

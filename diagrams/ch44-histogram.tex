@@ -1,0 +1,15 @@
+% Chapter 44, lesson e: capacity and demand from the random samples.
+\input{_preamble}
+\input{data/ch44-marks}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=68mm, xmin=0, xmax=62, ymin=0, ymax=9.6,
+      xlabel={ظرفیت یا تقاضا ($\mathrm{Nm^3/h}$)}, ylabel={درصد نمونه‌ها در هر بازه ۱ واحدی}]
+    \addplot[s1, fill=c1, fill opacity=0.18] table[col sep=comma, x=v, y=capacity] {data/ch44-histogram.csv};
+    \addplot[s2, fill=c2, fill opacity=0.14] table[col sep=comma, x=v, y=demand] {data/ch44-histogram.csv};
+    \node[anchor=south] at (axis cs:15,7.4) {ظرفیت};
+    \node[anchor=south] at (axis cs:41,6.0) {تقاضا};
+    \draw[sLimit] (axis cs:\SHEET,0)--(axis cs:\SHEET,8.2) node[anchor=south, text=cInk] {عدد برگه: $\SHEET$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

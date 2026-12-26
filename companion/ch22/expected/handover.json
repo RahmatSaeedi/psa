@@ -1,0 +1,26 @@
+{
+  "recovery_estimate_equal_purity": {
+    "value": 0.413,
+    "unit": "",
+    "note": "psi_sim f_model f_dead f_age with f_model taken at EQUAL purity 92.6 % (Sun et al. 2023, Fig. 2b); the design value 0.45 uses equal flows",
+    "tag": "computed",
+    "source": "companion/ch22/sizing22.py",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_factor_equal_purity": {
+    "value": 0.845,
+    "unit": "",
+    "note": "measured / simulated recovery at equal purity, small plant of Sun et al. 2023",
+    "tag": "computed",
+    "source": "companion/ch22/sizing22.py",
+    "retrieved": "2026-12-25"
+  },
+  "train_capacity_low_recovery": {
+    "value": 32.7,
+    "unit": "Nm3/h",
+    "note": "product of one train with 0.60 m beds if the recovery is recovery_estimate_equal_purity",
+    "tag": "computed",
+    "source": "companion/ch22/sizing22.py",
+    "retrieved": "2026-12-25"
+  }
+}

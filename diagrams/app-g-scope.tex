@@ -1,0 +1,21 @@
+% Appendix G, lesson c: which standard covers which part of the plant.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=25mm, minimum height=13mm}]
+  \node[blk] (a) at (120mm,0) {کمپرسور و\\تصفیه هوا};
+  \node[blk] (b) at (87mm,0) {مخزن‌های\\جاذب};
+  \node[blk] (c) at (56mm,0) {مخزن\\اکسیژن};
+  \node[blk] (d) at (24mm,0) {لوله‌کشی};
+  \node[blk] (e) at (-8mm,0) {خروجی\\دیواری};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \tikzset{tag/.style={note, text=cInk}}
+  \node[tag] at (120mm,-15mm) {هوای خوراک\\ISO 8573-1};
+  \node[tag] at (70mm,-15mm) {ساخت مخزن تحت فشار\\ASME BPVC.VIII.1};
+  \node[tag] at (-8mm,-15mm) {خود خروجی\\ISO 9170-1};
+  \draw[dimline] (-21mm,13mm)--(133mm,13mm);
+  \node[tag, fill=white] at (58mm,13mm) {سامانه تأمین و لوله‌کشی: ISO 7396-1};
+  \draw[dimline] (-21mm,-27mm)--(99mm,-27mm);
+  \node[tag, fill=white] at (41mm,-27mm) {سازگاری ماده با اکسیژن: ISO 15001};
+  \node[blkWarn, minimum width=112mm, minimum height=11mm] at (58mm,-42mm) {بیرون از این واحد: دستگاه کنار بیمار، ISO 80601-2-69};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,22 @@
+% Chapter 28: one analyser for both jobs, or two
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=25mm, minimum height=10mm}]
+  \begin{scope}
+    \node[font=\small\bfseries] at (31mm,15mm) {طرح نخست: یک سنجنده برای هر دو کار};
+    \node[blkWarn] (s) at (97mm,0) {یک سنجنده};
+    \node[blkA] (c) at (48mm,8mm) {کنترل خلوص}; \node[blkB] (t) at (48mm,-8mm) {منطق ایمنی};
+    \node[blkA] (q) at (0,8mm) {دبی محصول}; \node[blkB] (v) at (0,-8mm) {شیر محصول};
+    \draw[flow] (s.west)--++(-7mm,0) |- (c.east); \draw[flow] (s.west)--++(-7mm,0) |- (t.east);
+    \draw[flow] (c)--(q); \draw[flow] (t)--(v);
+  \end{scope}
+  \begin{scope}[yshift=-46mm]
+    \node[font=\small\bfseries] at (31mm,16mm) {طرح دوم: کارکرد ایمنی جدا};
+    \node[blkA] (s1) at (97mm,8mm) {سنجنده کنترل}; \node[blkB] (s2) at (97mm,-8mm) {سنجنده ایمنی};
+    \node[blkA] (c) at (48mm,8mm) {کنترل خلوص}; \node[blkB] (t) at (48mm,-8mm) {منطق ایمنی};
+    \node[blkA] (q) at (0,8mm) {دبی محصول}; \node[blkB] (v) at (0,-8mm) {شیر محصول};
+    \draw[flow] (s1)--(c); \draw[flow] (c)--(q); \draw[flow] (s2)--(t); \draw[flow] (t)--(v);
+    \draw[boundary] (-16mm,-15mm) rectangle (113mm,-1mm);
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

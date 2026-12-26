@@ -1,0 +1,12 @@
+growth 1.2190; k^1.8 1.428; loss 0.072 -> 0.102 (ratio 1.419); outbreak
+    0.153 bar
+first     main 977 L/min; worst branch intensive care; low 3.922 bar; bed
+    on source 2 3.76
+design    main 1191 L/min; worst branch intensive care; low 3.952 bar; bed
+    on source 2 3.73
+outbreak  main 1442 L/min; worst branch wards; low 4.003 bar; bed on source
+    2 3.68
+largest loss 0.15 bar; growth allowed 1.51; years at 2 % 20.7
+tank needed 5.40, lower bound 4.82, missing 0.58 bar abs; set 3.62; bed
+    3.37 bar gauge
+line from the sources 1488 L/min, bore 34.9 mm; ICU branch 35 mm

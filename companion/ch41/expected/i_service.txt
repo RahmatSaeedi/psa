@@ -1,0 +1,7 @@
+2 m3 at 5 bar abs, 30 C: 8.893 Nm3; flow 40 Nm3/h: tau 13.34 min
+filling from 1.013 to 5 bar: 10.6 min, purity then 79.2 % (14.80 below
+    product), product used 7.1 Nm3
+flushing 14.8 to 0.1 points: 66.7 min, product 44.4 Nm3; together 77 min and
+    51.5 Nm3
+after 30 min: 90.5 %; after 5 min 68.4 %
+fill and vent: ratio 4.935, n = 4.13 -> 5; gas 35.5 Nm3

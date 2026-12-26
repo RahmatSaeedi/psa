@@ -1,0 +1,19 @@
+% Chapter 36, lesson d: critical crack size against pressure; what the test screens out.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0.95, xmax=1.62, ymin=0, ymax=1.12,
+      xtick={1,1.25,1.43}, xticklabels={1,1.25,1.43}, ytick={0,0.25,0.49,0.75,1}, yticklabels={0,0.25,0.49,0.75,1},
+      xlabel={فشار تقسیم بر بیشترین فشار مجاز}, ylabel={اندازه ترک بحرانی تقسیم بر اندازه آن در فشار مجاز}]
+    \addplot[s1] table[col sep=comma, x=r, y=a] {data/ch36-flaw.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(1,1) (1.43,0.489)};
+    \draw[sLimit] (axis cs:0.95,0.489)--(axis cs:1.43,0.489); \draw[sLimit] (axis cs:1.43,0)--(axis cs:1.43,0.489);
+    \draw[dimline, draw=c3, line width=0.9pt] (axis cs:1.03,0.497)--(axis cs:1.03,0.935);
+    \draw[cInkB, line width=0.4pt] (axis cs:1.03,0.72)--(axis cs:1.24,0.88) node[anchor=west, align=right] {در شکست ترد، مخزن با ترکی به\\این اندازه در آزمون می‌شکند};
+    \draw[dimline, draw=c5, line width=0.9pt] (axis cs:1.03,0.01)--(axis cs:1.03,0.48);
+    \node[anchor=west, align=right] at (axis cs:1.045,0.24) {ترک کوچک‌تر، بی‌آنکه دیده شود،\\از آزمون می‌گذرد};
+    \node[anchor=south west] at (axis cs:1.44,0.5) {فشار آزمون};
+    \node[anchor=west] at (axis cs:1.015,1.04) {بیشترین فشار مجاز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,33 @@
+% Chapter 11, lesson b: a pellet, its macropores and its crystals; two kinds of collision.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % pellet
+  \draw[c1, line width=0.6pt, dash pattern=on 4pt off 2.5pt] (0,0) circle (27mm);
+  \fill[cFill] (0,0) circle (23mm); \draw[cInkB, line width=0.8pt] (0,0) circle (23mm);
+  \begin{scope}
+    \clip (0,0) circle (22.6mm);
+    \pgfmathsetseed{4}
+    \foreach \i in {-5,...,5} \foreach \j in {-5,...,5} {
+      \pgfmathsetmacro{\dx}{\i*4.8+rand*0.7}\pgfmathsetmacro{\dy}{\j*4.8+rand*0.7}\pgfmathsetmacro{\an}{rand*45}
+      \node[draw=c4, fill=c4!22, regular polygon, regular polygon sides=6, minimum size=4.3mm, inner sep=0pt, rotate=\an] at (\dx mm,\dy mm) {};}
+  \end{scope}
+  \draw[cInkB, line width=0.4pt] (19mm,19.2mm)--(25mm,27mm) node[anchor=south, align=center] {لایه مرزی گاز};
+  \draw[cInkB, line width=0.4pt] (-14mm,-12mm)--(-22mm,-29mm) node[anchor=north] {بلور زئولیت};
+  \draw[cInkB, line width=0.4pt] (7.3mm,-12mm)--(18mm,-29mm) node[anchor=north] {حفره درشت};
+  \draw[flow, draw=c2, line width=1pt] (-37mm,2.4mm)--(-24mm,2.4mm);
+  \node[anchor=south] at (-37mm,3mm) {گاز بستر};
+  % two pores
+  \begin{scope}[shift={(48mm,8mm)}]
+    \fill[c4!22] (0,16mm) rectangle (62mm,19mm); \fill[c4!22] (0,-3mm) rectangle (62mm,0mm);
+    \draw[c1, line width=0.9pt, ->] (3mm,8mm)--(8mm,11mm)--(13mm,6mm)--(16mm,10mm)--(22mm,9mm)--(20mm,5mm)--(27mm,4mm)--(31mm,8mm)--(37mm,7mm)--(40mm,12mm)--(46mm,9mm)--(50mm,12mm)--(57mm,8mm);
+    \foreach \x/\y in {8/12.2,13/4.8,16/11.2,22.8/10,19/4.3,27/2.8,31/9.2,37/5.7,40/13.2,46/7.8,50/13.2} \fill[c1!45] (\x mm,\y mm) circle (0.9mm);
+    \node[anchor=south, align=center] at (31mm,19.5mm) {فشار زیاد: برخورد با مولکول‌های دیگر};
+  \end{scope}
+  \begin{scope}[shift={(48mm,-25mm)}]
+    \fill[c4!22] (0,16mm) rectangle (62mm,19mm); \fill[c4!22] (0,-3mm) rectangle (62mm,0mm);
+    \draw[c2, line width=0.9pt, ->] (3mm,8mm)--(10mm,16mm)--(17mm,0mm)--(12mm,16mm)--(27mm,0mm)--(39mm,16mm)--(45mm,0mm)--(57mm,14mm);
+    \node[anchor=north, align=center] at (31mm,-3.5mm) {فشار کم: برخورد با دیواره حفره};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

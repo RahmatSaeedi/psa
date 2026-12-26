@@ -1,0 +1,16 @@
+electricity: 37 kW x 720 h x 9.59 = 255478; 37/30 = 1.233 kWh/m3
+published: PSA 15.85, liquid 41.17, cylinder 49.76 rupee/m3
+capital 9166667; per month 113842; new total 456153 = 21.12 rupee/m3
+  rise 33 %
+  tank 7 % and 5 %: capital 7857143 to 11000000, total 20.37 to 22.17
+fixed PSA 200675, fixed others 36000; variable PSA 11.828, liquid 39.50, 
+    cylinder 48.096
+break-even with cylinders 4540 m3/month = 21.0 %; with liquid 5951 = 27.6 %
+per m3 of pure oxygen (0.93, 0.995): PSA 22.7, liquid 41.4, cylinder 50.0; 
+    replaced cylinder gas 44.95, break-even 4971 m3/month = 23 %
+example 2: clinic 4 Nm3/h, 40 L: 17.38 a day; reserve 72 h 52.1; reserve 72 h 
+    in cylinders 53
+  road 250 km: load 333
+example 3: 6 Nm3/h, 10 days + 7 days: 3.22 m3; gas evaporated in 6.2 m3 tank 
+    0.724 Nm3/h
+  level falls 180 L/day; order 1801 L

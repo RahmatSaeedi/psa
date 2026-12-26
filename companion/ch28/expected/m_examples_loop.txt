@@ -1,0 +1,4 @@
+alarm pressure: 5.587 bar (rise 1.0874 bar per Nm3 in 1 m3)
+oxygen receiver: k = 6.041e-05, Kc = 1035 %/bar, tau_I = 64 s
+  limit 3250, offset 10 %: 0.0097 bar
+sample line 30 m: delay 22.6 s, total 32.2 s

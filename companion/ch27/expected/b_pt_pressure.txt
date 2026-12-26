@@ -1,0 +1,9 @@
+Pt100: R(40) = 115.541; back 40.0000; slope at 40 C 0.3862 ohm/C; R(100) 
+    138.505
+straight line R = 100(1 + A t) at 40 C: t = 39.76; at 200 C: 194.1
+lead of 20 m, 1.5 mm2: 0.2293 ohm; two leads 0.4587 ohm = 1.19 C; shown at 40 
+    C: 41.19
+class A at 40 C: 0.23, class B: 0.50 C
+bridge: factor 2, strain 500e-6: 1.00 mV/V; supply 5 V: 5.0 mV
+quarter bridge exact: 0.2499 mV/V
+gauge 4.00 bar: absolute 4.910 at 91.0 kPa, 5.013 at sea level; ratio 0.9794

@@ -1,0 +1,13 @@
+% Chapter 27, lesson g: dew (frost) point of the same moist air at lower pressure.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=115mm, height=68mm, xmin=0, xmax=8.6, ymin=-25, ymax=7, xtick={0.91,2,4,5,6,8}, ytick={-22,-10,0,3},
+      xlabel={فشار مطلق گاز (بار)}, ylabel={نقطه شبنم یا برفک (درجه سلسیوس)}]
+    \addplot[s1] table[col sep=comma, x=P, y=t] {data/ch27-dew.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(8,3) (0.91,-21.9)};
+    \node[anchor=south east, align=right] at (axis cs:8.3,3.4) {خروجی خشک‌کن};
+    \node[anchor=west, align=right] at (axis cs:1.2,-21.9) {همان گاز در فشار جو هرات: $-22$ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

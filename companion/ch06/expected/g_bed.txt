@@ -1,0 +1,11 @@
+bulk density 631.4 kg/m3; area 0.2827 m2; length 1.008 m
+u 0.1470 m/s; inside 0.3770; hydraulic diameter 0.682 mm
+particle Reynolds 146; viscous 998 inertial 1694 Pa/m sum 2692
+drop 2714 Pa = 27.1 mbar; grain surface 2288 m2/m3; total 652 m2; wall share
+    0.29 %
+72 -> 150: factor 2.083; 1.75 x 4/3 = 2.333
+half bead: grad 7379 ratio 2.74
+void 0.35: 1.510 times
+at 1 bar same moles: u 0.882 grad 16150
+inertial / viscous = 1.75/150 x 146 = 1.70; equal at 86
+D / d_p = 375

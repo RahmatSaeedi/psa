@@ -1,0 +1,14 @@
+bonds of CH2 + 1.5 O2: broken 1922, formed 2536, released 614 kJ/mol CH2
+  per mol O2 409 kJ; per g O2 12.79 kJ
+polyethylene 46.5 kJ/g gross = 652.3 kJ/mol; water as vapour 608.3 kJ/mol = 
+    43.36 kJ/g fuel = 12.67 kJ/g O2; 406 kJ/mol O2
+  bonds against measured +0.9 %
+pairs, CH2: O with C or H 422.7, fuel 391.7 kJ/mol; per O2 409 kJ
+pairs, CH4: O with C or H 433.0, fuel 415.0 kJ/mol; per O2 404 kJ
+pairs, H2: O with C or H 464.0, fuel 436.0 kJ/mol; per O2 486 kJ
+same for CH2 if the two pairs of O2 were as strong as the other bonds of O: 62
+     kJ per O2
+13.1 kJ/g O2 x 1.429 kg/Nm3 = 18.7 MJ per Nm3 of O2
+product 10 Nm3/h at 93 %: 48 kW if all of it burns
+room of 50 m3 at 20 C: O2 13.9 kg, 183 MJ
+air 50 m3 with 1 kg polyethylene: O2 needed 3.42 kg

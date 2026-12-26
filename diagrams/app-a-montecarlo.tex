@@ -1,0 +1,15 @@
+% Appendix A, lesson j: the time from 200000 random sets of readings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=29, xmax=44, ymin=0, ymax=0.42,
+      xtick={30,32,34,36,38,40,42,44}, ytick={0,0.1,0.2,0.3}, yticklabel style={/pgf/number format/fixed},
+      xlabel={زمان رسیدن به ۳ بار (دقیقه)}, ylabel={چگالی احتمال (بر دقیقه)}]
+    \addplot[ybar, bar width=0.5, bar shift=0pt, draw=c1, fill=c1!25] table[col sep=comma, x=t, y=density] {data/app-a-mc.csv};
+    \addplot[sInk] table[col sep=comma, x=t, y=normal] {data/app-a-mcn.csv};
+    \draw[c5, line width=1.1pt, dashed] (axis cs:30,0)--(axis cs:30,0.25) node[anchor=south west, text=cInk] {پیش‌بینی خط راست};
+    \draw[dimline] (axis cs:35.8,0.375)--(axis cs:40.24,0.375);
+    \node[anchor=south] at (axis cs:38.02,0.375) {$\pm2\,u_c$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

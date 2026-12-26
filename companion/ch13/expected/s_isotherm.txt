@@ -1,0 +1,9 @@
+feed: c 245.2 mol/m3, c_N 191.5; p_N 4.685, p_O 1.315 atm; at P_L (0.78, 0.22)
+b_best = 0.523 1/atm
+n_B/n_P = 10.34; cold part of the bed 22.2 K below the feed: 2.8 C
+offer A: sheet, 1 atm N2, 25 C: 1.66 mol/kg; b_N/b_O 14.5
+  constant 25 C: q_N 2.342 - 1.483 = 0.859, O2 0.0452 - 0.0288 = 0.0165 
+      mol/kg, lost O2 0.068
+offer B: sheet, 1 atm N2, 25 C: 0.88 mol/kg; b_N/b_O 8.3
+  constant 25 C: q_N 1.669 - 0.741 = 0.927, O2 0.0567 - 0.0253 = 0.0314 
+      mol/kg, lost O2 0.121

@@ -1,0 +1,13 @@
+tank clock 25.4 min; 3.4 points to 0.05: 107 min
+three readings [90.0, 91.85, 92.69]: end 93.39, time constant 25.3 min
+rounded to 0.1: end 93.28
+bed clock, all feed 1.1 h, net product 8.2 h (3963 and 29620 s)
+  feed of the start-up run: 15.4 mol/(s m2)
+start-up: purity at 1, 2, 6, 9 h: 93.09 93.47 93.52 93.18
+  end from the hours 1, 2, 3: 93.8
+  highest 93.67 % at 3.7 h, bed 34.8 C
+  hottest bed 34.8 C at 4.2 h
+  after 12.0 h: 93.00 %, bed 30.2 C, recovery 59.4 %
+  last time off by 0.1 and 0.05 point: 9.8, 10.5 h
+bed below 25 C at 1 h: 10 %, 4 h: 35 %, 8 h: 60 %, 12 h: 45 %
+hottest cell then (C): 37, 55, 61, 52

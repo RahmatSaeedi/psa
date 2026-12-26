@@ -1,0 +1,10 @@
+demand 33.5 Nm3/h, u 6.5, s of ln 0.1922
+trial design: area of a bed 0.1963 m2, feed 243.7 Nm3/h, suction 320.7 m3/h
+sea level, 25 C at the beds: beds 33.70, compressor 41.50 Nm3/h
+Herat, outdoor 15 C: n_P 2.2464, psi 0.6240, phi 1.2035, beds 35.59,
+    compressor 37.46, e 0.903
+Herat, outdoor 42 C: n_P 2.4020, psi 0.6541, phi 1.3163, beds 38.06,
+    compressor 35.90, e 0.940
+mean of every input: t_out 14.40, n_P 1.6404, psi 0.4845
+  m psi 0.3997; beds 21.44, compressor 24.04, e 1.396, down 288.7 h/yr
+  no electricity 0.00441, broken 0.02867 of the time

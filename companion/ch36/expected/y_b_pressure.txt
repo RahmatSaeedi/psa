@@ -1,0 +1,6 @@
+E 1.0: 2.625 + 1 = 3.63 mm
+E 0.85: 3.091 + 1 = 4.09 mm
+E 0.7: 3.757 + 1 = 4.76 mm
+head E .85: 4.08 mm
+allowed pressure: shell 23.0, head 25.7 bar
+side opening: need 397, have 1094 mm2

@@ -1,0 +1,8 @@
+75 mm x 20 mm, 88 cm3, to 4.6 bar gauge: choked relation 0.128 s, full
+    relation 0.138 s
+90 mm x 26 mm, 165 cm3, to 5.0 bar gauge: choked relation 0.261 s, full
+    relation 0.289 s
+90 mm to 2.1 bar gauge, where the disc starts to move: 0.11 / 0.11 s
+choked until 2.1 bar absolute
+feed and waste valve of one bed open together for 0.29 s: at most 1.67 mol =
+    0.9 % of the feed of a half cycle

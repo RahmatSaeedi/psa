@@ -1,0 +1,30 @@
+a 6.7101; a of payments that grow by 0.02 from year 1: 7.2562
+product of year 1 166990 Nm3; mean 19.06 Nm3/h; U 0.00432; oxygen 1126889
+year 1, plant: electricity 57303, stops 1005
+plant: by hand 1123050, program 1106623, ratio 1.0148; unit 0.982
+cylinder: by hand 1789623, program 1789447, ratio 1.0001; unit 1.588
+liquid: by hand 1342485, program 1342565, ratio 0.9999; unit 1.191
+electricity: by hand 415797, program 399365 (e falls as the load grows)
+plant against cylinder: saving 682824, payback 3.2, return 0.358, equal at
+    price 12955, grid 0.517, flow 10.28
+plant against liquid: saving 235942, payback 5.8, return 0.187, equal at
+    price 8403, grid 0.297, flow 13.92
+liquid without the added road: unit 1.0907 by hand, 1.091 program; saving
+    122913 by hand, 122877 program
+  equal, D = 235942: plant price 8403, grid 0.2969, liquid price 0.6449
+  equal, D = 122877: plant price 7252, grid 0.2411, liquid price 0.7447
+  program without the road: equal at flow 15.99, payback 7.31 yr
+energy at 19.06 Nm3/h: compressor loaded 0.460 of the time, full power 47.3
+    kW, idle share 0.265, rest 6.54 kW, e 1.842
+energy at 35.00 Nm3/h: compressor loaded 0.845 of the time, full power 47.3
+    kW, idle share 0.265, rest 7.10 kW, e 1.401
+  p_cylinder 3.8 25.0 -358795 3202870 240465 224998
+  p_liquid 0.4 1.7 682824 682824 -277376 1194940
+  k 3300.0 10000.0 947917 290095 501034 -156788
+  distance 100.0 1000.0 682824 682824 153435 428456
+  rate 0.03 0.15 996499 394232 422454 64405
+  p_grid 0.09 0.36 866339 318880 419456 -128003
+  upkeep 0.05 0.1 711007 570095 264124 123212
+  stop 0.0 0.1 688386 559763 241503 112880
+  zeolite_price 5.0 30.0 688656 674077 241773 227194
+  scale 0.7 1.3 238032 1127616 -26473 498356

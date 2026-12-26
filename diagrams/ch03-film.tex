@@ -1,0 +1,14 @@
+% Chapter 3, lesson h: the same 10 mg of oil, spread over 455 cm2 or left on 1 cm2 (not to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[cInkB!30] (64mm,0) rectangle (128mm,7mm); \draw[cInkB, line width=0.6pt] (64mm,0) rectangle (128mm,7mm);
+  \fill[c2!80] (64mm,7mm) rectangle (128mm,7.9mm);
+  \fill[cInkB!30] (0,0) rectangle (50mm,7mm); \draw[cInkB, line width=0.6pt] (0,0) rectangle (50mm,7mm);
+  \fill[c2!80] (20mm,7mm) .. controls (21mm,15mm) and (29mm,15mm) .. (30mm,7mm)--cycle;
+  \node[anchor=south, align=center, font=\small\bfseries] at (96mm,17mm) {پخش روی $455$ سانتی‌متر مربع};
+  \node[anchor=south, align=center, font=\small\bfseries] at (25mm,17mm) {قطره روی $1$ سانتی‌متر مربع};
+  \node[anchor=north, align=center] at (96mm,-2mm) {سطح آلودگی $220\ \mathrm{mg/m^2}$\\فولاد به ضخامت $3$ میلی‌متر: $0.9$ درجه گرم‌تر};
+  \node[anchor=north, align=center] at (25mm,-2mm) {سطح آلودگی $100000\ \mathrm{mg/m^2}$\\همان فولاد: $409$ درجه گرم‌تر};
+\end{tikzpicture}}
+\end{document}

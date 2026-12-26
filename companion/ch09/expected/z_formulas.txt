@@ -1,0 +1,21 @@
+b0 N2 6.7876e-05 1/atm x exp(9.600) = 1.0023
+b0 O2 2.9284e-04 1/atm x exp(5.715) = 0.0888
+1/T difference 23 to 33 C: -1.1029e-04 1/K; exponent N2 -0.314
+  exponent O2 -0.187
+f(b): ours 0.0925, best 0.1020, ten times 0.0217; ratio 0.907
+O2 lost, gas 0.8/0.2: 0.0957; 0.9/0.1: 0.1596, dq 0.791 and 0.0339
+heat, pass 1: swing 17.669
+heat, pass 2: 31.8 and 14.2 C; b(N2) 0.759, 1.347; swing 12.38
+  slope 0.299; straight-line estimate 13.60 K; cp doubled 7.68 K
+two kinds of site, selectivity term by term
+  0.3 bar: pN 0.2343, pO 0.0628; D1 4.180, D2 1.182; 4.810/0.5154 = 9.33; 
+    strong sites full 0.757
+  1.0 bar: pN 0.7808, pO 0.2095; D1 11.600, D2 1.605; 2.145/0.3505 = 6.12; 
+    strong sites full 0.909
+one site through (0.3, 1.2445) and (1, 1.8335) bar: b 3.930, qmax 2.300
+N2 to remove for 1 mol of product: 3.4381 mol; O2 half lost: 6.9462, N2 only 
+    6.905
+Kabul, 1790 m: p/p0 0.8052; exponent 5.256; base 0.9596
+flux of N2 at 1 atm, 23 C: 2.931e+27 1/(m2 s); mass of a molecule 4.652e-26 kg
+v_s: kT 4.0888e-21 J x b 9.8923e-06 1/Pa x exp(-8.600) = 0.00745 nm3
+R T / P at 0 C, 1 atm: 22.414 L/mol; x 3.6 = 80.7 m3/h

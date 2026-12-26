@@ -1,0 +1,33 @@
+weight of grains 6150 Pa/m; coefficients a 6785 b 78364
+lift velocity at 6 bar 0.2402 m/s; Wen-Yu 0.2566; Ar 8.4427e+05
+void 0.42: 0.2746; void 0.36: 0.2071
+viscous limit: 0.906; inertial limit 0.280
+smallest diameter 0.4695 m; with 70 % 0.5611 m
+area ratio (0.6/0.3)^2: 4; drop ratio if inertial 64
+D 0.300: L 4.03 u 0.588 grad 31.10 kPa/m drop 1.2542 bar  u/umf 2.449
+    grad/weight 5.056
+D 0.450: L 1.79 u 0.261 grad 7.13 kPa/m drop 0.1278 bar  u/umf 1.088
+    grad/weight 1.159
+D 0.469: L 1.65 u 0.241 grad 6.17 kPa/m drop 0.1018 bar  u/umf 1.002
+    grad/weight 1.003
+D 0.550: L 1.20 u 0.175 grad 3.59 kPa/m drop 0.0430 bar  u/umf 0.729
+    grad/weight 0.583
+D 0.561: L 1.15 u 0.168 grad 3.36 kPa/m drop 0.0387 bar  u/umf 0.700
+    grad/weight 0.546
+D 0.600: L 1.01 u 0.147 grad 2.69 kPa/m drop 0.0271 bar  u/umf 0.612
+    grad/weight 0.438
+D 0.700: L 0.74 u 0.108 grad 1.65 kPa/m drop 0.0122 bar  u/umf 0.450
+    grad/weight 0.268
+D 0.800: L 0.57 u 0.083 grad 1.10 kPa/m drop 0.0062 bar  u/umf 0.344
+    grad/weight 0.178
+smallest diameter with Wen-Yu 0.4542, with 70 % 0.5429
+bed fed at 5.69 bar, D 0.60: u 0.155 u/umf 0.631
+gradient 20 % above Ergun: lift 0.2161, smallest D 0.4949, with 70 % 0.5916
+void 0.36: u/umf at D 0.60 = 0.710
+void 0.36 and 5.69 bar, gradient x 1: u/umf at D 0.60 = 0.732
+void 0.36 and 5.69 bar, gradient x 1.2: u/umf at D 0.60 = 0.816
+Ergun in Re and Ar: 29.50 Re2 + 1543 Re; 1650/49 = 33.67, 1/24.5 = 0.0408
+bead 0.8 mm: lift velocity 0.1296
+bead 1.0 mm: lift velocity 0.1628
+bead 2.0 mm: lift velocity 0.2805
+bead 2.5 mm: lift velocity 0.3236

@@ -1,0 +1,24 @@
+% Appendix C: bending a plate: only the middle surface keeps its length
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[shift={(0,0)}]
+    \path[fill=cFill, draw=cInk, line width=0.7pt] (0,0) rectangle (52mm,12mm);
+    \draw[draw=c2, line width=1pt, dash pattern=on 5pt off 2pt] (0,6mm)--(52mm,6mm);
+    \draw[dimline] (0,-5mm)--(52mm,-5mm) node[midway, fill=white] {$L_b$};
+    \draw[dimline] (-5mm,0)--(-5mm,12mm) node[midway, fill=white] {$t_w$};
+    \node[anchor=south] at (26mm,13mm) {پیش از نورد: همه لایه‌ها هم‌طول};
+  \end{scope}
+  \draw[flow] (58mm,6mm)--(70mm,6mm);
+  \begin{scope}[shift={(104mm,-24mm)}]
+    \path[fill=cFill, draw=cInk, line width=0.7pt] (130:47mm) arc (130:50:47mm)--(50:35mm) arc (50:130:35mm)--cycle;
+    \draw[draw=c2, line width=1pt, dash pattern=on 5pt off 2pt] (130:41mm) arc (130:50:41mm);
+    \draw[cInkB, line width=0.4pt] (0,0)--(130:35mm) (0,0)--(50:35mm);
+    \draw[cInkB, line width=0.4pt] (50:10mm) arc (50:130:10mm); \node at (0,13.5mm) {$\theta$};
+    \draw[-{Stealth[length=1.8mm]}, cInkB, line width=0.4pt] (0,0)--(70:35mm) node[pos=0.72, fill=white, inner sep=1pt] {$D/2$};
+    \node[anchor=south] at (0,48mm) {لایه بیرونی کشیده شده است};
+    \node[anchor=north, align=center] at (0,-1mm) {لایه درونی فشرده شده است};
+  \end{scope}
+  \node[text=c2!80!black, align=center] at (30mm,-20mm) {خط‌چین: لایه میانی،\\با طول ثابت};
+\end{tikzpicture}}
+\end{document}

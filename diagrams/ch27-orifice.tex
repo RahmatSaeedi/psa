@@ -1,0 +1,25 @@
+% Chapter 27, lesson c: orifice plate, and the flow error of a fixed pressure error.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[shift={(0,14mm)}]
+    \draw[cInkB, line width=1pt] (0,0)--(70mm,0) (0,24mm)--(70mm,24mm);
+    \fill[cInkB!70] (30mm,0) rectangle (32mm,7mm) (30mm,17mm) rectangle (32mm,24mm);
+    \draw[c1, line width=0.7pt] (0,20mm) -- (18mm,20mm) .. controls (27mm,19mm) and (29mm,15.5mm) .. (38mm,15.2mm) .. controls (48mm,15.4mm) and (56mm,19mm) .. (70mm,20mm);
+    \draw[c1, line width=0.7pt] (0,4mm) -- (18mm,4mm) .. controls (27mm,5mm) and (29mm,8.5mm) .. (38mm,8.8mm) .. controls (48mm,8.6mm) and (56mm,5mm) .. (70mm,4mm);
+    \draw[flow, draw=c1] (4mm,12mm)--(14mm,12mm) node[midway, above] {$v_1$};
+    \draw[flow, draw=c1] (34mm,12mm)--(52mm,12mm) node[pos=0.72, above] {$v_2$};
+    \draw[cInkB, line width=0.6pt] (23mm,24mm)--(23mm,33mm) (38mm,24mm)--(38mm,33mm);
+    \node[anchor=south] at (23mm,33mm) {$P_1$}; \node[anchor=south] at (38mm,33mm) {$P_2$};
+    \node[anchor=north, align=center] at (31mm,-1mm) {صفحه روزنه‌دار، قطر روزنه $d$، قطر لوله $D$};
+  \end{scope}
+  \begin{scope}[shift={(88mm,4mm)}]
+  \begin{axis}[bookplot, width=72mm, height=56mm, xmin=0, xmax=100, ymin=0, ymax=10, xtick={0,10,33,100}, ytick={0,2.5,5,10},
+      xlabel={دبی (درصد دبی بیشینه)}, ylabel={خطای دبی (درصد همان دبی)}]
+    \addplot[s2] table[col sep=comma, x=q, y=err] {data/ch27-flow.csv};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c2] coordinates {(10,5) (33.3,0.45) (100,0.05)};
+    \node[anchor=west] at (axis cs:13,5.3) {در یک‌دهم دبی: $5\,\%$};
+  \end{axis}
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

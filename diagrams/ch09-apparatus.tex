@@ -1,0 +1,30 @@
+% Chapter 9, lesson a: volumetric measurement of the loading, before and after opening the valve.
+\input{_preamble}
+\begin{document}
+\newcommand{\Vessels}[2]{%
+  \draw[cInkB, line width=0.8pt, fill=c1!#1, rounded corners=2pt] (0,0) rectangle (28mm,24mm);
+  \draw[cInkB, line width=0.8pt, fill=c1!#2, rounded corners=2pt] (42mm,3mm) rectangle (60mm,21mm);
+  \fill[cInkB!55] (42.5mm,3.5mm) rectangle (59.5mm,8.5mm);
+  \foreach \x in {44,46.4,...,58.6}{\foreach \y in {4.8,7.1}{\fill[cFill] (\x mm,\y mm) circle (0.8mm);}}
+  \draw[cInkB, line width=0.8pt] (28mm,14mm)--(33mm,14mm) (37mm,14mm)--(42mm,14mm);}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}
+    \Vessels{30}{0}
+    \draw[cInkB, line width=0.8pt, fill=cInkB] (33mm,12mm)--(37mm,16mm)--(37mm,12mm)--(33mm,16mm)--cycle;
+    \node at (14mm,12mm) {$p_1,\ V_r$};
+    \node[font=\footnotesize] at (51mm,14.5mm) {خلأ};
+    \node[anchor=south, font=\small\bfseries] at (30mm,27mm) {پیش از باز کردن شیر};
+    \node[anchor=north, align=center] at (14mm,-1mm) {مخزن مرجع};
+    \node[anchor=north, align=center] at (51mm,-1mm) {سلول نمونه};
+  \end{scope}
+  \begin{scope}[shift={(74mm,0)}]
+    \Vessels{14}{14}
+    \draw[cInkB, line width=0.8pt, fill=white] (33mm,12mm)--(37mm,16mm)--(37mm,12mm)--(33mm,16mm)--cycle;
+    \node at (14mm,12mm) {$p_e,\ V_r$};
+    \node[font=\footnotesize] at (51mm,14.5mm) {$p_e,\ V_c$};
+    \node[anchor=south, font=\small\bfseries] at (30mm,27mm) {پس از باز کردن شیر، در تعادل};
+    \node[anchor=north, align=center] at (14mm,-1mm) {مخزن مرجع};
+    \draw[cInkB, line width=0.4pt] (51mm,6mm)--(51mm,-1mm) node[anchor=north, align=center] {زئولیت\\با گاز جذب‌شده};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

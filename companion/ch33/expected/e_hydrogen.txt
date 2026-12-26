@@ -1,0 +1,21 @@
+thickness  term C  term d  term H  term Q  constant  preheat C
+    10 mm    223.6    44.5   108.9   -14.3     -328      34.7   Q=0.95
+    40 mm    223.6   130.5   108.9   -14.3     -328     120.7   Q=0.95
+    40 mm    223.6   130.5   108.9   -22.0     -328     113.0   Q=1.46
+    25 mm    223.6    98.1   108.9   -18.0     -328      84.6   Q=1.20
+    20 mm    223.6    82.6   108.9   -15.0     -328      72.1   Q=1.00
+ring with hydrogen 3 ml/100 g: 103 C
+ring with hydrogen 5 ml/100 g: 121 C
+ring with hydrogen 10 ml/100 g: 151 C
+ring with hydrogen 15 ml/100 g: 172 C
+  20 C: D = 1.84e-05 mm2/s, 5 mm: tau  153.17 h, left after 3 h 90 %
+  50 C: D = 6.37e-05 mm2/s, 5 mm: tau   44.19 h, left after 3 h 81 %
+ 100 C: D = 3.24e-04 mm2/s, 5 mm: tau    8.68 h, left after 3 h 58 %
+ 125 C: D = 6.28e-04 mm2/s, 5 mm: tau    4.48 h, left after 3 h 42 %
+ 150 C: D = 1.12e-03 mm2/s, 5 mm: tau    2.50 h, left after 3 h 24 %
+left after 24 h at 20 C: 72 %; D(125)/D(20): 34.2
+left at 20 C: 12 h 80 %, 16 h 77 %
+short-time formula, 3 h at 20, 50, 100, 125 C: 89.9 81.3 57.8 41.2 %
+series, the same: 89.9 81.3 57.8 41.5 %
+term of thickness: 14.3 mm 62, 40 mm 130, 60 mm 150
+ring at 70 C with the 4 mm electrode: 5.96 s, 344 HV

@@ -1,0 +1,16 @@
+% Chapter 11, lesson h: the two causes of spreading against the pellet diameter.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=78mm, xmode=log, ymode=log, xmin=0.05, xmax=2, ymin=0.08, ymax=300,
+      xtick={0.05,0.1,0.2,0.5,1,2}, xticklabels={0.05,0.1,0.2,0.5,1,2}, ytick={0.1,1,10,100}, yticklabels={0.1,1,10,100},
+      xlabel={قطر دانه (میلی‌متر)}, ylabel={ضریب پراکندگی ($10^{-4}\,\mathrm{m^2/s}$)}]
+    \addplot[s1] table[col sep=comma, x=d, y=lag] {data/ch11-spread.csv};
+    \addplot[s2] table[col sep=comma, x=d, y=dax] {data/ch11-spread.csv};
+    \addplot[s3] table[col sep=comma, x=d, y=small] {data/ch11-spread.csv};
+    \node[anchor=south east, align=center] at (axis cs:0.75,45) {تأخیر دانه};
+    \node[anchor=north west] at (axis cs:0.36,0.62) {پراکندگی محوری، بستر یکنواخت};
+    \node[anchor=south west] at (axis cs:0.055,25) {پراکندگی محوری، رابطه تجربی دانه‌های ریز};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

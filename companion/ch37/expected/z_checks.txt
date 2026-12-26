@@ -1,0 +1,2 @@
+half cantilever moment check: offset 28 mm 3.030 m
+thin tube sag/span at 2 m: 8.49e-04 -> 1.70 mm

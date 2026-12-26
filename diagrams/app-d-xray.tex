@@ -1,0 +1,32 @@
+% Appendix D, lesson h: length of the ray inside a thin flaw. Numbers: companion/app_d/weld_docs.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\footnotesize]
+  \newcommand{\Rays}{\foreach \x in {-12,-6,0,6,12} \draw[flowinfo] (\x mm,46mm)--(\x mm,2mm);}
+  \newcommand{\Weld}{\draw[fill=cFill, draw=cInk, line width=0.7pt] (-17mm,8mm) rectangle (17mm,34mm);
+     \draw[cInkB, line width=0.4pt, fill=c2!14] (-2mm,8mm)--(-2mm,12mm)--(-14mm,34mm)--(14mm,34mm)--(2mm,12mm)--(2mm,8mm)--cycle;
+     \draw[draw=cInk, fill=cInk!25] (-17mm,0) rectangle (17mm,2mm);}
+  \begin{scope}[shift={(76mm,62mm)}] \Weld \Rays
+    \draw[c5, line width=1.8pt] (0,14mm)--(0,26mm);
+    \node[align=center, anchor=north] at (0,-2mm) {ترک در راستای پرتو\\مسیر $2\ \mathrm{mm}$: دیده می‌شود};
+  \end{scope}
+  \begin{scope}[shift={(20mm,62mm)}] \Weld \Rays
+    \draw[c5, line width=1.8pt] (4.2mm,16.0mm)--(10.2mm,27.0mm);
+    \node[align=center, anchor=north] at (0,-2mm) {ذوب ناقص روی دیواره $30^\circ$\\مسیر $0.04\ \mathrm{mm}$: دیده نمی‌شود};
+  \end{scope}
+  % ultrasound, true angles: wall 30 degrees from the vertical, wave 60; 3.25 mm on paper = 1 mm of plate
+  \begin{scope}
+    \draw[fill=cFill, draw=cInk, line width=0.7pt] (-17mm,8mm) rectangle (94mm,34mm);
+    \draw[cInkB, line width=0.4pt, fill=c2!14] (-2mm,8mm)--(-2mm,12mm)--(-14.7mm,34mm)..controls (-6mm,40mm) and (6mm,40mm)..(14.7mm,34mm)--(2mm,12mm)--(2mm,8mm)--cycle;
+    \draw[c5, line width=1.8pt] (4.6mm,16.5mm)--(10.4mm,26.5mm);
+    \draw[flow, draw=c1] (75.9mm,34mm)--(31.2mm,8.2mm); \draw[flow, draw=c1] (30.5mm,8.2mm)--(8.4mm,21mm);
+    \draw[fill=c1!25, draw=c1, line width=0.6pt] (69mm,34mm) rectangle (83mm,39mm);
+    \node[anchor=south] at (76mm,39.5mm) {کاوه فراصوتی};
+    \draw[cInkB, line width=0.4pt, dashed] (75.9mm,34mm)--(75.9mm,14mm);
+    \draw[cInkB, line width=0.4pt] (75.9mm,24mm) arc[start angle=270, end angle=210, radius=10mm]; \node at (68mm,21.5mm) {$60^\circ$};
+    \draw[cInkB, line width=0.3pt] (7.5mm,21.5mm)--(7.5mm,48mm); \draw[cInkB, line width=0.3pt] (75.9mm,45mm)--(75.9mm,48mm);
+    \draw[dimline] (7.5mm,47mm)--(75.9mm,47mm); \node[anchor=south] at (40mm,47mm) {$x_p=20.8\ \mathrm{mm}$};
+    \node[align=center, anchor=north] at (38mm,5mm) {موج پس از یک بازتاب، عمود به دیواره شیار می‌رسد و از همان راه بازمی‌گردد};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

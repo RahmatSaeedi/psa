@@ -1,0 +1,23 @@
+% Chapter 20, lesson b: five patients on oxygen in ten days; two ways of counting the same area.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=11mm]
+  \foreach \a/\b/\y/\d in {0.5/3/1/2.5, 1/5.5/2/4.5, 3.5/4.5/3/1, 4/8/4/4, 6.5/9.5/5/3}{
+    \fill[c1!35, draw=c1] (\a,\y*6mm+22mm) rectangle (\b,\y*6mm+26mm);
+    \node[font=\footnotesize] at ({(\a+\b)/2},\y*6mm+24mm) {$\d$};}
+  \node[anchor=east, align=center] at (-0.3,42mm) {مدت مصرف\\هر بیمار (روز)};
+  \fill[c2!25] (0.5,0) -- (0.5,5mm) -- (1,5mm) -- (1,10mm) -- (3,10mm) -- (3,5mm) -- (3.5,5mm) -- (3.5,10mm)
+     -- (4,10mm) -- (4,15mm) -- (4.5,15mm) -- (4.5,10mm) -- (5.5,10mm) -- (5.5,5mm) -- (6.5,5mm) -- (6.5,10mm)
+     -- (8,10mm) -- (8,5mm) -- (9.5,5mm) -- (9.5,0) -- cycle;
+  \draw[color=c2, line width=1pt] (0,0) -- (0.5,0) -- (0.5,5mm) -- (1,5mm) -- (1,10mm) -- (3,10mm) -- (3,5mm) -- (3.5,5mm)
+     -- (3.5,10mm) -- (4,10mm) -- (4,15mm) -- (4.5,15mm) -- (4.5,10mm) -- (5.5,10mm) -- (5.5,5mm) -- (6.5,5mm)
+     -- (6.5,10mm) -- (8,10mm) -- (8,5mm) -- (9.5,5mm) -- (9.5,0) -- (10,0);
+  \draw[sLimit] (0,7.5mm) -- (10,7.5mm);
+  \node[anchor=west] at (10.05,7.5mm) {میانگین: $1.5$};
+  \draw[cInkB, line width=0.6pt] (0,0) -- (10,0);
+  \foreach \t in {0,2,4,6,8,10} {\draw[cInkB] (\t,0) -- (\t,-1mm); \node[anchor=north, font=\footnotesize] at (\t,-1mm) {$\t$};}
+  \foreach \n in {1,2,3} \node[anchor=east, font=\footnotesize] at (-0.05,\n*5mm) {$\n$};
+  \node[anchor=east, align=center] at (-0.6,8mm) {بیماران\\هم‌زمان};
+  \node[anchor=north] at (5,-6mm) {زمان (روز)};
+\end{tikzpicture}}
+\end{document}

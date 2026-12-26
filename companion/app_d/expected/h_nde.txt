@@ -1,0 +1,12 @@
+tilt  0 deg: path 2.000 mm, 25.00 % of 8 mm
+tilt  2 deg: path 0.573 mm, 7.16 % of 8 mm
+tilt  5 deg: path 0.229 mm, 2.87 % of 8 mm
+tilt  7 deg: path 0.164 mm, 2.05 % of 8 mm
+tilt 10 deg: path 0.115 mm, 1.44 % of 8 mm
+tilt 30 deg: path 0.040 mm, 0.50 % of 8 mm
+tilt 90 deg: path 0.020 mm, 0.25 % of 8 mm
+limit tilt for 0.16 mm: 7.2 deg
+unsharpness 3, 10, 700: 0.043 mm; a 300: 0.100
+source distance for 0.1 mm with b 10: 300 mm
+probe 60 deg, flaw 4 mm deep, after one reflection: 20.8 mm
+exercise X groove 50 deg: tilt 25: path 0.071 mm

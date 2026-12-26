@@ -1,0 +1,12 @@
+waste gas 233.7 Nm3/h = 282 m3/h = 0.0784 m3/s at 20 C in Herat; exit speed
+    9.98 m/s;  axis O2 at 3 m 0.1992
+mean waste         d 100 mm y 0.148 -> 2.13 m
+start of blowdown  d 100 mm y 0.100 -> 3.78 m
+same, d 200 mm     d 200 mm y 0.100 -> 7.56 m
+same, d 50 mm      d 50 mm y 0.100 -> 1.89 m
+product, d 25      d 25 mm y 0.930 -> 3.53 m
+jet is as slow as 2 m/s wind at 2.5 m
+share of waste in intake 0.1: feed 0.2028 waste 0.1427 output 0.968
+share of waste in intake 0.2: feed 0.1949 waste 0.1367 output 0.931
+share of waste in intake 0.5: feed 0.1601 waste 0.1107 output 0.764
+court 3 m x 3 m, 0.5 m/s: share 0.0171 O2 lower by 0.11 points

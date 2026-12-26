@@ -1,0 +1,41 @@
+heat at constant T: ideal V dP 700 kJ, real 878 kJ
+u_res at 150 bar, 20 C: -997 J/mol
+Cv 21.062, gas 307.7 mol: 6.48 kJ/K; steel 27.66 kJ/K
+with steel, ideal: 20.5 K; real: 25.4 K
+ideal adiabatic, eq of Ch 7: 126.6 C (gamma 1.4)
+adiabatic ideal: 125.2 C, 226.5 mol, settles at 104.4 bar
+adiabatic real : 126.8 C, 222.3 mol, settles at 102.5 bar
+time gas-wall 72 s; wall-room 44 min
+   5 min, h x 0.5: stops    4.0 min, gas  68.4 C, steel  33.2 C, settles
+    123.0 bar, 0.816
+   5 min, h x 1: stops    4.2 min, gas  57.0 C, steel  36.5 C, settles
+    128.2 bar, 0.852
+   5 min, h x 2: stops    4.3 min, gas  49.9 C, steel  38.8 C, settles
+    131.8 bar, 0.877
+  20 min, h x 0.5: stops   17.5 min, gas  48.4 C, steel  36.7 C, settles
+    132.5 bar, 0.882
+  20 min, h x 1: stops   17.8 min, gas  44.1 C, steel  37.9 C, settles
+    134.9 bar, 0.898
+  20 min, h x 2: stops   18.0 min, gas  41.7 C, steel  38.6 C, settles
+    136.2 bar, 0.906
+  60 min, h x 0.5: stops   54.8 min, gas  38.4 C, steel  33.7 C, settles
+    138.1 bar, 0.919
+  60 min, h x 1: stops   55.3 min, gas  36.5 C, steel  34.1 C, settles
+    139.2 bar, 0.927
+  60 min, h x 2: stops   55.6 min, gas  35.5 C, steel  34.3 C, settles
+    139.8 bar, 0.931
+ 120 min, h x 0.5: stops  112.8 min, gas  32.4 C, steel  29.8 C, settles
+    141.7 bar, 0.944
+ 120 min, h x 1: stops  113.5 min, gas  31.2 C, steel  29.9 C, settles
+    142.4 bar, 0.949
+ 120 min, h x 2: stops  113.8 min, gas  30.7 C, steel  30.0 C, settles
+    142.8 bar, 0.951
+ 268 min, h x 0.5: stops  259.3 min, gas  26.5 C, steel  25.2 C, settles
+    145.5 bar, 0.970
+ 268 min, h x 1: stops  260.1 min, gas  25.9 C, steel  25.3 C, settles
+    145.9 bar, 0.972
+ 268 min, h x 2: stops  260.4 min, gas  25.6 C, steel  25.3 C, settles
+    146.1 bar, 0.973
+stop pressure for 150 bar at 20 C, gas at 35 C: 160.8 bar
+stop pressure for 150 bar at 20 C, gas at 45 C: 168.0 bar
+stop pressure for 150 bar at 20 C, gas at 55 C: 175.2 bar

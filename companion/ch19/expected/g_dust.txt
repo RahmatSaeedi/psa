@@ -1,0 +1,9 @@
+settling 1.2 m from 0.40 to 0.38: 38.7 mm; to 0.39: 19.7 mm
+cycles in ten years of 8000 h, 86 s: 3.349e+06
+k 1e-4, H 20 MPa, F 0.0336 N, slip 0.01 mm: path 33.5 m
+  worn 0.262 %; slip 0.1 mm 2.62 %; slip 1 mm 26.2 %
+gradient at 0.24 m/s, 6 bar: clean 6173 Pa/m
+fines 1 %, 50 um: void 0.3839, d 1.224 mm, x 1.50; 200 um: x 1.16
+fines 2 %, 50 um: void 0.3778, d 0.995 mm, x 2.11; 200 um: x 1.33
+fines 5 %, 50 um: void 0.3595, d 0.646 mm, x 4.72; 200 um: x 1.98
+fines 10 %, 50 um: void 0.3290, d 0.419 mm, x 12.91; 200 um: x 3.63

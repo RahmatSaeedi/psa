@@ -1,0 +1,163 @@
+[static]
+D 600 mm, shell 1500 mm, cycle 86 s, 366698 cycles/y, 3.667e6 in 10 y
+pressure range 0.4886 MPa; design 1.0 MPa; SE 117.30 MPa
+first look, 5 mm new: hoop 60.00, axial 30.00 MPa
+force on half a ring per mm 600 N; on a head 282.7 kN
+head r/a 0.0000: r1 600.0 r2 600.0 mm; meridional 60.00 hoop 60.00 MPa; over
+    PR/t 1.000 1.000
+head r/a 0.4000: r1 495.3 r2 562.8 mm; meridional 56.28 hoop 48.61 MPa; over
+    PR/t 0.938 0.810
+head r/a 0.6000: r1 374.2 r2 512.6 mm; meridional 51.26 hoop 32.30 MPa; over
+    PR/t 0.854 0.538
+head r/a 0.8000: r1 225.0 r2 432.7 mm; meridional 43.27 hoop 3.33 MPa; over
+    PR/t 0.721 0.055
+head r/a 0.8165: r1 212.1 r2 424.3 mm; meridional 42.43 hoop -0.00 MPa; over
+    PR/t 0.707 -0.000
+head r/a 0.9000: r1 147.5 r2 375.9 mm; meridional 37.59 hoop -20.59 MPa; over
+    PR/t 0.626 -0.343
+head r/a 1.0000: r1 75.0 r2 300.0 mm; meridional 30.00 hoop -60.00 MPa; over
+    PR/t 0.500 -1.000
+junction R 300 t 5: beta 0.0332/mm, 1/beta 30.1 mm; greatest axial 1.085 PR/t
+    at 23.7 mm; greatest hoop 1.126 at 56.0 mm; hoop at 0 0.00
+flat plate at the 60 MPa of the 5 mm shell: 38.7 mm
+[thickness]
+allowable: 2/3 Re 173.3, 5/12 Rm 202.1, Rm/3.5 138.6; used 138
+x = P/SE 0.00853; new wall R 300: thin 2.5575 Lame 2.5685 code 2.5707; mean
+    diameter 2.5685
+corroded R 301: shell 2.5793, head 2.5683, shell with allowance 3.579
+axial (E on a girth seam): 1.286 mm about
+nominal 5: corroded 4; MAWP shell 15.46 bar, head 15.57 bar; new hoop at Pd
+    60.5
+nominal 6: corroded 5; MAWP shell 19.29 bar, head 19.45 bar; new hoop at Pd
+    50.5
+nominal 8: corroded 7; MAWP shell 26.90 bar, head 27.22 bar; new hoop at Pd
+    38.0
+nominal 12: corroded 11; MAWP shell 41.95 bar, head 42.71 bar; new hoop at Pd
+    25.5
+P/SE 0.01: thin 0.0100 Lame 0.0101 code 0.0101
+P/SE 0.1: thin 0.1000 Lame 0.1055 code 0.1064
+P/SE 0.2: thin 0.2000 Lame 0.2247 code 0.2273
+P/SE 0.3: thin 0.3000 Lame 0.3628 code 0.3659
+P/SE 0.385: thin 0.3850 Lame 0.5007 code 0.5007
+code = Lame at P/SE 0.3846, t/R 0.5000
+Lame hoop in the 4 mm wall: inside 75.75, outside 74.75, thin 75.25
+test 14.3 bar; stress in new 5 mm 86.5, new 8 mm 54.3 of Re 260
+[openings]
+hole: K shell 2.5, crown 2.0; share carried within one diameter of the centre
+    0.594 (shell), 0.500 (crown); at k = 2 stress 1.234
+port DN150 in 5 mm: d 148.4, t_r 2.191, t_rn 0.6319, fr 0.8551, need 331.3,
+    shell 263.2, nozzle 159.7, pad 0
+port DN150 in 8 mm: d 148.4, t_r 2.191, t_rn 0.6319, fr 0.8551, need 331.3,
+    shell 699.6, nozzle 279.5, pad 0
+port DN150 in 12 mm: d 148.4, t_r 2.191, t_rn 0.6319, fr 0.8551, need 331.3,
+    shell 1281, nozzle 398, pad 0
+  same, thin pipe wall in 5 mm: d 156.1, t_r 2.191, t_rn 0.6647, fr 0.8551,
+    need 345.8, shell 279.2, nozzle 93.12, pad 0
+  shell limit 1/beta for 4 mm: 27.0 mm
+crown nozzle DN100 in 8 mm: d 99.18, t_r 2.183, t_rn 0.4224, fr 0.8551, need
+    221.3, shell 467.2, nozzle 213.6, pad 0
+[fatigue]
+design curve class 90: 66.67 at 2e6, 49.12 at 5e6, 26.98 at 1e8; range for 10
+    y 54.47 MPa
+wall 5: hoop range 37.01; port 92.53 MPa -> 0.748e6 = 2.04 y; crown 74.02 ->
+    1.461e6 = 3.98 y;
+   seam oval factor 1.240, 45.91 -> 7.01e6 = 19.13 y; unfused root, class 36:
+    1.07 y; allowed K 1.47
+wall 6: hoop range 29.66; port 74.15 MPa -> 1.454e6 = 3.96 y; crown 59.32 ->
+    2.839e6 = 7.74 y;
+   seam oval factor 1.311, 38.88 -> 16.1e6 = 43.88 y; unfused root, class 36:
+    1.76 y; allowed K 1.84
+wall 8: hoop range 21.25; port 53.14 MPa -> 3.950e6 = 10.77 y; crown 42.51 ->
+    10.302e6 = 28.09 y;
+   seam oval factor 1.379, 29.31 -> 66.2e6 = 180.4 y; unfused root, class 36:
+    4.11 y; allowed K 2.56
+wall 10: hoop range 16.59; port 41.46 MPa -> 11.667e6 = 31.82 y; crown 33.17
+    -> 35.606e6 = 97.10 y;
+   seam oval factor 1.376, 22.81 -> infe6 = inf y; unfused root, class 36:
+    8.71 y; allowed K 3.28
+wall 12: hoop range 13.61; port 34.04 MPa -> 31.306e6 = 85.37 y; crown 27.23
+    -> 95.538e6 = 260.53 y;
+   seam oval factor 1.346, 18.32 -> infe6 = inf y; unfused root, class 36:
+    19.3 y; allowed K 4.00
+5 mm port: class 71 1.00 y; gamma 1 5.02 y; pressure range x 0.8 3.98 y;
+    cycle x 2 4.08 y
+Miner per year, port in 5 mm, 189.4 MPa per MPa: 4.902e-01, 5.960e-04,
+    3.351e-05; sum 0.4908, life 2.04 y; ranges 92.5, 189.4, 270.8; N
+    7.48e+05, 8.725e+04, 2.984e+04
+Miner per year, port in 8 mm, 108.7 MPa per MPa: 9.283e-02, 1.129e-04,
+    6.347e-06; sum 0.0930, life 10.76 y; ranges 53.1, 108.7, 155.5; N
+    3.95e+06, 4.608e+05, 1.576e+05
+Miner per year, port in 12 mm, 69.7 MPa per MPa: 1.171e-02, 2.966e-05,
+    1.668e-06; sum 0.0117, life 85.14 y; ranges 34.0, 69.7, 99.6; N
+    3.131e+07, 1.753e+06, 5.995e+05
+8 mm crown with the same history 28.05 y
+8 mm crown at a range of 5.00 bar: 43.5 MPa, 25.0 y; with the rare loads 25.0
+    y
+8 mm crown at a range of 5.10 bar: 44.4 MPa, 22.7 y; with the rare loads 22.6
+    y
+[build]
+chi 0.697, mean diameter 609, seam in the 8 mm wall:
+   round: K 1.000, range 21.3 MPa, N inf, life 164723.4 y
+   oval 3: K 1.379, range 29.3 MPa, N 6.62e+07, life 179.8 y
+   + offset 1: K 1.807, range 38.4 MPa, N 1.71e+07, life 46.5 y
+   + peak 0.2: K 1.979, range 42.1 MPa, N 1.09e+07, life 29.6 y
+   + peak 0.8: K 2.493, range 53.0 MPa, N 3.98e+06, life 10.8 y
+   exercise 9: K 1.936, range 41.1 MPa, N 1.21e+07, life 33.0 y
+   + peak 0.82: K 2.515, range 53.4 MPa, N 3.88e+06, life 10.6 y
+   peak for K = 2: 0.22 mm; for ten years (K 2.56): 0.88 mm
+edge of the 12 mm plate: hole at 2.427 radii 1.149, step 1.577, K 1.812,
+    range 38.5, life 45.9 y
+girth seam: junction 1.085, with offset 1 mm 1.300, range 27.6 MPa; class 90
+    241 y, 71 74 y, 36 4.9 y
+steel of shell and heads: 5 mm 143.0, 8 mm 230.3, difference 87.2 kg; by hand
+    86.3; head area 1.0840 D^2 = 1.380 circles; m2 2.865 0.801
+[loads]
+mass: shell 179.9, heads 50.3, whole vessel in work 761.0 kg; water 481
+W 7463 N; M 4000 N m; W/(pi D t) 0.557, bending 1.962, pressure 10.63 MPa
+axial with pressure 12.03, 8.11; empty of pressure 1.40, -2.52 MPa
+quake 0.4 g: M 4000 N m, bending 1.96 MPa, 4 M/D 26273 N, pull of one of 8
+    bolts 1924 N
+quake 0.62 g: M 6200 N m, bending 3.04 MPa, 4 M/D 40723 N, pull of one of 8
+    bolts 3496 N
+design force herat, deep anchor: SDS 0.537, a/g 0.322, M 3224 N m, pull 1370
+    N (with 0.793 W 1564 N), bending 1.58 MPa
+design force herat, short anchor: SDS 0.537, a/g 0.645, M 6448 N m, pull 3673
+    N (with 0.793 W 3867 N), bending 3.16 MPa
+design force kabul, deep anchor: SDS 0.791, a/g 0.475, M 4746 N m, pull 2457
+    N (with 0.742 W 2698 N), bending 2.33 MPa
+design force kabul, short anchor: SDS 0.791, a/g 0.949, M 9492 N m, pull 5847
+    N (with 0.742 W 6088 N), bending 4.66 MPa
+relief: 472 Nm3/h = 0.1694 kg/s at 11.90 bar abs, area 89.1 mm2, bore 10.6
+    mm; flux factor 2717.7 kg/(m2 s)
+cold day by hand: 510 m3/h at 88.59 kPa and 258.15 K = 471.8 Nm3/h; hot day
+    387 Nm3/h of dry air at 316.4 K: 73.5 mm2
+critical crack at 92.5 MPa: 372 mm
+critical crack at 42.5 MPa: 1762 mm
+[others]
+receiver D 800, 1.1 MPa: shell 3.782, head 3.764, +1 4.78; MAWP of 6 mm 14.52
+    shell, 14.61 head bar
+receiver, 114.3 x 6.02 pipe: d 104.3, t_r 3.212, t_rn 0.4887, fr 0.8551, need
+    339.5, shell 183.8, nozzle 96.86, pad 58.82
+receiver, 219.1 x 8.18 pipe: d 204.7, t_r 3.212, t_rn 0.9597, fr 0.8551, need
+    664.3, shell 362.4, nozzle 133, pad 168.9
+receiver 0.15 MPa every 5 min: hoop 12.11, port 30.26, N 5.633e+07, n
+    105120/y; full range 0.9 MPa 181.6 MPa, N 9.899e+04, 50/y damage
+    5.051e-04; 1.866e-03; life 421.7 y
+8 mm wall measured at 5.2: MAWP 19.94 bar; hoop range 28.70, crown 8.5 y
+side port without insert, 20 y: range 45.50 MPa, corroded 8.19 mm
+one-sided test of the exponent: (1.25)^3 1.953; cycles per day 1005
+head a/b 1.0: crown 0.500, rim hoop 0.500, rim meridional 0.5 (over PR/t...
+    x1)
+head a/b 1.5: crown 0.750, rim hoop -0.125, rim meridional 0.5 (over PR/t...
+    x1)
+head a/b 2.0: crown 1.000, rim hoop -1.000, rim meridional 0.5 (over PR/t...
+    x1)
+head a/b 3.0: crown 1.500, rim hoop -3.500, rim meridional 0.5 (over PR/t...
+    x1)
+sphere 900 mm, 2 MPa: code 3.843, cylinder 7.752
+thick: P/SE 0.3, R 50: thin 15.00, Lame 18.14, code 18.29; Lame
+    outside/inside 0.700
+VPSA: range 0.5 to 1.5 bar abs, 40 s, 1200 mm, 8 mm, port: 21.59 MPa, N inf
+port at 0.25 more: K 3.5 on 8 mm 3.93 y, on insert 15.9 y
+cycle 60 s instead: 8 mm crown 19.6 y
+full feed 7.5 bar gauge range 0.75 MPa on 8 mm crown: 65.2 MPa, 5.82 y

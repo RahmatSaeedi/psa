@@ -1,0 +1,15 @@
+% Chapter 1, lesson g: who is responsible for which part of the chain; the interfaces between them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=32mm, minimum height=13mm}]
+  \node[blkD, minimum width=124mm, minimum height=10mm] (m) at (46mm,24mm) {مدیریت بیمارستان: سیاست، بودجه، تعیین مسئول‌ها};
+  \node[blkA] (e) at (92mm,0) {مهندسی و بهره‌برداری\\منبع، لوله، هشدار};
+  \node[blkB] (q) at (46mm,0) {کنترل کیفیت\\هویت و خلوص گاز};
+  \node[blkC] (c) at (0,0) {کادر درمان\\بیمار و مقدار اکسیژن};
+  \node[blk, minimum width=124mm, minimum height=10mm] (r) at (46mm,-24mm) {نهاد قانونی: مشخصات محصول، مجوز، بازرسی};
+  \foreach \n in {e,q,c}{\draw[flowinfo] (m.south-|\n)--(\n.north); \draw[flowinfo] (r.north-|\n)--(\n.south);}
+  \draw[flow, <->, draw=c5] (e.west)--(q.east);
+  \draw[flow, <->, draw=c5] (q.west)--(c.east);
+  \draw[flow, <->, draw=c5] (84mm,-6.5mm)--(84mm,-12mm)--(8mm,-12mm)--(8mm,-6.5mm);
+\end{tikzpicture}}
+\end{document}

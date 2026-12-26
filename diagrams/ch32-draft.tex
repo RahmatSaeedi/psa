@@ -1,0 +1,27 @@
+% Chapter 32, opening: the draft of the workshop.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{scope}[shift={(0mm,0)}]
+    \draw[cInk, line width=1.6pt] (-45mm,58mm)--(-45mm,0) arc[start angle=180,end angle=264.5,x radius=45mm,y radius=22.5mm] (45mm,58mm)--(45mm,0) arc[start angle=360,end angle=275.5,x radius=45mm,y radius=22.5mm];
+    \draw[cInk, line width=1.2pt] (-4.4mm,-22.4mm)--(-4.4mm,-34mm) (4.4mm,-22.4mm)--(4.4mm,-34mm);
+    \fill[cInkB!70] (-45mm,9mm) rectangle (-40.5mm,10.4mm) (45mm,9mm) rectangle (40.5mm,10.4mm);
+    \begin{scope}\clip (-44.2mm,11.8mm) rectangle (44.2mm,57mm);
+      \foreach \j in {0,...,16}{\foreach \i in {0,...,30}{\pgfmathsetmacro{\x}{-45+\i*3+1.5*mod(\j,2)}\pgfmathsetmacro{\y}{11.8+1.3+\j*2.6}\fill[c1!28] (\x mm,\y mm) circle (1.15mm);}}\end{scope}
+    \fill[c2!80!black] (-44mm,10.4mm) rectangle (44mm,11.7mm);
+    \draw[cRule, line width=0.5pt, dash pattern=on 6pt off 2pt on 1pt off 2pt] (0,-36mm)--(0,60mm);
+    \draw[cInkB,line width=0.4pt] (20mm,11mm)--(58mm,18mm); \node[anchor=west, align=right] at (58mm,18mm) {صفحه مشبک، ضخامت $8$\\سوراخ به قطر $10$، گام $14$};
+    \draw[cInkB,line width=0.4pt] (43mm,9.6mm)--(58mm,2mm); \node[anchor=west] at (58mm,1mm) {حلقه تکیه‌گاه $50\times12$};
+    \draw[cInkB,line width=0.4pt] (30mm,40mm)--(58mm,44mm); \node[anchor=west] at (58mm,44mm) {$930$ کیلوگرم آلومینا، زئولیت و گلوله};
+    \draw[cInkB,line width=0.4pt] (4.4mm,-30mm)--(58mm,-26mm); \node[anchor=west] at (58mm,-26mm) {نازل خوراک $\mathrm{N1}$، $\mathrm{DN\,100}$};
+    \draw[dimline] (-45mm,-40mm)--(45mm,-40mm) node[midway, fill=white] {قطر $1000$};
+    \draw[cRule,line width=0.4pt] (-45mm,0)--(-45mm,-42mm) (45mm,0)--(45mm,-42mm);
+    \draw[flow] (-60mm,24mm)--(-45.6mm,10.6mm); \draw[cInk,line width=0.8pt] (-60mm,24mm)--(-84mm,24mm);
+    \draw[cInk,line width=0.8pt] (-74mm,24mm)--(-74mm,29mm)--(-69mm,24mm); \node[anchor=east] at (-74.5mm,27mm) {$5$};
+    \draw[cInkB,line width=0.6pt] (-96mm,-40mm) rectangle (-52mm,-16mm) (-96mm,-24mm)--(-52mm,-24mm) (-96mm,-32mm)--(-52mm,-32mm);
+    \node at (-74mm,-20mm) {مخزن نمونه، پیش‌نویس}; \node at (-74mm,-28mm) {روش تصویر: ---}; \node at (-74mm,-36mm) {سامانه نماد جوش: ---};
+    \node[blkWarn, anchor=west, minimum width=44mm] at (58mm,-11.5mm) {تنش: $51\ \mathrm{MPa}$\\مجاز: $150\ \mathrm{MPa}$ };
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

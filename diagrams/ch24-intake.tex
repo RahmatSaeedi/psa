@@ -1,0 +1,17 @@
+% Chapter 24, lesson a: waste gas that returns to the intake.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \node[blkA, minimum width=30mm] (comp) at (78mm,0) {کمپرسور};
+  \node[blkC, minimum width=30mm] (bed) at (18mm,0) {بسترها};
+  \coordinate (mix) at (112mm,0);
+  \draw[flow] (148mm,0) -- node[above, note, pos=0.4] {هوای تازه} node[below, note, pos=0.4] {$1-\zeta$} (mix);
+  \draw[flow] (mix) -- node[below, note, pos=0.5] {$y'$} (comp);
+  \draw[flow] (comp) -- node[above, note] {هوای فشرده} (bed);
+  \draw[flow] (bed) -- node[above, note, pos=0.62] {محصول} (-22mm,0);
+  \draw[flow] (bed.south) -- ++(0,-16mm) coordinate (w) node[below, note] {گاز پسماند، به بیرون};
+  \draw[flowinfo, draw=c5] (18mm,-14mm) -| node[pos=0.25, above, note] {بخشی از مکش: $\zeta$} node[pos=0.25, below, note]
+     {نیتروژن زیاد، اکسیژن کم} (mix);
+  \fill[cInk] (mix) circle (0.9mm);
+\end{tikzpicture}}
+\end{document}

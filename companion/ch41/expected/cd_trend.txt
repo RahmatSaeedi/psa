@@ -1,0 +1,25 @@
+one-sided 3s: p = 0.00135, one false alarm in 741 days; two-sided 370
+limit 93.4 %
+p after a fall of 1 s: 0.0228 -> 44.0 days
+z with one false alarm in 336 days: 2.750, limit 93.45
+fall/s   3s point   equal-alarm point   CUSUM (delta = s, limit 4 s)
+ 0.0      740.8          336.0           335.33
+ 0.5      161.0           81.9            26.68
+ 1.0       44.0           25.0             8.38
+ 2.0        6.3            4.4             3.34
+ 3.0        2.0            1.7             2.19
+hand estimate CUSUM, 4 s / (fall - 0.5 s): 1 s: 8.0, 2 s: 2.7, 3 s: 1.6
+limits from 40 healthy days: true mean days to a false alarm, 5 / 50 / 95 %
+    points: 116 / 683 / 6332
+correlation of neighbouring days 0: false alarm of the 3s point 748, of CUSUM
+    341 days
+correlation of neighbouring days 0.3: false alarm of the 3s point 767, of
+    CUSUM 109 days
+correlation of neighbouring days 0.5: false alarm of the 3s point 805, of
+    CUSUM 70 days
+correlation of neighbouring days 0.7: false alarm of the 3s point 945, of
+    CUSUM 54 days
+evidence at the limit: exp(4) = 54.6
+drift 0.02 %/day = 0.10 s/day; limit 92.0 reached in 100 days
+mean day of signal: point 18.3, CUSUM 11.9
+hand estimate CUSUM without noise: 13.9 days

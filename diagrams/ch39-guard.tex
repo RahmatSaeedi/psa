@@ -1,0 +1,22 @@
+% Chapter 39, lesson e: distribution of the true value after one reading of 4.2 ppm.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=2, xmax=6.6, ymin=0, ymax=0.98,
+      xtick={2,3,4,5,6}, ytick=\empty, axis y line=none,
+      xlabel={مقدار مونوکسید کربن ($\mathrm{ppm}$)}]
+    \addplot[draw=none, fill=c5!45] table[col sep=comma, x=x, y=p] {data/ch39-tail.csv} \closedcycle;
+    \addplot[s1] table[col sep=comma, x=x, y=p] {data/ch39-bell.csv};
+    \draw[c5, line width=1pt] (axis cs:5,0)--(axis cs:5,0.84);
+    \draw[c3, line width=1pt, dash pattern=on 5pt off 2.5pt] (axis cs:4.01,0)--(axis cs:4.01,0.84);
+    \draw[cInkB, densely dotted, line width=0.8pt] (axis cs:4.2,0)--(axis cs:4.2,0.6625);
+    \node[anchor=south west, align=center] at (axis cs:4.9,0.84) {حد مشخصات: $5$};
+    \node[anchor=south east, align=center] at (axis cs:4.1,0.84) {حد پذیرش: $4.01$};
+    \draw[dimline] (axis cs:4.01,0.71)--(axis cs:5,0.71); \node[anchor=south, inner sep=2pt] at (axis cs:4.505,0.71) {حاشیه محافظ};
+    \node[anchor=west, align=center] (t) at (axis cs:5.45,0.3) {مساحت: ۹ درصد};
+    \draw[flowinfo] (t.south)--(axis cs:5.2,0.07);
+    \node[anchor=east] (r) at (axis cs:3.2,0.42) {عدد خوانده‌شده: $4.2$};
+    \draw[flowinfo] (r.east)--(axis cs:4.18,0.42);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

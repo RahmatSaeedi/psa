@@ -1,0 +1,16 @@
+% Chapter 45: test. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ybar, width=122mm, height=72mm, ymin=0, ymax=50, xmin=.4, xmax=3.6,
+      xtick={1,2,3}, xticklabels={{کارخانه، ساحل، ۲۵ درجه},{هرات، ۴۲ درجه},{کابل، ۳۵ درجه}}, xticklabel style={text=cInk},
+      bar width=17mm, ylabel={محصول ممکن با هوای مکیده (\mbox{$\mathrm{Nm^3/h}$})}]
+    \addplot[draw=c1, fill=c1!25] coordinates {(1,42.2) (2,35.0) (3,32.4)};
+    \draw[sLimit] (axis cs:.4,33.54) -- (axis cs:3.6,33.54);
+    \node[anchor=south, text=cInk] at (axis cs:3,33.8) {تقاضا: 33.5};
+    \node[anchor=south] at (axis cs:1,42.3) {42.2};
+    \node[anchor=south] at (axis cs:2,35.6) {35.0};
+    \node[anchor=north] at (axis cs:3,32.0) {32.4};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

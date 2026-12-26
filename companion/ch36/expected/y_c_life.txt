@@ -1,0 +1,20 @@
+cycles a year 315360, in ten years 3.154e+06
+class 90: gamma 1: knee 66.3, end 36.4
+gamma 1.35: 66.67, knee 49.12, end 27.0
+seller 22.28 MPa: inf years
++ Kt 2.5: 55.7 MPa, 38 years
++ wall 8.95 less 1: 70.0 MPa, 13.5 years
++ gamma: 5.5 years
+chi 1.260; Ks = 1.938
+side: hoop 28.02, K 2.500, range 70.0 MPa, N 1.72e+06, 5.5 years
+crown: hoop 25.34, K 2.000, range 50.7 MPa, N 4.55e+06, 14.4 years
+seam: hoop 28.02, K 1.938, range 54.3 MPa, N 3.7e+06, 11.7 years
+side port with the 10 mm of the drawing: 62.0 MPa, 7.9 years
+allowed range 57.3 MPa; wall for the side port 9.74 + 1 = 10.74 mm
+insert 14: 43.1 MPa, 30 years
+edge of insert 200 mm from the centre: K 1.81, 14.5 years
+seam with range +5 %: 10.1 years
+seam with the wall 8.81: 11.0 years; and range +5 %: 9.5
+one-sided weld, class 36: throat 37.1 MPa, N 7.41e+05, 2.4 years
+the same, throat equal to the toe: 0.35 years
+Paris: side 2.49e+06 cycles, 7.9 years; C 0.5 to 2 times: 16 to 4

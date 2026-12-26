@@ -1,0 +1,8 @@
+pipe volumes 0.3927 0.2124 0.1062
+pipeline 0.7113 m3; 0.15 bar = 4.304 mol = 0.096 Nm3; 10.4 s at peak
+main regulator 4.10 - 0.00447 q: 3.950 at 33.54, 3.988 at 24.98, 3.900 at
+    44.72
+droop allowed for source 2 at 3.90: 0.0030 at the peak, 0.0022 at the short
+    event; same droop as source 1 gives 3.75 bar
+back flow: ideal 26.6 bar; moles 4023, real 27.5 bar
+share of cylinder volume 0.1429

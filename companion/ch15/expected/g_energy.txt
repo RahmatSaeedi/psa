@@ -1,0 +1,22 @@
+ratio 6.4: isentropic 5967.9 J/mol (r^k = 1.6996), isothermal 4524.5, 
+    electrical 9181.3
+CN/3.6e6 = 1.23931e-05 (kWh/Nm3) per (J/mol)
+feed per product 11.0991; e = 1.2629, with 0.05 auxiliaries 1.3129; per O2 
+    1.4117
+kWh per Nm3 of contained oxygen:
+  least, waste to air      0.0472
+  least, waste unmixed     0.0814
+  isothermal, psi 1        0.2677
+  isentropic, psi 1        0.3531
+  isentropic, psi .4       0.8827
+  electrical, psi .4       1.3580
+  plus auxiliaries         1.4117
+  93 % product: least work per mol O2 3547.6 J = 0.0440; pure 3810.0, unmixed 
+    6565.5
+recovery .5: e 1.0603; .3: 1.7339
+paper Weber: isothermal 1 to 6 bar at 20 C per Nm3 O2 0.2584; /0.603 = 0.4285
+part load 1: 1.000
+part load 0.8: 1.062
+part load 0.6: 1.167
+part load 0.4: 1.375
+part load 0.3: 1.583

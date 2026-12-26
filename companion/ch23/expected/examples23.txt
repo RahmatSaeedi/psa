@@ -1,0 +1,13 @@
+example 1: U 0.0291; separate 6.3, common 20.4, sum 26.7; U^2 7.4 h
+example 2: A(2 of 3) 0.99275, short 63.5 h, 3U^2 65.7; common .1: 51.6 + 43.8;
+    one of two instead: 17.7 + 43.8
+example 3: N(27 h) 0.228; terms 0.101 0.128; x 0.1 0.0228 = 44 yr; gas 324 Nm3
+    = 48.3 cylinders
+exercise 2: 1 - 50/1000 = 0.95; 1000/1050 = 0.9524
+exercise 3: x 0.024; P2 one crew 0.001098, 9.6 h
+exercise 4: repair 31.6 h, U1 0.0155; 1.7 + 3.1 + 13.6 + 8.8 = 27.2 h
+exercise 5 good: starts 0.9987, runs 10 h 0.9940, both 0.993
+exercise 5 poor: starts 0.9835, runs 10 h 0.8488, both 0.835
+exercise 6: 2 of 3 with A .9651: 0.9964; A = .4: 0.352
+exercise 7: beta for 20 h: 0.0089
+exercise 8: 600 Nm3/day = 89 cylinders a day; 22 days 13190 Nm3 = 1965

@@ -1,0 +1,16 @@
+% Appendix C: membrane stresses of the 2:1 head from the axis to its edge
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmin=0, xmax=1.0, ymin=-43, ymax=48, xtick={0,0.2,0.4,0.6,0.8,1},
+      ytick={-38,-19,0,19,38}, yticklabels={$-38$,$-19$,$0$,$19$,$38$}, xlabel={فاصله از محور تقسیم بر شعاع}, ylabel={تنش غشایی (مگاپاسکال)}]
+    \draw[cInkB, line width=0.6pt] (axis cs:0,0)--(axis cs:1,0);
+    \addplot[s1] table[col sep=comma, x=x, y=meridional] {data/app-c-head.csv};
+    \addplot[s2] table[col sep=comma, x=x, y=hoop] {data/app-c-head.csv};
+    \addplot[sLimit] table[col sep=comma, x=x, y=cylinder] {data/app-c-head.csv};
+    \node[anchor=south west] at (axis cs:0.45,38.5) {تنش محیطی بدنه};
+    \node[anchor=north east, align=center] at (axis cs:0.995,17) {تنش عدسی\\مرکز تا لبه};
+    \node[anchor=east] at (axis cs:0.84,-14) {تنش محیطی عدسی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

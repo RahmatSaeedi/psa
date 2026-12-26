@@ -1,0 +1,19 @@
+% Appendix F, lesson a: the boxes of a sheet; the red ones were empty on the first sheet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=36mm, minimum height=13mm}]
+  \node[blkC] (id) at (0,0) {دستگاه و قطعه};
+  \node[blkC] (req) at (0,-18mm) {الزام و حد};
+  \node[blkWarn] (cond) at (0,-36mm) {شرایط مرجع\\و شرایط محل};
+  \node[blkWarn] (tool) at (0,-54mm) {ابزار، خطا\\و عدم قطعیت};
+  \node[blkWarn] (time) at (0,-72mm) {زمان و همه\\عددهای آزمون};
+  \node[blk, minimum width=40mm, minimum height=20mm] (calc) at (-62mm,-36mm) {محاسبه دوباره\\به دست فرد دیگر};
+  \node[blkD, minimum width=34mm, minimum height=20mm] (dec) at (-118mm,-36mm) {نتیجه، تصمیم،\\نام و روز};
+  \foreach \n in {id,req,cond,tool,time} \draw[flow] (\n.west) -- (calc.east);
+  \draw[flow] (calc)--(dec);
+  \node[draw=c3, fill=c3!10, minimum size=4mm] (k1) at (-50mm,-84mm) {};
+  \node[note, anchor=east] at (k1.west) {در برگه نخست نوشته شده بود};
+  \node[draw=c5, fill=c5!7, minimum size=4mm] (k2) at (-50mm,-92mm) {};
+  \node[note, anchor=east] at (k2.west) {در برگه نخست خالی یا ناقص بود};
+\end{tikzpicture}}
+\end{document}

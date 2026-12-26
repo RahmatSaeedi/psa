@@ -1,0 +1,11 @@
+1: slope 0.02 m3/kg: speed 15.40 mm/s, delay factor 33.3, 1 m in 65.0 s, gas 
+    1.95 s
+2: pressure doubled, same mole flow (u/2): q 2.036; w 28.51 mm/s; t_st 35.07 s
+     (was 30.58)
+3: r for b' cF: 0.2: 4.42; 0.8: 26.5; 0.05: 3.25; ratio 0.8/0.2 6.0
+5: velocity and length doubled: t_st 30.58, t_b 28.02, LUB 0.168 m
+6: k from 1 % to 50 % of theta = 1.70 s, r = 0.25: 1.30 1/s (-0.307, -2.522)
+7: smaller pellet 0.8 mm: k 2.8; t_b 29.94 s; gain 1.92 s = 6.9 %; bed 0.25 m:
+     5.08 -> 7.00 = 38 %
+9: tube 0.1 m: numerical t_b 0.73 s; t_st 3.06, t_b 0.49, used 16 %
+8: limit 5 % N2: t_b 28.45 s; 0.1 %: 27.47; 1 %: 28.02

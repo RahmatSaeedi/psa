@@ -1,0 +1,19 @@
+% Chapter 26, map.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=36mm, minimum height=13mm}]
+  \node[blkA] (a) at (88mm,0) {نوسان فشار\\مخزن محصول};
+  \node[blkA] (b) at (44mm,0) {روشن و خاموش\\شدن دستگاه};
+  \node[blkA] (c) at (0,0)    {موجودی\\قابل استفاده};
+  \node[blkD] (d) at (0,-22mm)    {تعویض منبع\\و شیر یک‌طرفه};
+  \node[blkB] (e) at (44mm,-22mm) {اکسیژن در\\۱۵۰ بار};
+  \node[blkB] (f) at (88mm,-22mm) {گرم شدن هنگام\\پر کردن};
+  \node[blkB] (g) at (88mm,-44mm) {مرحله‌ها و برق\\کمپرسور};
+  \node[blkWarn] (h) at (44mm,-44mm) {آب و آتش در\\فشار زیاد};
+  \node[blkD] (i) at (0,-44mm) {زمان ذخیره\\هر منبع};
+  \node[blkD] (j) at (0,-66mm) {مخزن و منیفولد\\پروژه};
+  \draw[flow] (i)--(j);
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+\end{tikzpicture}}
+\end{document}

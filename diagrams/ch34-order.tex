@@ -1,0 +1,25 @@
+% Chapter 34, lesson a: tasks with durations and earliest starts; the critical path is blue.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=25mm, minimum height=15mm}, es/.style={font=\footnotesize, text=cInkB, anchor=north}]
+  \node[blkA] (w) at (128mm,0) {جوشکاری\\۴۸ ساعت};
+  \node[blkA] (h) at (96mm,0)  {آزمون\\هیدرواستاتیک، ۸ ساعت};
+  \node[blkA] (c) at (64mm,0)  {تمیزکاری\\۱۶ ساعت};
+  \node[blkA] (d) at (32mm,0) {خشک کردن\\۶ ساعت};
+  \node[blkWarn] (i) at (0,0) {بازرسی\\تمیزی، ۴ ساعت};
+  \node[blkA] (m) at (0,-38mm) {نصب قطعه‌ها\\۸ ساعت};
+  \node[blkA] (f) at (32mm,-38mm) {پر کردن\\۱۰ ساعت};
+  \node[blkA] (l) at (64mm,-38mm) {بستن و\\آب‌بندی، ۸ ساعت};
+  \node[blkA] (p) at (96mm,-38mm) {شست‌وشو با\\نیتروژن، ۳ ساعت};
+  \node[blk] (n) at (0,-68mm) {ساخت قطعه‌های\\داخلی، ۲۴ ساعت};
+  \node[blk] (s) at (32mm,-68mm) {آزمون نمونه\\جاذب، ۳۰ ساعت};
+  \foreach \u/\v in {w/h,h/c,c/d,d/i,i/m,m/f,f/l,l/p}{\draw[flow, draw=c1, line width=1.3pt] (\u)--(\v);}
+  \draw[flow] (n)--(m); \draw[flow] (s)--(f);
+  \node[es] at (128mm,-8mm) {آغاز: ۰}; \node[es] at (96mm,-8mm) {آغاز: ۴۸}; \node[es] at (64mm,-8mm) {آغاز: ۵۶};
+  \node[es] at (32mm,-8mm) {آغاز: ۷۲}; \node[es, anchor=north west] at (3mm,-8mm) {آغاز: ۷۸};
+  \node[es, anchor=north west] at (3mm,-46mm) {آغاز: ۸۲}; \node[es, anchor=north west] at (35mm,-46mm) {آغاز: ۹۰}; \node[es] at (64mm,-46mm) {آغاز: ۱۰۰};
+  \node[es] at (96mm,-46mm) {آغاز: ۱۰۸؛ پایان: ۱۱۱};
+  \node[es] at (0,-76mm) {شناوری: ۵۸}; \node[es] at (32mm,-76mm) {شناوری: ۶۰};
+  \node[blkWarn, minimum width=9mm, minimum height=5mm] at (124mm,-68mm) {}; \node[anchor=east] at (118mm,-68mm) {نقطه توقف};
+\end{tikzpicture}}
+\end{document}

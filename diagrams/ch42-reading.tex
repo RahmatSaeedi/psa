@@ -1,0 +1,28 @@
+% Chapter 42, lesson a: two independent analysers, three outcomes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{lane/.style={draw=cRule, line width=0.6pt}}
+  % scale: 90.5 % at x = 0, 20 mm per 1 %
+  \foreach \y/\t in {0/{هر دو کم و سازگار}, -22/{تابلو کم، دومی سالم}, -44/{هر دو سالم و سازگار}} {
+    \draw[lane] (0,\y mm) -- (82mm,\y mm);
+    \node[anchor=west, text=cInk] at (86mm,\y mm) {\t};
+  }
+  \draw[sLimit] (70mm,9mm) -- (70mm,-52mm) node[below, note] {مقدار سالم: $94.0$};
+  \foreach \v/\x in {91/10mm, 92/30mm, 93/50mm} \draw[cMuted, line width=0.4pt] (\x,-50mm) -- (\x,-52mm) node[below, note] {$\v$};
+  \draw[cRule, line width=0.6pt] (0,-50mm) -- (82mm,-50mm);
+  \node[note] at (41mm,-62mm) {درصد خلوص؛ پهنای هر خط: دو برابر عدم قطعیت استاندارد در هر سو};
+  % bars: panel (blue circle) u = 0.3 -> 15 mm each side; portable (orange square) u = 0.2 -> 10 mm
+  \foreach \y/\a/\b in {0/16/20, -22/16/68, -44/69/68} {
+    \draw[c1, line width=1.1pt] (\a mm-12mm,\y mm+3mm) -- (\a mm+12mm,\y mm+3mm);
+    \fill[c1] (\a mm,\y mm+3mm) circle (1.1mm);
+    \draw[c2, line width=1.1pt, dash pattern=on 6pt off 2.5pt] (\b mm-8mm,\y mm-3mm) -- (\b mm+8mm,\y mm-3mm);
+    \fill[c2] (\b mm-1mm,\y mm-4mm) rectangle (\b mm+1mm,\y mm-2mm);
+  }
+  \node[note, anchor=west, text=cInk] at (86mm,-6mm) {خرابی واحد یا مصرف زیاد};
+  \node[note, anchor=west, text=cInk] at (86mm,-28mm) {خرابی در سنجنده یا خط نمونه‌برداری};
+  \node[note, anchor=west, text=cInk] at (86mm,-50mm) {هشدار نادرست};
+  \fill[c1] (18mm,13mm) circle (1.1mm); \node[note, anchor=west] at (20mm,13mm) {سنجنده تابلو};
+  \fill[c2] (50mm,12mm) rectangle (52mm,14mm); \node[note, anchor=west] at (53mm,13mm) {سنجنده قابل حمل};
+\end{tikzpicture}}
+\end{document}

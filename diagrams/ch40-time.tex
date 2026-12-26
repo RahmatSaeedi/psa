@@ -1,0 +1,16 @@
+% Chapter 40, lesson i: time available and time needed after the leak starts, fan off.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=7.6mm, y=1mm]
+  \draw[cInk, line width=1pt, -{Stealth[length=2.2mm]}] (0,0)--(16.5,0);
+  \foreach \t in {0,5.4,13.4,13.8} {\draw[cInk, line width=1pt] (\t,-1.6)--(\t,1.6);}
+  \node[anchor=north] at (0,-2) {$0$}; \node[anchor=north] at (5.4,-2) {$5.4$};
+  \node[anchor=north east, inner xsep=0pt] at (13.42,-2) {$13.4$}; \node[anchor=north west, inner xsep=1pt] at (13.75,-2) {$13.8$};
+  \node[anchor=north] at (16.1,-2) {دقیقه};
+  \node[anchor=south, align=center] at (0,3) {آغاز نشت};
+  \node[anchor=south, align=center] at (5.4,3) {هشدار: $22$ درصد};
+  \node[anchor=south west, align=center] at (13.2,3) {مرز: $23.5$ درصد};
+  \fill[c2!35] (5.4,-16) rectangle (13.4,-23); \fill[c1!30] (5.4,-27) rectangle (13.8,-34);
+  \node at (9.4,-19.5) {زمان لازم: $8.0$ دقیقه}; \node at (9.6,-30.5) {زمان در دسترس: $8.3$ دقیقه};
+\end{tikzpicture}}
+\end{document}

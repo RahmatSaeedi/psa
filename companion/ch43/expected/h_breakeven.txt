@@ -1,0 +1,22 @@
+flows: -75000 17524 17524 17524 17524 47524 17524 17524 -18476 17524 47524
+    17524 17524 17524 17524 22024
+PV at 8 %: 91280
+equal yearly saving 17524; simple payback 4.28 yr
+rate that makes a(r,15) = 4.280: 0.2221
+  a(0.20,15) 4.6755, a(0.25,15) 3.8593
+internal rate of return with parts: 0.2493
+discounted payback within year 5; balance then 15386, before -16958
+  by formula without parts 5.45 yr
+slope for the cylinder price 144327 USD per USD/Nm3; a x gas 1499621
+slope for electricity: difference 34278, offer 1 1735537 USD per USD/kWh;
+    used per Nm3 1.1573, 1.1345
+equal at one.repair = 21.07
+equal at p_cyl = 0.7175
+equal at p_el = none
+equal at rate = 0.2493
+equal at both.failures = 0.3929
+equal at two.repair = 26.34
+equal at two.price = 3.663e+05
+equal at two.upkeep = 2.566e+04
+equal at flow = 10.93
+equal at two.energy = 1.475

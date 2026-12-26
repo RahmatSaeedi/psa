@@ -1,0 +1,13 @@
+b(N2) 0.9892, b(O2) 0.08766 1/bar; void gas 0.03812 mol/(kg bar)
+nitrogen in air without water 0.7811, light gas 0.2189; O2 in light 0.9573
+product 93 % O2: light gas 0.9715, nitrogen 0.0285
+stage in air at 6 bar -> 1 bar: y 0.7811 -> 0.9890
+  held: total 2.1205 -> 1.1711; N2 2.0246 -> 1.1696
+  surface: N2 1.8460 -> 1.1319, light 0.0458 -> 0.0011
+  void gas 0.2287 -> 0.0381
+  left the bed: 0.9494 mol/kg with 0.9006 nitrogen
+  share of N2 that leaves: 0.422
+  first gas to leave has 0.781, last 0.989 nitrogen
+stage in 93 % product (0.0285 N2): y -> 0.1019
+chords at 6 bar: a_N 0.4320, a_L 0.0730, beta 0.1690; exact y 0.9999; stepped 
+    0.9999

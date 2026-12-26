@@ -1,0 +1,34 @@
+{
+  "ventilation_per_leak_93": {
+    "value": 27.23,
+    "unit": "",
+    "note": "fresh air / leak of 93 % oxygen so that a mixed room stays at 23.5 %",
+    "tag": "computed",
+    "source": "companion/ch40/risk40.py",
+    "retrieved": "2026-12-25"
+  },
+  "release_per_room_volume_93": {
+    "value": 0.0361,
+    "unit": "",
+    "note": "released 93 % oxygen / room volume at 23.5 %, no ventilation",
+    "tag": "computed",
+    "source": "companion/ch40/risk40.py",
+    "retrieved": "2026-12-25"
+  },
+  "unwarned_enrichment_shared_breaker": {
+    "value": 0.0005292123287671147,
+    "unit": "1/yr",
+    "note": "teaching example: leak, no fan, no alarm; shared breaker",
+    "tag": "computed",
+    "source": "companion/ch40/risk40.py",
+    "retrieved": "2026-12-25"
+  },
+  "unwarned_enrichment_final": {
+    "value": 1.549657534246629e-05,
+    "unit": "1/yr",
+    "note": "teaching example: separate circuits, monitor tested every 3 months",
+    "tag": "computed",
+    "source": "companion/ch40/risk40.py",
+    "retrieved": "2026-12-25"
+  }
+}

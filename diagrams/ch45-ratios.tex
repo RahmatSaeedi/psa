@@ -1,0 +1,17 @@
+% Chapter 45: ratios. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xbar, width=108mm, height=88mm, xmin=0, xmax=1.4, ymin=.4, ymax=6.6,
+      ytick={1,...,6}, yticklabels={حد موتور دیزل مولد,توان برای هر واحد محصول,پلاک کمپرسور,ضخامت و عمر مخزن بستر,قطر و جرم بستر,تعداد سیلندر},
+      yticklabel style={align=right, text=cInk}, xmajorgrids=true, ymajorgrids=false, bar width=7mm, xtick={0,.2,.4,.6,.8,1,1.2},
+      xlabel={مقدار کابل نسبت به هرات}]
+    \addplot[draw=c1, fill=c1!30, bar shift=0pt] coordinates {(1,6) (1,5) (1,4)};
+    \addplot[draw=c2, fill=c2!30, bar shift=0pt] coordinates {(1.079,3) (1.031,2) (1.173,1)};
+    \draw[sLimit] (axis cs:1,.4) -- (axis cs:1,6.6);
+    \node[anchor=west] at (axis cs:1.005,6) {1.00}; \node[anchor=west] at (axis cs:1.005,5) {1.00};
+    \node[anchor=west] at (axis cs:1.005,4) {1.00}; \node[anchor=west] at (axis cs:1.084,3) {1.08};
+    \node[anchor=west] at (axis cs:1.035,2) {1.03}; \node[anchor=west] at (axis cs:1.178,1) {1.17};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

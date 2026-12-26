@@ -1,0 +1,24 @@
+herat: on the generator 60.9 kW, 73.5 kVA; limits alternator 74, engine 91,
+    start 108; size 125, dip 22.4 %; two trains 182; heat 64.1 kW, duct 2.88
+    m3/s
+kabul: on the generator 58.5 kW, 70.5 kVA; limits alternator 74, engine 101,
+    start 108; size 125, dip 22.4 %; two trains 203; heat 61.6 kW, duct 2.99
+    m3/s
+reactance 0.20: start limit 108 kVA (design 108); dip 22.4 % on 125 kVA
+    (design 22.4), 26.5 % on 100; largest reactance for 25 %: 0.23
+  change-over at 0.95: 248 kVA needs a set of 149 kVA
+  change-over at 0.96: 206 kVA needs a set of 123 kVA
+  change-over at 0.97: 160 kVA needs a set of 96 kVA
+herat: engine of the set 83.6 kW, load 73 % (design 73); package 53.8 kW,
+    step (1 - 0.265) x package = 39.6 kW, 47 % (design 47)
+kabul: engine of the set 72.2 kW, load 81 % (design 81); package 51.4 kW,
+    step (1 - 0.265) x package = 37.7 kW, 52 % (design 52)
+larger compressor in Kabul: engine limit 106 kVA
+motor: Herat 49.4 of 54.2 kW; Kabul, larger compressor 49.7 of 53.3 kW
+energy, full: package 47.3 kW, loaded share 0.845, idle share 0.265; mean
+    package 42.0, booster 1.2, always on 5.9; sum 49.0 kW / 35.0 Nm3/h =
+    1.40 kWh/Nm3
+energy, design day: package 47.3 kW, loaded share 0.604, idle share 0.265;
+    mean package 33.5, booster 0.9, always on 5.9; sum 40.3 kW / 25.0 Nm3/h
+    = 1.61 kWh/Nm3
+first year 1.84 x 19.06 x 8760 = 308 MWh (design 308)

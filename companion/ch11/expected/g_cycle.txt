@@ -1,0 +1,21 @@
+kt for tanh(kt/2) = .95: 3.664; .9: 2.944
+d 0.5 mm k 12.184: t 30: kt 365.51 f 1.000 M 155.89; t 3: kt 36.55 f 1.000 M 
+    15.59; t 0.3: kt 3.66 f 0.950 M 1.64; floor 0.85 kg
+d 1.0 mm k 3.126: t 30: kt 93.78 f 1.000 M 155.89; t 3: kt 9.38 f 1.000 M 
+    15.59; t 0.3: kt 0.94 f 0.437 M 3.56; floor 3.32 kg
+d 2.0 mm k 0.797: t 30: kt 23.91 f 1.000 M 155.89; t 3: kt 2.39 f 0.832 M 
+    18.73; t 0.3: kt 0.24 f 0.119 M 13.10; floor 13.04 kg
+x 0.001: LDF 0.0075 exact 0.0798 factor for k 10.67
+x 0.003: LDF 0.0225 exact 0.1364 factor for k 6.10
+x 0.01: LDF 0.0749 exact 0.2423 factor for k 3.30
+x 0.03: LDF 0.2213 exact 0.4007 factor for k 1.89
+x 0.1: LDF 0.6351 exact 0.6641 factor for k 1.07
+x 0.3: LDF 0.9780 exact 0.9401 factor for k 0.77
+d 0.5: exact, no film, .3 s 0.919, 3 s 1.000
+d 1.0: exact, no film, .3 s 0.565, 3 s 0.998
+d 2.0: exact, no film, .3 s 0.307, 3 s 0.803
+d 0.5, zeolite from the exact sphere: t 30: M 155.90, with film 155.89 kg; t 
+    3: M 15.59, with film 15.59 kg; t 0.3: M 1.70, with film 1.72 kg
+d 2.0, zeolite from the exact sphere: t 30: M 155.90, with film 155.89 kg; t 
+    3: M 19.41, with film 19.67 kg; t 0.3: M 5.07, with film 5.45 kg
+ten terms at x .01: 0.184; 1000 terms 0.242

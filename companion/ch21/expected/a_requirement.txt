@@ -1,0 +1,4 @@
+40.0 m3/h oxygen at 20 C, 1 atm = 37.27 Nm3/h oxygen (factor 0.9318)
+product of 0.93: 40.08 Nm3/h; same product at 20 C: 43.01 m3/h
+100 'm3/h' read at 20 C = 93.2 Nm3/h
+reading at 40 C, 0.9 bar: 100 m3/h = 77.5 Nm3/h

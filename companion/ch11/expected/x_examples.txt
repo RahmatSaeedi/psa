@@ -1,0 +1,17 @@
+example 1: 1.5 mm, 1 atm, Lambda 10: Dapp 1.130e-07; k 3.014; t90 0.911 s; t90
+     LDF 0.764; kt 8 s 24.1
+example 2: a 0.2868 s/mm2; b 0.0217 s; 0.3 mm: 1/k 0.0476, k 21.0; d^-2 rule 
+    from 0.6 mm 32; limit 1/b 46
+example 3: 10 s, kt 32: d 1.02 mm; with film at 1.0 mm kt 31.3, spread 0.253
+1: 5 cm at 1 atm 61 s
+2: DK r 0.5 um 1.577e-04; both at 1 atm 1.822e-05; ratio 1.77
+3: pressure x 2: De 1.641e-07 ratio 0.536
+5: 1 mm 0.5 s: x 0.1113 F 0.795 LDF 0.812
+6: B/A 0.781; kA 3.34 kB 2.61; kt 30 s 78; dP/L 5670 2939
+7: 1 mm 1 s: f 0.916; M 5.67; without kinetics 5.20
+8: 0.2 mm: Dax 4.060e-05 lag 1.894e-04
+9: 1 mm in 1 s 7.6 K
+feed 4.44 mol/s: 0.0169 m3/s; area at 0.15 0.112, at 0.070 0.241 m2
+Knudsen x 9/13 in De at feed: 2.885e-07
+measured/estimated range on k: 0.8 at tau 3.3 and 9/13: 0.86
+no adsorption: 0.5 mm t90 0.0123 s; crossover pressure 1.01 atm

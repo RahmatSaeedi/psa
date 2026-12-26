@@ -1,0 +1,8 @@
+                      O2 recov.  prod.   bed  kWh/  air/ P_low    T   T   up
+                       %      %    (a)  size   Nm3  prod   bar  min max  m/s
+feed 5 C            93.0   53.0   1.61  11.7  0.91   8.4  1.03   -2  31 0.32 *
+feed 15 C           93.0   56.6   1.86  10.1  0.88   7.8  1.04    7  44 0.32
+feed 25 C           93.0   59.4   2.06   9.1  0.87   7.5  1.04   16  56 0.33
+feed 35 C           93.0   61.3   2.19   8.6  0.87   7.2  1.04   25  69 0.33
+feed 45 C           93.0   62.7   2.24   8.4  0.88   7.1  1.04   34  80 0.34
+(a) mol/s per m2 of one bed; bed size: kg per Nm3/h

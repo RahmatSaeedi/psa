@@ -1,0 +1,28 @@
+% Appendix B: names of the inputs at their places.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.8pt, fill=c1!12] (0,0) rectangle +(20mm,50mm); \node at (10mm,25mm) {بستر \babelsublr{A}};
+  \draw[cInkB, line width=0.8pt, fill=c2!12] (60mm,0) rectangle +(20mm,50mm); \node at (70mm,25mm) {بستر \babelsublr{B}};
+  \tikzset{nm/.style={font=\footnotesize\ttfamily, text=cInk, fill=white, inner sep=1pt},
+           vlv/.pic={\draw[cInk, fill=white, line width=0.7pt] (-2.6mm,-1.9mm)--(-2.6mm,1.9mm)--(2.6mm,-1.9mm)--(2.6mm,1.9mm)--cycle;}}
+  % feed
+  \node[blk, minimum width=30mm] (air) at (-42mm,-16mm) {مخزن هوا\\\babelsublr{\footnotesize\texttt{P\_feed, T\_feed}}};
+  \draw[flow] (air.east)--(10mm,-16mm)--(10mm,0); \pic at (-14mm,-16mm) {vlv}; \node[nm] at (-14mm,-21.5mm) {\babelsublr{C\_feed}};
+  % waste
+  \node[blk, minimum width=30mm] (out) at (122mm,-16mm) {هوای آزاد\\\babelsublr{\footnotesize\texttt{P\_waste}}};
+  \draw[flow] (70mm,0)--(70mm,-16mm)--(out.west); \pic at (90mm,-16mm) {vlv}; \node[nm] at (90mm,-21.5mm) {\babelsublr{C\_waste}};
+  % purge
+  \draw[flow] (20mm,42mm)--(60mm,42mm); \pic at (40mm,42mm) {vlv}; \node[nm] at (40mm,36.5mm) {\babelsublr{C\_purge, C\_eq}};
+  % product
+  \draw[flow] (10mm,50mm)--(10mm,70mm)--(65mm,70mm); \pic at (32mm,70mm) {vlv}; \node[nm] at (32mm,64.5mm) {\babelsublr{C\_product}};
+  \node[blk, minimum width=30mm] (tank) at (80mm,70mm) {مخزن محصول\\\babelsublr{\footnotesize\texttt{tank}}};
+  \draw[flow] (tank.east)--(122mm,70mm) node[pos=0.5, above=1mm, nm] {\babelsublr{product\_flow}};
+  \node[nm] at (109mm,64.5mm) {\babelsublr{purity}};
+  % bed dims
+  \draw[dimline] (-6mm,0)--(-6mm,50mm) node[midway, nm] {\babelsublr{length}};
+  \draw[dimline] (60mm,-5mm)--(80mm,-5mm); \node[nm] at (58mm,-9mm) {\babelsublr{diameter}};
+  \node[nm] at (96mm,38mm) {\babelsublr{eps\_b, d\_p}}; \draw[flowinfo] (89mm,36mm)--(76mm,33mm);
+  \node[nm] at (98mm,16mm) {\babelsublr{wall\_h, wall\_T}}; \draw[flowinfo] (86mm,16mm)--(80mm,16mm);
+\end{tikzpicture}}
+\end{document}

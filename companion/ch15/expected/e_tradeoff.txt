@@ -1,0 +1,20 @@
+t_a (s)   purity   recovery   net O2 per cycle (relative)
+   24     0.9512    0.3750       9.00
+   26     0.9375    0.3923      10.20
+   27     0.9225    0.4000      10.80
+   28     0.8981    0.4071      11.40
+   29     0.8617    0.4138      12.00
+   30     0.8136    0.4200      12.60
+   31     0.7580    0.4258      13.20
+   32     0.7015    0.4312      13.80
+tau 0.75: purity 0.90 at t_a 29.66 s, recovery 0.4179
+tau 0.75: purity 0.93 at t_a 28.94 s, recovery 0.4134
+tau 0.75: purity 0.95 at t_a 27.83 s, recovery 0.4060
+tau 1.50: purity 0.90 at t_a 27.94 s, recovery 0.4067
+tau 1.50: purity 0.93 at t_a 26.56 s, recovery 0.3967
+tau 1.50: purity 0.95 at t_a 24.29 s, recovery 0.3777
+tau 3.00: purity 0.90 at t_a 22.57 s, recovery 0.3608
+tau 3.00: purity 0.93 at t_a 19.36 s, recovery 0.3211
+tau 3.00: purity 0.95 is not reached after 10 s
+by hand t_a = 28: exp 0.2636 ln 0.2340 N2 1.2523 per 19 = 0.06591
+X at t = 28 s: 0.7444 -> N2 share 0.4267

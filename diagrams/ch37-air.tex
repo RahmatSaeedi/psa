@@ -1,0 +1,15 @@
+% Chapter 37, lesson e: room temperature against air flow.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=72mm, xmin=0, xmax=24, ymin=34, ymax=80, xtick={0,6,12,18,24}, ytick={42,50,60,70,80},
+      xlabel={هوای تهویه (هزار متر مکعب در ساعت)}, ylabel={دمای هوای خروجی از اتاق (سلسیوس)}, restrict y to domain=34:80]
+    \addplot[s1] table[col sep=comma, x=v, y=all] {data/ch37-air.csv};
+    \addplot[s2] table[col sep=comma, x=v, y=duct] {data/ch37-air.csv};
+    \draw[sLimit] (axis cs:0,42)--(axis cs:24,42);
+    \node[anchor=west] at (axis cs:6.2,62) {همه گرما، ۳۰ کیلووات، در اتاق};
+    \node[anchor=west] at (axis cs:2.6,48.6) {۳ کیلووات در اتاق، بقیه با کانال};
+    \node[anchor=north east] at (axis cs:24,41) {هوای بیرون، ۴۲ درجه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

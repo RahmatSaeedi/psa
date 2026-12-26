@@ -1,0 +1,27 @@
+% Chapter 37, lesson c: cone of concrete and pressure under the pad.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % left: two bolts of the same length
+  \fill[cFill] (0,0) rectangle (66mm,22mm); \fill[c2!20] (0,22mm) rectangle (66mm,33mm);
+  \draw[cInkB] (0,0) rectangle (66mm,33mm); \draw[cInkB] (0,22mm)--(66mm,22mm);
+  \node[anchor=west] at (67mm,27.5mm) {ملات کف‌سازی}; \node[anchor=west] at (67mm,11mm) {بتن سازه‌ای};
+  \fill[c1!25] (33mm,4mm)--(6mm,22mm)--(60mm,22mm)--cycle; \draw[c1, densely dashed, line width=0.9pt] (6mm,22mm)--(33mm,4mm)--(60mm,22mm);
+  \draw[cInk, line width=2pt] (33mm,4mm)--(33mm,41mm); \draw[flow, draw=c4, line width=1.2pt] (33mm,41mm)--(33mm,52mm);
+  \node[anchor=west] at (35mm,48mm) {$F_b$};
+  \draw[dimline] (39mm,4mm)--(39mm,22mm); \node[anchor=west] at (39.5mm,15mm) {$h_{ef}$};
+  \draw[dimline] (6mm,37mm)--(60mm,37mm); \draw[cRule] (6mm,22mm)--(6mm,38mm) (60mm,22mm)--(60mm,38mm);
+  \node[anchor=south] at (15mm,37mm) {$3h_{ef}$}; \node[note] at (17mm,6mm) {$35^\circ$};
+  \node at (33mm,-7mm) {(الف) مخروط بتن};
+  % right: pad
+  \begin{scope}[xshift=122mm]
+    \draw[cInkB, fill=cFill] (0,22mm) rectangle (56mm,33mm); \node at (28mm,27.5mm) {پی};
+    \draw[flow, line width=1.3pt] (13.6mm,50mm)--(13.6mm,33.5mm); \node[anchor=west] at (14.5mm,45mm) {$F_N$};
+    \draw[cRule] (28mm,33mm)--(28mm,58mm); \draw[dimline] (13.6mm,54mm)--(28mm,54mm); \node[anchor=south] at (20.8mm,54mm) {$e$};
+    \fill[c3!25] (0,21mm)--(40.8mm,21mm)--(0,4mm)--cycle; \draw[c3, line width=0.9pt] (0,21mm)--(40.8mm,21mm)--(0,4mm)--cycle;
+    \node[anchor=west] at (18mm,8mm) {فشار خاک}; \node[anchor=north] at (2mm,3.5mm) {$\sigma_{\max}$};
+    \node[anchor=north, align=center] at (50mm,20mm) {جدا از\\خاک};
+    \node at (28mm,-7mm) {(ب) فشار زیر پی};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

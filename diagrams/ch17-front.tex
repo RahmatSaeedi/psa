@@ -1,0 +1,17 @@
+% Chapter 17: temperature along the regenerated bed after some cycles (companion/ch17/ch17_steady.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0, xmax=1.2, ymin=10, ymax=80, xtick={0,0.2,0.4,0.6,0.8,1.0,1.2}, ytick={20,40,60,80},
+      xlabel={فاصله از سر خوراک (متر)}, ylabel={دما پس از احیا (درجه سلسیوس)}]
+    \addplot[s4] table[col sep=comma, x=z, y=c50] {data/ch17-front.csv};
+    \addplot[s2] table[col sep=comma, x=z, y=c150] {data/ch17-front.csv};
+    \addplot[s3] table[col sep=comma, x=z, y=c250] {data/ch17-front.csv};
+    \addplot[s5] table[col sep=comma, x=z, y=c350] {data/ch17-front.csv};
+    \addplot[sInk] table[col sep=comma, x=z, y=end] {data/ch17-front.csv};
+    \node[anchor=south] at (axis cs:0.30,41) {چرخه ۵۰}; \node[anchor=south east] at (axis cs:0.72,46) {چرخه ۱۵۰};
+    \node[anchor=west] at (axis cs:1.18,73) {چرخه ۲۵۰}; \node[anchor=west] at (axis cs:1.18,66) {چرخه ۳۵۰}; \node[anchor=west] at (axis cs:1.18,49) {حالت پایا};
+    \draw[flowinfo] (axis cs:0.15,13)--(axis cs:0.45,13) node[right] {حرکت موج گرمایی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

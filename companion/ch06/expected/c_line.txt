@@ -1,0 +1,12 @@
+dynamic pressure 1561.6 Pa
+  straight 20 m    coefficient  7.975  drop  124.5 mbar
+  six elbows       coefficient  3.589  drop   56.0 mbar
+  open gate valve  coefficient  0.199  drop    3.1 mbar
+  entrance         coefficient  0.500  drop    7.8 mbar
+  exit             coefficient  1.000  drop   15.6 mbar
+  total coefficient 13.264  drop 20713 Pa = 0.2071 bar
+  one elbow K 0.598; entrance from contraction 0.6: 0.444
+  gate 25 % open: coefficient 17.94, drop 280 mbar
+  bore 50 mm: v 21.17 f 0.01994 drop 207.1 mbar straight 124.5
+  bore 65 mm: v 12.53 f 0.01919 drop 60.4 mbar straight 32.3
+  bore 80 mm: v 8.27 f 0.01879 drop 23.3 mbar straight 11.2

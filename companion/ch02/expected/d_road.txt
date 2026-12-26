@@ -1,0 +1,11 @@
+truck: 1.890 USD/km; cylinders on 20 t: 283 = 1954 Nm3; liquid on 20 t: 14010 
+    Nm3; ratio 7.17
+tare rule: gross / O2 used = 7.15
+   20 km: cylinder 0.039, liquid 0.0054 USD/Nm3
+   50 km: cylinder 0.097, liquid 0.0135 USD/Nm3
+  100 km: cylinder 0.193, liquid 0.0270 USD/Nm3
+  370 km: cylinder 0.716, liquid 0.0998 USD/Nm3
+ 1000 km: cylinder 1.935, liquid 0.2698 USD/Nm3
+ 1700 km: cylinder 3.289, liquid 0.4587 USD/Nm3
+price difference 0.5952; liquid stays cheaper up to 2206 km
+small tank, 6 m3 taken: 4796 Nm3, 370 km: 0.292 USD/Nm3

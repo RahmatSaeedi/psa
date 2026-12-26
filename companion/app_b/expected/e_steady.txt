@@ -1,0 +1,31 @@
+cold_plain
+  half   20: O2 95.72 recovery 53.97 T 38.00
+  half   40: O2 93.90 recovery 58.74 T 39.23
+  half  100: O2 93.05 recovery 60.40 T 40.62
+  half  200: O2 93.00 recovery 61.84 T 41.58
+  half  300: O2 92.99 recovery 62.50 T 41.13
+  half  400: O2 92.99 recovery 62.95 T 39.74
+  half  500: O2 92.99 recovery 63.06 T 37.54
+  half  600: O2 92.99 recovery 62.80 T 35.04
+cold_leap
+  half   20: O2 95.72 recovery 53.97 T 38.00
+  half   40: O2 94.03 recovery 59.74 T 41.63
+  half  100: O2 93.00 recovery 62.59 T 42.97
+  half  200: O2 93.00 recovery 63.20 T 36.49
+  half  300: O2 92.98 recovery 60.90 T 30.30
+stored_plain
+  half   20: O2 94.73 recovery 60.44 T 30.10
+  half   40: O2 93.48 recovery 60.54 T 30.35
+cold plain, T at 400, 500, 600: factor 1.14 (above 1: no limit yet)
+example: 0.03 K per cycle, factor 0.99: missing 2.97 K
+own: heat needs 28629 s = 8.0 h = 666 half cycles
+base: heat needs 29341 s = 8.2 h = 682 half cycles
+stored start, with leaps: recovery 61.01, T 30.75
+own            60.21 Nm3/h rec 61.01 halves 160 True drift 0.022 stored 
+        2.0e-05 Tmax 57.2
+cold plain     61.16 Nm3/h rec 62.79 halves 600 False drift 0.187 stored 
+        7.2e-04 Tmax 75.7
+cold leap      60.09 Nm3/h rec 60.91 halves 390 True drift 0.026 stored 
+        3.2e-05 Tmax 56.2
+stored plain   60.10 Nm3/h rec 60.93 halves 90 True drift 0.007 stored 1.2e-04
+         Tmax 56.4

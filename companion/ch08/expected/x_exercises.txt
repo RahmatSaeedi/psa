@@ -1,0 +1,9 @@
+window of 10: 0.581 nm
+Na86 X: 13418 g/mol, 6.41 mmol/g
+Ar at Na+ (r 0.279): -18.8 kJ/mol; N2 -17.6 -18.9
+r x 1.1: 1/r3 0.751, 1/r4 0.683, 1/r2 0.826
+x for 24 Li at III in Si/Al 1: 0.917; N2 per gram 0.54 each: 1.07
+difference 5 kJ/mol instead of 9.57: 1.77
+pellet void 0.45: pellet 850, bed 518 kg/m3
+16 water: 8.7 N2; 2.4 % by mass
+sites III: X with 85 % Li 9.1, LSX with 80 % 12.8, 95 % 27.2

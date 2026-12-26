@@ -1,0 +1,17 @@
+% Appendix G, lesson h: five questions a claim must pass, and what happens to the claims of the opening sheet.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=24mm, minimum height=13mm}]
+  \node[blkA] (a) at (120mm,0) {شناسه\\کامل است؟};
+  \node[blkA] (b) at (90mm,0) {جاری است؟};
+  \node[blkA] (c) at (60mm,0) {دامنه، این\\بخش را دارد؟};
+  \node[blkA] (d) at (30mm,0) {رده یا گزینه\\انتخاب شده؟};
+  \node[blkC] (e) at (0,0) {بند قرارداد\\با مدرک};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \node[note] (p) at (120mm,-22mm) {کامل کنید\\ASME};
+  \node[note] (q) at (90mm,-22mm) {جایگزین کنید\\ISO 10083};
+  \node[note] (r) at (60mm,-22mm) {کنار بگذارید\\GOST 5583\\ISO 80601-2-69};
+  \node[note] (s) at (30mm,-22mm) {رده بنویسید\\ISO 8573-1};
+  \foreach \u/\v in {a/p,b/q,c/r,d/s} \draw[flow, draw=c5] (\u)--(\v);
+\end{tikzpicture}}
+\end{document}

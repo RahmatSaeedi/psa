@@ -1,0 +1,16 @@
+% Chapter 43: nominal and real routes to one present value
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{blk/.append style={minimum width=44mm, minimum height=14mm}}
+  \node[blkA] (r) at (112mm,0) {پرداخت سال $10$ به پول امروز\\$1000$};
+  \node[blkB] (n) at (112mm,-34mm) {پرداخت سال $10$ به پول همان سال\\$1629$};
+  \node[blkC] (p) at (0,-17mm) {ارزش فعلی\\$463$};
+  \draw[flow] (r)--(n) node[midway, right=1mm, align=center] {ضرب در\\\mbox{$(1+j)^{10}$}};
+  \draw[flow] (r.west) -- node[midway, above=2mm] {نرخ واقعی $8$ درصد} (p.20);
+  \draw[flow] (n.west) -- node[midway, below=2mm] {نرخ اسمی $13.4$ درصد} (p.340);
+  \draw[flow, draw=c5, densely dashed] (r.200) -- (57mm,-16mm);
+  \node[font=\footnotesize] at (83mm,-20mm) {نرخ اسمی برای پول امروز: \textbf{نادرست}};
+  \node[blkWarn, minimum width=26mm, minimum height=9mm] at (44mm,-17mm) {ارزش نادرست\\$284$};
+\end{tikzpicture}}
+\end{document}

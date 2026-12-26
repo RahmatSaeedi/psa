@@ -1,0 +1,18 @@
+% Chapter 41, lesson c: control chart of daily purity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=72mm, xmin=0, xmax=100, ymin=91.8, ymax=94.8,
+      ytick={92,93,94}, xlabel={روز}, ylabel={خلوص، میانگین روز (درصد)}]
+    \addplot[only marks, mark=*, mark size=1.1pt, color=c1] table[col sep=comma, x=day, y=y] {data/ch41-purity.csv};
+    \draw[cInk, line width=0.7pt] (axis cs:0,94) -- (axis cs:100,94) node[right, font=\footnotesize] {$\bar y=94.0$};
+    \draw[s5] (axis cs:0,93.4) -- (axis cs:100,93.4) node[right, text=cInk, font=\footnotesize] {$\bar y-3s=93.4$};
+    \draw[sLimit] (axis cs:0,92) -- (axis cs:100,92) node[right, text=cInk, font=\footnotesize] {حد اقدام: $92$};
+    \draw[cMuted, densely dotted, line width=0.8pt] (axis cs:40,91.8) -- (axis cs:40,94.65);
+    \node[note, anchor=south] at (axis cs:40,94.62) {آغاز کاهش تدریجی};
+    \draw[c2, line width=1pt] (axis cs:60,93.373) circle (1.8mm);
+    \draw[flowinfo] (axis cs:50,92.7) -- (axis cs:59,93.27);
+    \node[note, anchor=north] at (axis cs:47,92.72) {نخستین نقطه زیر حد: روز ۶۰};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

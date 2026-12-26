@@ -1,0 +1,12 @@
+1 mol/s of product with 93 % O2, no O2 lost
+  = 80.7 m3/h at 0 C and 1 atm; feed 4.440 mol/s of air
+N2 in feed 3.467, in product 0.0285, to remove 3.438 mol/s
+in 30 s: 103.1 mol
+zeolite in one bed with 1.909 mol/kg: 54 kg
+zeolite in one bed with 0.890 mol/kg: 116 kg
+zeolite in one bed with 0.863 mol/kg: 120 kg
+zeolite in one bed with 0.662 mol/kg: 156 kg
+ratio data sheet / real: 2.89
+step 30 s: 155.90 kg
+step 3 s: 15.59 kg
+step 0.3 s: 1.56 kg

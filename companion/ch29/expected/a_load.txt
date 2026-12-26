@@ -1,0 +1,20 @@
+main compressor      shaft  55.0  input  57.47 kW  cos 0.83  Q  38.62 kvar
+    S  69.24
+its cooling fan      shaft   3.0  input   3.45 kW  cos 0.80  Q   2.59 kvar
+    S   4.31
+air dryer            shaft   2.2  input   2.20 kW  cos 0.75  Q   1.94 kvar
+    S   2.93
+room fan             shaft   1.5  input   1.79 kW  cos 0.78  Q   1.43 kvar
+    S   2.29
+oxygen booster       shaft  11.0  input  12.09 kW  cos 0.84  Q   7.81 kvar
+    S  14.39
+control and valves   shaft   0.5  input   0.50 kW  cos 0.95  Q   0.16 kvar
+    S   0.53
+lights and sockets   shaft   1.5  input   1.50 kW  cos 0.95  Q   0.49 kvar
+    S   1.58
+sum of plates 74.7 kW
+all: P 78.99 kW, Q 53.05 kvar, S 95.15 kVA, cos 0.830, I 137.3 A
+without booster: P 66.91, Q 45.24, S 80.76, cos 0.828, I 116.6 A
+sum of the single S (all) 95.27 kVA
+motor heat 2.47 kW; annual 6000 h: 14828 kWh; IE2 94.4 %: 4749 kWh more
+mean power, 70 % loaded, 25 % unloaded: 44.54 kW

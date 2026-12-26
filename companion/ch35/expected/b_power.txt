@@ -1,0 +1,11 @@
+site 0.9 -> 7.9 bar(abs): ratio 8.7778, bracket 0.8601
+sheet 1 -> 8 bar(abs): ratio 8.0000, bracket 0.8114
+sheet 1 -> 7 bar(abs): ratio 7.0000, bracket 0.7436
+factor 1->8 to site 0.9540; 1->7 to site 1.0410
+A shaft at site: 70.59 kW
+A: 11.0 m3/min = 503.0 Nm3/h; loaded 78.11 kW; on 0.9543; mean 75.54 kW; e
+   157.4 Wh/Nm3
+B: 10.9 m3/min = 498.4 Nm3/h; loaded 68.70 kW; on 0.9631; mean 66.88 kW; e
+   139.3 Wh/Nm3
+C: 10.8 m3/min = 493.8 Nm3/h; loaded 64.87 kW; on 0.9720; mean 63.56 kW; e
+   132.4 Wh/Nm3

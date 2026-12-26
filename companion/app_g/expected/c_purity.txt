@@ -1,0 +1,5 @@
+ceiling 95.73 % oxygen; argon 4.27 %
+99.5 % leaves 0.5 % for all other gases; argon alone is 8.5 times that
+argon that must be removed for 99.5 %: 88.7 %
+oxygen if 10 % of the argon is held back too: 96.1 %
+blend of 93 % and 99.5 % to 95 %: share of the second 0.308

@@ -1,0 +1,10 @@
+receiver 3 m3, 6 to 4.5 bar, 20 Nm3/h: 12.4 min
+UPS: 0.5 kW x 0.5 h / (.9 x .8 x .8) = 0.434 kWh; bridge 20 ms at 24 V, 500
+    W: 114 mF
+sequence 15 + 60 + 480 s = 9.2 min
+receiver, no heat from the wall: x 0.743 = 9.2 min
+project: 33.54 Nm3/h x 15 min = 8.38 Nm3; 7.0 to 5.40 bar, 42 C: volume 6.13
+    m3 (design 6.13)
+  chosen 2 x 3.5 m3: gas 9.58 Nm3 (design 9.57), warm 17.1 min (design 17.1)
+  no heat from the wall: x 0.740 = 12.7 min (design 12.7); some heat, h = 5
+    W/(m2 K): design 15.7 min

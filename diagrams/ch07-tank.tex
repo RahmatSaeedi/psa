@@ -1,0 +1,17 @@
+% Chapter 7, lesson c: outlet of a well-mixed tank and of a pipe of the same volume.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=60, ymin=84, ymax=94, xtick={0,12,24,36,48,60}, ytick={85,87,...,93},
+      xlabel={زمان پس از تغییر خلوص ورودی (دقیقه)}, ylabel={خلوص اکسیژن در خروجی (درصد)}]
+    \addplot[sLimit] coordinates {(0,90) (60,90)};
+    \node[anchor=south east, text=cInkB] at (axis cs:60,90) {حد هشدار: ۹۰ درصد};
+    \addplot[s1] table[col sep=comma, x=t, y=y] {data/ch07-tank.csv};
+    \addplot[s2] coordinates {(0,93) (12,93) (12,85) (60,85)};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(5.64,90)};
+    \draw[cRule] (axis cs:19,86.64)--(axis cs:23,87.5);
+    \node[anchor=west] at (axis cs:23,87.6) {مخزن کاملاً آمیخته};
+    \node[anchor=west] at (axis cs:12.6,91.8) {جریان بدون آمیختگی: پرش پس از ۱۲ دقیقه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

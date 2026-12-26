@@ -1,0 +1,17 @@
+store of 90 m3 with 40 L cylinders at 137 bar abs: gas 5.368 m3, y = 0.2553; 
+    smallest room 164 m3
+1: 0.02 1/yr, 15 yr: 0.2592
+2: leak 5 m3/h: air 136; room 40 m3 3.4 per h; no air: 17.3 min
+3: product 12, recovery 0.30: feed 177.6, waste 165.6, O2 0.1573, air for 19.5
+     432
+4: 0.5 m3, 5 bar abs: 0.2289 MJ, distance 7.4 m
+5: 2 of 3 fail, q = 0.02: 0.001184, approx 0.0012; one: 0.02
+6: PFD 0.01 with 0.04 1/yr: t_p 0.50 yr
+7: tree 0.2 x (0.01 x 0.05 + 0.001) = 3.0e-04; without shared 1.0e-04
+8: 92 dBA: 1.59 h; 1 h = 0.63; two of them 95.0
+9: time for 10 min margin: leak 10.0 m3/h, fan off: 22 % 11.1, 23.5 % 29.3 
+    min; end 0.3124
+5b: fan sets the flow out, 720: 0.2295 against 0.2289
+recovery 0.25: air for 19.5 660
+recovery 0.5: air for 19.5 838
+self test: ratio needed for leak doubled is doubled: 1089

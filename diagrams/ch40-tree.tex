@@ -1,0 +1,24 @@
+% Chapter 40, lesson g: fault tree of the opening question.
+\input{_preamble}
+\begin{document}
+\newcommand{\AndGate}[2]{\draw[cInk, line width=0.8pt, fill=white] (#1mm-5mm,#2mm-4mm)--(#1mm-5mm,#2mm) arc[start angle=180, end angle=0, radius=5mm]--(#1mm+5mm,#2mm-4mm)--cycle; \node[font=\footnotesize] at (#1mm,#2mm-0.4mm) {و};}
+\newcommand{\OrGate}[2]{\draw[cInk, line width=0.8pt, fill=white] (#1mm-5mm,#2mm-5mm) .. controls (#1mm-5mm,#2mm) and (#1mm-3mm,#2mm+3mm) .. (#1mm,#2mm+5mm) .. controls (#1mm+3mm,#2mm+3mm) and (#1mm+5mm,#2mm) .. (#1mm+5mm,#2mm-5mm) .. controls (#1mm+2mm,#2mm-3mm) and (#1mm-2mm,#2mm-3mm) .. cycle; \node[font=\footnotesize] at (#1mm,#2mm-0.6mm) {یا};}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=30mm, minimum height=12mm}, base/.style={circle, draw=cInkB, line width=0.7pt, fill=cFill, minimum size=21mm, inner sep=0pt, align=center, font=\footnotesize}]
+  \node[blkWarn, minimum width=52mm] (top) at (60mm,0) {هوای اتاق غنی از اکسیژن شده\\و هشدار داده نشده است};
+  \draw (top.south)--(60mm,-13mm); \AndGate{60}{-18}
+  \draw (63mm,-22mm)--(63mm,-26mm)--(100mm,-26mm)--(100mm,-31mm);
+  \draw (57mm,-22mm)--(57mm,-26mm)--(28mm,-26mm)--(28mm,-31mm);
+  \node[base] at (100mm,-41.5mm) {\textbf{نشت}\\$0.1$ در سال};
+  \node[blk] (q) at (28mm,-37mm) {نه هواکش کار می‌کند\\نه هشدار};
+  \draw (q.south)--(28mm,-47mm); \OrGate{28}{-52}
+  \draw (31mm,-55.6mm)--(31mm,-60mm)--(56mm,-60mm)--(56mm,-65mm);
+  \draw (25mm,-55.6mm)--(25mm,-60mm)--(2mm,-60mm)--(2mm,-68mm);
+  \node[blk] (both) at (56mm,-71mm) {خرابی جداگانه\\هر دو دستگاه};
+  \node[base, draw=c5, fill=c5!7] at (2mm,-78.5mm) {\textbf{کلید مشترک}\\قطع است\\$0.0048$};
+  \draw (both.south)--(56mm,-81mm); \AndGate{56}{-86}
+  \draw (59mm,-90mm)--(59mm,-93mm)--(74mm,-93mm)--(74mm,-97mm);
+  \draw (53mm,-90mm)--(53mm,-93mm)--(40mm,-93mm)--(40mm,-97mm);
+  \node[base] at (74mm,-107.5mm) {\textbf{هواکش}\\خراب است\\$0.02$};
+  \node[base] at (40mm,-107.5mm) {\textbf{سنجنده}\\خراب است\\$0.025$};
+\end{tikzpicture}}
+\end{document}

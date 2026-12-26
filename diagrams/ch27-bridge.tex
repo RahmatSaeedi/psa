@@ -1,0 +1,46 @@
+% Chapter 27, lesson b: a pressure diaphragm with its bridge; a resistance thermometer with three wires.
+\input{_preamble}
+\begin{document}
+\newcommand{\Res}[4]{% x y angle label
+  \begin{scope}[shift={(#1,#2)}, rotate=#3]
+    \draw[cInkB, fill=white, line width=0.8pt] (-4mm,-1.6mm) rectangle (4mm,1.6mm);
+  \end{scope}}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % diaphragm
+  \begin{scope}
+    \draw[cInkB, line width=1.2pt] (0,0)--(0,22mm) (30mm,0)--(30mm,22mm);
+    \draw[c1, line width=1.6pt] (0,20mm) .. controls (10mm,25.5mm) and (20mm,25.5mm) .. (30mm,20mm);
+    \draw[cMuted, densely dashed] (0,20mm)--(30mm,20mm);
+    \foreach \x in {6,12,18,24}{\draw[flow] (\x mm,4mm)--(\x mm,15mm);}
+    \draw[c2, line width=2pt] (12mm,25.4mm)--(18mm,25.4mm);
+    \node[anchor=south] at (15mm,27mm) {کرنش‌سنج};
+    \node[anchor=north] at (15mm,2mm) {فشار گاز، $P$};
+    \node[anchor=north, font=\small\bfseries] at (15mm,-8mm) {دیافراگم};
+  \end{scope}
+  % bridge
+  \begin{scope}[shift={(62mm,12mm)}]
+    \draw[cInkB, line width=0.8pt] (0,18mm)--(-18mm,0)--(0,-18mm)--(18mm,0)--cycle;
+    \Res{-9mm}{9mm}{45}{} \Res{9mm}{9mm}{-45}{} \Res{-9mm}{-9mm}{-45}{} \Res{9mm}{-9mm}{45}{}
+    \node[anchor=south east] at (-10mm,10mm) {$R_g+\Delta R$};
+    \node[anchor=south west] at (10mm,10mm) {$R_g-\Delta R$};
+    \node[anchor=north east] at (-10mm,-10mm) {$R_g-\Delta R$};
+    \node[anchor=north west] at (10mm,-10mm) {$R_g+\Delta R$};
+    \draw[dimline] (-15mm,0)--(15mm,0); \node[fill=white] at (0,0) {$V_o$};
+    \node[anchor=south] at (0,18mm) {$V_s$}; \fill (0,18mm) circle (0.7mm) (0,-18mm) circle (0.7mm) (-18mm,0) circle (0.7mm) (18mm,0) circle (0.7mm);
+    \node[anchor=north, font=\small\bfseries] at (0,-20mm) {پل مقاومتی};
+  \end{scope}
+  % three wires
+  \begin{scope}[shift={(110mm,4mm)}]
+    \draw[cInkB, line width=0.8pt] (0,16mm)--(30mm,16mm) (0,4mm)--(30mm,4mm);
+    \draw[cInkB, line width=0.8pt] (30mm,16mm)--(30mm,4mm);
+    \draw[c1, line width=0.8pt] (30mm,4mm)--(25mm,-2mm)--(0,-2mm);
+    \fill[cInkB] (30mm,4mm) circle (0.7mm);
+    \draw[c2, fill=c2!12, line width=0.9pt] (28.4mm,6mm) rectangle (31.6mm,14mm);
+    \node[anchor=west] at (32mm,10mm) {$R_t$};
+    \foreach \y in {16,4,-2}{\draw[cInkB, fill=white, line width=0.8pt] (10mm,\y mm+1.2mm) rectangle (17mm,\y mm-1.2mm);}
+    \node[anchor=south] at (13.5mm,17mm) {$R_\ell$}; \node[anchor=south] at (13.5mm,5mm) {$R_\ell$}; \node[anchor=north] at (13.5mm,-3.2mm) {$R_\ell$};
+    \node[anchor=south, align=center] at (30mm,19mm) {پلاتین};
+    \node[anchor=north, font=\small\bfseries] at (16mm,-12mm) {دماسنج سه‌سیمه};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

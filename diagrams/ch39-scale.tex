@@ -1,0 +1,19 @@
+% Chapter 39, lesson a: product composition on a logarithmic scale (mole fraction, ppm).
+% Oxygen 93.4 %, argon 4.16 %, nitrogen 2.44 % from companion/ch39 (b_balance); limits from the monograph.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=19mm]
+  \fill[c1!10] (3,-0.75) rectangle (6.15,0.75);
+  \draw[cInkB, line width=0.6pt] (-0.15,0)--(6.15,0);
+  \foreach \e/\t in {0/1,1/10,2/100,3/{1\,000},4/{10\,000},5/{100\,000},6/{1\,000\,000}}{
+    \draw[cInkB] (\e,-1mm)--(\e,1mm); \node[anchor=north, font=\footnotesize, text=cInkB] at (\e,-1.5mm) {$\t$};}
+  \foreach \e/\t in {5.97/{اکسیژن},4.62/{آرگون}}{
+    \fill[c1] (\e,0) circle (1.3mm); \draw[c1] (\e,0)--(\e,11mm); \node[anchor=south] at (\e,11mm) {\t};}
+  \fill[c1] (4.387,0) circle (1.3mm); \draw[c1] (4.387,0)--(4.0,11mm); \node[anchor=south] at (3.95,11mm) {نیتروژن};
+  \foreach \e/\h/\t in {0/11/{$\mathrm{SO_2}$},0.301/19/{$\mathrm{NO}+\mathrm{NO_2}$},0.699/11/{$\mathrm{CO}$},1.826/11/{آب},2.477/11/{$\mathrm{CO_2}$}}{
+    \fill[c5] (\e,0) circle (1.3mm); \draw[c5] (\e,0)--(\e,\h mm); \node[anchor=south] at (\e,\h mm) {\t};}
+  \draw[dimline] (3,-10mm)--(6.15,-10mm) node[midway, below=1mm, note] {گستره‌ای که نمایشگر اکسیژن\\با گام $0.1$ درصد می‌بیند};
+  \draw[dimline] (-0.15,-10mm)--(2.55,-10mm) node[midway, below=1mm, note] {حد ناخالصی‌ها: هر کدام\\روش آزمون خود را می‌خواهد};
+  \node[note, anchor=south] at (3,28mm) {کسر مولی بر حسب $\mathrm{ppm}$، مقیاس لگاریتمی};
+\end{tikzpicture}}
+\end{document}

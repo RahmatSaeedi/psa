@@ -1,0 +1,26 @@
+{
+  "example_network_bed_pressure": {
+    "value": 4.153,
+    "unit": "bar",
+    "tag": "computed",
+    "source": "companion/ch30/ch30_numbers.py",
+    "retrieved": "2026-12-25",
+    "note": "gauge pressure at the last intensive care outlet, example network with ring"
+  },
+  "example_network_design_flow": {
+    "unit": "L/min",
+    "tag": "computed",
+    "source": "companion/ch30/ch30_numbers.py",
+    "retrieved": "2026-12-25",
+    "value": 976.6,
+    "note": "design flow of the main (20 C, 101.325 kPa), before the 25 % of the supply line"
+  },
+  "example_network_volume": {
+    "unit": "L",
+    "tag": "computed",
+    "source": "companion/ch30/ch30_numbers.py",
+    "retrieved": "2026-12-25",
+    "value": 378.3,
+    "note": "inside volume of the main pipes of the example network"
+  }
+}

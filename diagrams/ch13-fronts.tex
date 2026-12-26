@@ -1,0 +1,24 @@
+% Chapter 13: heat lags behind the nitrogen front and runs ahead of the water front (not to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \yy/\ttl in {0/{نیتروژن: گرما پشت سر جبهه می‌ماند},-50/{آب: گرما بسیار جلوتر از جبهه می‌رود}} {
+    \draw[flow, draw=cInkB, line width=0.6pt] (0,\yy mm)--(0,\yy mm+32mm);
+    \draw[flow, draw=cInkB, line width=0.6pt] (0,\yy mm)--(124mm,\yy mm);
+    \node[anchor=south, font=\small\bfseries] at (62mm,\yy mm+31mm) {\ttl};
+    \node[note, anchor=north] at (62mm,\yy mm-1mm) {فاصله از ورودی بستر};
+  }
+  \draw[s1] (0,20mm)--(84mm,20mm)--(84mm,2mm)--(120mm,2mm);
+  \draw[s2] (0,5mm)--(9mm,5mm)--(9mm,15mm)--(83mm,15mm)--(83mm,5mm)--(120mm,5mm);
+  \node[anchor=south] at (55mm,20.3mm) {بارگذاری نیتروژن};
+  \node[anchor=north] at (45mm,14.5mm) {دما};
+  \draw[dimline] (74mm,5.2mm)--(74mm,14.8mm); \node[anchor=east] at (73.5mm,9mm) {$Q\,\Delta q/c_s$};
+  \begin{scope}[yshift=-50mm]
+  \draw[s1] (0,22mm)--(6mm,22mm)--(6mm,2mm)--(120mm,2mm);
+  \draw[s2] (0,5mm)--(6.5mm,5mm)--(6.5mm,14mm)--(100mm,14mm)--(100mm,5mm)--(120mm,5mm);
+  \node[anchor=west] at (7mm,20mm) {بارگذاری آب};
+  \node[anchor=south] at (60mm,14mm) {دما};
+  \draw[dimline] (80mm,5.2mm)--(80mm,13.8mm); \node[anchor=east] at (79.5mm,9.3mm) {$Q\,\Delta y/C_p$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

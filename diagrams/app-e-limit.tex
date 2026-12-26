@@ -1,0 +1,13 @@
+% Appendix E: trip setting, limit and analyser error
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=26mm, y=1mm]
+  \foreach \y in {0,-30} { \draw[cInkB, line width=0.6pt] (88.6,\y)--(94,\y); \foreach \x in {89,90,91,92,93} \draw[cInkB] (\x,\y-1)--(\x,\y+1) node[below=2.5mm] {$\x$}; \draw[c5, line width=1pt, densely dashed] (90,\y-1)--(90,\y+11); }
+  \node[anchor=west] at (94.05,4) {حد قطع: $90$}; \node[anchor=west] at (94.05,-26) {حد قطع: $91$};
+  \fill[cInk] (90,4) circle (1.2pt); \draw[c1, line width=3pt] (89,4)--(91,4); \fill[cInk] (90,4) circle (1.6pt); \node[note, anchor=west] at (91.05,5) {خلوص واقعی ممکن، وقتی عدد سنجنده $90$ است};
+  \draw[c1, line width=3pt] (90,-26)--(92,-26); \fill[cInk] (91,-26) circle (1.6pt); \node[note, anchor=west] at (92.05,-25) {عدد سنجنده: $91$};
+  \node[c5] at (90,13) {کمترین خلوص پذیرفتنی};
+  \draw[draw=c3, fill=c3!30] (93,-26) circle (2.2pt); \node[note, anchor=south] at (93,-22.5) {کار عادی};
+  \node at (91.3,-41) {اکسیژن (درصد)};
+\end{tikzpicture}}
+\end{document}

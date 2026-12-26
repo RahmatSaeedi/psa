@@ -1,0 +1,8 @@
+mean error of the outlet curve, 100 to 420 s
+ cells   limited  ratio    upwind  ratio
+     8   0.02889          0.08242
+    16   0.00610   4.74   0.05171   1.59
+    32   0.00291   2.10   0.03038   1.70
+    64   0.00186   1.56   0.01678   1.81
+   128   0.00120   1.56   0.00880   1.91
+64 cells, limited, time step one fifth: 0.00162

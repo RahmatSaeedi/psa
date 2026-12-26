@@ -1,0 +1,18 @@
+% Chapter 12, lesson e: what crosses the front, per m2 and second.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!50] (0,0) rectangle (52mm,22mm);
+  \fill[c3!14] (52mm,0) rectangle (110mm,22mm);
+  \draw[cInkB, line width=0.8pt] (0,0) rectangle (110mm,22mm);
+  \draw[cInk, line width=1.6pt] (52mm,-2mm)--(52mm,24mm);
+  \draw[flow, line width=1.4pt] (45mm,29mm)--(65mm,29mm);
+  \node[anchor=south] at (55mm,30mm) {حرکت جبهه، \mbox{$w=0.033\ \mathrm{m/s}$}};
+  \node[align=center] at (26mm,11mm) {گاز: هوا\\ \mbox{$q_N=1.87$}\\ \mbox{$q_O=0.05$}};
+  \node[align=center] at (81mm,11mm) {گاز: اکسیژن\\ \mbox{$q_N=0$}\\ \mbox{$q_O=0.83$}};
+  \draw[flow, line width=2.4pt] (-24mm,11mm)--(-1mm,11mm);
+  \draw[flow, line width=1.4pt] (111mm,11mm)--(124mm,11mm);
+  \node[anchor=south, align=center] at (-14mm,14mm) {خوراک\\ \mbox{$0.200\ \mathrm{m/s}$}};
+  \node[anchor=south, align=center] at (124mm,14mm) {گاز خروجی\\ \mbox{$0.115\ \mathrm{m/s}$}};
+\end{tikzpicture}}
+\end{document}

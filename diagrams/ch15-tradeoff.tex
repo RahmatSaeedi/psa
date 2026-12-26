@@ -1,0 +1,19 @@
+% Chapter 15, lesson e: purity against recovery when only the stopping time changes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=29, xmax=44.5, ymin=70, ymax=100,
+      xtick={30,32,34,36,38,40,42,44}, ytick={70,75,80,85,90,95,100},
+      xlabel={بازیابی (درصد)}, ylabel={خلوص (درصد مولی)}, restrict y to domain=70:100]
+    \addplot[s1] table[col sep=comma, x=psi, y=y] {data/ch15-front-a.csv};
+    \addplot[s2] table[col sep=comma, x=psi, y=y] {data/ch15-front-b.csv};
+    \addplot[sLimit] coordinates {(29,95.73) (44,95.73)};
+    \node[anchor=south east] at (axis cs:44,95.9) {بیشترین خلوص: $95.7$};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(37.5,95.12) (40,92.25) (42,81.36)};
+    \node[anchor=north east] at (axis cs:37.6,94.9) {$t_a=24$};
+    \node[anchor=west] at (axis cs:40.1,92.6) {$t_a=27$}; \node[anchor=west] at (axis cs:42.1,81.5) {$t_a=30$};
+    \node[anchor=west] at (axis cs:41.3,87.5) {جبهه باریک: $\tau=1.5$};
+    \node[anchor=east] at (axis cs:36.2,84) {جبهه پهن: $\tau=3$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

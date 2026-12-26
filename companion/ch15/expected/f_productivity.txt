@@ -1,0 +1,20 @@
+chapter 9: 0.93 mol O2/s on 312 kg: Pi 0.002981 mol/kg/s, BSF 121.3 kg/(t/d)
+  O2 2.571 t/d
+BSF 45 and 70 -> Pi 0.00804 0.00517
+fixed loss 0.3: best u 1.0973; oxygen kept 0.5497; share of loading 0.6662
+  u 0.40: relative productivity 0.0371, kept 0.0900
+  u 0.60: relative productivity 0.1260, kept 0.3351
+  u 0.80: relative productivity 0.1567, kept 0.4552
+  u 1.00: relative productivity 0.1661, kept 0.5254
+  u 1.10: relative productivity 0.1669, kept 0.5503
+  u 1.50: relative productivity 0.1590, kept 0.6138
+  u 2.00: relative productivity 0.1412, kept 0.6530
+  u 3.00: relative productivity 0.1084, kept 0.6843
+  u 5.00: relative productivity 0.0693, kept 0.6980
+  loss 0.1: best u 0.532, kept 0.758
+  loss 0.2: best u 0.824, kept 0.644
+  loss 0.4: best u 1.376, kept 0.465
+small-loss estimate sqrt(2 lam) = 0.775
+Sun 2023: O2 66.67 L/h on 0.16 kg = 416.7 L/h/kg (paper 416.6)
+  recovery from flows 0.3307 (paper 0.314)
+  Pi at 0 C 0.005164, BSF 70.0; at 20 C 0.004812, BSF 75.2

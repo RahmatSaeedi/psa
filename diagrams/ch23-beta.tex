@@ -1,0 +1,16 @@
+% Chapter 23: lesson f: hours with both lines down against the common-cause fraction
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=0, xmax=0.2, ymin=0, ymax=50, xtick={0,0.05,0.1,0.15,0.2}, ytick={0,10,20,30,40,50},
+      xticklabel style={/pgf/number format/fixed}, xlabel={کسر خرابی‌های با علت مشترک $\beta$}, ylabel={ساعت خرابی هر دو خط در سال}]
+    \addplot[s1] table[col sep=comma, x=beta, y=all] {data/ch23-beta.csv};
+    \addplot[s2] table[col sep=comma, x=beta, y=common] {data/ch23-beta.csv};
+    \addplot[s3] table[col sep=comma, x=beta, y=ind] {data/ch23-beta.csv};
+    \fill[c1] (axis cs:0.1,24.43) circle (1.6pt);
+    \node[anchor=south east] at (axis cs:0.099,24.9) {مجموع: $24.4$};
+    \node[anchor=north west] at (axis cs:0.135,25) {علت مشترک};
+    \node[anchor=south west] at (axis cs:0.13,4.0) {خرابی‌های مستقل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

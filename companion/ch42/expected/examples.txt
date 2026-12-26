@@ -1,0 +1,21 @@
+example 1: bed 0.8 m3, 4.00 to 3.90 bar in 60 s
+  ratio 2.909; C 3.148e-07; 0.1889 mol/s = 15.2 Nm3/h at 6 bar
+  air 826 Nm3/h; lambda 0.0071; per K 0.0965 bar
+example 2: purity, load, bed difference, swing
+  dead: size 0.867, cosine 0.988, misfit 3.3
+  purge: size 0.654, cosine 0.663, misfit 79.7
+example 3: shortest cycle 76.9 s, with leak 81.0 s, available 6.7 h
+exercises
+  1: z -2.01
+  2: h 93.06, r -0.15, u 0.43
+  3: air shares 0.055 0.027
+  4: load 96.9; spare 20 %: 83.3 to 85.6
+  6: ratio 4.17, 0.0463 mol/s = 3.7 Nm3/h; per K 0.081 bar, 1.9 K
+  7: y_w 3.89e-03, 6.6 mm/h, 0.12 m in 18 h
+  8: exact 1.249, power 1.253
+  9: 2.34
+  10: 1.0 h; tank 6.7 m3
+derivations
+  sum of s^2 75.2, u of size 0.115
+  cosine of leak and dead zeolite 0.162,
+  expected difference of misfit 73 for size 1

@@ -1,0 +1,19 @@
+% Appendix F, lesson g: two changes, the records they reach, and the test days (forms_f.EDGES).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=33mm, minimum height=11mm}]
+  \node[blkB] (f) at (0,-14mm) {تعویض فیلتر\\روز ۱۸};
+  \node[blkB] (m) at (0,-52mm) {تنظیم دبی‌سنج\\روز ۱۷};
+  \node[blkWarn] (r9) at (-52mm,0) {خلوص\\روز ۱۴};
+  \node[blkWarn] (r8) at (-52mm,-17mm) {دبی محصول\\روز ۱۴};
+  \node[blkWarn] (r10) at (-52mm,-34mm) {انرژی ویژه\\روز ۱۴};
+  \node[blkWarn] (r7) at (-52mm,-51mm) {هشدار دبی کم\\روز ۱۲};
+  \node[blkWarn] (r5) at (-52mm,-68mm) {گواهی دبی‌سنج\\روز ۹};
+  \node[blkC, minimum width=60mm] (ok) at (-52mm,-87mm) {هویت مخزن، نشت، پاکیزگی، سنجنده،\\هشدار خلوص، پشتیبان: روزهای ۴ تا ۱۳};
+  \node[blkWarn] (r12) at (-112mm,-34mm) {آزادسازی\\روز ۱۵};
+  \foreach \n in {r9,r8,r10} \draw[flow] (f.west)--(\n.east);
+  \foreach \n in {r8,r10,r7,r5} \draw[flow, densely dashed] (m.west)--(\n.east);
+  \foreach \n in {r9,r8,r10,r7,r5} \draw[flow, draw=cInkB] (\n.west)--(r12.east);
+  \draw[flow, draw=cInkB] (ok.west)-|(r12.south);
+\end{tikzpicture}}
+\end{document}

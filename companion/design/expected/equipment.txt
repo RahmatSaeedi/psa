@@ -1,0 +1,206 @@
+Equipment, one train unless stated
+compressor_suction_flow                      510* m3/h
+compressor_motor_power                        55* kW
+compressor_rated_gauge                       7.5* bar
+compressor_stages                              1* 
+compressor_intake_drop                     0.015* bar
+compressor_air_lost                         0.03* 
+compressor_flow_tolerance                   0.05* 
+compressor_cooler_approach                    10* K
+dryer_plate                                 1200* m3/h
+filter_fine_grade                           0.01* um
+filter_coarse_grade                            1* um
+filter_oil_limit                            0.01* mg/m3
+air_receiver_volume                            6* m3
+valve_count_train                             10* 
+valve_waste_kv                                60* m3/h
+valve_silencer_kv                             80* m3/h
+line_air_bore                              0.053* m
+line_feed_bore                             0.053* m
+line_waste_bore                            0.065* m
+line_vent_bore                             0.154* m
+line_equalise_bore                         0.041* m
+line_product_bore                          0.021* m
+oxygen_buffer_volume                           1* m3
+oxygen_tank_volume                             7* m3
+oxygen_tank_count                              2* 
+oxygen_tank_volume_each                      3.5* m3
+oxygen_tank_bore                             1.2* m
+oxygen_tank_wall_heat                          5* W/(m2 K)
+first_tank_volume                              3* m3
+first_generator_size                         100* kVA
+plant_restart_time                            15* min
+oxygen_tank_start                              7* bar
+oxygen_tank_stop                               8* bar
+delivery_booster_motor                       2.2* kW
+filling_booster_flow                          15* Nm3/h
+filling_booster_stages                         4* 
+filling_booster_motor                        5.5* kW
+motor_efficiency                           0.957* 
+motor_power_factor                          0.83* 
+motor_rated_current                          100* A
+motor_start_ratio                            7.8* 
+cable_section                                 35* mm2
+cable_length                                  60* m
+generator_dip_allowed                       0.25* 
+bed_air_temperature_hot                    43.25  C
+compressor_suction_needed                    501  m3/h
+compressor_discharge_pressure                7.1  bar
+compressor_discharge_gauge                   6.2  bar
+compressor_pressure_ratio                   8.01  
+compressor_package_efficiency              0.736  
+compressor_power_duty                       45.3  kW
+compressor_power_rated                      53.8  kW
+compressor_shaft_power                      49.4  kW
+compressor_motor_limit_herat                54.2  kW
+compressor_isentropic_temperature            298  C
+compressor_two_stage_saving                0.148  
+compressor_delivery_cold                     472  Nm3/h
+compressor_heat                             45.3  kW
+compressor_idle_share                      0.265  
+compressor_vsd_saving                       2.45  kW
+compressor_condensate_wet                   6.16  kg/h
+compressor_condensate_hot                      0  kg/h
+dryer_condensate_wet                        1.47  kg/h
+dryer_condensate_hot                        3.67  kg/h
+dryer_inlet_temperature                       52  C
+dryer_flow                                   387  m3/h
+dryer_factor                               0.349  
+dryer_plate_needed                          1110  m3/h
+dryer_plate_full_flow                       1189  m3/h
+dryer_plate_room_air                        1280  m3/h
+dryer_power                                  2.1  kW
+filter_loss_new                             0.41  bar
+filter_loss_old                             0.95  bar
+filter_oil_before                          10.17  kg/year
+filter_oil_after                           0.034  kg/year
+air_receiver_volume_needed                  5.23  m3
+air_receiver_swing                          0.26  bar
+air_receiver_feed_peak                      2.03  
+air_receiver_load_cycle                      100  s
+valve_feed_kv_start                         5.26  m3/h
+valve_feed_kv_full                          7.73  m3/h
+valve_feed_kv_second                        2.47  m3/h
+valve_waste_kv_simulated                    18.6  m3/h
+valve_waste_path_kv                         40.4  m3/h
+valve_waste_time                            11.6  s
+valve_product_kv                            4.64  m3/h
+valve_purge_kv                             0.309  m3/h
+valve_equalise_kv                           6.96  m3/h
+valve_openings_once                       366698  1/year
+valve_openings_twice                      733395  1/year
+valve_openings_train                     4400372  1/year
+valve_service_years_once                    4.09  year
+valve_service_years_twice                   2.05  year
+instrument_air_flow                         0.33  Nm3/h
+line_air_velocity                            7.6  m/s
+line_air_drop                              0.025  bar
+line_feed_velocity                          16.3  m/s
+line_feed_drop                             0.057  bar
+line_equalise_velocity                      23.9  m/s
+line_equalise_drop                         0.098  bar
+line_product_velocity                        5.7  m/s
+line_product_drop                          0.011  bar
+line_product_peak_velocity                  15.4  m/s
+line_product_peak_drop                     0.072  bar
+line_product_peak_flow                       1.2  mol/s
+line_product_peak_pressure                   5.6  bar
+line_product_open_time                      18.9  s
+line_product_bore_needed                   0.015  m
+line_vent_velocity                            39  m/s
+oxygen_tank_pressure_needed                  5.4  bar
+oxygen_tank_volume_needed                   1.78  m3
+oxygen_tank_gas                             9.57  Nm3
+oxygen_tank_event_pressure                  6.59  bar
+oxygen_tank_time_peak                       17.1  min
+oxygen_tank_time_average                      23  min
+oxygen_tank_shell_length                    2.69  m
+oxygen_tank_restart_gas                     8.38  Nm3
+oxygen_tank_volume_restart                  6.13  m3
+oxygen_tank_time_cooling                    15.7  min
+oxygen_tank_time_adiabatic                  12.7  min
+oxygen_tank_refill_time                       37  min
+reserve_calls                                2.9  1/year
+grid_cut_count                               100  1/year
+first_tank_gas                               4.1  Nm3
+first_tank_time_peak                         7.3  min
+first_reserve_calls                        102.9  1/year
+oxygen_tank_starts                          1.46  1/h
+delivery_booster_ratio                      1.66  
+delivery_booster_power                      1.03  kW
+delivery_booster_temperature                 103  C
+delivery_booster_energy                     0.03  kWh/Nm3
+filling_booster_stages_needed                  4  
+filling_booster_stage_ratio                 2.15  
+filling_booster_temperature                  136  C
+filling_booster_energy                     0.133  kWh/Nm3
+filling_booster_power                       2.76  kW
+load_connected                             125.1  kW
+load_active                                 64.1  kW
+load_reactive                               43.3  kvar
+load_apparent                               77.3  kVA
+load_current                                 112  A
+load_generator_active                       60.9  kW
+load_generator_apparent                     73.5  kVA
+motor_start_current_direct                   780  A
+motor_start_current_star                     260  A
+motor_start_power_direct                     540  kVA
+motor_start_power_star                       180  kVA
+cable_drop_running                        0.0147  
+cable_drop_start                          0.0179  
+generator_limit_alternator                    74  kVA
+generator_limit_engine                        91  kVA
+generator_limit_start                        108  kVA
+generator_size                               125  kVA
+generator_size_two_trains                    200  kVA
+generator_limit_engine_two_trains            182  kVA
+generator_dip                              0.224  
+first_generator_dip                        0.265  
+generator_load_share                       0.729  
+generator_step_start                        0.39  
+generator_step_load                        0.473  
+generator_engine_factor_herat              0.836  
+generator_fuel_flow                         15.5  L/h
+room_heat                                   64.1  kW
+room_duct_flow                              2.88  m3/s
+room_air_flow                               1.07  m3/s
+room_air_for_waste_leak                     1423  Nm3/h
+room_air_for_product_leak                    956  Nm3/h
+energy_specific_full                       1.401  kWh/Nm3
+energy_specific_design_day                 1.613  kWh/Nm3
+energy_specific_first_year                 1.842  kWh/Nm3
+energy_compressor_specific                 1.199  kWh/Nm3
+energy_year_first                            308  MWh/year
+energy_year_design                           353  MWh/year
+kabul_recovery_factor                     1.0089  
+kabul_air_factor                          0.9255  
+kabul_train_product                         33.2  Nm3/h
+kabul_train_product_mean                    36.3  Nm3/h
+kabul_beds_product                          36.3  Nm3/h
+kabul_suction_needed                         537  m3/h
+kabul_power_factor                         0.956  
+kabul_compressor_power_rated                54.1  kW
+kabul_compressor_shaft_power                49.7  kW
+kabul_motor_limit                           53.3  kW
+kabul_dryer_plate_needed                     717  m3/h
+kabul_generator_limit_engine                 101  kVA
+kabul_generator_size                         125  kVA
+kabul_generator_size_two_trains              250  kVA
+kabul_generator_limit_engine_larger          106  kVA
+kabul_generator_dip                        0.224  
+kabul_generator_load_share                  0.81  
+kabul_generator_step_load                  0.523  
+kabul_engine_factor                        0.722  
+kabul_room_duct_flow                        2.99  m3/s
+generator_reactance                          0.2  
+line_product_velocity_limit                   30  m/s
+* chosen for teaching
+
+Load list, one train    input kW  cos  normal  generator
+compressor package         53.85  0.83     1        1
+refrigerated dryer          2.10  0.75     1        1
+delivery booster            1.21  0.80     1        1
+filling booster             3.18  0.82     1        0
+room fan                    1.79  0.78     1        1
+control and valves          0.50  0.95     1        1
+lights and sockets          1.50  0.95     1        1

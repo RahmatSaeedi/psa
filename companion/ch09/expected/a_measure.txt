@@ -1,0 +1,8 @@
+molar volume at 1 atm, 23 C: 24.301 cm3/mmol
+start 2.1270 atm; gas at start 8.7525 mmol; left as gas at 1 atm 6.1725 mmol
+adsorbed 2.5800 mmol on 2.0 g = 1.2900 mmol/g
+with p1 = 2.13 atm (rounded): 1.296 mmol/g
+no zeolite: pressure would be 1.418 atm
+free volume wrong by 1 cm3 at 1 atm: 0.0206 mmol/g = 1.6 % of 1.290
+free volume wrong by 1 cm3 at 5 atm: 0.1029 mmol/g = 5.4 % of 1.909
+adsorbed layer 35 cm3/mol at 5 atm: gas it displaces 0.0137 mmol/g = 0.72 %

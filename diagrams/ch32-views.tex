@@ -1,0 +1,27 @@
+% Chapter 32, lesson e: one vessel, three views, first-angle and third-angle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \draw[c1, line width=0.4pt, densely dashed] (0,8mm)--(62mm,8mm) (12mm,37mm)--(50mm,37mm);
+  \draw[c1, line width=0.4pt, densely dashed] (15mm,37mm)--(15mm,-32mm);
+\begin{scope}[shift={(0mm,0mm)}]
+    \draw[cInk,line width=1pt] (-12mm,2mm)--(-12mm,40mm) arc[start angle=180,end angle=0,x radius=12mm,y radius=6mm]--(12mm,2mm) arc[start angle=360,end angle=180,x radius=12mm,y radius=6mm];
+    \draw[cRule,line width=0.5pt,dash pattern=on 6pt off 2pt on 1pt off 2pt] (0,-8mm)--(0,50mm); \draw[cInk,line width=0.8pt, fill=white] (0,8mm) circle (2.4mm); \draw[cInk,line width=0.8pt] (12mm,35.2mm)--(15.5mm,35.2mm)--(15.5mm,38.8mm)--(12mm,38.8mm); \node[anchor=west] at (2.6mm,8mm) {$\mathrm{H2}$}; \node[anchor=south west, inner sep=1pt] at (12.5mm,39.4mm) {$\mathrm{N3}$}; \end{scope}\begin{scope}[shift={(62mm,0mm)}]
+    \draw[cInk,line width=1pt] (-12mm,2mm)--(-12mm,40mm) arc[start angle=180,end angle=0,x radius=12mm,y radius=6mm]--(12mm,2mm) arc[start angle=360,end angle=180,x radius=12mm,y radius=6mm];
+    \draw[cRule,line width=0.5pt,dash pattern=on 6pt off 2pt on 1pt off 2pt] (0,-8mm)--(0,50mm); \draw[cInk,line width=0.8pt] (12mm,5.6mm)--(16mm,5.6mm)--(16mm,10.4mm)--(12mm,10.4mm); \draw[cInk,line width=0.8pt,dash pattern=on 1.1pt off 0.9pt] (0,37mm) circle (1.8mm); \node[anchor=west] at (16mm,8mm) {$\mathrm{H2}$}; \node[anchor=west] at (2.2mm,37mm) {$\mathrm{N3}$}; \end{scope}
+  \begin{scope}[shift={(0,-32mm)}]
+    \draw[cInk,line width=1pt] (0,0) circle (12mm); \draw[cRule,line width=0.5pt,dash pattern=on 6pt off 2pt on 1pt off 2pt] (-16mm,0)--(19mm,0) (0,-18mm)--(0,15mm);
+    \draw[cInk,line width=0.8pt] (-2.4mm,-11.8mm)--(-2.4mm,-16mm)--(2.4mm,-16mm)--(2.4mm,-11.8mm) (11.9mm,-1.8mm)--(15.5mm,-1.8mm)--(15.5mm,1.8mm)--(11.9mm,1.8mm);
+    \node[anchor=west] at (2.6mm,-15.5mm) {$\mathrm{H2}\ 180^\circ$}; \node[anchor=west] at (16mm,0) {$\mathrm{N3}\ 90^\circ$}; \node[anchor=south] at (0,12.5mm) {$0^\circ$};
+  \end{scope}
+  \node[anchor=south] at (0,52mm) {نمای روبه‌رو}; \node[anchor=south] at (62mm,52mm) {نمای چپ}; \node[anchor=north] at (0,-51mm) {نمای بالا};
+  \node[note] at (40mm,2mm) {ارتفاع مشترک};
+  \begin{scope}[shift={(112mm,30mm)}]
+    \draw[cInk,line width=0.8pt] (0,0) circle (3mm) circle (5.5mm); \draw[cInk,line width=0.8pt] (-24mm,-3mm)--(-12mm,-5.5mm)--(-12mm,5.5mm)--(-24mm,3mm)--cycle; \draw[cRule,line width=0.5pt,dash pattern=on 6pt off 2pt on 1pt off 2pt] (-27mm,0)--(8mm,0) (0,-8mm)--(0,8mm);
+    \node[anchor=north] at (-9mm,-9mm) {روش فرجه اول}; \end{scope}
+  \begin{scope}[shift={(112mm,-12mm)}]
+    \draw[cInk,line width=0.8pt] (-18mm,0) circle (3mm) circle (5.5mm); \draw[cInk,line width=0.8pt] (-6mm,-3mm)--(6mm,-5.5mm)--(6mm,5.5mm)--(-6mm,3mm)--cycle; \draw[cRule,line width=0.5pt,dash pattern=on 6pt off 2pt on 1pt off 2pt] (-26mm,0)--(9mm,0) (-18mm,-8mm)--(-18mm,8mm);
+    \node[anchor=north] at (-9mm,-9mm) {روش فرجه سوم}; \end{scope}
+\end{tikzpicture}}
+\end{document}

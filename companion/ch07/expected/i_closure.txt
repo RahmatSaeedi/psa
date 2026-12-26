@@ -1,0 +1,6 @@
+ dt    lossy closure   conservative closure   (100 cells, 300 s, equilibrium)
+ 10.0     4.57 %           -1.2e-16   front at 0.467 and 0.491 m
+  5.0     3.07 %           -2.3e-16   front at 0.479 and 0.495 m
+  1.0     0.90 %            3.5e-16   front at 0.493 and 0.498 m
+  0.1     0.10 %            1.4e-14   front at 0.498 and 0.499 m
+position from the overall balance at 300 s: 0.504 m

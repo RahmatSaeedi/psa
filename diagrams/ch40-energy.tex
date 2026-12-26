@@ -1,0 +1,19 @@
+% Chapter 40, lesson e: isentropic expansion of the gas of the receiver; area = work.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=72mm, xmin=0, xmax=9, ymin=0, ymax=7.8, xtick={2,4,6,7.95}, xticklabels={2,4,6,7.95}, ytick={1.01,3,5,7},
+      yticklabels={1.01,3,5,7}, xlabel={حجم گاز (متر مکعب)}, ylabel={فشار مطلق (بار)}]
+    \addplot[draw=none, fill=c1!16] table[col sep=comma, x=v, y=p] {data/ch40-energy.csv} -- (axis cs:7.95,0) -- (axis cs:2,0) -- cycle;
+    \fill[c2!25] (axis cs:2,0) rectangle (axis cs:7.95,1.013);
+    \addplot[s1] table[col sep=comma, x=v, y=p] {data/ch40-energy.csv};
+    \draw[cRule] (axis cs:2,0)--(axis cs:2,7);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(2,7) (7.95,1.013)};
+    \node[anchor=west] at (axis cs:2.2,7.1) {آغاز: مخزن سالم};
+    \node[anchor=south, align=center] at (axis cs:7.7,1.2) {پایان: فشار هوا};
+    \node at (axis cs:3.45,1.75) {بقیه: $0.88$ مگاژول};
+    \node at (axis cs:4.6,0.5) {کار برای راندن هوا: $0.60$ مگاژول};
+    \node[anchor=west] at (axis cs:3.8,4.1) {$pV^{\gamma}$ ثابت؛ همه سطح: $1.49$ مگاژول};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,4 @@
+product of a year 175200 Nm3; contained oxygen 162936
+offer 1: electricity 43274/yr; plain sum 984116; with parts 1044116
+offer 2: electricity 38281/yr; plain sum 1074218; with parts 1110218
+plain sums, 1 - 2: -90102

@@ -1,0 +1,15 @@
+% Chapter 16, lesson c: share of the nitrogen that stays in the gas
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, width=125mm, height=68mm, xmin=0.001, xmax=10, ymin=0, ymax=1.05, ytick={0,0.25,0.5,0.75,1},
+      xlabel={حاصل‌ضرب ضریب نیروی محرک خطی در گام، $k\,\Delta t$}, ylabel={نسبت نیتروژن مانده در گاز به نیتروژن تازه‌وارد، $\varepsilon_t/G$}]
+    \addplot[s1] table[col sep=comma, x=kdt, y=clean] {data/ch16-uptake.csv};
+    \addplot[s2] table[col sep=comma, x=kdt, y=feed] {data/ch16-uptake.csv};
+    \legend{بستر تمیز، $a=0.0356$,بستر در تعادل با خوراک، $a=0.0091$}
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(0.35,0.0819)};
+    \draw[flowinfo] (axis cs:0.75,0.36)--(axis cs:0.38,0.105);
+    \node[anchor=south, align=center] at (axis cs:1.2,0.37) {مثال درس ششم: $\varepsilon_t/G=0.082$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

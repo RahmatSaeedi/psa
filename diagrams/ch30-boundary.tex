@@ -1,0 +1,28 @@
+% Chapter 30, lesson a: where the plant package ends and the pipeline begins.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \draw[boundary, draw=c1] (-14mm,-3mm) rectangle (60mm,20mm);
+  \draw[boundary, draw=c4] (-14mm,-27mm) rectangle (60mm,-7mm);
+  \draw[boundary, draw=c3] (66mm,-27mm) rectangle (140mm,20mm);
+  \node[text=c1, font=\small\bfseries] at (23mm,24mm) {بسته دستگاه اکسیژن};
+  \node[text=c3, font=\small\bfseries] at (103mm,24mm) {شبکه لوله‌کشی بیمارستان};
+  \node[blkA, minimum width=18mm] (gen) at (-3mm,8mm) {دستگاه\\اکسیژن};
+  \node[blkA, minimum width=18mm] (reg) at (22mm,8mm) {مخزن و\\تنظیم فشار};
+  \node[blkD, minimum width=20mm] (bak) at (44mm,-17mm) {منبع\\پشتیبان};
+  \node[text=c4, font=\small\bfseries, align=center] at (9mm,-17mm) {منبع پشتیبان،\\جدا از بسته دستگاه};
+  \node[circle, draw=c5, fill=c5!10, line width=0.8pt, inner sep=1.5pt] (tp) at (52mm,8mm) {\footnotesize T};
+  \node[blkC, minimum width=20mm] (main) at (84mm,8mm) {لوله اصلی\\و شیر خط};
+  \node[blkC, minimum width=20mm] (zone) at (118mm,8mm) {شیر قطع\\بخش};
+  \node[blkC, minimum width=20mm] (tu) at (118mm,-16mm) {خروجی\\دیواری};
+  \draw[flow] (gen)--(reg); \draw[flow] (reg)--(tp);
+  \draw[fill=white, line width=0.7pt] (37mm,10mm)--(37mm,6mm)--(43mm,10mm)--(43mm,6mm)--cycle;
+  \node[note, anchor=south, align=center] at (40mm,10.3mm) {شیر\\قفل‌شدنی}; \draw[flow] (tp)--(main);
+  \draw[flow] (main)--(zone); \draw[flow] (zone)--(tu);
+  \draw[flow] (bak.east) -| (72mm,8mm);
+  \draw[c5, line width=1pt] (63mm,14mm)--(63mm,2mm);
+  \draw[c5, line width=0.6pt] (63mm,2mm)--(63mm,-32mm);
+  \node[note, text=c5, anchor=north] at (63mm,-32.5mm) {نقطه تحویل: فشار، جریان، خلوص و سیگنال‌ها};
+  \node[note, anchor=north] at (50mm,4mm) {نقطه آزمون};
+\end{tikzpicture}}
+\end{document}

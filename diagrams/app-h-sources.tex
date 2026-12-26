@@ -1,0 +1,16 @@
+% Appendix H, lesson c: the question decides which kind of source is asked first.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=43mm, minimum height=11mm}]
+  \node[note, text=cInk] at (62mm,11mm) {پرسش};
+  \node[note, text=cInk] at (0,11mm) {منبعی که نخست به آن رجوع می‌کنیم};
+  \foreach \i/\q/\s/\st in {0/{این ماده یا گاز چه رفتاری دارد؟}/{داده ارزیابی‌شده\\یا مقاله اندازه‌گیری}/blkA,
+     1/{چه چیزی الزامی است؟}/{قانون، استاندارد\\و قرارداد}/blkD,
+     2/{این دستگاه چه تحویل می‌دهد؟}/{آزمون پذیرش\\همان دستگاه}/blkC,
+     3/{این بیمارستان چقدر اکسیژن لازم دارد؟}/{سنجش و سابقه\\همان بیمارستان}/blkC,
+     4/{رابطه از کجا آمده است؟}/{کتاب درسی\\و خود اشتقاق}/blkB}{
+    \node[blk, minimum width=52mm] (q\i) at (62mm,-15*\i mm) {\q};
+    \node[\st, minimum width=43mm] (s\i) at (0,-15*\i mm) {\s};
+    \draw[flow] (q\i)--(s\i);}
+\end{tikzpicture}}
+\end{document}

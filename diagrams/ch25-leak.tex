@@ -1,0 +1,16 @@
+% Chapter 25, lesson g: recovery against the leakage of one closed valve (simulator).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=72mm, xmin=0, xmax=2.7, ymin=40, ymax=64,
+      xtick={0,0.5,1,1.5,2}, ytick={40,45,50,55,60},
+      xlabel={نشت، درصد $K_v$ همان شیر}, ylabel={بازیابی اکسیژن (درصد)}]
+    \addplot[s2, mark=*, mark size=2pt, mark options={solid}] table[col sep=comma, x=share, y=recovery] {data/ch25-leak-waste.csv};
+    \addplot[s1, mark=square*, mark size=2pt, mark options={solid}] table[col sep=comma, x=share, y=recovery] {data/ch25-leak-feed.csv};
+    \addplot[s3, mark=triangle*, mark size=2.6pt, mark options={solid}] table[col sep=comma, x=share, y=recovery] {data/ch25-leak-equal.csv};
+    \node[anchor=west] at (axis cs:2.05,62.2) {هم‌فشارسازی};
+    \node[anchor=west] at (axis cs:2.05,59.3) {خوراک};
+    \node[anchor=west] at (axis cs:2.05,50.4) {تخلیه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

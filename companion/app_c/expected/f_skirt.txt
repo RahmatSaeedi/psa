@@ -1,0 +1,8 @@
+steel 371.7, full 761.3, test 852.3 kg, W 7.466 kN, centre 1340 mm
+period 0.0146 s, uplift above a_s = 0.131
+a_s 0.15: a_s h_c 201 mm, M 1.50 kN m, bolt 0.14 kN
+a_s 0.62: a_s h_c 831 mm, M 6.20 kN m, bolt 3.50 kN
+a_s 1.13: a_s h_c 1514 mm, M 11.30 kN m, bolt 7.14 kN
+limit with the whole ring pressing 153 mm
+wind: H 1.57 kN, M 2.00 kN m, empty bolt 0.97 kN
+skirt at 0.62 g: I/I0 0.700, axial 0.65, pressed side 5.70 MPa

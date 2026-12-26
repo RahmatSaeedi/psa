@@ -1,0 +1,19 @@
+% Chapter 23: lesson a: demands of the project against one and two lines
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, ybar, bar width=12mm, xmin=0.4, xmax=4.6, ymin=0, ymax=80,
+      xtick={1,2,3,4}, xticklabels={میانگین روز مبنا, تقاضای مبنا, رویداد کوتاه, همه‌گیری}, xticklabel style={font=\small, text=cInk},
+      ytick={0,20,40,60,80}, ylabel={جریان ($\mathrm{Nm^3/h}$)}]
+    \addplot[draw=c1, fill=c1!25] coordinates {(1,24.98) (2,33.54) (3,44.72) (4,58.45)};
+    \draw[s2] (axis cs:0.4,35) -- (axis cs:4.6,35);
+    \draw[s3] (axis cs:0.4,70) -- (axis cs:4.6,70);
+    \node[anchor=south west] at (axis cs:0.42,34.4) {یک خط: $35$};
+    \node[anchor=south west] at (axis cs:0.42,68.6) {دو خط: $70$};
+    \node[anchor=south] at (axis cs:1,17) {$25.0$};
+    \node[anchor=south] at (axis cs:2,24) {$33.5$};
+    \node[anchor=south] at (axis cs:3,45) {$44.7$};
+    \node[anchor=south] at (axis cs:4,58.7) {$58.5$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

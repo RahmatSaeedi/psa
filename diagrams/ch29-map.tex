@@ -1,0 +1,21 @@
+% Chapter 29: map
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=29mm, minimum height=13mm}}
+  \node[blk,b]  (a) at (132mm,0) {توان پلاک و\\فهرست بار};
+  \node[blk,b]  (b) at (99mm,0)  {ضریب توان};
+  \node[blk,b]  (c) at (66mm,0)  {سه‌فاز};
+  \node[blkA,b] (d) at (33mm,0)  {کابل برق و\\افت ولتاژ};
+  \node[blkA,b] (e) at (0,0)     {راه‌اندازی};
+  \node[blkB,b] (f) at (0,-24mm)    {ارتفاع و\\خنک‌کاری};
+  \node[blkB,b] (g) at (33mm,-24mm) {مولد دیزلی};
+  \node[blkC,b] (h) at (66mm,-24mm) {قطع برق و\\کیفیت برق};
+  \node[blkC,b] (i) at (99mm,-24mm) {اتصال زمین};
+  \node[blkD,b] (j) at (132mm,-24mm) {گرما و تهویه};
+  \node[blkD,b] (k) at (132mm,-48mm) {صدا};
+  \node[blkB,b] (l) at (99mm,-48mm) {خط هرات در\\شهر کابل};
+  \node[blk,b]  (m) at (66mm,-48mm) {دو برگه:\\محل و بار};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i,i/j,j/k,k/l,l/m} \draw[flow] (\x)--(\y);
+\end{tikzpicture}}
+\end{document}

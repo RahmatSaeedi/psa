@@ -1,0 +1,20 @@
+% Chapter 21: lesson f: how a standard becomes binding
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=36mm, minimum height=13mm}]
+  \node[blkA] (law) at (0,0) {قانون\\مجلس};
+  \node[blkA] (reg) at (0,-24mm) {مقررات فنی\\مرجع دولتی};
+  \node[blkC] (con) at (56mm,-24mm) {قرارداد\\خریدار و سازنده};
+  \node[blkB] (std) at (28mm,-50mm) {استاندارد\\با ویرایش معلوم};
+  \node[blkD] (gui) at (92mm,-50mm) {رهنمود\\سازمان‌ها};
+  \node[blk] (per) at (-50mm,-24mm) {مجوز\\برای همین واحد};
+  \node[blk] (pol) at (92mm,0) {سیاست داخلی\\بیمارستان};
+  \draw[flow] (law)--(reg) node[midway,right=1mm] {اختیار می‌دهد};
+  \draw[flow] (reg)--(std) node[midway,left=2.5mm] {ارجاع}; \draw[flow] (con)--(std) node[midway,right=2.5mm] {ارجاع};
+  \draw[flow] (law.east) -| (std.north) node[pos=0.5,above right] {مرجع قانونی اجباری می‌کند};
+  \draw[flow] (law.west) -| (per.north); \draw[flow] (reg)--(per);
+  \draw[flowinfo] (gui)--(std); \draw[flowinfo] (gui)--(con.south east); \draw[flowinfo] (pol)--(con.north east);
+  \node[note, anchor=west] at (-68mm,-46mm) {خط پر: اعتبار حقوقی می‌دهد};
+  \node[note, anchor=west] at (-68mm,-52mm) {خط‌چین: پیشنهاد می‌دهد};
+\end{tikzpicture}}
+\end{document}

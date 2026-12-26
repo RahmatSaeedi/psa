@@ -1,0 +1,21 @@
+x50 0.0305; x90 0.1830; from the first term 0.1829
+x 0.001: exact 0.1040 early 0.1040 first term 0.3980
+x 0.01: exact 0.3085 early 0.3085 first term 0.4492
+x 0.02: exact 0.4187 early 0.4187 first term 0.5010
+x 0.05: exact 0.6069 early 0.6069 first term 0.6289
+x 0.1: exact 0.7705 early 0.7705 first term 0.7734
+x 0.15: exact 0.8613 early 0.8611 first term 0.8617
+x 0.2: exact 0.9155 early 0.9139 first term 0.9156
+x 0.3: exact 0.9685 early 0.9541 first term 0.9685
+d 0.5 mm: t50 0.034 t90 0.205 s
+d 1.0 mm: t50 0.137 t90 0.822 s
+d 2.0 mm: t50 0.549 t90 3.288 s
+d 0.5 mm, 0.3 s: 0.956
+d 0.5 mm, 3 s: 1.000
+d 0.5 mm, 30 s: 1.000
+d 1.0 mm, 0.3 s: 0.674
+d 1.0 mm, 3 s: 0.999
+d 1.0 mm, 30 s: 1.000
+d 2.0 mm, 0.3 s: 0.387
+d 2.0 mm, 3 s: 0.883
+d 2.0 mm, 30 s: 1.000

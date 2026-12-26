@@ -1,0 +1,40 @@
+% Chapter 5, lesson a: work on a gas behind a moving piston.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % before
+  \begin{scope}[xshift=78mm]
+    \fill[c1!7] (0,0) rectangle (42mm,20mm);
+    \draw[cInk, line width=1.1pt] (52mm,20mm)--(0,20mm)--(0,0)--(52mm,0);
+    \draw[fill=cFill, draw=cInk, line width=0.8pt] (42mm,0.4mm) rectangle (46mm,19.6mm);
+    \draw[cInk, line width=2pt] (46mm,10mm)--(56mm,10mm);
+    \foreach \x/\y in {5/5,12/14,19/7,26/15,33/4,36/12,9/10,24/3,16/17,30/9}
+      \fill[c1] (\x mm,\y mm) circle (0.9mm);
+    \node[note, anchor=north] at (24mm,-2mm) {حجم بزرگ، دمای کم};
+  \end{scope}
+  \draw[flow] (74mm,10mm)--(62mm,10mm);
+  % after
+  \begin{scope}
+    \fill[c2!10] (0,0) rectangle (20mm,20mm);
+    \draw[cInk, line width=1.1pt] (52mm,20mm)--(0,20mm)--(0,0)--(52mm,0);
+    \draw[fill=cFill, draw=cInk, line width=0.8pt] (20mm,0.4mm) rectangle (24mm,19.6mm);
+    \draw[cInk, line width=2pt] (24mm,10mm)--(44mm,10mm);
+    \draw[flow, c5, line width=1.2pt] (58mm,10mm)--(45mm,10mm);
+    \node[anchor=south, text=cInk] at (51mm,11mm) {$F$};
+    \foreach \x/\y in {3/5,7/14,10/7,15/16,17/4,12/12,5/10,14/3,8/17,17.5/9}
+      \fill[c2] (\x mm,\y mm) circle (0.9mm);
+    \node[note, anchor=north] at (22mm,-2mm) {حجم کوچک، دمای زیاد};
+  \end{scope}
+  % one collision
+  \begin{scope}[xshift=26mm, yshift=-38mm]
+    \draw[fill=cFill, draw=cInk, line width=0.8pt] (50mm,-3mm) rectangle (54mm,17mm);
+    \draw[flow, c5, line width=1.2pt] (62mm,7mm)--(55mm,7mm);
+    \node[anchor=west] at (62mm,7mm) {پیستون با سرعت $v_p$};
+    \draw[flow, c1] (20mm,12mm)--(48mm,12mm);
+    \draw[flow, c2] (48mm,2mm)--(4mm,2mm);
+    \fill[c1] (20mm,12mm) circle (0.9mm); \fill[c2] (48mm,2mm) circle (0.9mm);
+    \node[anchor=east] at (18mm,12mm) {پیش از برخورد: $v$};
+    \node[anchor=east] at (2mm,2mm) {پس از برخورد: $v+2v_p$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

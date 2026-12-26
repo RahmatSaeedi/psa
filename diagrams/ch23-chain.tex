@@ -1,0 +1,20 @@
+% Chapter 23: lesson c: series blocks of a line, two lines and the shared parts
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\footnotesize, blk/.append style={minimum width=21mm, minimum height=12mm}]
+  \node[blkD] (g) at (134mm,0) {شبکه برق\\و مولد};
+  \foreach \y/\k in {11/1,-11/2}{
+    \node[blkA] (a\k) at (104mm,\y mm) {کمپرسور\\و خنک‌کن};
+    \node[blkA] (b\k) at (79mm,\y mm) {خشک‌کن\\و فیلترها};
+    \node[blkA] (c\k) at (54mm,\y mm) {شیرهای چرخه\\و کنترل};
+    \node[blkA] (d\k) at (29mm,\y mm) {بسترهای\\زئولیت};
+    \draw[flow] (a\k)--(b\k); \draw[flow] (b\k)--(c\k); \draw[flow] (c\k)--(d\k);}
+  \node[blkD] (m) at (0,0) {مخزن، پایش\\خلوص، لوله\\خروجی};
+  \node[blkB] (p) at (0,-31mm) {منبع پشتیبان};
+  \node[blkC] (h) at (-32mm,0) {شبکه\\بیمارستان};
+  \draw[flow] (g.west)--++(-5mm,0) |- (a1.east); \draw[flow] (g.west)--++(-5mm,0) |- (a2.east);
+  \draw[flow] (d1.west)--++(-4mm,0) |- (m.east); \draw[flow] (d2.west)--++(-4mm,0) |- (m.east);
+  \draw[flow] (m)--(h); \draw[flow] (p.west) -| (h.south);
+  \node[anchor=south, font=\small] at (66.5mm,18mm) {خط تولید ۱}; \node[anchor=north, font=\small] at (66.5mm,-18mm) {خط تولید ۲};
+\end{tikzpicture}}
+\end{document}

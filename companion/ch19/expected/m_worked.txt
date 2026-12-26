@@ -1,0 +1,20 @@
+example 1: small clinic
+  30000 Nm3/yr, 150 kg, 0.12 USD, 6 USD/kg: 8.52
+example 2: bead of 2.5 mm, 1.5 m
+  final speed 8.53, speed 4.92 m/s, mass 8.47 mg, K 9.428e+07, F 10.84 N
+  mean 25 N, m 3: broken 5.63 %; F0 28.0 N
+  mean 12 N, m 3: broken 40.8 %
+example 3: drum 2.1 kg heavier, 0.6 % water before
+  water 1.56 % more, 2.12 % now
+  capacity as dry: before 121.8 kg, now 97.3 kg: loss 20 %
+  one of 7 drums, spread over the plant: 2.9 %
+exercise 1: loss 0.186 effective 0.488; loss 0.398 effective 0.452
+  mass Q/P 1.08, air 1.35
+exercise 2: 0.05 USD, 5 yr: S 1.681, 3.05
+exercise 3: loss at 1.6 mm 11.2 %; at 15 s 24.7 %; d 1.08 mm
+exercise 4: no wall 15475 Pa, wall 8328 Pa, bead 0.0531 and 0.0286 N
+exercise 5: 1.093
+exercise 6: w 2.02 %, dry 490, as dry 362 kg
+exercise 7: slope 0.46: capacity lost 17.4 %, 8.7 % a year, life 4.17
+exercise 7: slope 1.63: capacity lost 4.9 %, 2.5 % a year, life 4.17
+exercise 8: beads 138.3

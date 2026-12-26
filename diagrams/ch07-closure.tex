@@ -1,0 +1,15 @@
+% Chapter 7, lesson j: concentration after 300 s, chain rule against the change of loading; step 5 s.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=68mm, xmin=0.2, xmax=0.8, ymin=0, ymax=1.05, xtick={0.2,0.3,0.4,0.5,0.6,0.7,0.8}, ytick={0,0.25,0.5,0.75,1},
+      xlabel={فاصله از ورودی (متر)}, ylabel={غلظت تقسیم بر غلظت ورودی}]
+    \addplot[s2, restrict x to domain=0.2:0.8] table[col sep=comma, x=z, y=l] {data/ch07-closure.csv};
+    \addplot[s1, restrict x to domain=0.2:0.8] table[col sep=comma, x=z, y=c] {data/ch07-closure.csv};
+    \draw[cRule] (axis cs:0.479,0.5)--(axis cs:0.42,0.36);
+    \node[anchor=north east] at (axis cs:0.44,0.36) {قاعده زنجیره‌ای};
+    \draw[cRule] (axis cs:0.495,0.5)--(axis cs:0.56,0.62);
+    \node[anchor=west] at (axis cs:0.56,0.64) {تغییر بارگذاری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,8 @@
+line volume 0.1257 L; delay at 5 bar 82.9 s, at 91 kPa 15.1 s
+ln 10 = 2.3026; t90 of 5 s: 11.5 s; totals 94 and 27 s
+leak 1 % of ambient air: 91.29 %; 2 %: 90.58
+leak of 5 mL/min at 495 mL/min: 91.29; at 995 mL/min: 91.64
+tank 2 m3 at 5 bar, 25 C: 9.042 Nm3; 20 Nm3/h: tau = 27.13 min
+feed falls 92 to 80: tank at 90 after 4.95 min; at 85 after 23.7 min
+cycle 60 s: amplitude ratio 0.00587 tank; analyser 5 s 0.886
+cycle 30 s: amplitude ratio 0.00293 tank; analyser 5 s 0.691

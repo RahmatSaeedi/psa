@@ -1,0 +1,11 @@
+offer: P1^2 - P2^2 = 10.31 bar2; set point for 3.7 at the bed 4.71 bar gauge
+ratio of losses 1/0.87 = 1.15; bore 33.3 mm
+log term 0.23 against 154
+split of 700, sides 150 and 110 m, f constant: 323
+after one volume change 0.59; reading 0.75 after 1.64
+oxygen 93 / nitrogen molar mass 1.15; test 450 kPa, 0.5 K: 0.92 kPa
+example 2: root by proportion 275.8; normal 4.57e+06, cut 2.82e+07
+ex 7: alarm 3.91 bar; ex 5: 5.4 times
+after the second source at full flow: 3.72 bar at the bed
+exact share of time above the level of the two wards: 1.8 %
+ex 4: Re 2.06e+04, f 0.0259

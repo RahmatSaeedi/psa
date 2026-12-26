@@ -1,0 +1,4 @@
+78 dB at 1 m: LW 86.0; two alike 89.0
+at 20 m 52.0, 40 m 46.0; 40 dB at 79 m; behind 20 dB wall 7.9 m
+room A 5.8 m2: 84.4 dB; with 100 m2 of alpha .6: A 62.8, 74.0 dB
+ABB guide: 80 dB at 1 m -> 3 m: 70.5

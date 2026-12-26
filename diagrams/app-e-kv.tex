@@ -1,0 +1,13 @@
+% Appendix E: needed Kv against the inlet pressure
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=1, xmax=8.4, ymin=0, ymax=40, xtick={1,2,3,4,5,6,7,8}, xlabel={فشار مطلق پیش از شیر (بار)}, ylabel={کمترین $K_v$ لازم}]
+    \addplot[s1] table[col sep=comma, x=p, y=feed] {data/app-e-kv.csv};
+    \addplot[s2] table[col sep=comma, x=p, y=vent] {data/app-e-kv.csv};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(7.9,13.6) (1.25,29.5)};
+    \node[anchor=south] at (axis cs:7.5,15) {شیر خوراک: $13.6$}; \draw[cInk, thin] (axis cs:1.25,28.4) -- (axis cs:1.25,21.5); \node[anchor=west] at (axis cs:1.05,19.5) {شیر تخلیه: $29.5$};
+    \node[note, anchor=west] at (axis cs:2.6,24.5) {دبی خوراک}; \node[note, anchor=north] at (axis cs:3.1,16.4) {دبی پسماند};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

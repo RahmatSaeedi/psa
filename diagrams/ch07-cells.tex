@@ -1,0 +1,17 @@
+% Chapter 7, lesson f: cells, faces and the upwind rule.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\f/\t in {0/60/{c_{i-1}},36/34/{c_i},72/12/{c_{i+1}}}{
+    \fill[c1!\f] (\x mm,0) rectangle (\x mm+36mm,22mm);
+    \draw[cInkB, line width=0.8pt] (\x mm,0) rectangle (\x mm+36mm,22mm);
+    \fill[cInk] (\x mm+18mm,9mm) circle (0.8mm);
+    \node[anchor=south] at (\x mm+18mm,10mm) {$\t$};}
+  \draw[flow, draw=c2, line width=1.2pt] (28mm,4.5mm)--(44mm,4.5mm);
+  \draw[flow, draw=c2, line width=1.2pt] (64mm,4.5mm)--(80mm,4.5mm);
+  \node[anchor=north, align=center] at (36mm,-1.5mm) {وجه $i-\tfrac12$\\شار $v\,c_{i-1}$};
+  \node[anchor=north, align=center] at (72mm,-1.5mm) {وجه $i+\tfrac12$\\شار $v\,c_i$};
+  \draw[dimline] (36mm,25mm)--(72mm,25mm); \node[anchor=south] at (54mm,25mm) {$\Delta z$};
+  \draw[flow] (-22mm,11mm)--(-2mm,11mm); \node[anchor=south] at (-12mm,11.5mm) {جهت جریان};
+\end{tikzpicture}}
+\end{document}

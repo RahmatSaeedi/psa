@@ -1,0 +1,17 @@
+% Chapter 1, lesson f: how long each store lasts at 270 L/min; logarithmic time axis (positions = 24 log10(t/1 s)).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % x = 24 mm per decade from 1 s: 6.6 s -> 19.7; 25.2 min -> 76.3; 4.9 h (17770 s) -> 102.0
+  \foreach \x/\t in {0/{۱ ثانیه},24/{۱۰ ثانیه},42.7/{۱ دقیقه},66.7/{۱۰ دقیقه},85.4/{۱ ساعت},109.4/{۱۰ ساعت}}{
+    \draw[cGridline, line width=0.5pt] (\x mm,0)--(\x mm,43mm);
+    \node[note, anchor=north] at (\x mm,-1mm) {\t};}
+  \draw[cRule, line width=0.6pt] (0,0)--(112mm,0);
+  \fill[c5!70] (0,32mm) rectangle (19.7mm,39mm);
+  \node[anchor=west] at (21mm,35.5mm) {گاز درون لوله‌ها: ۷ ثانیه};
+  \fill[c1!70] (0,19mm) rectangle (76.3mm,26mm);
+  \node[anchor=west] at (77.5mm,22.5mm) {مخزن محصول: ۲۵ دقیقه};
+  \fill[c3!70] (0,6mm) rectangle (102mm,13mm);
+  \node[anchor=west] at (103.5mm,9.5mm) {۱۲ سیلندر: ۴٫۹ ساعت};
+\end{tikzpicture}}
+\end{document}

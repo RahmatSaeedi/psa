@@ -1,0 +1,18 @@
+% Chapter 3, lesson d: oxygen in a 50 m3 room with a leak of 5 m3/h, two ventilation flows.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=250, ymin=20, ymax=34,
+      xtick={0,60,120,180,240}, ytick={21,24,27,30,33},
+      xlabel={زمان از آغاز نشت (دقیقه)}, ylabel={درصد اکسیژن در اتاق}]
+    \addplot[s2] table[col sep=comma, x=t, y=low] {data/ch03-room.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=high] {data/ch03-room.csv};
+    \draw[sLimit] (axis cs:0,23.5)--(axis cs:250,23.5);
+    \node[anchor=south east] at (axis cs:250,23.5) {حد هشدار: $23.5$ درصد};
+    \node[anchor=north west, align=center] at (axis cs:105,27.6) {تهویه $25\ \mathrm{m^3/h}$};
+    \node[anchor=north east, align=center] at (axis cs:250,21.9) {تهویه $300\ \mathrm{m^3/h}$};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(23.9,23.5)};
+    \node[anchor=north west] at (axis cs:25,23.5) {$24$ دقیقه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

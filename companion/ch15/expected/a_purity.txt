@@ -1,0 +1,7 @@
+CN = 44.6150 mol/Nm3; molar volume 22.414 L; Ar/O2 in air 0.04459
+ceiling 0.9573; N2 per (O2+Ar) in air 3.5685
+product: 20 s at 1.2 mol/s 95 %, 10 s at 0.4 mol/s 83 %: moles 24 and 4
+  oxygen 22.80 + 3.32; flow mean 0.9329; time mean 0.9100
+93 % oxygen: argon 0.0415, nitrogen 0.0285
+  100 minus N2 reads 0.9715; reading 0.94 means O2 0.8999
+  2 % water: wet reading 0.9114

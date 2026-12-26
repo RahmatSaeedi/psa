@@ -1,0 +1,16 @@
+% Chapter 45: beds. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xbar, width=112mm, height=62mm, xmin=0, xmax=125, ymin=.4, ymax=3.6,
+      ytick={1,2,3}, yticklabels={{بیمارستان دوم\\(۲۰ تخت مراقبت ویژه)},{بیمارستان ما\\(۱۰ تخت مراقبت ویژه)},{قاعده فروشنده\\(تعداد تخت)}},
+      yticklabel style={align=right, text=cInk}, xmajorgrids=true, ymajorgrids=false, bar width=9mm,
+      xlabel={تقاضای مبنا (\mbox{$\mathrm{Nm^3/h}$})}]
+    \addplot[draw=c2, fill=c2!30, bar shift=0pt] coordinates {(111.8,3)};
+    \addplot[draw=c1, fill=c1!30, bar shift=0pt] coordinates {(33.54,2) (43.00,1)};
+    \node[anchor=west] at (axis cs:112.5,3) {112};
+    \node[anchor=west] at (axis cs:34.5,2) {33.5};
+    \node[anchor=west] at (axis cs:44,1) {43.0};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

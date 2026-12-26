@@ -1,0 +1,27 @@
+% Chapter 36, lesson b: the pulse travels through the wall twice; paint adds a slower layer.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}
+    \fill[c1!14] (0,0) rectangle (46mm,24mm); \draw[cInkB, line width=0.8pt] (0,0) rectangle (46mm,24mm);
+    \draw[fill=cFill, draw=cInkB, line width=0.6pt] (15mm,24mm) rectangle (31mm,33mm);
+    \node[align=center, font=\scriptsize] at (23mm,28.5mm) {کاوشگر\\فراصوتی};
+    \draw[flow, draw=c2] (20mm,24mm)--(20mm,0.6mm); \draw[flow, draw=c1] (26mm,0.6mm)--(26mm,23.4mm);
+    \draw[dimline] (41mm,0)--(41mm,24mm) node[midway, left] {$t_w$};
+    \node at (9mm,12mm) {فولاد};
+    \node[anchor=north, align=center] at (23mm,-2mm) {زمان رفت و برگشت:\\ $\tau=2t_w/v_s$};
+    \node[anchor=south, font=\small\bfseries] at (23mm,36mm) {سطح تمیز};
+  \end{scope}
+  \begin{scope}[shift={(66mm,0)}]
+    \fill[c1!14] (0,0) rectangle (46mm,24mm); \draw[cInkB, line width=0.8pt] (0,0) rectangle (46mm,24mm);
+    \fill[c2!35] (0,24mm) rectangle (46mm,28mm); \draw[cInkB, line width=0.6pt] (0,24mm) rectangle (46mm,28mm);
+    \draw[fill=cFill, draw=cInkB, line width=0.6pt] (15mm,28mm) rectangle (31mm,37mm);
+    \node[align=center, font=\scriptsize] at (23mm,32.5mm) {کاوشگر\\فراصوتی};
+    \draw[flow, draw=c2] (20mm,28mm)--(20mm,0.6mm); \draw[flow, draw=c1] (26mm,0.6mm)--(26mm,27.4mm);
+    \node at (9mm,12mm) {فولاد};
+    \draw[cInkB, line width=0.4pt] (44mm,26mm)--(50mm,26mm) node[anchor=west, align=right] {رنگ به ضخامت $t_{\text{coat}}$};
+    \node[anchor=north, align=center] at (23mm,-2mm) {زمان بیشتر:\\ $\tau=2t_w/v_s+2t_{\text{coat}}/v_c$};
+    \node[anchor=south, font=\small\bfseries] at (23mm,40mm) {سطح رنگ‌شده};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

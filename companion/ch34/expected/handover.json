@@ -1,0 +1,26 @@
+{
+  "example_bed_sink": {
+    "value": 0.1,
+    "unit": "m",
+    "note": "sink of the badly filled example bed, 700 to 750 kg",
+    "tag": "computed",
+    "source": "companion/ch34/assembly.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_bed_density": {
+    "value": 636.61977,
+    "unit": "kg/m3",
+    "note": "bulk density of the well filled example bed",
+    "tag": "computed",
+    "source": "companion/ch34/assembly.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_seal_pressure": {
+    "value": 3.25659,
+    "unit": "bar",
+    "note": "absolute nitrogen pressure at 25 C that keeps 1.1 bar at the cold design temperature of Herat, example vessel with bed",
+    "tag": "computed",
+    "source": "companion/ch34/assembly.py",
+    "retrieved": "2026-12-25"
+  }
+}

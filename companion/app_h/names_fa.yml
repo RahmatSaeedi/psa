@@ -1,0 +1,1116 @@
+# Persian names for the printed tables of appendix H. Values are never typed here: they come from
+# data/constants.yml, companion/design/ and outline/ledger.yml. A new key without a name is printed in
+# English in the last group; tables_h.py lists it. After adding names: python companion/app_h/tables_h.py
+constants:
+  ثابت‌های بنیادی و تبدیل یکاها:
+    gas_constant: ثابت گازها (دقیق، از تعریف SI)
+    avogadro_constant: عدد آووگادرو (دقیق)
+    bohr_magneton: مگنتون بور
+    vacuum_permeability: تراوایی مغناطیسی خلأ
+    unit_atm: یک اتمسفر استاندارد (دقیق)
+    unit_psi: یک پوند-نیرو بر اینچ مربع
+    unit_mmhg: یک میلی‌متر جیوه
+    unit_cmh2o: یک سانتی‌متر آب (دقیق)
+    unit_cubic_foot: یک فوت مکعب
+    unit_pound: یک پوند
+    unit_btu: یک واحد گرمایی بریتانیایی
+    unit_horsepower: یک اسب بخار مکانیکی
+  هوا و جو استاندارد:
+    air_nitrogen: کسر مولی نیتروژن در هوای خشک
+    air_oxygen: کسر مولی اکسیژن در هوای خشک
+    air_argon: کسر مولی آرگون در هوای خشک
+    air_carbon_dioxide_2025: میانگین سالانه دی‌اکسید کربن، مونالوا، ۲۰۲۵
+    standard_sea_level_pressure: فشار سطح دریا در جو استاندارد
+    standard_sea_level_temperature: دمای سطح دریا در جو استاندارد
+    standard_lapse_rate: کاهش دما با ارتفاع، ۰ تا ۱۱ کیلومتر
+    standard_gravity: شتاب گرانش در جو استاندارد
+    elevation_herat: ارتفاع هرات، گردشده
+    elevation_kabul: ارتفاع کابل، گردشده
+    molar_mass_dry_air: جرم مولی هوای خشک، از جمع اجزا
+    air_molar_mass: جرم مولی هوای خشک، عدد چاپ‌شده منبع
+    air_heat_capacity_ratio: نسبت ظرفیت‌های گرمایی هوا
+    sutherland_beta: ضریب رابطه گران‌روی هوا
+    sutherland_temperature: ثابت دمایی رابطه گران‌روی هوا
+    air_viscosity_sutherland_beta: ضریب رابطه گران‌روی هوا (نام دوم)
+    air_viscosity_sutherland_s: ثابت دمایی رابطه گران‌روی هوا (نام دوم)
+    air_collision_diameter: قطر برخورد مولکول میانگین هوا
+    air_conductivity_a: ضریب نخست رابطه رسانندگی گرمایی هوا
+    air_conductivity_b: ضریب دوم رابطه رسانندگی گرمایی هوا
+  گازها و آب:
+    molar_mass_nitrogen: جرم مولی نیتروژن
+    molar_mass_oxygen: جرم مولی اکسیژن
+    oxygen_molar_mass: جرم مولی اکسیژن، گردشده در پایگاه داده
+    molar_mass_argon: جرم مولی آرگون
+    molar_mass_water: جرم مولی آب
+    cp_nitrogen_298: ظرفیت گرمایی مولی نیتروژن، فشار ثابت، ۲۵ درجه
+    cp_oxygen_298: ظرفیت گرمایی مولی اکسیژن، فشار ثابت، ۲۵ درجه
+    cp_argon_298: ظرفیت گرمایی مولی آرگون، فشار ثابت، ۲۵ درجه
+    cp_water_vapour_298: ظرفیت گرمایی مولی بخار آب، فشار ثابت، ۲۵ درجه
+    water_saturation_pressure_25c: فشار اشباع آب، ۲۵ درجه
+    water_saturation_pressure_35c: فشار اشباع آب، ۳۵ درجه
+    water_condensation_heat_25C: گرمای میعان آب، ۲۵ درجه
+    water_compressibility: تراکم‌پذیری آب
+    oxygen_critical_temperature: دمای بحرانی اکسیژن
+    oxygen_critical_pressure: فشار بحرانی اکسیژن
+    oxygen_molar_density_150bar_20c: چگالی مولی اکسیژن، ۱۵۰ بار مطلق، ۲۰ درجه
+    oxygen_molar_density_10bar_20c: چگالی مولی اکسیژن، ۱۰ بار مطلق، ۲۰ درجه
+    lox_density_boiling: چگالی اکسیژن مایع در نقطه جوش، ۱ اتمسفر
+    lox_latent_heat: گرمای تبخیر اکسیژن، ۱ اتمسفر
+    oxygen_viscosity_20c: گران‌روی اکسیژن، ۲۰ درجه
+    oxygen_conductivity_300K: رسانندگی گرمایی اکسیژن، ۳۰۰ کلوین
+    oxygen_conductivity_1000K: رسانندگی گرمایی اکسیژن، ۱۰۰۰ کلوین
+    diffusion_n2_o2_a: ضریب رابطه نفوذ مولکولی نیتروژن و اکسیژن
+    diffusion_n2_o2_s: نمای دما در همان رابطه
+  مولکول، یون و بلور:
+    quadrupole_n2: گشتاور چهارقطبی نیتروژن
+    quadrupole_o2: گشتاور چهارقطبی اکسیژن
+    quadrupole_o2_second_source: گشتاور چهارقطبی اکسیژن، منبع دوم
+    kinetic_diameter_n2: قطر جنبشی نیتروژن
+    kinetic_diameter_o2: قطر جنبشی اکسیژن
+    kinetic_diameter_ar: قطر جنبشی آرگون
+    polarizability_volume_n2: حجم قطبش‌پذیری نیتروژن
+    polarizability_volume_o2: حجم قطبش‌پذیری اکسیژن
+    polarizability_volume_ar: حجم قطبش‌پذیری آرگون
+    polarizability_anisotropy_n2: تفاوت قطبش‌پذیری نیتروژن در راستای محور و عمود بر آن
+    polarizability_anisotropy_o2: تفاوت قطبش‌پذیری اکسیژن در راستای محور و عمود بر آن
+    ionization_energy_n2: انرژی یونش نیتروژن
+    ionization_energy_o2: انرژی یونش اکسیژن
+    dipole_water: گشتاور دوقطبی آب
+    water_radius: شعاع مولکول آب برای فاصله تماس
+    ionic_radius_lithium: شعاع یون لیتیم
+    ionic_radius_sodium: شعاع یون سدیم
+    ionic_radius_potassium: شعاع یون پتاسیم
+    bond_na_n2: آنتالپی پیوند نیتروژن با یون سدیم آزاد
+    bond_na_h2o: آنتالپی پیوند آب با یون سدیم آزاد؛ مقدارهای منتشرشده ۸۲ تا ۱۰۰
+    framework_oxygen_radius: شعاع اکسیژن چارچوب در تعریف قطر آزاد حلقه
+    silicon_oxygen_bond: طول پیوند سیلیسیم و اکسیژن
+    lta_cell_edge: ضلع یاخته آرمانی LTA
+    lta_sodium_dry_cell_edge: نصف ضلع یاخته واحد نوع A سدیم‌دار خشک
+    fau_cell_edge: ضلع یاخته آرمانی FAU
+    lix_cell_edge: ضلع یاخته واحد Li-X خشک
+    lilsx_n2_per_cell_dry: مولکول نیتروژن در هر یاخته واحد Li-LSX خشک، ۲۵ درجه، ۱۰۰ کیلوپاسکال
+  زئولیت و آلومینا:
+    zeolite_n2_loading_1atm: بارگذاری نیتروژن، پودر لیتیم‌دار و منیزیم‌دار، ۱ اتمسفر، ۲۳ درجه
+    zeolite_n2_working_02_12atm: ظرفیت کاری نیتروژن همان پودر، ۰٫۲ تا ۱٫۲ اتمسفر، ۲۳ درجه
+    lilsx_saturation: بارگذاری اشباع دانه‌های LiLSX
+    lilsx_n2_b0: ضریب پیش‌نمایی ثابت لانگمویر، نیتروژن، LiLSX
+    lilsx_n2_heat: گرمای جذب سطحی نیتروژن، LiLSX
+    lilsx_o2_b0: ضریب پیش‌نمایی ثابت لانگمویر، اکسیژن، LiLSX
+    lilsx_o2_heat: گرمای جذب سطحی اکسیژن، LiLSX
+    lilsx_second_heat_difference: تفاوت گرمای جذب سطحی نیتروژن و اکسیژن، Li96-X
+    lilsx_heat_capacity: ظرفیت گرمایی دانه‌های LiLSX
+    lilsx_bed_void: کسر فضای خالی بستر LiLSX
+    lilsx_bed_void_fraction: کسر فضای خالی بستر LiLSX (نام دوم)
+    lilsx_pellet_void: تخلخل دانه LiLSX
+    lilsx_pellet_void_fraction: تخلخل دانه LiLSX (نام دوم)
+    lilsx_bed_density: چگالی توده‌ای بستر LiLSX؛ منبع ۶۲۵ تا ۶۳۰
+    lilsx_pellet_density: چگالی دانه LiLSX با حفره‌ها
+    lilsx_tortuosity: پیچاپیچی حفره‌های درشت، مدل مقاله
+    lilsx_pellet_conductivity: رسانندگی گرمایی دانه LiLSX، مدل مقاله
+    lilsx_macropore_radius: شعاع میانگین حفره درشت، دانه‌های تجاری دیگر
+    lirelsx_effective_capacity: ظرفیت کاری نیتروژن LiRELSX، ۰٫۳ تا ۱ بار، ۲۵ درجه
+    lirelsx_selectivity_1000: گزینش‌پذیری LiRELSX برای هوا، ۱ بار، از گازهای خالص
+    lirelsx_selectivity_300: گزینش‌پذیری LiRELSX برای هوا، ۰٫۳ بار، از گازهای خالص
+    alumina_heat_capacity: ظرفیت گرمایی آلومینای فعال F-200
+    alumina_bulk_density: چگالی توده‌ای آلومینای فعال F-200
+    alumina_water_heat: گرمای جذب سطحی آب روی F-200
+    alumina_water_q1: هم‌دمای آب روی F-200، ضریب نخست
+    alumina_water_q2: هم‌دمای آب روی F-200، ضریب بخش مویینگی
+    alumina_water_k1: هم‌دمای آب روی F-200، ضریب نما
+    alumina_water_k2: هم‌دمای آب روی F-200، پهنای بخش مویینگی
+    zeolite5a_water_a0: هم‌دمای توت آب روی زئولیت 5A، ضریب a0
+    zeolite5a_water_b0: همان هم‌دما، ضریب b0
+    zeolite5a_water_e: همان هم‌دما، انرژی تقسیم بر R
+    zeolite5a_water_t0: همان هم‌دما، ضریب t0
+    zeolite5a_water_c: همان هم‌دما، ضریب c
+    collins_feed_temperature_f: دمای هوای خوراک، بستر اندازه‌گیری‌شده کالینز
+    collins_cold_temperature_f: کمترین دمای همان بستر
+  شبیه‌ساز چرخه (پیش‌فرض‌ها):
+    psa_pellet_density: چگالی دانه با حفره‌ها
+    psa_pellet_porosity: تخلخل دانه
+    psa_bed_porosity: کسر فضای خالی بستر
+    psa_tortuosity: پیچاپیچی حفره‌های درشت
+    psa_pellet_diameter: قطر دانه
+    psa_pore_radius: شعاع میانگین حفره درشت
+    psa_peclet: عدد پکله در سرعت زیاد
+    psa_diffusivity: ضریب نفوذ مولکولی نیتروژن در اکسیژن، ۱ اتمسفر، ۲۵ درجه
+    psa_viscosity: گران‌روی هوا، ۲۵ درجه
+    psa_bed_conductivity: رسانندگی گرمایی محوری بستر بدون جریان
+    heat_capacity_n2: ظرفیت گرمایی مولی نیتروژن (نام دوم)
+    heat_capacity_o2: ظرفیت گرمایی مولی اکسیژن (نام دوم)
+    heat_capacity_ar: ظرفیت گرمایی مولی آرگون (نام دوم)
+    psa_compressor_efficiency: بازده کمپرسور و پمپ، کار آیزنتروپیک به کار برق
+  پزشکی و کیفیت محصول:
+    airway_water_pressure: فشار جزئی بخار آب در راه‌های هوایی، ۳۷ درجه
+    respiratory_quotient: نسبت دی‌اکسید کربن تولیدشده به اکسیژن مصرف‌شده در بدن
+    alveolar_co2_pressure: فشار جزئی عادی دی‌اکسید کربن در کیسه‌های هوایی
+    haemoglobin_p50: فشار جزئی اکسیژن در نیم‌اشباع هموگلوبین
+    haemoglobin_hill_exponent: نمای معادله هیل، اشباع ۲۰ تا ۹۸ درصد
+    haemoglobin_capacity: اکسیژن پیوسته به هر گرم هموگلوبین اشباع
+    haemoglobin_molar_mass: جرم مولی هموگلوبین
+    blood_oxygen_solubility: اکسیژن حل‌شده در پلاسما
+    purity_supplied_oxygen: خلوص اکسیژن سیلندر و اکسیژن مایع
+    purity_psa_93: خلوص اسمی محصول PSA
+    oxygen93_co_limit: حد مونوکسید کربن در اکسیژن ۹۳ درصد
+    oxygen93_co2_limit: حد دی‌اکسید کربن در اکسیژن ۹۳ درصد
+    oxygen93_water_limit: حد آب در اکسیژن ۹۳ درصد
+  ایمنی و گرمای احتراق:
+    oxygen_enriched_limit: مرز محیط غنی از اکسیژن
+    oxygen_deficient_limit: مرز محیط کم‌اکسیژن
+    oxygen_alarm_high: حد بالای هشدار اکسیژن اتاق
+    oxygen_alarm_low: حد پایین هشدار اکسیژن اتاق
+    oxygen_clean_limit: آلودگی مجاز سطح در کار با اکسیژن
+    hdpe_heat_of_combustion: گرمای احتراق پلی‌اتیلن چگالی بالا
+    hdpe_oxygen_index: شاخص اکسیژن پلی‌اتیلن چگالی بالا
+    aluminium_heat_of_combustion: گرمای احتراق آلومینیم
+    iron_heat_of_combustion: گرمای احتراق آهن
+    copper_heat_of_combustion: گرمای احتراق مس
+    bond_energy_CC: انرژی پیوند C-C
+    bond_energy_CH: انرژی پیوند C-H
+    bond_energy_OH: انرژی پیوند O-H
+    bond_energy_OO_double: انرژی پیوند مولکول اکسیژن
+    bond_energy_CO_in_CO2: نصف انرژی جدا کردن اتم‌های دی‌اکسید کربن
+    noise_exposure_limit: حد مواجهه با صدا در ۸ ساعت
+    tnt_specific_energy: انرژی هر کیلوگرم TNT
+    blast_scaled_distance: فاصله مقیاس‌شده افراد در آزمون با گاز
+  اندازه‌گیری و سنجنده‌ها:
+    oxygen_molar_susceptibility: پذیرفتاری مغناطیسی مولی اکسیژن، ۲۰ درجه
+    susceptibility_o2_cgs: پذیرفتاری مغناطیسی اکسیژن، دستگاه cgs
+    susceptibility_n2_cgs: پذیرفتاری مغناطیسی نیتروژن، دستگاه cgs
+    susceptibility_ar_cgs: پذیرفتاری مغناطیسی آرگون، دستگاه cgs
+    paramagnetic_cross_argon: خواندن سنجنده پارامغناطیسی در آرگون خالص
+    galvanic_life: عمر سنجنده گالوانی، درصد اکسیژن ضرب در ساعت
+    galvanic_life_typical: عمر سنجنده گالوانی در کاربرد معمول
+    pt100_a: ضریب A مقاومت پلاتین
+    pt100_b: ضریب B مقاومت پلاتین
+    patent_o2_1: اکسیژن محصول یک تغلیظ‌کننده، ۱ لیتر در دقیقه
+    patent_ar_1: آرگون همان محصول، ۱ لیتر در دقیقه
+    patent_o2_2: اکسیژن همان محصول، ۲ لیتر در دقیقه
+    patent_ar_2: آرگون همان محصول، ۲ لیتر در دقیقه
+    patent_ar_3: آرگون همان محصول، ۳ لیتر در دقیقه
+  کمپرسور، لوله و سازه:
+    cagi_cpi75_flow: دبی اسمی کمپرسور CPI 75
+    cagi_cpi75_pressure: فشار نسبی بار کامل همان کمپرسور
+    cagi_cpi75_power: توان ورودی کل همان کمپرسور
+    cagi_cpi75_efficiency: بازده آیزنتروپیک همان کمپرسور
+    steel_pipe_roughness: زبری لوله فولادی نو
+    new_copper_tube_roughness: زبری لوله مسی نو
+    fluidization_margin: بیشترین سرعت رو به بالا به کمترین سرعت سیال‌شدن
+    fat_steel_young: مدول یانگ فولاد کربنی
+    fat_steel_poisson: نسبت پواسون فولاد کربنی
+    fat_steel_yield: تنش تسلیم فولاد مثال
+    fat_test_factor_ps: فشار آزمون آبی به فشار مجاز، حد پایین نخست
+    fat_test_factor_loading: فشار آزمون به فشار بیشترین بار، حد پایین دوم
+    fat_ped_yield_fraction: تنش غشایی مجاز به تنش تسلیم
+    fat_water_bulk_modulus: مدول حجمی آب، ۲۰ درجه
+    fat_sound_steel: سرعت موج طولی در فولاد
+    fat_sound_acrylic: سرعت موج طولی در آکریلیک
+    fat_copper_resistivity: مقاومت ویژه مس، ۲۰ درجه
+  هزینه و انرژی:
+    cylinder_water_volume: حجم آبی سیلندر بیمارستان
+    cylinder_tare_mass: جرم سیلندر خالی
+    cylinder_price_delivered: بهای یک سیلندر پر تحویلی
+    cylinder_own_price: بهای خرید یک سیلندر ذخیره
+    lox_price_per_68m3: بیشترین بهای اکسیژن مایع برای ۶٫۸ متر مکعب گاز
+    truck_cost_20t_500km: کرایه ۲۰ تن در ۵۰۰ کیلومتر، ۲۰۲۲
+    lox_haul_distance: فاصله کارخانه اکسیژن مایع تا بیمارستان
+    lox_tank_rent: اجاره و سرویس سالانه مخزن اکسیژن مایع
+    psa_capital_per_capacity: بهای نصب‌شده واحد PSA به ازای ظرفیت
+    psa_maintenance_share: نسبت هزینه سالانه نگه‌داری به بهای خرید
+    psa_rule_specific_energy: انرژی ویژه واحد PSA معمولی، برای هر متر مکعب مرجع محصول (برداشت ما)، در ۶۵ psig
+    psa_life: عمر طراحی واحد PSA
+    electricity_price_afn: بهای برق تجاری هرات، ژانویه ۲۰۲۴
+    diesel_price_afn: بهای گازوئیل در افغانستان، ۲۱ دسامبر ۲۰۲۶
+    diesel_price_usd: همان بها به دلار
+    generator_diesel_flow_100kw: مصرف سوخت مولد برق ۱۰۰ کیلوواتی در سه‌چهارم بار
+    grid_outage_share: کسری از ساعت‌ها که مولد برق کار می‌کند
+    operators_annual_cost: هزینه سالانه کارکنان منبع اکسیژن
+    reserve_hours: ذخیره سیلندر برای هر سه منبع
+    psa_outage_share_ch02: کسری از اکسیژن سال که هنگام توقف واحد از سیلندر می‌آید
+    real_discount_rate: نرخ تنزیل واقعی
+  ورودی‌های آموزشی درس‌ها:
+    cycle_n2_pressure_high: فصل ۹، فشار جزئی نیتروژن در پایان جذب سطحی
+    cycle_n2_pressure_low: فصل ۹، فشار جزئی نیتروژن در پایان احیا
+    cell_reference_volume: فصل ۹، حجم مخزن مرجع
+    cell_free_volume: فصل ۹، فضای خالی سلول نمونه
+    cell_sample_mass: فصل ۹، جرم نمونه
+    adsorption_step_time: فصل ۹، زمان جذب سطحی
+    app_a_vessel_volume: پیوست الف، حجم مخزن آزمایشی
+    app_a_pressure_start: پیوست الف، فشار مطلق آغاز
+    app_a_pressure_read: پیوست الف، فشار مطلق خواندن دوم
+    app_a_pressure_target: پیوست الف، فشار مطلق هدف
+    app_a_time_read: پیوست الف، زمان خواندن دوم
+    app_a_pressure_uncertainty: پیوست الف، عدم قطعیت استاندارد فشار
+    app_a_time_uncertainty: پیوست الف، عدم قطعیت استاندارد زمان
+    offer_a_volume_flow: فصل ۴، پیشنهاد الف، دبی حجمی
+    offer_a_gauge_pressure: فصل ۴، پیشنهاد الف، فشار نسبی خروجی
+    offer_a_temperature: فصل ۴، پیشنهاد الف، دمای خروجی
+    offer_b_volume_flow: فصل ۴، پیشنهاد ب، دبی حجمی
+    offer_b_temperature: فصل ۴، پیشنهاد ب، دمای بیان دبی
+    offer_c_normal_flow: فصل ۴، پیشنهاد پ، دبی در شرایط مرجع
+    offer_purity: فصل ۴، خلوص پیشنهادهای الف و ب
+    offer_flow_rel_uncertainty: فصل ۴، عدم قطعیت نسبی دبی
+    offer_pressure_uncertainty: فصل ۴، عدم قطعیت استاندارد فشار
+    offer_temperature_uncertainty: فصل ۴، عدم قطعیت استاندارد دما
+    offer_purity_uncertainty: فصل ۴، عدم قطعیت استاندارد کسر مولی اکسیژن
+    sample_compressor_dry_air: فصل ۵، هوای خشک کمپرسور نمونه
+    sample_compressor_inlet_pressure: فصل ۵، فشار مطلق ورودی
+    sample_compressor_outlet_pressure: فصل ۵، فشار مطلق خروجی
+    sample_compressor_inlet_temperature: فصل ۵، دمای ورودی
+    sample_compressor_inlet_humidity: فصل ۵، رطوبت نسبی ورودی
+    sample_compressor_efficiency: فصل ۵، بازده آیزنتروپیک هر مرحله
+    example_flow_feed: فصل ۶، هوای خوراک
+    example_flow_pressure: فصل ۶، فشار مطلق مخزن هوا
+    example_flow_temperature: فصل ۶، دمای هوا
+    example_flow_bed_mass: فصل ۶، جرم زئولیت یک بستر
+    example_flow_bead_diameter: فصل ۶، قطر دانه
+    tank_volume: فصل ۷، حجم مخزن کوچک
+    tank_actual_flow: فصل ۷، دبی گاز در شرایط مخزن
+    example_bed_void: فصل ۷، کسر فضای خالی بستر
+    example_bed_density: فصل ۷، چگالی توده‌ای بستر
+    example_ldf_rate: فصل ۷، ضریب نیروی محرک خطی
+    example_feed_n2_pressure: فصل ۷، فشار جزئی نیتروژن خوراک
+    example_gas_viscosity: فصل ۷، گران‌روی گاز
+    front_bed_length: فصل ۷، طول بستر
+    front_interstitial_velocity: فصل ۷، سرعت میان‌دانه‌ای
+    front_bead_diameter: فصل ۷، قطر دانه‌های بی‌جذب
+    front_molecular_diffusivity: فصل ۷، ضریب نفوذ مولکولی
+    wet_water_20c_7bar: فصل ۸، کسر مولی آب در هوای اشباع
+    dried_air_water: فصل ۸، کسر مولی آب پس از خشک کردن
+    sample_column_length: فصل ۱۲، طول بستر ستون آزمایش
+    sample_column_velocity: فصل ۱۲، سرعت ظاهری ورودی
+    sample_column_pellet: فصل ۱۲، قطر دانه
+    sample_column_ldf_rate: فصل ۱۲، ضریب نیروی محرک خطی، مقدار کنارگذاشته‌شده
+    test_column_ldf_rate: فصل ۱۲، ضریب نیروی محرک خطی، مقدار جاری
+    sample_column_limit: فصل ۱۲، حد نیتروژن خروجی
+    ch14_high_pressure: فصل ۱۴، فشار مطلق جذب سطحی
+    ch14_low_pressure: فصل ۱۴، فشار مطلق احیا
+    ch14_purge: فصل ۱۴، گاز شست‌وشو به ازای جرم یک بستر
+    fat_skid_volume: فصل ۳۶، حجم گاز در آزمون نشت
+    fat_leak_gauge: فصل ۳۶، فشار نسبی آزمون نشت
+    fat_leak_t1: فصل ۳۶، دمای آغاز
+    fat_leak_t2: فصل ۳۶، دما پس از ۱۲ ساعت
+    fat_leak_atm1: فصل ۳۶، فشار جو در آغاز
+    fat_leak_atm2: فصل ۳۶، فشار جو پس از ۱۲ ساعت
+    fat_leak_hours: فصل ۳۶، مدت آزمون
+    fat_u_pressure: فصل ۳۶، عدم قطعیت استاندارد فشار مطلق
+    fat_u_temperature: فصل ۳۶، عدم قطعیت استاندارد دما
+    fat_vessel_diameter: فصل ۳۶، قطر داخلی مخزن مثال
+    fat_vessel_wall: فصل ۳۶، ضخامت دیواره مخزن مثال
+    fat_vessel_volume: فصل ۳۶، حجم مخزن مثال
+    fat_vessel_ps: فصل ۳۶، فشار نسبی مجاز مخزن مثال
+  ذخیره محصول و پر کردن سیلندر (@sec-ch26):
+    ch26_tank_volume: حجم مخزن محصول پیشنهادی فروشنده
+    ch26_tank_high: بیشترین فشار مخزن محصول، که واحد در آن می‌ایستد
+    ch26_tank_on: فشار مخزن هنگام راه‌افتادن دوباره واحد
+    ch26_tank_temperature: دمای گاز مخزن
+    ch26_regulator_drop: کمترین افت فشار تنظیم‌کننده فشار خط در دبی طراحی
+    ch26_plant_flow: دبی محصول واحد فروشنده؛ نه ظرفیت انتخاب‌شده در کتاب
+    ch26_product_fraction: کسری از نیم‌چرخه که بستر محصول می‌دهد
+    ch26_half_cycle: نیم‌چرخه واحد
+    ch26_starts_allowed: بیشترین تعداد راه‌اندازی در ساعت، واحد مثال
+    ch26_booster_flow: دبی کمپرسور تقویت‌کننده برای پر کردن سیلندر
+    ch26_booster_efficiency: نسبت کار آیزنتروپیک به کار الکتریکی، کمپرسور تقویت‌کننده
+    ch26_stage_efficiency: بازده آیزنتروپیک یک مرحله بی‌خنک‌کاری
+    ch26_cooler_temperature: دمای گاز پس از هر خنک‌کن
+    ch26_fill_pressure: فشار سیلندر پر در ۲۰ درجه
+    ch26_residual_pressure: فشار سیلندر برگشتی
+    ch26_cylinder_steel_heat: ظرفیت گرمایی فولاد 34CrMo4 در ۲۰ درجه
+    ch26_h_inside: ضریب انتقال گرما از گاز به دیواره هنگام پر کردن
+    ch26_h_outside: ضریب انتقال گرما از سیلندر به هوای ساکن
+    ch26_area_inside: سطح درونی سیلندر ۵۰ لیتری
+    ch26_area_outside: سطح بیرونی همان سیلندر
+    ch26_reserve_hours: مدت ذخیره سیلندری در مثال
+    ch26_changeover_pressure: فشار تعویض منیفولد در بدترین حالت
+    ch26_line_pressure: فشار نامی خط لوله اکسیژن، نسبی
+    ch26_alarm_pressure: فشار خط که هشدار قرمز زیر آن فعال می‌شود، نسبی
+    ch26_bank_cylinders: بیشترین تعداد سیلندر در یک ردیف منیفولد خودکار
+    ch26_ringed_limit: بیشترین دمای خروجی توصیه‌شده، کمپرسور اکسیژن با رینگ
+    ch26_dry_oxygen: حد آب در اکسیژن برای کاربرد راهنمای کمپرسور
+  مونتاژ و پر کردن زئولیت (@sec-ch34):
+    asm_bed_conductivity: رسانندگی گرمایی بستر بسته بدون جریان
+    asm_bed_height: ارتفاع محفظه بستر
+    asm_bag_mass: جرم زئولیت یک کیسه
+    asm_bags_ordered: تعداد کیسه‌های سفارش‌داده‌شده
+    asm_bags_loaded: تعداد کیسه‌هایی که بار نخست جا شد
+    asm_pellet_diameter: قطر دانه
+    asm_pellet_density: چگالی دانه
+    asm_plate_stroke: جابه‌جایی فنرهای صفحه نگه‌دارنده
+    asm_spring_load: نیروی همه فنرها پس از بستن
+    asm_blowdown_drop: بیشترین اختلاف فشار رو به بالا هنگام تخلیه
+    asm_oil_limit: حد آلودگی غیرفرار سطح
+    asm_dry_air_flow: دبی گاز خشک‌کن و پاک‌ساز، در شرایط مخزن
+    asm_dry_dew_point: نقطه شبنم گاز خشک‌کن
+    asm_water_left: آب باقی‌مانده پس از تخلیه مخزن
+    diffusion_air_water_a: ضریب رابطه نفوذ بخار آب در هوا، ۲۸۲ تا ۴۵۰ کلوین
+    diffusion_air_water_s: نمای دما در همان رابطه
+    zeolite13x_water_capacity: کمترین جذب آب 13X در ۲۰ درجه و رطوبت ۵۵ درصد
+    zeolite13x_water_delivered: بیشترین آب 13X هنگام تحویل
+    packing_loose: کسر جامد در چینش تصادفی سست کره‌ها
+    packing_close: کسر جامد در چینش تصادفی فشرده کره‌ها
+  قطعه‌های درونی مخزن (@sec-ch32):
+    internals_ring_width: پهنای حلقه نگه‌دارنده
+    internals_ring_thickness: ضخامت حلقه نگه‌دارنده
+    internals_ring_height: ارتفاع زیر حلقه از خط مماس پایین
+    internals_beam_height: ارتفاع تیرهای زیر صفحه مشبک
+    internals_beam_width: ضخامت تیرها
+    internals_beam_gap: فاصله تیرها
+    internals_plate: ضخامت صفحه مشبک
+    internals_plate_gap: فاصله لبه صفحه تا پوسته
+    internals_hole: قطر سوراخ‌های صفحه
+    internals_pitch: گام مثلثی سوراخ‌ها
+    internals_alumina: ارتفاع لایه آلومینا
+    internals_zeolite: ارتفاع لایه زئولیت
+    internals_balls: ارتفاع گلوله‌های سرامیکی روی بستر
+    internals_ball_density: چگالی توده‌ای گلوله‌های سرامیکی
+    internals_dp_design: اختلاف فشار دو سر بستر برای طراحی نگه‌دارنده
+    internals_feed: دبی خوراک مخزن مثال
+    internals_blowdown: بیشترین دبی خروجی در آغاز تخلیه
+    internals_blowdown_pressure: فشار بستر در همان لحظه
+    internals_bead_min: قطر کوچک‌ترین دانه‌ای که باید نگه داشته شود
+    internals_nozzle_bore: قطر درونی نازل خوراک
+    internals_contraction: ضریب انقباض جت از سوراخ لبه‌تیز
+    internals_deflector: قطر صفحه منحرف‌کننده
+    internals_deflector_height: فاصله صفحه منحرف‌کننده از دهانه نازل
+    internals_ovality: اختلاف بیشترین و کمترین قطر، نسبت به قطر میانگین
+    internals_steel_density: چگالی فولاد کربنی
+    screen18_opening: چشمه توری مش ۱۸
+    screen18_wire: قطر سیم همان توری
+    screen_loss_c1: ضریب نخست رابطه افت توری
+    screen_loss_c2: جمله ثابت همان رابطه
+    screen_loss_n: نمای عدد رینولدز در همان رابطه
+    janssen_mu: ضریب اصطکاک ایستایی گوی شیشه‌ای روی دیواره آکریلی
+    janssen_k: نسبت تنش افقی به قائم، گوی شیشه‌ای در لوله
+  جوشکاری (@sec-ch33):
+    weld_shell_wall: ضخامت ورق پوسته
+    weld_ring_thickness: ضخامت حلقه نازل
+    weld_start_temperature: دمای فولاد پیش از جوش
+    weld_speed_small: سرعت پیشروی با الکترود ۳٫۲ میلی‌متری
+    weld_speed_large: سرعت پیشروی با الکترود ۴٫۰ میلی‌متری
+    weld_steel_c: کربن فولاد مثال، درصد جرمی
+    weld_steel_si: سیلیسیم فولاد مثال، درصد جرمی
+    weld_steel_mn: منگنز فولاد مثال، درصد جرمی
+    weld_steel_cr: کروم فولاد مثال، درصد جرمی
+    weld_steel_ni: نیکل فولاد مثال، درصد جرمی
+    weld_steel_mo: مولیبدن فولاد مثال، درصد جرمی
+    weld_steel_cu: مس فولاد مثال، درصد جرمی
+    weld_steel_v: وانادیم فولاد مثال، درصد جرمی
+    weld_hydrogen: هیدروژن نفوذپذیر معمول، الکترود قلیایی
+    weld_efficiency_smaw: کسری از انرژی قوس که وارد قطعه می‌شود، الکترود دستی
+    weld_current_small: جریان بهینه، E7018 با قطر ۳٫۲ میلی‌متر
+    weld_voltage_small: ولتاژ قوس همان الکترود
+    weld_deposit_small: نرخ رسوب همان الکترود
+    weld_current_large: جریان بهینه، E7018 با قطر ۴٫۰ میلی‌متر
+    weld_voltage_large: ولتاژ قوس همان الکترود، ۴٫۰ میلی‌متر
+    weld_deposit_large: نرخ رسوب همان الکترود، ۴٫۰ میلی‌متر
+    weld_melting_energy: انرژی گرم کردن و ذوب یک میلی‌متر مکعب فولاد
+    weld_steel_expansion: ضریب انبساط گرمایی فولاد در ۲۰۰ درجه
+    weld_steel_heat: ظرفیت گرمایی فولاد در ۲۰۰ درجه
+    weld_steel_density_200: چگالی فولاد در ۲۰۰ درجه
+    weld_steel_density_20: چگالی فولاد در ۲۰ درجه
+    weld_steel_modulus: مدول کشسانی فولاد سازه‌ای
+    weld_steel_yield: کمترین استحکام تسلیم A516 گرید ۷۰، گردشده
+    weld_hydrogen_d0: ضریب پیش‌نمایی نفوذ هیدروژن در فولاد، زیر ۱۵۰ درجه
+    weld_hydrogen_ea: انرژی فعال‌سازی همان رابطه
+    weld_iron_attenuation_200kev: ضریب تضعیف جرمی آهن، فوتون ۲۰۰ کیلوالکترون‌ولت
+    weld_hardness_limit: بیشترین سختی مجاز، از منبع دست دوم
+    weld_hardness_scatter: انحراف معیار یک رابطه مشابه سختی
+    weld_t85_max: سر بالای بازه معمول زمان سرد شدن از ۸۰۰ تا ۵۰۰ درجه
+    weld_interpass_project: بیشترین دمای میان‌پاسی در پیش‌نویس روش جوش مخزن پروژه
+    nax_heat_capacity: ظرفیت گرمایی دانه‌های 13X
+  مخزن جذب سطحی و ایمنی آن (@sec-ch31):
+    vessel31_design_pressure: فشار طراحی، نسبی
+    vessel31_corrosion_allowance: اضافه ضخامت خوردگی
+    vessel31_joint_efficiency: ضریب جوش با پرتونگاری نقطه‌ای
+    vessel31_yield: کمترین استحکام تسلیم ورق SA-516 گرید ۷۰
+    vessel31_tensile: کمترین استحکام کششی همان ورق
+    vessel31_allowable_stress: تنش مجاز همان ورق نزدیک دمای محیط
+    vessel31_pipe_allowable_stress: تنش مجاز لوله SA-106 گرید B
+    vessel31_life_years: عمر طراحی
+    vessel31_port_outer_diameter: قطر بیرونی لوله دریچه تخلیه زئولیت
+    vessel31_port_wall: ضخامت لوله همان دریچه، رده ۸۰
+    vessel31_port_wall_thin: ضخامت لوله همان دریچه، رده ۴۰
+    vessel31_ovality: بیشترین اختلاف قطر مجاز در نقشه
+    vessel31_upsets_per_year: تعداد رسیدن از صفر به فشار طراحی در سال
+    vessel31_balls_nozzles_mass: جرم گلوله‌ها، نازل‌ها، فلنج‌ها و شبکه
+    vessel31_quake_acceleration: شتاب افقی زلزله، نسبت به شتاب گرانش؛ مقدار محل نیست
+    vessel31_centre_height: ارتفاع مرکز جرم از پای پایه استوانه‌ای
+    vessel31_compressor_margin: نسبت بیشترین دبی کمپرسور به دبی خوراک
+    vessel31_relief_coefficient: ضریب تخلیه شیر اطمینان
+    vessel31_site_pressure: فشار هوای محل، گردشده
+    vessel31_toughness: چقرمگی شکست ورق، مرتبه بزرگی
+    vessel31_ss_herat: شتاب طیفی ۰٫۲ ثانیه‌ای روی سنگ در هرات، نسبت به شتاب گرانش
+    vessel31_ss_kabul: شتاب طیفی ۰٫۲ ثانیه‌ای روی سنگ در کابل، نسبت به شتاب گرانش
+    vessel31_soil_herat: ضریب خاک در هرات
+    vessel31_soil_kabul: ضریب خاک در کابل
+    vessel31_relief_temperature: دمای گاز مخزن هنگام باز شدن شیر اطمینان
+  مقایسه با واحد خلأ (@sec-ch18):
+    ch18_lobe_factor: نسبت کار آرمانی به کار الکتریکی، دمنده لوبی
+    ch18_delivery_pressure: فشار تحویل اکسیژن در هر دو واحد
+    ch18_booster_efficiency: نسبت کار آیزنتروپیک به کار الکتریکی، تقویت فشار دومرحله‌ای
+    ch18_electricity_price: بهای برق در مثال
+    ch18_backup_price: هزینه اضافی اکسیژن سیلندر در مثال
+    ch18_machine_mtbf: میانگین زمان کار میان دو خرابی یک ماشین دوار
+    ch18_capital_premium: بهای اضافی واحد خلأ، نسبت به بهای واحد فشاری
+    ch18_load_factor: نسبت دبی میانگین به ظرفیت
+    ch18_fixed_service: هزینه سالانه سرویس دو ماشین اضافی
+
+rules:
+  محصول و تحویل:
+    rule_product_purity_min: کمترین خلوص اکسیژن ۹۳ درصد
+    rule_product_purity_nominal: خلوص اسمی، گاز خشک
+    rule_product_purity_max: بیشترین خلوص اکسیژن ۹۳ درصد
+    rule_product_purity_alarm_uk: فقط بریتانیا؛ خلوصی که زیر آن واحد جدا می‌شود
+    rule_product_analyser_error: خطای مجاز سنجنده اکسیژن، مثبت و منفی
+    rule_product_dew_point: نقطه شبنم محصول در فشار جو
+    rule_product_dew_point_measured: نقطه شبنم اندازه‌گیری‌شده محصول یک واحد آزمایشی
+    rule_delivery_pressure_min: کمترین فشار خروجی، نسبی (برداشت ما)
+    rule_delivery_pressure_max: بیشترین فشار خروجی، نسبی (برداشت ما)
+    rule_delivery_pipeline_nominal: فشار نسبی اسمی شبکه
+    rule_delivery_pipeline_loss: بیشترین افت فشار تا پایانه، نسبت به فشار اسمی
+    rule_delivery_ward_test_flow: دبی آزمون یک پایانه اکسیژن در بخش‌های عادی (نه اتاق عمل و مراقبت ویژه)
+  هوای خوراک و محل:
+    rule_feed_air_compressor_pressure_min: کمترین فشار نسبی کمپرسور هوا (برداشت ما)
+    rule_feed_air_dryer_alarm: هشدار نقطه شبنم تحت فشار خشک‌کن
+    rule_feed_air_generator_inlet_dew_point: نقطه شبنم تحت فشار خوراک، خواست یک سازنده
+    rule_feed_air_air_factor: هوای خوراک برای هر واحد حجم محصول ۹۳ درصد، سازنده نخست
+    rule_feed_air_air_factor_second: هوای خوراک برای هر واحد حجم محصول ۹۳ درصد، سازنده دوم
+    rule_feed_air_recovery: بازیابی متناظر با نسبت هوا به محصول در برگه سازنده
+    rule_site_limits_temperature_min: کمترین دمای محیط برای ظرفیت کامل
+    rule_site_limits_temperature_max: بیشترین دمای محیط برای ظرفیت کامل
+    rule_site_limits_elevation_who: بیشترین ارتفاع محل، WHO
+    rule_site_limits_elevation_path: بیشترین ارتفاع محل، PATH
+  انرژی و کمپرسور:
+    rule_energy_specific_typical: انرژی ویژه واحد PSA معمولی، برای هر متر مکعب مرجع محصول (برداشت ما)، در ۶۵ psig
+    rule_energy_specific_vsa: انرژی ویژه واحد خلأ، برای هر متر مکعب مرجع محصول، در ۲٫۷ psig، پیش از تقویت فشار
+    rule_energy_small_unit_low: مولد اکسیژن کوچک، پس از تنظیم، انرژی هر تن اکسیژن، حد پایین به نقل منبع دوم
+    rule_energy_small_unit_high: مولد اکسیژن کوچک، پس از تنظیم، انرژی هر تن اکسیژن، حد بالا به نقل منبع دوم
+    rule_energy_small_unit_low_per_nm3: مولد اکسیژن کوچک، حد پایین، برای هر متر مکعب مرجع اکسیژن
+    rule_energy_small_unit_high_per_nm3: مولد اکسیژن کوچک، حد بالا، برای هر متر مکعب مرجع اکسیژن
+    rule_energy_compression_only: کار فشرده‌سازی واحد آزمایشی برای هر متر مکعب مرجع اکسیژن خالص، عدد چاپ‌شده منبع
+    rule_compressor_overall_efficiency: بازده کلی کمپرسورهای کوچک، از برگه سازنده
+    rule_compressor_minimum_efficiency_300cfm: کمترین بازده مجاز بسته کمپرسور در آمریکا
+  جاذب، شیر و عمر:
+    rule_adsorbent_column_mass: زئولیت یک ستون واحد آزمایشی
+    rule_adsorbent_product_flow: محصول همان واحد، ۹۳٫۳ درصد
+    rule_adsorbent_recovery: بازیابی همان واحد
+    rule_adsorbent_per_flow: زئولیت هر دو ستون به ازای دبی محصول
+    rule_adsorbent_rapid_low: زئولیت چرخه تند آزمایشگاهی، ۳ تا ۹ ثانیه
+    rule_valves_service_soft: نخستین سرویس یاتاقان و آب‌بند یک شیر پروانه‌ای
+    rule_valves_service_seat: تعویض نشیمنگاه همان شیر
+    rule_valves_cycle_time: چرخه کامل، مثال
+    rule_valves_hours_per_year: ساعت کار سالانه، مثال
+    rule_valves_strokes_per_year: باز شدن یک شیر در سال، برای همان چرخه
+    rule_life_plant: کمترین عمر خواسته‌شده واحد
+warnings:
+  rule_energy_compression_only: ضریب تبدیل منبع نادرست است؛ به کار نبرید
+  sample_column_ldf_rate: کنار گذاشته شده؛ به کار نبرید
+omit:                                       # program tables that nobody can read as one row
+  - cost_sensitivity
+loads:                                      # Persian names of the rows of load_list
+  compressor package: بسته کمپرسور
+  refrigerated dryer: خشک‌کن سرمایشی
+  delivery booster: کمپرسور تحویل
+  filling booster: کمپرسور تقویت‌کننده
+  room fan: هواکش اتاق
+  control and valves: کنترل و شیرها
+  lights and sockets: روشنایی و پریزها
+project:
+  تقاضای اکسیژن بیمارستان مثال (@sec-ch20):
+    demand_beds: تعداد تخت
+    demand_occupancy: ضریب اشغال تخت
+    demand_leak: نشت شبکه، نسبت به کل گاز تأمین‌شده
+    demand_growth_rate: رشد سالانه تقاضا
+    demand_horizon: افق طراحی
+    demand_base_average: وضع پایه، میانگین
+    demand_base_busiest_hour: وضع پایه، پرمصرف‌ترین ساعت
+    demand_base_peak: وضع پایه، اوج
+    demand_base_short_peak: وضع پایه، اوج کوتاه
+    demand_winter_average: زمستان، میانگین
+    demand_winter_busiest_hour: زمستان، پرمصرف‌ترین ساعت
+    demand_winter_peak: زمستان، اوج
+    demand_winter_short_peak: زمستان، اوج کوتاه
+    demand_design_average: تقاضای طراحی، میانگین
+    demand_design_busiest_hour: تقاضای طراحی، پرمصرف‌ترین ساعت
+    demand_design_peak: تقاضای طراحی، اوج
+    demand_design_short_peak: تقاضای طراحی، اوج کوتاه
+    demand_design_day_volume: تقاضای طراحی، حجم یک روز
+    demand_design_profile: تقاضای طراحی، ۲۴ مقدار ساعتی از ساعت صفر
+    demand_emergency_average: همه‌گیری، میانگین
+    demand_event_volume: حجم اکسیژن یک رویداد کوتاه
+    demand_event_duration: مدت رویداد کوتاه
+    demand_outbreak_duration: مدت همه‌گیری
+    demand_outbreak_patients: تعداد بیماران اضافی در همه‌گیری
+  هوای بیرون در هرات (@sec-ch21):
+    site_herat_pressure_standard: فشار هوا از جو استاندارد
+    site_herat_pressure_measured: فشار هوا از میانگین اندازه‌گیری‌شده
+    site_herat_temperature_mean: دمای میانگین سال
+    site_herat_temperature_hot: دمای طراحی گرم
+    site_herat_temperature_cold: دمای طراحی سرد
+    site_herat_temperature_record_max: بیشترین دمای ثبت‌شده
+    site_herat_temperature_record_min: کمترین دمای ثبت‌شده
+    site_herat_water_pressure_hot: فشار بخار آب در روز گرم
+    site_herat_humidity_hot: رطوبت نسبی در روز گرم
+    site_herat_dew_point_hot: نقطه شبنم در روز گرم
+    site_herat_temperature_wet: دمای روز مرطوب
+    site_herat_water_pressure_wet: فشار بخار آب در روز مرطوب
+    site_herat_free_air_hot: حجم هوای بیرون برای هر متر مکعب مرجع هوای خشک، روز گرم
+  هوای بیرون در کابل (@sec-ch21):
+    site_kabul_pressure_standard: فشار هوا از جو استاندارد
+    site_kabul_pressure_measured: فشار هوا از میانگین اندازه‌گیری‌شده
+    site_kabul_temperature_mean: دمای میانگین سال
+    site_kabul_temperature_hot: دمای طراحی گرم
+    site_kabul_temperature_cold: دمای طراحی سرد
+    site_kabul_temperature_record_max: بیشترین دمای ثبت‌شده
+    site_kabul_temperature_record_min: کمترین دمای ثبت‌شده
+    site_kabul_water_pressure_hot: فشار بخار آب در روز گرم
+    site_kabul_humidity_hot: رطوبت نسبی در روز گرم
+    site_kabul_dew_point_hot: نقطه شبنم در روز گرم
+    site_kabul_temperature_wet: دمای روز مرطوب
+    site_kabul_water_pressure_wet: فشار بخار آب در روز مرطوب
+    site_kabul_free_air_hot: حجم هوای بیرون برای هر متر مکعب مرجع هوای خشک، روز گرم
+  ظرفیت، خوراک و بازیابی (@sec-ch22):
+    train_count: تعداد خط‌های تولید
+    train_beds: تعداد بستر هر خط
+    train_capacity: ظرفیت هر خط
+    plant_capacity: ظرفیت همه خط‌ها
+    plant_trains_needed: تعداد خط لازم در اوج تقاضای طراحی
+    plant_beds: تعداد همه بسترها
+    plant_load_average: نسبت تقاضای میانگین به ظرفیت یک خط
+    plant_load_peak: نسبت اوج تقاضا به ظرفیت یک خط
+    plant_load_emergency: نسبت تقاضای همه‌گیری به ظرفیت دو خط
+    plant_event_tank_gas: گازی که مخزن در رویداد کوتاه باید بدهد
+    product_purity: خلوص محصول
+    recovery_design: بازیابی طراحی
+    recovery_estimate: بازیابی برآوردشده
+    recovery_simulated_project: بازیابی شبیه‌ساز با چرخه طرح
+    recovery_factor_ageing: ضریب پیری در بازیابی
+    recovery_factor_model: ضریب تصحیح مدل در بازیابی
+    recovery_factor_dead_gas: ضریب گاز حجم مرده در بازیابی
+    recovery_factor_dead_gas_bed: همان ضریب با دبی‌های بستر ۰٫۶۰ متری؛ فقط برای بررسی حساسیت
+    recovery_factor_dead_gas_filled: همان ضریب با دبی‌های بستر ۰٫۶۰ متری و فضای بی‌گلوله عدسی بالا؛ فقط برای بررسی حساسیت
+    feed_flow: دبی هوای خشک هر خط
+    feed_flow_simulated: دبی هوای خشکی که بستر ۰٫۶۰ متری در شبیه‌ساز می‌گیرد
+    feed_product_simulated: دبی محصول یک خط با همان هوا و بازیابی طراحی، سطح دریا
+    feed_flow_molar: دبی مولی هوای خشک هر خط
+    feed_air_factor: نسبت هوا به محصول
+    feed_free_air_herat_hot: دبی هوای مکش کمپرسور، هرات، روز گرم
+    feed_pressure: فشار خوراک
+    feed_temperature: دمای خوراک
+    bed_air_temperature_hot: دمای هوای ورودی بسترها، روز گرم، هرات
+    feed_pressure_dew_point: نقطه شبنم خوراک در فشار کار
+  بستر و مخزن طرح (@sec-ch22):
+    vessel_inner_diameter: قطر درونی مخزن
+    vessel_shell_length: طول بخش استوانه‌ای
+    vessel_volume: حجم درونی مخزن
+    bed_height: ارتفاع زئولیت
+    bed_guard_height: ارتفاع لایه محافظ
+    bed_balls_height: ارتفاع گلوله‌های سرامیکی
+    bed_pellet_diameter: قطر دانه زئولیت
+    bed_diameter_needed: قطر لازم از محاسبه
+    bed_diameter_needed_site: قطر لازم با شیر خوراک کوچک در فشار هرات
+    bed_area: سطح مقطع بستر
+    bed_zeolite_volume: حجم زئولیت هر بستر
+    bed_bulk_density: چگالی توده‌ای زئولیت
+    bed_zeolite_mass: جرم زئولیت هر بستر
+    plant_zeolite_mass: جرم زئولیت همه بسترها
+    bed_size_factor: جرم زئولیت به ازای دبی محصول
+    bed_guard_mass: جرم لایه محافظ هر بستر
+    bed_velocity_up_max: بیشترین سرعت ظاهری رو به بالا
+    bed_velocity_down_max: بیشترین سرعت ظاهری رو به پایین
+    bed_lift_velocity: سرعت ظاهری که بستر را بلند می‌کند
+    bed_lift_ratio: نسبت بیشترین سرعت ظاهری رو به بالا به سرعتی که بستر را بلند می‌کند
+    bed_lift_ratio_full: نسبت بیشترین سرعت ظاهری رو به بالا به سرعتی که بستر را بلند می‌کند، پس از باز شدن کامل شیر خوراک
+    bed_lift_ratio_one_stage: نسبت بیشترین سرعت ظاهری رو به بالا به سرعتی که بستر را بلند می‌کند، اگر شیر یک‌مرحله‌ای باز شود؛ پذیرفته نیست
+    bed_lift_ratio_equalise: نسبت بیشترین سرعت ظاهری رو به بالا به سرعتی که بستر را بلند می‌کند، هنگام هم‌فشارسازی
+    bed_pressure_drop: افت فشار بستر هنگام جذب سطحی
+    bed_pressure_drop_max: بیشترین افت فشار بستر
+    bed_nitrogen_needed: نیتروژنی که هر کیلوگرم زئولیت باید بگیرد
+    bed_nitrogen_swing: ظرفیت کاری تعادلی نیتروژن
+    bed_nitrogen_used: نسبت نیتروژن گرفته‌شده به ظرفیت کاری تعادلی
+  چرخه طرح (@sec-ch22):
+    cycle_pressurise_time: زمان پر کردن
+    cycle_adsorb_time: زمان جذب سطحی
+    cycle_equalise_time: زمان هم‌فشارسازی
+    cycle_half_time: نیم‌چرخه
+    cycle_time: زمان چرخه
+    cycles_per_year: تعداد چرخه در سال
+    cycles_in_life: تعداد چرخه در عمر طرح
+    cycle_pressure_low: کمترین فشار بستر
+    cycle_pressure_high: بیشترین فشار بستر
+    product_pressure_min: کمترین فشار محصول
+    product_pressure_min_herat: کران پایین فشار محصول در هرات، با شیر خوراک کوچک
+    equalise_valve_flow: کران بالای دبی شیر هم‌فشارسازی
+    feed_valve_full_at: فشاری که شیر خوراک در آن کامل باز می‌شود
+    feed_valve_start_flow: بیشترین دبی خوراک در مرحله نخست باز شدن شیر
+    feed_valve_full_flow: بیشترین دبی خوراک پس از باز شدن کامل شیر
+  موازنه یک خط (@sec-ch22):
+    balance_feed_n2: نیتروژن خوراک
+    balance_feed_o2: اکسیژن خوراک
+    balance_feed_ar: آرگون خوراک
+    balance_product_n2: نیتروژن محصول
+    balance_product_o2: اکسیژن محصول
+    balance_product_ar: آرگون محصول
+    balance_waste_n2: نیتروژن گاز پسماند
+    balance_waste_o2: اکسیژن گاز پسماند
+    balance_waste_ar: آرگون گاز پسماند
+    balance_waste_flow: دبی گاز پسماند
+    balance_waste_o2_fraction: کسر مولی اکسیژن در گاز پسماند
+    water_intake_hot: آب هوای مکش، روز گرم
+    water_intake_wet: آب هوای مکش، روز مرطوب
+    water_to_beds: آبی که به بسترها می‌رسد
+    water_condensate_hot: آب جداشده پیش از بسترها، روز گرم
+    water_condensate_wet: آب جداشده پیش از بسترها، روز مرطوب
+  دسترس‌پذیری و پشتیبان (@sec-ch23):
+    train_mtbf: میانگین زمان کار میان دو خرابی یک خط
+    train_mttr: میانگین زمان توقف یک خط
+    train_common_cause: کسری از خرابی‌ها که هر دو خط را با هم می‌اندازد
+    train_planned_hours: ساعت سرویس برنامه‌ای هر خط
+    grid_outage_fraction: کسر زمان بی‌برقی شبکه برق برق
+    generator_failure: احتمال کار نکردن مولد برق
+    availability_one_train: دسترس‌پذیری یک خط
+    availability_generation: دسترس‌پذیری تولید
+    outage_hours_generation: ساعت‌های بی‌تولید در سال
+    unavailability_common: دسترس‌ناپذیری، علت مشترک
+    unavailability_double: دسترس‌ناپذیری، خرابی هم‌زمان دو خط
+    unavailability_planned: دسترس‌ناپذیری، خرابی هنگام سرویس خط دیگر
+    unavailability_power: دسترس‌ناپذیری، بی‌برقی
+    backup_time_decide: زمان تصمیم برای سفارش پشتیبان
+    backup_time_deliver: زمان رساندن سیلندر
+    backup_time_delay: زمان تأخیر، مثلاً بسته بودن راه
+    backup_duration_required: مدت لازم پشتیبان
+    backup_volume: حجم پشتیبان
+    backup_duration_day: مدت پشتیبان با تقاضای میانگین طراحی
+    backup_duration_outbreak: مدت پشتیبان در همه‌گیری، بی‌تولید
+    backup_duration_outbreak_one_train: مدت پشتیبان در همه‌گیری، با یک خط
+  کمپرسور هوا (@sec-ch24):
+    compressor_suction_flow: دبی مکش روی پلاک
+    compressor_suction_needed: دبی مکش لازم، هرات، روز گرم
+    compressor_motor_power: توان نامی موتور
+    compressor_rated_gauge: فشار نامی، نسبی
+    compressor_stages: تعداد مرحله
+    compressor_intake_drop: افت فشار فیلتر ورودی
+    compressor_air_lost: کسر هوایی که پیش از بسترها از دست می‌رود
+    compressor_flow_tolerance: رواداری دبی سازنده
+    compressor_cooler_approach: اختلاف دمای خروجی پس‌خنک‌کن با هوای بیرون
+    compressor_discharge_pressure: فشار خروجی، مطلق، در پایان عمر فیلترها
+    compressor_discharge_gauge: فشار تنظیم، نسبی، هرات
+    compressor_pressure_ratio: نسبت فشار، هرات
+    compressor_package_efficiency: نسبت کار آیزنتروپیک به برق ورودی
+    compressor_power_duty: برق ورودی در ظرفیت کامل، روز گرم
+    compressor_power_rated: برق ورودی در دبی پلاک و فشار نامی
+    compressor_shaft_power: توان محور موتور در شرایط نامی
+    compressor_motor_limit_herat: توان مجاز موتور در ۴۲ درجه، هرات
+    compressor_isentropic_temperature: دمای خروجی یک مرحله خشک بی‌خنک‌کاری
+    compressor_two_stage_saving: کاهش نسبی کار آرمانی با دو مرحله
+    compressor_delivery_cold: بیشترین هوای تحویلی، روز سرد
+    compressor_heat: گرمای خروجی کمپرسور
+    compressor_idle_share: "کسر توان بی‌باری: نسبت توان بی‌بار به توان زیر بار"
+    compressor_vsd_saving: صرفه‌جویی کمپرسور دور متغیر، روز میانگین
+    compressor_condensate_wet: آب جداشده پس از پس‌خنک‌کن، روز مرطوب
+    compressor_condensate_hot: آب جداشده پس از پس‌خنک‌کن، روز گرم
+  خشک‌کن، فیلتر و مخزن هوا (@sec-ch24):
+    dryer_plate: ظرفیت پلاک خشک‌کن؛ فقط با هوای بیرون برای پس‌خنک‌کن و کندانسور خشک‌کن
+    dryer_plate_needed: ظرفیت پلاک لازم، هرات
+    dryer_plate_full_flow: ظرفیت پلاک لازم برای همه هوای تحویلی کمپرسور، هرات
+    dryer_plate_room_air: ظرفیت پلاک لازم اگر پس‌خنک‌کن و کندانسور خشک‌کن هوای ۴۴ درجه اتاق را بگیرند؛ بیشتر از ظرفیت انتخاب‌شده
+    dryer_inlet_temperature: دمای ورودی خشک‌کن، روز گرم
+    dryer_flow: دبی هوا در شرایط پلاک
+    dryer_factor: حاصل‌ضرب ضریب‌های تصحیح خشک‌کن
+    dryer_power: برق خشک‌کن
+    dryer_condensate_wet: آب جداشده در خشک‌کن، روز مرطوب
+    dryer_condensate_hot: آب جداشده در خشک‌کن، روز گرم
+    filter_coarse_grade: درجه فیلتر درشت
+    filter_fine_grade: درجه فیلتر ریز
+    filter_oil_limit: حد روغن هوای بسترها
+    filter_oil_before: روغن سالانه پس از کمپرسور
+    filter_oil_after: روغن سالانه پس از فیلترها
+    filter_loss_new: افت فشار از کمپرسور تا مخزن، اجزای نو
+    filter_loss_old: همان افت در زمان تعویض فیلترها
+    air_receiver_volume: حجم مخزن هوا، هر خط
+    air_receiver_volume_needed: حجم لازم مخزن هوا
+    air_receiver_swing: نوسان فشار مخزن هوا
+    air_receiver_feed_peak: نسبت بیشترین به میانگین دبی خوراک
+    air_receiver_load_cycle: کوتاه‌ترین دوره زیر بار و بی‌بار کمپرسور
+  شیرها (@sec-ch25):
+    valve_count_train: تعداد شیر چرخه، هر خط
+    valve_feed_kv_start: Kv شیر خوراک نخست، در آغاز پر کردن
+    valve_feed_kv_full: Kv دو شیر خوراک موازی، هر دو باز
+    valve_feed_kv_second: Kv شیر خوراک دوم، موازی با شیر نخست
+    valve_waste_kv: Kv شیر گاز پسماند
+    valve_silencer_kv: Kv صداخفه‌کن تمیز
+    valve_waste_path_kv: Kv کل مسیر گاز پسماند
+    valve_waste_kv_simulated: کمترین Kv مسیر گاز پسماند از شبیه‌ساز
+    valve_waste_time: زمان تخلیه بستر
+    valve_product_kv: Kv شیر محصول
+    valve_purge_kv: Kv مسیر شست‌وشو
+    valve_equalise_kv: Kv شیر هم‌فشارسازی
+    valve_openings_once: تعداد باز شدن در سال، شیرهای یک‌بار در چرخه
+    valve_openings_twice: تعداد باز شدن در سال، شیرهای دوبار در چرخه
+    valve_openings_train: تعداد باز شدن همه شیرهای یک خط در سال
+    valve_service_years_once: زمان تا نخستین سرویس، شیرهای یک‌بار در چرخه
+    valve_service_years_twice: زمان تا نخستین سرویس، شیرهای دوبار در چرخه
+    instrument_air_flow: دبی هوای فرمان شیرها
+  لوله‌های میان دستگاه‌ها (@sec-ch25):
+    line_air_bore: قطر درونی، کمپرسور تا مخزن هوا
+    line_feed_bore: قطر درونی، مخزن هوا تا بستر
+    line_waste_bore: قطر درونی، بستر تا صداخفه‌کن
+    line_vent_bore: قطر درونی، صداخفه‌کن تا هوای بیرون
+    line_equalise_bore: قطر درونی، بستر تا بستر
+    line_product_bore: قطر درونی، بستر تا مخزن محصول
+    line_air_velocity: سرعت، کمپرسور تا مخزن هوا
+    line_air_drop: افت فشار، کمپرسور تا مخزن هوا
+    line_feed_velocity: بیشترین سرعت، مخزن هوا تا بستر
+    line_feed_drop: بیشترین افت فشار، مخزن هوا تا بستر
+    line_equalise_velocity: کران بالای سرعت در لوله هم‌فشارسازی
+    line_equalise_drop: کران بالای افت فشار در لوله هم‌فشارسازی
+    line_product_velocity: میانگین سرعت در زمان خوراک، بستر تا مخزن محصول
+    line_product_drop: افت فشار با همان سرعت میانگین، بستر تا مخزن محصول
+    line_product_peak_flow: بیشترین دبی مولی، بستر تا مخزن محصول
+    line_product_peak_pressure: فشار بستر هنگام بیشترین دبی محصول
+    line_product_peak_velocity: بیشترین سرعت، بستر تا مخزن محصول
+    line_product_peak_drop: بیشترین افت فشار، بستر تا مخزن محصول
+    line_product_open_time: زمان عبور گاز از شیر محصول در هر نیم‌چرخه
+    line_product_velocity_limit: بیشترین سرعت مجاز اکسیژن در محل برخورد با دیواره
+    line_product_bore_needed: کمترین قطر درونی لازم برای همان حد سرعت، بستر تا مخزن محصول
+    line_vent_velocity: سرعت پس از صداخفه‌کن، آغاز تخلیه
+  مخزن‌های محصول و تحویل و پر کردن سیلندر در طرح (@sec-ch26):
+    oxygen_buffer_volume: حجم مخزن محصول، هر خط
+    oxygen_tank_volume: حجم مخزن تحویل، هر دو مخزن با هم
+    oxygen_tank_count: تعداد مخزن‌های تحویل
+    oxygen_tank_volume_each: حجم هر مخزن تحویل
+    oxygen_tank_bore: قطر درونی هر مخزن تحویل
+    oxygen_tank_shell_length: طول بخش استوانه‌ای هر مخزن تحویل
+    oxygen_tank_wall_heat: ضریب انتقال گرما از دیواره مخزن تحویل به گاز، هنگام خالی شدن
+    plant_restart_time: زمان راه‌اندازی دوباره پس از قطع برق، تا محصول پذیرفته
+    oxygen_tank_restart_gas: گاز لازم در زمان راه‌اندازی دوباره، در اوج تقاضا
+    oxygen_tank_volume_restart: حجم لازم مخزن تحویل برای راه‌اندازی دوباره، اگر گاز سرد نشود
+    oxygen_tank_volume_needed: حجم لازم مخزن تحویل برای رویداد ۱۵ دقیقه‌ای
+    oxygen_tank_start: فشار راه‌افتادن خط تولید
+    oxygen_tank_stop: فشار بی‌بار شدن خط تولید
+    oxygen_tank_pressure_needed: کمترین فشار لازم مخزن، هرات
+    oxygen_tank_gas: گاز قابل استفاده مخزن در بدترین لحظه
+    oxygen_tank_event_pressure: فشار مخزن پس از رویداد ۱۵ دقیقه‌ای
+    oxygen_tank_time_peak: مدت تأمین مخزن در اوج تقاضا، بی‌تولید
+    oxygen_tank_time_average: مدت تأمین مخزن در تقاضای میانگین، بی‌تولید
+    oxygen_tank_time_cooling: مدت تأمین مخزن در اوج تقاضا، اگر گاز هنگام خالی شدن سرد شود
+    oxygen_tank_time_adiabatic: همان مدت، اگر هیچ گرمایی به گاز نرسد؛ کران پایین
+    oxygen_tank_refill_time: زمان پر شدن دوباره مخزن پس از ۱۵ دقیقه بی‌تولید، تقاضای میانگین، یک خط
+    grid_cut_count: تعداد قطع برق در سال
+    reserve_calls: تعداد استفاده از سیلندرهای پشتیبان در سال
+    first_tank_volume: طرح نخست، فقط برای مقایسه، حجم مخزن تحویل
+    first_tank_gas: طرح نخست، فقط برای مقایسه، گاز قابل استفاده مخزن تحویل
+    first_tank_time_peak: طرح نخست، فقط برای مقایسه، مدت تأمین مخزن در اوج تقاضا
+    first_reserve_calls: طرح نخست، فقط برای مقایسه، تعداد استفاده از سیلندرها در سال
+    oxygen_tank_starts: بیشترین تعداد زیر بار رفتن در ساعت
+    delivery_booster_motor: توان نامی موتور کمپرسور تحویل
+    delivery_booster_ratio: نسبت فشار کمپرسور تحویل
+    delivery_booster_power: توان محور کمپرسور تحویل
+    delivery_booster_temperature: دمای خروجی کمپرسور تحویل
+    delivery_booster_energy: انرژی ویژه کمپرسور تحویل
+    filling_booster_flow: دبی کمپرسور تقویت‌کننده
+    filling_booster_stages: تعداد مرحله کمپرسور تقویت‌کننده
+    filling_booster_stages_needed: تعداد مرحله لازم برای حد دما
+    filling_booster_stage_ratio: نسبت فشار هر مرحله کمپرسور تقویت‌کننده
+    filling_booster_temperature: دمای خروجی گرم‌ترین مرحله کمپرسور تقویت‌کننده
+    filling_booster_energy: میانگین انرژی ویژه پر کردن
+    filling_booster_power: توان محور کمپرسور تقویت‌کننده در پایان پر کردن
+    filling_booster_motor: توان نامی موتور کمپرسور تقویت‌کننده
+  برق و مولد برق (@sec-ch29):
+    motor_efficiency: بازده موتور اصلی
+    motor_power_factor: ضریب توان موتور اصلی
+    motor_rated_current: جریان نامی موتور اصلی
+    motor_start_ratio: نسبت جریان راه‌اندازی به جریان نامی
+    motor_start_current_direct: جریان راه‌اندازی مستقیم
+    motor_start_current_star: جریان راه‌اندازی ستاره‌مثلث
+    motor_start_power_direct: توان ظاهری راه‌اندازی مستقیم
+    motor_start_power_star: توان ظاهری راه‌اندازی ستاره‌مثلث
+    cable_section: سطح مقطع کابل کمپرسور
+    cable_length: طول کابل کمپرسور
+    cable_drop_running: افت نسبی ولتاژ کابل در جریان نامی
+    cable_drop_start: افت نسبی ولتاژ کابل هنگام راه‌اندازی
+    load_list: فهرست بارها با برق ورودی هر یک، کیلووات
+    load_connected: توان همه مصرف‌کننده‌های نصب‌شده
+    load_active: توان فعال، یک خط
+    load_reactive: توان واکنشی، یک خط
+    load_apparent: توان ظاهری، یک خط
+    load_current: جریان، یک خط
+    load_generator_active: توان فعال روی مولد برق
+    load_generator_apparent: توان ظاهری روی مولد برق
+    generator_limit_alternator: توان لازم از حد دمای آلترناتور، هرات
+    generator_limit_engine: توان لازم از حد موتور دیزل، یک خط، هرات
+    generator_limit_engine_two_trains: توان لازم از حد موتور دیزل، دو خط، هرات
+    generator_limit_start: توان لازم از حد راه‌اندازی
+    generator_dip_allowed: بیشترین افت نسبی ولتاژ مجاز
+    generator_reactance: راکتانس مولد برق، نسبت به امپدانس نامی آن
+    generator_dip: افت نسبی ولتاژ محاسبه‌شده
+    generator_load_share: نسبت بار یک خط به توان موتور دیزل، روز گرم، هرات
+    generator_step_start: نسبت پله بار هنگام راه‌اندازی به توان موتور دیزل، هرات
+    generator_step_load: نسبت پله بار از بی‌بار تا بار کامل کمپرسور به توان موتور دیزل، هرات؛ سازنده باید تأیید کند
+    first_generator_size: طرح نخست، فقط برای مقایسه، توان مولد برق
+    first_generator_dip: طرح نخست، فقط برای مقایسه، افت نسبی ولتاژ؛ بیشتر از حد مجاز
+    generator_size: توان مولد برق انتخاب‌شده برای یک خط، هرات
+    generator_size_two_trains: توان مولد برق برای دو خط، هرات
+    generator_engine_factor_herat: ضریب کاهش توان دیزل، هرات
+    generator_fuel_flow: مصرف سوخت، یک خط
+  انرژی، گرما و هوای اتاق:
+    energy_specific_full: انرژی ویژه در ظرفیت کامل، هر متر مکعب مرجع محصول
+    energy_specific_design_day: انرژی ویژه در روز طراحی، هر متر مکعب مرجع محصول
+    energy_specific_first_year: انرژی ویژه در سال نخست، هر متر مکعب مرجع محصول
+    energy_compressor_specific: بخش کمپرسور در انرژی ویژه، ظرفیت کامل
+    energy_year_first: انرژی سالانه، سال نخست
+    energy_year_design: انرژی سالانه با تقاضای طراحی
+    room_heat: گرمای آزادشده در اتاق، یک خط
+    room_duct_flow: دبی هوای کانال خروج گرما
+    room_air_flow: دبی هوای تهویه اتاق
+    room_air_for_waste_leak: هوای لازم اگر همه گاز پسماند در اتاق رها شود
+    room_air_for_product_leak: هوای لازم اگر همه محصول در اتاق رها شود
+  همان واحد در کابل:
+    kabul_recovery_factor: نسبت بازیابی کابل به هرات
+    kabul_air_factor: نسبت هوای خشک مکش کابل به هرات
+    kabul_train_product: محصول یک خط، روز گرم
+    kabul_train_product_mean: محصول یک خط، دمای میانگین
+    kabul_beds_product: محصولی که بسترها با هوای کافی می‌دهند
+    kabul_suction_needed: دبی مکش لازم برای ظرفیت کامل
+    kabul_power_factor: نسبت برق کمپرسور کابل به هرات
+    kabul_compressor_power_rated: برق ورودی کمپرسور بزرگ‌تر در فشار نامی
+    kabul_compressor_shaft_power: توان محور کمپرسور بزرگ‌تر
+    kabul_motor_limit: توان مجاز موتور
+    kabul_dryer_plate_needed: ظرفیت پلاک لازم خشک‌کن
+    kabul_generator_limit_engine: توان لازم از حد موتور دیزل
+    kabul_generator_limit_engine_larger: توان لازم از حد موتور دیزل، با کمپرسور بزرگ‌تر
+    kabul_generator_dip: افت نسبی ولتاژ محاسبه‌شده، یک خط
+    kabul_generator_load_share: نسبت بار یک خط به توان موتور دیزل، روز گرم
+    kabul_generator_step_load: نسبت پله بار از بی‌بار تا بار کامل کمپرسور به توان موتور دیزل
+    kabul_generator_size: توان مولد برق انتخاب‌شده برای یک خط
+    kabul_generator_size_two_trains: توان مولد برق برای دو خط
+    kabul_engine_factor: ضریب کاهش توان دیزل
+    kabul_room_duct_flow: دبی هوای کانال خروج گرما
+  خط لوله بیمارستان (@sec-ch30):
+    pipeline_set_pressure: فشار تنظیم تنظیم‌کننده فشار واحد، نسبی
+    pipeline_regulator_drop: کمترین افت فشار تنظیم‌کننده فشار واحد
+    pipeline_outlet_pressure_min: کمترین فشار مجاز پایانه، نسبی
+    pipeline_loss_allowed: افت فشار مجاز از منبع تا پایانه
+    pipeline_loss_gradient: افت فشار مجاز در هر متر
+    pipeline_drop_length: طول کل لوله‌های ۱۵ میلی‌متری تا پایانه‌ها
+    pipeline_drop_count: تعداد پایانه‌ها
+    pipeline_m1_length: طول شاخه اصلی M1
+    pipeline_m2_length: طول شاخه اصلی M2
+    pipeline_m3_length: طول شاخه اصلی M3
+    pipeline_m4_length: طول شاخه اصلی M4
+    pipeline_m5_length: طول شاخه اصلی M5
+    pipeline_m1_size: قطر بیرونی M1
+    pipeline_m2_size: قطر بیرونی M2
+    pipeline_m3_size: قطر بیرونی M3
+    pipeline_m4_size: قطر بیرونی M4
+    pipeline_m5_size: قطر بیرونی M5
+    pipeline_emergency_length: طول شاخه اورژانس
+    pipeline_theatres_length: طول شاخه اتاق عمل
+    pipeline_family_length: طول شاخه زایمان و کودکان
+    pipeline_wards_length: طول شاخه بخش‌ها
+    pipeline_high_dependency_length: طول شاخه مراقبت نیمه‌ویژه
+    pipeline_intensive_care_length: طول شاخه مراقبت ویژه
+    pipeline_emergency_size: قطر بیرونی شاخه اورژانس
+    pipeline_theatres_size: قطر بیرونی شاخه اتاق عمل
+    pipeline_family_size: قطر بیرونی شاخه زایمان و کودکان
+    pipeline_wards_size: قطر بیرونی شاخه بخش‌ها
+    pipeline_high_dependency_size: قطر بیرونی شاخه مراقبت نیمه‌ویژه
+    pipeline_intensive_care_size: قطر بیرونی شاخه مراقبت ویژه
+    pipeline_emergency_flow: دبی طراحی شاخه اورژانس
+    pipeline_theatres_flow: دبی طراحی شاخه اتاق عمل
+    pipeline_family_flow: دبی طراحی شاخه زایمان و کودکان
+    pipeline_wards_flow: دبی طراحی شاخه بخش‌ها
+    pipeline_high_dependency_flow: دبی طراحی شاخه مراقبت نیمه‌ویژه
+    pipeline_intensive_care_flow: دبی طراحی شاخه مراقبت ویژه
+    pipeline_flow_first: دبی M1، سال نخست
+    pipeline_flow_design: دبی M1، پس از ۱۰ سال
+    pipeline_flow_design_nm3h: همان دبی در شرایط مرجع
+    pipeline_flow_outbreak: دبی M1، همه‌گیری
+    pipeline_supply_flow: دبی خط میان منبع‌ها و M1
+    pipeline_supply_bore_needed: قطر درونی لازم همان خط
+    pipeline_loss_normal: افت فشار تا دورترین پایانه، سال نخست، حلقه بسته
+    pipeline_loss_first: همان افت با قطع بدترین بخش حلقه
+    pipeline_loss_design: همان افت پس از ۱۰ سال
+    pipeline_loss_outbreak: همان افت در همه‌گیری
+    pipeline_outlet_pressure_plant: فشار دورترین پایانه از واحد، نسبی
+    pipeline_outlet_pressure_backup: فشار دورترین پایانه از سیلندرها، نسبی
+    pipeline_outlet_pressure_outbreak: همان فشار در همه‌گیری، نسبی
+    pipeline_volume: حجم شبکه بدون لوله‌های ۱۵ میلی‌متری
+    pipeline_hold_time: زمان رسیدن به کمترین فشار، بی‌منبع
+    pipeline_tank_pressure_needed: فشار لازم مخزن تحویل، هرات
+    pipeline_tank_pressure_margin: فشار موجود بستر منهای فشار لازم؛ منفی یعنی کم است
+    pipeline_set_fallback: فشار تنظیم ممکن بدون تقویت فشار، نسبی
+    pipeline_outlet_pressure_fallback: فشار دورترین پایانه با همان تنظیم، نسبی
+  تعویض به پشتیبان و سیلندرها (@sec-ch30):
+    changeover_set_pressure: فشار تنظیم منیفولد، نسبی
+    changeover_set_min: کمترین فشار تنظیم مجاز منیفولد، نسبی
+    changeover_set_max: بیشترین فشار تنظیم مجاز منیفولد، نسبی
+    changeover_droop: افت تنظیم‌کننده فشار در دبی طراحی
+    changeover_valve_loss: افت فشار شیر یک‌طرفه
+    changeover_gap: فاصله فشار تنظیم دو منبع
+    changeover_time: زمان تعویض از گاز درون لوله‌ها
+    manifold_bank_size: بیشترین تعداد سیلندر هر ردیف
+    manifold_bank_count: تعداد ردیف‌ها
+    manifold_connected_time: کمترین مدت تأمین سیلندرهای وصل‌شده در همه‌گیری
+    manifold_store_temperature: دمای اتاق سیلندر
+    manifold_cylinder_gas: گاز قابل استفاده یک سیلندر در ۲۰ درجه
+    manifold_cylinder_gas_cold: گاز قابل استفاده یک سیلندر در ۱۵ درجه زیر صفر
+    manifold_cylinder_count: تعداد کل سیلندر
+    manifold_cylinders_connected: تعداد سیلندر وصل‌شده
+    manifold_cylinders_stored: تعداد سیلندر پر در انبار
+    manifold_gas_total: گاز همه سیلندرها
+    manifold_bank_gas: گاز یک ردیف
+    manifold_bank_time_day: مدت تأمین یک ردیف، روز طراحی
+    manifold_bank_time_outbreak: مدت تأمین یک ردیف، همه‌گیری
+    manifold_connected_time_day: مدت تأمین سیلندرهای وصل‌شده، روز طراحی
+    manifold_connected_time_outbreak: مدت تأمین سیلندرهای وصل‌شده، همه‌گیری
+    manifold_total_time_day: مدت تأمین همه سیلندرها، روز طراحی
+    manifold_total_time_outbreak: مدت تأمین همه سیلندرها، همه‌گیری
+    manifold_total_time_outbreak_one_train: مدت تأمین همه سیلندرها، همه‌گیری با یک خط
+    manifold_refill_time: زمان پر کردن دوباره همه سیلندرها
+  مخزن طرح، ابعاد و مواد (@sec-ch31):
+    vessel_design_pressure: فشار طراحی، نسبی
+    vessel_temperature_max: بیشترین دمای طراحی فلز
+    vessel_temperature_min: کمترین دمای طراحی فلز
+    vessel_material: ماده ورق پوسته و عدسی
+    vessel_corrosion_allowance: اضافه ضخامت خوردگی
+    vessel_joint_efficiency: ضریب جوش
+    vessel_yield: کمترین استحکام تسلیم ورق
+    vessel_tensile: کمترین استحکام کششی ورق
+    vessel_allowable_stress: تنش مجاز ورق؛ متن استاندارد باز نشد
+    vessel_pipe_allowable_stress: تنش مجاز لوله؛ متن استاندارد باز نشد
+    vessel_wall: ضخامت پوسته و عدسی
+    vessel_wall_needed: ضخامت لازم پوسته برای فشار، بدون اضافه ضخامت خوردگی
+    vessel_head_needed: ضخامت لازم عدسی برای فشار، بدون اضافه ضخامت خوردگی
+    vessel_head_plate: ضخامت ورق عدسی پیش از شکل دادن
+    vessel_head_edge: لبه مستقیم عدسی
+    vessel_insert_wall: ضخامت ورق میانی دور نازل پهلو
+    vessel_insert_size: ضلع ورق میانی
+    vessel_port_outer_diameter: قطر بیرونی نازل پهلو N3
+    vessel_port_wall: ضخامت نازل پهلو N3
+    vessel_port_height: ارتفاع محور N3 از خط مماس پایین
+    vessel_nozzle_outer_diameter: قطر بیرونی نازل‌های N1 و N2
+    vessel_nozzle_wall: ضخامت نازل‌های N1 و N2
+    vessel_nozzle_count: تعداد نازل‌ها
+    vessel_skirt_wall: ضخامت پایه استوانه‌ای
+    vessel_base_height: ارتفاع خط مماس پایین از کف
+    vessel_anchor_bolts: تعداد پیچ مهار
+    vessel_strainer_length: طول صافی نازل N1 درون عدسی
+    vessel_strainer_length_top: طول صافی نازل N2 درون عدسی؛ ته آن بسته است
+    vessel_ball_low: قطر گلوله‌های عدسی پایین
+    vessel_ball_top: قطر گلوله‌های روی زئولیت
+    vessel_shell_blank: طول ورق باز پوسته
+    vessel_head_blank: قطر ورق عدسی، برآورد نخست
+  مخزن طرح، وارسی استحکام و جرم (@sec-ch31):
+    vessel_mawp_shell: بیشترین فشار مجاز محاسبه‌شده پوسته، نسبی
+    vessel_mawp_head: بیشترین فشار مجاز محاسبه‌شده عدسی، نسبی
+    vessel_test_pressure: فشار آزمون آب، نسبی
+    vessel_test_stress: تنش پوسته هنگام آزمون آب
+    vessel_test_of_yield: نسبت همان تنش به استحکام تسلیم
+    vessel_crown_area_ratio: نسبت سطح تقویت موجود به لازم، N1 و N2
+    vessel_port_area_ratio: نسبت سطح تقویت موجود به لازم، N3
+    vessel_pressure_range: دامنه فشار هر چرخه، سطح دریا
+    vessel_pressure_range_herat: کران بالای دامنه فشار هر چرخه، هرات
+    vessel_cycles_design: تعداد چرخه در عمر طراحی
+    vessel_hoop_range: دامنه تنش محیطی هر چرخه
+    vessel_life_crown: عمر خستگی جوش نازل عدسی، سطح دریا؛ کوتاه‌ترین عمر میان جوش‌ها
+    vessel_life_crown_herat: عمر خستگی جوش نازل عدسی، هرات؛ در متن حدود ۲۲ سال نوشته می‌شود
+    vessel_life_port: عمر خستگی جوش نازل پهلو N3
+    vessel_life_insert: عمر خستگی جوش ورق میانی
+    vessel_life_seams: عمر خستگی درز طولی L1 و درز محیطی C1؛ کوتاه‌ترین آن‌ها
+    vessel_life_closing: عمر خستگی آخرین درز محیطی، C2، با رده فرضی ۷۱؛ فقط با ریشه کاملاً ذوب‌شده
+    vessel_life_skirt: عمر خستگی جوش پایه استوانه‌ای
+    vessel_bed_load: فشار بستر بر عدسی پایین
+    vessel_bed_load_force: نیروی بستر بر عدسی پایین
+    vessel_bed_drop_down: بیشترین افت فشار جریان رو به پایین
+    vessel_strainer_open_ratio: نسبت سطح باز صافی N1 به سطح مقطع درونی لوله آن
+    vessel_strainer_open_ratio_top: نسبت سطح باز صافی N2 به سطح مقطع درونی لوله آن؛ باید دست‌کم ۱ باشد
+    vessel_nozzle_velocity_blowdown: سرعت در نازل N1، آغاز تخلیه
+    vessel_nozzle_velocity_equalise: سرعت در نازل N2، آغاز هم‌فشارسازی
+    vessel_ball_mass: جرم گلوله‌ها اگر هر دو عدسی پر باشند؛ کران بالا برای بارها
+    vessel_ball_mass_poured: جرم گلوله‌هایی که ریخته می‌شود
+    vessel_top_free_volume: حجم بی‌گلوله عدسی بالا
+    vessel_zeolite_space: ارتفاع موجود برای زئولیت
+    vessel_mass_steel: جرم فولاد
+    vessel_mass_operating: جرم هنگام کار، با گلوله در هر دو عدسی کامل؛ کران بالا
+    vessel_mass_test: جرم هنگام آزمون آب
+    vessel_centre_height: ارتفاع مرکز جرم از کف
+    vessel_overturning_moment: گشتاور واژگونی، شتاب ۰٫۴ برابر گرانش
+    vessel_skirt_stress: تنش پایه استوانه‌ای
+    vessel_anchor_pull: کشش هر پیچ مهار، شتاب ۰٫۴ برابر گرانش
+    vessel_anchor_pull_herat: کشش هر پیچ مهار، شتاب ۰٫۶۲ برابر گرانش
+    vessel_weld_metal: جرم فلز جوش
+    vessel_weld_length_pressure: طول جوش‌های نگه‌دارنده فشار
+  هزینه، ورودی‌ها (@sec-ch43):
+    cost_study_years: دوره بررسی
+    cost_discount_rate: نرخ تنزیل واقعی
+    cost_plant_price_per_capacity: بهای نصب‌شده واحد به ازای ظرفیت
+    cost_maintenance_share: هزینه سالانه نگه‌داری، نسبت به بها
+    cost_zeolite_price: بهای زئولیت لیتیم‌دار
+    cost_zeolite_life: فاصله دو بار تعویض زئولیت
+    cost_zeolite_charge: بهای زئولیت همه بسترها
+    cost_electricity_grid: بهای برق شبکه
+    cost_electricity_diesel: بهای سوخت برای هر کیلووات‌ساعت مولد برق
+    cost_electricity_mean: میانگین وزنی بهای برق
+    cost_cylinder_price: بهای یک سیلندر پر، تحویلی
+    cost_cylinder_steel: بهای خرید یک سیلندر ذخیره
+    cost_cylinder_gas: بهای گاز سیلندر
+    cost_liquid_price: بهای تحویلی اکسیژن مایع در منبع؛ حد بالا
+    cost_liquid_distance: فاصله کارخانه اکسیژن مایع، یک‌طرفه
+    cost_liquid_road_km: کرایه هر کیلومتر، کامیون ۲۰ تنی
+    cost_liquid_road: هزینه راه برای هر متر مکعب مرجع
+    cost_liquid_tank_rent: اجاره و سرویس سالانه مخزن مایع
+    cost_operators: هزینه سالانه کارکنان، یکسان برای هر سه منبع
+    cost_oxygen_first_year: اکسیژن خالص مصرفی، سال نخست
+    cost_oxygen_last_year: اکسیژن خالص مصرفی، سال آخر
+    cost_oxygen_discounted: مجموع تنزیل‌شده اکسیژن خالص
+    cost_annuity_factor: ضریب ارزش فعلی پرداخت سالانه یکسان
+    cost_common_operators: ارزش فعلی هزینه کارکنان
+    cost_common_reserve: بهای سیلندرهای ذخیره، یکسان برای هر سه منبع
+  هزینه سه منبع اکسیژن (@sec-ch43):
+    cost_plant_first_year_maintenance: واحد، نگه‌داری در سال نخست
+    cost_plant_first_year_electricity: واحد، برق در سال نخست
+    cost_plant_first_year_stops: واحد، هزینه توقف‌ها در سال نخست
+    cost_plant_first_year: واحد، همه پرداخت‌های سال نخست
+    cost_plant_present_price: واحد، ارزش فعلی بهای خرید
+    cost_plant_present_zeolite: واحد، ارزش فعلی زئولیت
+    cost_plant_present_maintenance: واحد، ارزش فعلی نگه‌داری
+    cost_plant_present_electricity: واحد، ارزش فعلی برق
+    cost_plant_present_stops: واحد، ارزش فعلی توقف‌ها
+    cost_plant_lcc: واحد، هزینه چرخه عمر
+    cost_plant_equal_year: واحد، هزینه سالانه یکسان
+    cost_plant_unit: واحد، هزینه هر متر مکعب مرجع اکسیژن خالص
+    cost_cylinder_first_year_gas: سیلندر، گاز در سال نخست
+    cost_cylinder_first_year: سیلندر، همه پرداخت‌های سال نخست
+    cost_cylinder_present_gas: سیلندر، ارزش فعلی گاز
+    cost_cylinder_lcc: سیلندر، هزینه چرخه عمر
+    cost_cylinder_equal_year: سیلندر، هزینه سالانه یکسان
+    cost_cylinder_unit: سیلندر، هزینه هر متر مکعب مرجع اکسیژن خالص
+    cost_liquid_first_year_rent: اکسیژن مایع، اجاره در سال نخست
+    cost_liquid_first_year_gas: اکسیژن مایع، گاز در سال نخست
+    cost_liquid_first_year_road: اکسیژن مایع، راه در سال نخست
+    cost_liquid_first_year: اکسیژن مایع، همه پرداخت‌های سال نخست
+    cost_liquid_present_rent: اکسیژن مایع، ارزش فعلی اجاره
+    cost_liquid_present_gas: اکسیژن مایع، ارزش فعلی گاز
+    cost_liquid_present_road: اکسیژن مایع، ارزش فعلی راه
+    cost_liquid_lcc: اکسیژن مایع، هزینه چرخه عمر
+    cost_liquid_equal_year: اکسیژن مایع، هزینه سالانه یکسان
+    cost_liquid_unit: اکسیژن مایع، هزینه هر متر مکعب مرجع اکسیژن خالص
+    cost_liquid_unit_delivered: اکسیژن مایع، هزینه هر متر مکعب مرجع اکسیژن خالص، بدون هزینه جداگانه راه
+  مقایسه واحد با دو منبع دیگر (@sec-ch43):
+    cost_saving_cylinder: صرفه‌جویی نسبت به سیلندر
+    cost_payback_cylinder: زمان بازگشت سرمایه نسبت به سیلندر
+    cost_return_cylinder: نرخ بازده داخلی نسبت به سیلندر
+    cost_even_flow_cylinder: دبی میانگین سربه‌سر با سیلندر
+    cost_even_plant_price_cylinder: بهای واحد سربه‌سر با سیلندر
+    cost_even_electricity_cylinder: بهای برق سربه‌سر با سیلندر
+    cost_even_cylinder_price: بهای سیلندر سربه‌سر با واحد
+    cost_saving_liquid: صرفه‌جویی نسبت به اکسیژن مایع
+    cost_saving_liquid_delivered: صرفه‌جویی نسبت به اکسیژن مایع، بدون هزینه جداگانه راه
+    cost_payback_liquid: زمان بازگشت سرمایه نسبت به اکسیژن مایع
+    cost_return_liquid: نرخ بازده داخلی نسبت به اکسیژن مایع
+    cost_even_flow_liquid: دبی میانگین سربه‌سر با اکسیژن مایع
+    cost_even_plant_price_liquid: بهای واحد سربه‌سر با اکسیژن مایع
+    cost_even_electricity_liquid: بهای برق سربه‌سر با اکسیژن مایع
+    cost_even_liquid_price: بهای اکسیژن مایع سربه‌سر با واحد
+    cost_even_flow_cylinder_liquid: دبی سربه‌سر سیلندر با اکسیژن مایع

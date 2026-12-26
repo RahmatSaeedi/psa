@@ -1,0 +1,23 @@
+% Chapter 4, lesson c: molecules that reach the wall in a short time; each reverses its velocity across the wall.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \fill[c1!14] (52mm,0) rectangle (80mm,44mm);
+  \draw[cInkB, line width=0.8pt] (80mm,0)--(0,0) (0,44mm)--(80mm,44mm);
+  \draw[cInkB, line width=0.5pt, densely dashed] (0,0)--(0,44mm) (52mm,0)--(52mm,44mm);
+  \fill[cInkB!55] (80mm,-2mm) rectangle (84mm,46mm);
+  \foreach \x/\y/\dx/\dy in {60/34/11/4, 70/30/8/-4, 57/11/10/3, 66/20/-8/6, 74/8/-7/2, 64/39/-9/-3}
+    {\draw[-{Stealth[length=1.6mm]}, line width=0.5pt, draw=c1] (\x mm,\y mm)--++(\dx mm,\dy mm); \fill[c1] (\x mm,\y mm) circle (0.9mm);}
+  \foreach \x/\y/\dx/\dy in {10/33/8/3, 24/14/9/-3, 38/36/-8/-4, 40/8/7/3, 14/9/-6/4, 30/25/8/4}
+    {\draw[-{Stealth[length=1.6mm]}, line width=0.5pt, draw=cMuted] (\x mm,\y mm)--++(\dx mm,\dy mm); \fill[cMuted] (\x mm,\y mm) circle (0.9mm);}
+  \draw[dimline] (52mm,-5mm)--(80mm,-5mm) node[midway, below=1mm] {$v_x\,\Delta t$};
+  \node[anchor=west, align=center] at (87mm,34mm) {دیواره به\\مساحت $A$};
+  % one impact
+  \begin{scope}[shift={(118mm,0)}]
+    \fill[cInkB!55] (26mm,4mm) rectangle (30mm,40mm);
+    \fill[c2] (4mm,34mm) circle (1.1mm); \draw[flow, draw=c2] (5mm,33mm)--(25mm,23mm) node[midway, above, xshift=4mm, text=cInk] {$+v_x$};
+    \draw[flow, draw=c2] (25mm,21mm)--(5mm,11mm) node[midway, below, xshift=4mm, text=cInk] {$-v_x$};
+    \node at (13mm,-6mm) {تغییر تکانه: $2m_0v_x$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

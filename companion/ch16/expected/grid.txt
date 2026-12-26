@@ -1,0 +1,12 @@
+all effects; t(1 %) in s, y at 26 s
+ cells  limited     y26   upwind     y26  steps
+    15    23.64  0.2853    20.30  0.2746    340
+    30    24.50  0.2008    21.99  0.2307    681
+    60    24.48  0.1546    22.92  0.1963   1424
+   120    24.11  0.1442    23.42  0.1733   3101
+   240    24.00  0.1433    23.68  0.1597   7221
+upwind, ratio of successive differences: 1.83 1.86 1.90
+upwind, extrapolated 2 t240 - t120: 23.94 s
+van Leer slope instead of superbee: 30 cells 23.85, 60 cells 24.02, 120 cells 
+    24.00, 240 cells 23.98 s
+120 cells, time step one fifth: 24.07 s

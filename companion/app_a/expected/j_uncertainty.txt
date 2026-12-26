@@ -1,0 +1,12 @@
+p0: derivative -25.612, contribution -0.512 min, share 21 %
+p1: derivative +41.704, contribution +0.834 min, share 56 %
+pf: derivative -18.283, contribution -0.366 min, share 11 %
+t1: derivative +3.802, contribution +0.380 min, share 12 %
+u_c = 1.112 min; 2 u_c = 2.22; t = 38.02
+Monte Carlo, 200000 draws: mean 38.04, s 1.115 min; within 2 u_c of t: 95.4 %
+one shared offset of the gauge: -0.0438 min by derivatives; Monte Carlo 0.0439
+     min
+gas 2 K colder at the second reading: P1 -0.0341 bar, time -1.38 min
+second reading at 20 min (4.167 bar): u_c = 0.669 min
+  contributions: p0 -0.165, p1 +0.500, pf -0.366, t1 +0.190
+product of three with 2, 3 and 10 %: 10.63 %; without the 3 %: 10.20 %

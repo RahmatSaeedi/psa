@@ -1,0 +1,28 @@
+swing of bed 1 between the end of adsorption and the end of the purge
+  z m   dT K   N2 mol/kg   O2 mol/kg   N2 from dT
+ 0.03   11.9      0.581       0.031        0.592
+ 0.09   12.1      0.590       0.029        0.600
+ 0.15   12.2      0.595       0.029        0.604
+ 0.21   12.3      0.603       0.028        0.610
+ 0.27   12.4      0.611       0.027        0.616
+ 0.33   12.6      0.621       0.025        0.625
+ 0.39   12.8      0.632       0.024        0.635
+ 0.45   13.0      0.645       0.022        0.646
+ 0.51   13.3      0.658       0.021        0.660
+ 0.57   13.6      0.672       0.019        0.674
+ 0.63   13.9      0.690       0.016        0.689
+ 0.69   14.3      0.712       0.014        0.707
+ 0.75   14.7      0.743       0.011        0.731
+ 0.81   15.4      0.785       0.007        0.766
+ 0.87   16.4      0.833       0.003        0.811
+ 0.93   16.8      0.845       0.010        0.833
+ 0.99   11.0      0.455       0.154        0.545
+ 1.05    5.5      0.053       0.347        0.275
+ 1.11    5.4      0.024       0.370        0.269
+ 1.17    5.2      0.008       0.371        0.256
+
+waste per cycle 225.5 mol, purge gas 14.2 mol = 6 % of it
+pressure drop of the bed that takes feed (first to last cell), mbar
+  largest while the pressure rises 21.5;
+  adsorption step: 1 s after its start 15.0,
+  mean over time 5.7, end 2.4

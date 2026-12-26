@@ -1,0 +1,9 @@
+short 25.09, offset 3.993 mm; bending 28.4, sum 68.5 MPa, over aligned 1.71
+offset 0.00, class 90: range 23.1 MPa, 110479.3 years
+offset 1.00, class 90: range 27.6 MPa, 241.5 years
+offset 1.00, class 71: range 27.6 MPa, 73.9 years
+offset 3.99, class 90: range 41.3 MPa, 32.6 years
+offset 3.99, class 71: range 41.3 MPa, 11.3 years
+offset 3.99, class 36: range 41.3 MPa, 1.5 years
+offset 1: +7.12 MPa
+girth 2+4: 0.95 mm

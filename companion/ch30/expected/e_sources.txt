@@ -1,0 +1,6 @@
+loss normal 0.0466, worst cut 0.0804
+choice, worst cut: second set point from 3.930 to 4.000
+offer: second set point from 4.987 to 4.000
+1 sources: first set point at least 3.930
+2 sources: first set point at least 4.130
+3 sources: first set point at least 4.330

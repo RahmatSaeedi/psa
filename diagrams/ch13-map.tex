@@ -1,0 +1,21 @@
+% Chapter 13: the questions of the lessons.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=33mm, minimum height=13mm}]
+  \node[anchor=east, text=cInkB] at (165mm,0) {گرما};
+  \node[anchor=east, text=cInkB] at (165mm,-26mm) {آب};
+  \node[blkB] (a) at (126mm,0) {موازنه انرژی};
+  \node[blkB] (b) at (84mm,0)  {موج گرمایی};
+  \node[blkB] (c) at (42mm,0)  {نقطه سرد};
+  \node[blkB] (d) at (0,0)     {دیواره};
+  \node[blkA] (e) at (126mm,-26mm) {آب در خوراک\\و روی جاذب};
+  \node[blkA] (f) at (84mm,-26mm)  {جبهه آب};
+  \node[blkA] (g) at (42mm,-26mm)  {شرط بیرون\\راندن آب};
+  \node[blkA] (h) at (0,-26mm)     {لایه محافظ};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \draw[flowinfo] (c)--(g) node[pos=0.5, right=1mm, note] {شست‌وشوی سرد};
+  \draw[flowinfo] (h) -- (0,-13mm) -- (36mm,-13mm) -- (36mm,-6.8mm);
+  \node[note, anchor=south] at (15mm,-13mm) {ذخیره سرما};
+\end{tikzpicture}}
+\end{document}

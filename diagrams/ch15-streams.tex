@@ -1,0 +1,24 @@
+% Chapter 15, lesson c: oxygen and nitrogen streams, widths to scale (1 mol/s = 4 mm). Right to left.
+% feed: O2 2.325 = 9.30 mm; N2+Ar 8.774 = 35.10 mm. product: O2 .93 = 3.72, rest .07 = .28. waste: O2 1.395 = 5.58, rest 8.704 = 34.82
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=1mm, y=1mm, font=\small]
+  \fill[cMuted!45] (72,0) rectangle (112,35.10);
+  \fill[c1!55] (72,35.10) rectangle (112,44.40);
+  \fill[cMuted!45] (0,-12) rectangle (44,22.82);
+  \fill[c1!55] (0,22.82) rectangle (44,28.40);
+  \fill[c1!55] (0,46.28) rectangle (44,50);
+  \fill[cMuted!45] (0,46) rectangle (44,46.28);
+  \draw[draw=cInkB, line width=0.6pt, rounded corners=2pt, fill=cFill] (44,-16) rectangle (72,54);
+  \node[align=center] at (58,19) {دستگاه\\\\$\psi=0.40$};
+  \node[anchor=west] at (113,39.7) {اکسیژن: $2.33$};
+  \node[anchor=west] at (113,17.5) {نیتروژن و آرگون: $8.77$};
+  \node[anchor=south] at (92,45.5) {\textbf{خوراک}: $11.10$};
+  \node[anchor=south] at (22,50.5) {\textbf{محصول}: $1.00$};
+  \node[anchor=east] at (-1,48) {اکسیژن: $0.93$};
+  \node[anchor=south] at (22,29) {\textbf{گاز پسماند}: $10.10$};
+  \node[anchor=east] at (-1,25.6) {اکسیژن: $1.40$};
+  \node[anchor=east] at (-1,5.4) {نیتروژن و آرگون: $8.70$};
+  \draw[flow] (100,-6)--(84,-6);
+\end{tikzpicture}}
+\end{document}

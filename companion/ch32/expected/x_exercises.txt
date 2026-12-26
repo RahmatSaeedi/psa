@@ -1,0 +1,15 @@
+1: screens: 14 mesh 1.31/0.50 open 0.524; 20 mesh .915/.355 0.519; 24 mesh
+    .703/.355 0.442
+2: pitch 12, hole 10: ligament 0.1667 open 0.630; t 18.8 mm; pitch 20: 0.50
+    0.227 t 10.8
+3: clamped: stress ratio 0.606, thickness ratio 0.778
+4: blowdown 150 mol/s: U 0.866, 2938+17964, drop 33.44 kPa, load 45.05 kPa
+    against 31.61
+5: tilt for 1 %: +-26 mm
+6: DN 150 nozzle, bore 152: velocity 6.41, q 143 Pa, excess 0.020
+7: beam 60 high: 149 MPa; 12 x 70 91; allowed height for 150 MPa 59.7
+8: wall friction with gas force: 11.43 kPa
+7b: length 970: 155, 95 MPa
+9: 90 % blocked at feed: 121 Pa, 95 %: 483 Pa of 4363
+10: manhole: DN 200 bore 199.1, largest strip, 80 mm beam + 8 mm plate 178.6
+    mm; pieces of a 980 plate 5

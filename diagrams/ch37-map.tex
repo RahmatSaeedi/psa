@@ -1,0 +1,18 @@
+% Chapter 37, map: ten lessons.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=26mm, minimum height=13mm}]
+  \node[blk]  (a) at (124mm,0) {مرز دستگاه\\و نیازهای محل};
+  \node[blkA] (b) at (93mm,0)  {پیچ مهاری\\و زلزله};
+  \node[blkA] (c) at (62mm,0)  {بتن، پی\\و خاک};
+  \node[blkA] (d) at (31mm,0)  {بلند کردن};
+  \node[blkB] (e) at (0,0)     {هوای اتاق};
+  \node[blkB] (f) at (0,-24mm)    {خروجی\\گاز پسماند};
+  \node[blkD] (g) at (31mm,-24mm) {تکیه‌گاه\\لوله};
+  \node[blkD] (h) at (62mm,-24mm) {دهانه‌های باز\\و تمیزی};
+  \node[blkD] (i) at (93mm,-24mm) {اتصال به\\بیمارستان};
+  \node[blkWarn] (j) at (124mm,-24mm){کارهای باز و\\اجازه شروع};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e); \draw[flow] (e)--(f);
+  \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+\end{tikzpicture}}
+\end{document}

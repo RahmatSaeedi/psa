@@ -1,0 +1,15 @@
+span gas                   u = 0.2500  share +0.2422  part of u2  47.9 %
+reading of the gas         u = 0.1000  share +0.1019  part of u2   8.5 %
+reading of the span gas    u = 0.1000  share -0.0988  part of u2   8.0 %
+reading of nitrogen        u = 0.1000  share -0.0032  part of u2   0.0 %
+drift since calibration    u = 0.1732  share +0.1732  part of u2  24.5 %
+change of air pressure     u = 0.1155  share -0.1168  part of u2  11.1 %
+slopes: 0.9689, 1.0193, -0.9876, -0.0317, pressure -1.0115
+x = 92.044, u = 0.3500, U(k=2) = 0.700: 91.34 to 92.74; (x-90)/u = 5.8
+sum of squares 0.12247; linear sum 0.736
+with span gas U = 1.0: u = 0.546
+without the drift: 0.3041; readings halved: 0.3276
+handheld: 93.7 -> 91.97, 3 % of reading as limit: 2.76: 89.2 to 94.8
+ultrasonic: 100.3 -> 92.01, thermometer 0.5 K limit: 1.17 (hand formula 1.24);
+     u = 0.68
+normal distribution within 2 standard deviations: 0.9545

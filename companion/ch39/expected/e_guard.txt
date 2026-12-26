@@ -1,0 +1,9 @@
+u of one tube 0.602 ppm; z 1.329; risk 0.0920
+acceptance limit, one tube         4.010 ppm
+mean of 3: u 0.506; limit 4.168
+mean of 10: u 0.467; limit 4.231
+mean of 1000000000: u 0.450; limit 4.260
+mean of 3 = 4.3: risk              0.083
+O2, u = 0.4: 90.66 to 95.34 %
+tubes for a mean of 4.2: u up to 0.4863; n at least 4.70
+tubes for a mean of 4.3: u up to 0.4255; no number is enough

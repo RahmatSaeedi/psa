@@ -1,0 +1,19 @@
+% Chapter 44, lesson f: a cloud of samples and the mean inside narrow slices, for two inputs.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=L, width=72mm, height=66mm, xmin=0.95, xmax=2.45, ymin=-1.7, ymax=0.6,
+      xlabel={عامل $f_O$}, ylabel={$G=\ln(\dot V_C/\dot V_D)$}]
+    \addplot[only marks, mark=*, mark size=0.7pt, c1!55] table[col sep=comma, x=x, y=y] {data/ch44-cloud-fo.csv};
+    \addplot[only marks, mark=square*, mark size=2pt, c2] table[col sep=comma, x=x, y=y] {data/ch44-cloud-fo-mean.csv};
+    \draw[sLimit] (axis cs:0.95,0)--(axis cs:2.45,0);
+  \end{axis}
+  \begin{axis}[bookplot, at={(L.outer north east)}, anchor=outer north west, xshift=2mm, width=72mm, height=66mm,
+      xmin=0.79, xmax=1.01, ymin=-1.7, ymax=0.6, xlabel={کسر باقی‌مانده $a$},
+      xtick={0.8,0.85,0.9,0.95,1}, x tick label style={/pgf/number format/fixed}]
+    \addplot[only marks, mark=*, mark size=0.7pt, c1!55] table[col sep=comma, x=x, y=y] {data/ch44-cloud-a.csv};
+    \addplot[only marks, mark=square*, mark size=2pt, c2] table[col sep=comma, x=x, y=y] {data/ch44-cloud-a-mean.csv};
+    \draw[sLimit] (axis cs:0.79,0)--(axis cs:1.01,0);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

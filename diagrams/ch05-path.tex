@@ -1,0 +1,22 @@
+% Chapter 5, lesson h: compressed humid air on its way through the cooler.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=84mm, xmin=20, xmax=101, ymin=0, ymax=38,
+      xtick={20,35,50,68,80}, ytick={0,3.7,5.6,10,20,29.2}, yticklabels={0,,,10,20,29.2},
+      xlabel={دما (درجه سلسیوس)}, ylabel={فشار جزئی آب (کیلوپاسکال)}]
+    \addplot[s1, restrict x to domain=20:73] table[col sep=comma, x=t, y=p] {data/ch05-psat.csv};
+    \addplot[c5, line width=1.1pt, -{Stealth[length=2.6mm]}] table[col sep=comma, x=t, y=p] {data/ch05-path.csv};
+    \draw[flow, c2] (axis cs:100,29.2)--(axis cs:69.3,29.2);
+    \draw[flow, c2] (axis cs:66.5,25.6)--(axis cs:62.5,21.3);
+    \draw[flow, c2] (axis cs:47.5,9.2)--(axis cs:43.5,7.4);
+    \addplot[only marks, mark=*, mark size=2.3pt, color=cInk] coordinates {(35,3.65) (68.3,29.2) (35,5.62)};
+    \node[anchor=south, note] at (axis cs:86,11) {تراکم؛ پایان آن\\در $285$ درجه است};
+    \node[anchor=south, note] at (axis cs:84,29.8) {سرد شدن بدون چگالش};
+    \node[anchor=south east, note] at (axis cs:67.3,29.4) {نقطه شبنم تحت فشار: $68.3$};
+    \node[anchor=east, note] at (axis cs:52.5,17) {سرد شدن\\همراه با چگالش};
+    \node[anchor=north west, note] at (axis cs:35.4,3.3) {ورودی: $3.65$};
+    \node[anchor=south east, note] at (axis cs:34.6,5.9) {خروجی: $5.62$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

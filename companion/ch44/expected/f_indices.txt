@@ -1,0 +1,42 @@
+capacity (s = 5.3435), Herat
+  input      S_i      T_i
+  f_o        0.669    0.679
+  m          0.241    0.247
+  f_k        0.045    0.045
+  t_out      0.022    0.024
+  a          0.004    0.009
+  p_gauge    0.001    0.002
+  sum        0.982    1.005
+margin (s = 0.3255), Herat
+  input      S_i      T_i
+  f_o        0.459    0.465
+  demand     0.351    0.351
+  m          0.142    0.144
+  f_k        0.031    0.035
+  t_out      0.014    0.014
+  a          0.002    0.004
+  p_gauge    0.001    0.001
+  sum        0.999    1.015
+energy (s = 0.4242), Herat
+  input      S_i      T_i
+  f_o        0.612    0.653
+  m          0.180    0.195
+  eta        0.093    0.102
+  f_k        0.050    0.066
+  a          0.008    0.016
+  t_out      0.006    0.006
+  e_aux      0.002    0.002
+  p_gauge    0.002    0.002
+  sum        0.953    1.042
+down (s = 239.8975), Herat
+  input      S_i      T_i
+  t_wait     0.848    0.908
+  lam        0.080    0.137
+  p_d        0.006    0.007
+  t_grid     0.004    0.006
+  t_fix      0.002    0.002
+  sum        0.940    1.060
+second route, slices: margin, m: S = 0.147
+second route, slices: margin, f_o: S = 0.456
+second route, slices: energy, eta: S = 0.096
+second route, slices: down, t_wait: S = 0.851

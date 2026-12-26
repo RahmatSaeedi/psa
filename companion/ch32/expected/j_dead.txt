@@ -1,0 +1,20 @@
+project vessel D 600 mm; 350 kg above the line, 12.1 kPa; design load 32.1
+    kPa, published 32.1; part of the design pressure 0.032
+equalisation, valve fully open at once: u 0.633 m/s at 1.045 bar, a 6753 b
+    13733, (4275 + 5503) x 1.35 = 13.2 kPa, published 13.2
+start of blowdown, waste valve fully open: U 0.648 m/s at 3.97 bar, b 52212,
+    drop 12.8 kPa
+balls of one head 40 kg; in 1000 mm 4.6 times
+strainer 88.9 x 3.0, 130 mm: 0.260 -> ratio 2.05, published 2.05
+balls below 13 mm, above 6 mm
+N2: length 80, level of the balls 70 mm above the tangent line, x 0.4667; free
+    9.92 L of 28.27, published 9.9
+   all ball spaces 98.96 L, filled 89.04 L, 124.7 kg, published 124.7; for
+    loads 138.5; difference 0.48 kPa
+   open area 0.2597, ratio 1.075, published 1.07; used up at blocked part
+    0.070; tube 33.2 m/s, published 33.2; openings 31 m/s
+   gas of the free space 1.96 mol a cycle
+   balls below 39.6 kg, above the zeolite 85.1 kg
+   gas above the bed 0.0342 m3, pressure drop 2.93 bar: n_top 4.05, n_low
+    4.85, n_P 20.7, n_F 179 mol; f_dead 0.878, published 0.878, used in the
+    design 0.879

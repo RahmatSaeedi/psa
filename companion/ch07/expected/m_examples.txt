@@ -1,0 +1,14 @@
+purge to 1 %: continuous 4.605 volumes
+  r   cycles  volumes  whole cycles  volumes
+ 1.1   48.32     4.83        49        4.90
+ 2.0    6.64     6.64         7        7.00
+ 3.0    4.19     8.38         5       10.00
+ 5.0    2.86    11.45         3       12.00
+Newton: q* = 2.29 x 0.02436 c/(1 + 0.02436 c); a = 525
+  pass 0: c = 0.0000, q* = 0.00000, g = -40.0000, g' = 31.684
+  pass 1: c = 1.2624, q* = 0.06832, g = -1.1029, g' = 29.963
+  pass 2: c = 1.2993, q* = 0.07025, g = -0.0009, g' = 29.915
+  pass 3: c = 1.2993, q* = 0.07025, g = -0.0000, g' = 29.915
+  answer c = 1.2993, q = 0.05854; check: held 37.401 = in - out 37.401
+cells: D_ax = 6.60e-05; D_num = D_ax: 2273 cells; one tenth: 22727
+  largest explicit step with the first grid: 3.3 ms; 1 % at 7.14 s of 7.5 s

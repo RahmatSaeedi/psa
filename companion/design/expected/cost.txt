@@ -1,0 +1,86 @@
+Prices are assumed; constant US dollars of the base date
+
+cost_study_years                                 10* year
+cost_discount_rate                             0.08* 1/year
+cost_plant_price_per_capacity                  6000* USD/(Nm3/h)
+cost_maintenance_share                         0.06* 1/year
+cost_zeolite_price                               15* USD/kg
+cost_zeolite_life                                 5* year
+cost_electricity_grid                        0.1805* USD/kWh
+cost_electricity_diesel                      0.3126* USD/kWh
+cost_cylinder_price                              10* USD
+cost_cylinder_steel                             200* USD
+cost_liquid_price                            0.8532* USD/Nm3
+cost_liquid_distance                            370* km
+cost_liquid_road_km                            1.89* USD/km
+cost_liquid_tank_rent                         24000* USD/year
+cost_operators                                12000* USD/year
+cost_electricity_mean                        0.1871  USD/kWh
+cost_cylinder_gas                              1.49  USD/Nm3
+cost_liquid_road                             0.0998  USD/Nm3
+cost_oxygen_first_year                       155301  Nm3/year
+cost_oxygen_last_year                        185599  Nm3/year
+cost_annuity_factor                          6.7101  year
+cost_oxygen_discounted                      1126888  Nm3
+cost_plant_first_year_maintenance             25200  USD/year
+cost_plant_first_year_electricity             57303  USD/year
+cost_plant_first_year_stops                    1005  USD/year
+cost_plant_first_year                         95509  USD/year
+cost_plant_present_price                     420000  USD
+cost_plant_present_zeolite                     8747  USD
+cost_plant_present_maintenance               169094  USD
+cost_plant_present_electricity               399365  USD
+cost_plant_present_stops                       7296  USD
+cost_plant_lcc                              1106623  USD
+cost_plant_equal_year                        164919  USD/year
+cost_plant_unit                               0.982  USD/Nm3
+cost_cylinder_first_year_gas                 232537  USD/year
+cost_cylinder_first_year                     244537  USD/year
+cost_cylinder_present_gas                   1687326  USD
+cost_cylinder_lcc                           1789447  USD
+cost_cylinder_equal_year                     266680  USD/year
+cost_cylinder_unit                            1.588  USD/Nm3
+cost_liquid_first_year_rent                   24000  USD/year
+cost_liquid_first_year_gas                   133175  USD/year
+cost_liquid_first_year_road                   15582  USD/year
+cost_liquid_first_year                       184757  USD/year
+cost_liquid_present_rent                     161042  USD
+cost_liquid_present_gas                      966337  USD
+cost_liquid_present_road                     113064  USD
+cost_liquid_lcc                             1342565  USD
+cost_liquid_equal_year                       200082  USD/year
+cost_liquid_unit                              1.191  USD/Nm3
+cost_common_operators                         80521  USD
+cost_common_reserve                           21600  USD
+cost_zeolite_charge                           12853  USD
+cost_liquid_unit_delivered                    1.091  USD/Nm3
+cost_saving_liquid_delivered                 122877  USD
+cost_saving_cylinder                         682824  USD
+cost_payback_cylinder                           3.2  year
+cost_return_cylinder                          0.358  1/year
+cost_even_flow_cylinder                       10.28  Nm3/h
+cost_even_plant_price_cylinder                12955  USD/(Nm3/h)
+cost_even_electricity_cylinder                0.517  USD/kWh
+cost_saving_liquid                           235942  USD
+cost_payback_liquid                             5.8  year
+cost_return_liquid                            0.187  1/year
+cost_even_flow_liquid                         13.92  Nm3/h
+cost_even_plant_price_liquid                   8403  USD/(Nm3/h)
+cost_even_electricity_liquid                  0.297  USD/kWh
+cost_even_cylinder_price                       5.94  USD
+cost_even_liquid_price                        0.645  USD/Nm3
+cost_even_flow_cylinder_liquid                 5.46  Nm3/h
+* chosen for teaching
+
+D = LCC(other) - LCC(plant), thousand USD, at low and high
+input              low      high   cylinders         liquid
+p_cylinder         3.8        25    -359    3203     240     225
+p_liquid           0.4       1.7     683     683    -277    1195
+k                 3300     10000     948     290     501    -157
+distance           100      1000     683     683     153     428
+rate              0.03      0.15     996     394     422      64
+p_grid            0.09      0.36     866     319     419    -128
+upkeep            0.05       0.1     711     570     264     123
+stop                 0       0.1     688     560     242     113
+zeolite_price        5        30     689     674     242     227
+scale              0.7       1.3     238    1128     -26     498

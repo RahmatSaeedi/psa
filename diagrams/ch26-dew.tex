@@ -1,0 +1,16 @@
+% Chapter 26, lesson h: dew or frost point against pressure for two water contents.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{semilogxaxis}[bookplot, width=124mm, height=72mm, xmin=1, xmax=200, ymin=-66, ymax=18,
+      xtick={1,6,20,150}, xticklabels={1,6,20,150}, ytick={-60,-45,-30,-15,0,15},
+      xlabel={فشار مطلق (بار)}, ylabel={دمای آغاز چگالش یا یخ (درجه)}]
+    \addplot[sLimit] coordinates {(1,-15) (200,-15)};
+    \addplot[s1] table[col sep=comma, x=p, y=y67] {data/ch26-dew.csv};
+    \addplot[s2] table[col sep=comma, x=p, y=y10] {data/ch26-dew.csv};
+    \node[anchor=south east] at (axis cs:46,1) {$67\ \mathrm{ppm}$};
+    \node[anchor=north west] at (axis cs:15,-41) {$10\ \mathrm{ppm}$};
+    \node[anchor=south west, text=cInkB] at (axis cs:1.05,-15) {سرمای زمستان هرات};
+  \end{semilogxaxis}
+\end{tikzpicture}}
+\end{document}

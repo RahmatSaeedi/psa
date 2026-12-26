@@ -1,0 +1,11 @@
+offer 1: parts 34313, residual 0, net 34313
+offer 2: parts 19450, residual 1419, net 18031
+1.08^-5 = 0.6806
+1.08^-8 = 0.5403
+1.08^-10 = 0.4632
+1.08^-15 = 0.3152
+parts, 1 - 2: 16282; running difference -67335
+price 200000, life 10: a 6.7101, equal yearly cost 29806
+price 275000, life 15: a 8.5595, equal yearly cost 32128
+30 yr chain: 200000 every 10 yr 335548, 275000 every 15 yr 361691; a(30)
+    11.2578: 29806, 32128

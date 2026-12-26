@@ -1,0 +1,14 @@
+1: 100 bar: 4.40 Nm3; share of 150 bar 0.637
+   residual 20 bar: 6.435 Nm3, price 7.3 % up
+2: 30 Nm3/h at 93 %: oxygen 27.9, cylinder gas 28.04; 20 at 99.5 % needs 22.11
+     at 90 %
+3: 5.98 m3: 4780 Nm3, at 12 Nm3/h 398 h = 16.6 days
+4: 2 %/day: 671 W, 7.94 Nm3/h; at 5 Nm3/h lost 2.94 Nm3/h = 71 a day
+   self test c: lost 9.4 Nm3/day
+5: half tare: 40.5 kg, 493 cylinders, ratio of cost 0.57
+6: crf(12 %, 10) = 0.1770; 250000 USD: 44246 against 37257 USD/yr
+   100000 for 10 years 14903; 70000 for 5 years 17532
+7: gap 24 h, refill 72 h: 1.333 times the demand
+8: (90000 - 15000) / (1.50 - 0.30) = 62500 Nm3/yr = 7.13 Nm3/h
+9: capital and service 0.513, electricity 0.250, sum 0.763 USD/Nm3 O2
+   diesel twice: price 0.2250, 16 % up

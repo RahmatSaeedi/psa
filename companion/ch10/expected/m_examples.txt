@@ -1,0 +1,19 @@
+ex1: pN 1.74 pO 2.26 bar (measured qN 1.302 qO 0.263): phi 1.9721 P_N 2.091 
+    P_O 13.474 qN 1.2987 qO 0.2617 alpha 6.445
+  x_N 0.8323 q0N 1.5459 q0O 1.6369
+  phi 1.5: 1.4895 9.7612 1.1682 0.2315 1.3997
+  phi 2.0: 2.1285 13.7038 0.8175 0.1649 0.9824
+  phi 1.97: 2.0878 13.4562 0.8334 0.1680 1.0014
+heat N2 q 0.5: p 0.729 1.311 Q 20862
+heat N2 q 1.0: p 2.192 3.731 Q 18921
+heat N2 q 1.2: p 3.067 5.116 Q 18206
+heat O2 q 0.5: p 2.879 4.424 Q 15279
+heat O2 q 1.0: p 6.757 10.410 Q 15377
+heat O2 q 1.2: p 8.712 13.442 Q 15426
+ex3 beads: N2 3.5416 0.3009; O2 5.1316 0.02897; 6 + 3 bar: 3.8100 3.8940 work 
+    212 J/kg
+x1: 4617 J/mol; x2: mixing N2/O2 of air 4.290 J/(mol K), 1300 J/mol
+x3: Phi at bp=1 2.6882 at 3.154 bar; O2 needs 19.80 bar
+x7: Q 21336, 2 % error 763 J/mol
+x: loss with dqN 1.2, dqO 0.06: 18.6 %
+x10: shared sites at 2.0 + 0.5 bar: 1.5446 0.0614 alpha 6.290

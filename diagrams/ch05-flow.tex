@@ -1,0 +1,22 @@
+% Chapter 5, lesson c: energy that crosses the boundary of a compressor.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[boundary] (24mm,-15mm) rectangle (88mm,17mm);
+  \node[blkA, minimum width=32mm, minimum height=16mm] (k) at (56mm,0) {کمپرسور};
+  \draw[cInk, line width=0.9pt] (k.east |- 0,3mm)--(124mm,3mm) (k.east |- 0,-3mm)--(124mm,-3mm);
+  \draw[cInk, line width=0.9pt] (k.west |- 0,1.6mm)--(-12mm,1.6mm) (k.west |- 0,-1.6mm)--(-12mm,-1.6mm);
+  \fill[c1!25] (92mm,-2.8mm) rectangle (112mm,2.8mm);
+  \fill[c2!30] (2mm,-1.4mm) rectangle (12mm,1.4mm);
+  \draw[flow] (122mm,0)--(113mm,0); \draw[flow] (1mm,0)--(-9mm,0);
+  \node[note, anchor=south] at (106mm,4mm) {یک مول هوا وارد می‌شود};
+  \node[note, anchor=north] at (106mm,-4mm) {انرژی درونی $U_1$\\کار جریان $P_1V_1$};
+  \node[note, anchor=south] at (4mm,4mm) {یک مول هوا خارج می‌شود};
+  \node[note, anchor=north] at (4mm,-4mm) {انرژی درونی $U_2$\\کار جریان $P_2V_2$};
+  \draw[flow, c5, line width=1.2pt] (56mm,26mm)--(56mm,8.5mm);
+  \node[anchor=south] at (56mm,26mm) {توان محور $\dot W_s$};
+  \draw[flow, c2, line width=1.2pt] (56mm,-8.5mm)--(56mm,-24mm);
+  \node[anchor=north] at (56mm,-24mm) {گرمای گرفته‌شده از هوا $\dot Q_{\mathrm{out}}$};
+  \node[note, anchor=south east] at (88mm,17.5mm) {مرز};
+\end{tikzpicture}}
+\end{document}

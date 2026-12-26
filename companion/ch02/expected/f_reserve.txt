@@ -1,0 +1,11 @@
+demand 10, gap 48 h: 480 Nm3 = 69.5 cylinders
+stop of 36 h uses 360; refill with a surplus of 5: 72 h; with 1: 360 h
+mean stop  8 h: P(longer than 48 h) = 0.0025; with 6 stops a year: once in 
+    67.2 years
+mean stop 12 h: P(longer than 48 h) = 0.0183; with 6 stops a year: once in 9.1
+     years
+mean stop 24 h: P(longer than 48 h) = 0.1353; with 6 stops a year: once in 1.2
+     years
+one train of the project: 4.28 stops a year, mean 48 h: P(longer than 48 h) = 
+    0.368, once in 0.64 years
+96 h, mean 24 h: 0.0183, once in 9.1 years

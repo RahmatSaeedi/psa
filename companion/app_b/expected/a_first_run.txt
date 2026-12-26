@@ -1,0 +1,7 @@
+mol per Nm3 44.615; bed density 631.4 kg/m3, 757.6 kg/m2
+dq 0.6616 mol/kg; nitrogen per half cycle 501.2 mol/m2
+feed by hand 14.92, program 15.39 mol/(s m2)
+product by hand 1.997, program 2.060
+product if recovery were 1: 3.36
+waste nitrogen of the program per kg and cycle: 0.679 mol/kg
+air: [0.7811087  0.20954808 0.00934321]

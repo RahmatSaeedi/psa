@@ -1,0 +1,58 @@
+{
+  "example_t85_shell": {
+    "value": 9.2368,
+    "unit": "s",
+    "note": "cooling time 800-500 C of the shell weld of the example",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_t85_ring": {
+    "value": 3.3673,
+    "unit": "s",
+    "note": "cooling time 800-500 C of the ring weld, no preheat",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_t85_ring_corrected": {
+    "value": 7.0653,
+    "unit": "s",
+    "note": "the same with 125 C and the larger electrode",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_preheat_ring": {
+    "value": 120.668,
+    "unit": "C",
+    "note": "calculated preheat of the ring, before rounding up",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_carbon_equivalent": {
+    "value": 0.4079,
+    "unit": "%",
+    "note": "IIW carbon equivalent of the example certificate",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_heat_input_shell": {
+    "value": 0.9503,
+    "unit": "kJ/mm",
+    "note": "heat input of the shell weld, efficiency 0.8 included",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_heat_input_ring": {
+    "value": 1.4646,
+    "unit": "kJ/mm",
+    "note": "heat input of the corrected ring weld, efficiency 0.8 included",
+    "tag": "computed",
+    "source": "companion/ch33/welding.py",
+    "retrieved": "2026-12-25"
+  }
+}

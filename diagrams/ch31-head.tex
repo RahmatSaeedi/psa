@@ -1,0 +1,29 @@
+% Chapter 31, lesson b: shape of the 2:1 head and its two stresses (left to right: axis to rim).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[shift={(-58mm,14mm)}]
+    \draw[sInk] (-22mm,0) arc (180:0:22mm and 11mm);
+    \draw[sInk] (-22mm,0)--(-22mm,-14mm) (22mm,0)--(22mm,-14mm);
+    \draw[sLimit] (0,-29mm)--(0,16mm);
+    \draw[s1] (0,-26.4mm)--(13.2mm,8.8mm); % r2 to the axis: scaled
+    \fill[c2] (13.2mm,8.8mm) circle (1mm);
+    \draw[s2] (13.2mm,8.8mm)--(3.6mm,-16.9mm);
+    \node[text=cInk, anchor=east] at (-3mm,-22mm) {$r_2$}; \draw[flowinfo,-] (-3mm,-22mm)--(1.2mm,-23mm);
+    \node[text=cInk, anchor=west] at (12.2mm,0mm) {$r_1$}; \draw[flowinfo,-] (12.4mm,0)--(10mm,1mm);
+    \draw[dimline] (-22mm,-17mm)--(0,-17mm) node[midway, below] {$a$};
+    \draw[dimline] (-5mm,0)--(-5mm,10.6mm) node[midway, left] {$b$};
+    \node[anchor=south, text=cInk] at (0,16mm) {محور مخزن};
+  \end{scope}
+  \begin{axis}[bookplot, width=98mm, height=68mm, xmin=0, xmax=1, ymin=-1.1, ymax=1.2, xtick={0,.2,.4,.6,.8,1},
+      ytick={-1,-.5,0,.5,1}, xlabel={فاصله از محور، تقسیم بر شعاع مخزن}, ylabel={تنش، تقسیم بر $PR/t_w$}]
+    \addplot[sLimit] coordinates {(0,0) (1,0)};
+    \addplot[s1] table[col sep=comma, x=r, y=meridional] {data/ch31-head.csv};
+    \addplot[s2] table[col sep=comma, x=r, y=hoop] {data/ch31-head.csv};
+    \node[anchor=south, text=cInk] at (axis cs:.76,.98) {تنش نصف‌النهاری};
+    \node[anchor=east, text=cInk] at (axis cs:.70,.26) {تنش محیطی};
+    \node[anchor=east, text=cInk] at (axis cs:.88,-.62) {لبه در جهت محیطی فشرده می‌شود};
+    \addplot[only marks, mark=*, mark size=1.8pt, color=c2] coordinates {(.8165,0) (1,-1)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

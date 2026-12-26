@@ -1,0 +1,18 @@
+per m3 of bed, kJ/K: solid 738, adsorbed 35.1, gas 4.60
+gas 263.5 mol/m3, superficial velocity 0.0645 m/s
+thermal wave 0.64 mm/s = 1.53 cm in 24 s; for 15 cm 236 s
+N2 loading taken up 0.597, N2 + O2 in equilibrium with the feed 1.92 mol/kg
+heat of adsorption: 329 kW/m3 during the 27 s of feed
+carried by gas for 1 K per 10 cm: 4.9 kW/m3
+axial conduction, 20 K bend over 10 cm: 1.50 kW/m3
+wall, U = 5, D = 0.3 m, 20 K: 1.33 kW/m3
+pressure term, 5.4 atm in 6 s: 55 kW/m3, over a cycle zero
+lag of 0.45 mm pellets as a conductivity, W/(m K): 5.96 at 81, 0.26 at 17, 
+    24.22 at 164, 0.02 at 4 mol/(m2 s); mean of a cycle 1.6
+thermal wave per cycle: 2.4 cm in zeolite, 2.8 cm in alumina
+pellet 0.45 mm: lag 0.79 s
+pellet 1.00 mm: lag 3.89 s
+pellet 1.60 mm: lag 9.95 s
+pellet 2.00 mm: lag 15.55 s
+adiabatic rise Q dq/c_s = 12.0 K for dq = 0.597
+temperature that changes b by e: R T^2/Q = 30.8 K; ratio 0.39

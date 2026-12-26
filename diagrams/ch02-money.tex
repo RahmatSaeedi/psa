@@ -1,0 +1,17 @@
+% Chapter 2: lesson g, yearly payment and the debt that is still open
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=70mm, xmin=0.3, xmax=10.7, ymin=0, ymax=170,
+      ybar, bar width=6.2mm, xtick={1,...,10}, ytick={0,50,100,150},
+      xlabel={سال}, ylabel={دلار}]
+    \addplot[draw=c1, fill=c1!15, bar shift=0pt] table[col sep=comma, x=t, y=paid] {data/ch02-money.csv};
+    \addplot[draw=c1, fill=c1!70, bar shift=0pt] table[col sep=comma, x=t, y=today] {data/ch02-money.csv};
+    \node[anchor=south] at (axis cs:5.5,150) {پرداخت هر سال: $149$ دلار};
+    \node[anchor=north, text=white, font=\footnotesize] at (axis cs:1,136) {$138$};
+    \node[anchor=north, text=white, font=\footnotesize] at (axis cs:5,100) {$101$};
+    \node[anchor=north, text=white, font=\footnotesize] at (axis cs:10,67) {$69$};
+    \node[fill=white, inner sep=2pt] at (axis cs:5.5,40) {ارزش فعلی پرداخت‌ها؛ مجموع: $1000$ دلار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

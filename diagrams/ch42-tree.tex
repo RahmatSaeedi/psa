@@ -1,0 +1,23 @@
+% Chapter 42, troubleshooting order for low purity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{qq/.style={blkA, minimum width=62mm, minimum height=11mm}, outc/.style={blkB, minimum width=52mm, minimum height=11mm},
+    no/.style={note, inner sep=3pt}}
+  \node[blkC, minimum width=62mm, minimum height=11mm] (r) at (0,0) {عددها را ثبت کنید؛\\هیچ تنظیمی را تغییر ندهید};
+  \node[qq] (t) at (0,-19mm) {زمان موجود تا حد خلوص\\کافی است؟};
+  \node[qq] (s) at (0,-38mm) {سنجنده مستقل هم\\خلوص کم را نشان می‌دهد؟};
+  \node[qq] (l) at (0,-57mm) {خلوص از مقدار سالم\\در دبی امروز کمتر است؟};
+  \node[qq] (b) at (0,-76mm) {هوای دو نیم‌چرخه\\برابر است؟};
+  \node[outc] (h) at (0,-97mm) {خرابی مشترک: دبی کمپرسور، نقطه شبنم،\\دامنه دما، کمترین فشار بستر،\\شیر شست‌وشو، شیر هم‌فشارسازی};
+  \node[blkD, minimum width=52mm, minimum height=11mm] (to) at (-76mm,-19mm) {نخست پشتیبان، سپس وارسی};
+  \node[outc] (so) at (-76mm,-38mm) {سنجنده یا خط نمونه‌برداری};
+  \node[outc] (lo) at (-76mm,-57mm) {مصرف بیش از ظرفیت: پشتیبان،\\یافتن مصرف غیرعادی شبکه گاز};
+  \node[outc] (bo) at (-76mm,-76mm) {خرابی یک بستر:\\پشتیبان، آزمون بستر بسته};
+  \node[blkC, minimum width=100mm, minimum height=11mm] (e) at (-38mm,-119mm) {تعمیر علت، آزمون پس از کار، بازگشت به سرویس، ثبت};
+  \draw[flow] (r)--(t);
+  \foreach \p/\q in {t/s, s/l, l/b, b/h} \draw[flow] (\p)--(\q) node[midway, right, no] {بله};
+  \foreach \p/\q in {t/to, s/so, l/lo, b/bo} \draw[flow] (\p)--(\q) node[midway, above, no] {نه};
+  \draw[flow] (h.south) -- (h.south |- e.north); \draw[flow] (bo.south) -- (bo.south |- e.north);
+\end{tikzpicture}}
+\end{document}

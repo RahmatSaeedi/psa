@@ -1,0 +1,10 @@
+scale height at 15 C: 8435 m; exponent 5.2558
+air density at 15 C, sea level 1.2250 kg/m3; 1 m of air = 12.01 Pa
+Herat 980 m: isothermal 90.21 kPa; standard atmosphere 90.09 kPa = 0.8891 atm;
+     T 8.6 C
+Kabul 1790 m: isothermal 81.95 kPa; standard atmosphere 81.59 kPa = 0.8052 
+    atm; T 3.4 C
+offer A measured in Herat: 61.95 Nm3/h of gas, -1.87 %
+height for half the pressure, isothermal: 5846 m
+Kabul, isothermal, other air temperatures: -10 C 80.3 kPa, 15 C 82.0 kPa, 35 C
+     83.1 kPa

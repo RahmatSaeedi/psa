@@ -1,0 +1,76 @@
+One adsorber vessel: complete list of dimensions, mm
+z upwards from the lower tangent line; textbook example, not for construction
+
+vessel          inside diameter                               600  girth +-4
+                largest - smallest diameter                     3  max
+                between tangent lines                        1500  +-4
+                offset of equal edges                           1  max
+                total height, base to face of N2             2550  +-8
+shell plate     thickness                                       8  -0
+                length of the flat plate                   1910.1  +-2
+                width of the plate                           1420  +-2
+                angle of seam L1, degrees                     180  +-2
+heads           least thickness after forming                   8  -0
+                plate before forming                           10  -0
+                inside depth without the edge                 150  +6 -0
+                straight edge                                  40  +-3
+                diameter of the flat disc                     782  maker
+girth seams     z of C1                                        40  +-3
+                z of C2                                      1460  +-3
+insert plate    thickness                                      12  -0
+                side of the square                            360  +-2
+                corner radius                                  60  +-2
+                taper outside, length                          16  min
+                inside face against shell                       0  max 1
+N1 feed         pipe outside                                114.3  pipe
+                pipe wall                                    8.56  pipe
+                z of the flange face                         -300  +-5
+                crown (outside) to face                       142  +-5
+N2 product      pipe outside                                114.3  pipe
+                pipe wall                                    8.56  pipe
+                z of the flange face                         1800  +-5
+flange DN 100   outside                                       220  PN 16
+                bolt circle                                   180  PN 16
+                thickness                                      20  PN 16
+                height                                         52  PN 16
+                hole diameter, 8 holes                         18  PN 16
+N3 side port    pipe outside                                168.3  pipe
+                pipe wall                                   10.97  pipe
+                z of the axis                                 300  +-3
+                angle, degrees                                  0  +-1
+                vessel axis to flange face                    460  +-5
+flange DN 150   outside                                       285  PN 16
+                bolt circle                                   240  PN 16
+                thickness                                      22  PN 16
+                height                                         55  PN 16
+                hole diameter, 8 holes                         22  PN 16
+strainer        tube outside                                 88.9  +-0.5
+                tube wall and end plate                         3  sheet
+                length beyond the inside of the crown         130  +-3
+                the same, N2, end plate without holes          80  +-3
+                hole diameter                                  10  +-0.2
+                triangular pitch                               14  +-0.2
+                opening of the cloth                         1.06  18 mesh
+                wire of the cloth                           0.355  18 mesh
+skirt           outside diameter                              616  +-3
+                wall                                            6  plate
+                z of the upper edge                           -15  +-3
+                width of the pipe opening                     300  +-5
+                z of the axis of this opening                -500  +-5
+base ring       z of the underside                           -750  +-5
+                outside diameter                              780  +-3
+                inside diameter                               500  +-3
+                thickness                                      16  plate
+                bolt circle, 8 x M16                          700  +-2
+filling         z of the top of the alumina                   150  +-5
+                z of the top of the zeolite                  1350  +5 -10
+                z of the top of the upper balls, level       1570  +0 -10
+                inert balls below, diameter                    13  maker
+                alumina beads, diameter                         3  maker
+                inert balls above, diameter                     6  maker
+welds           V angle, degrees                               60  +-5
+                root gap                                        2  +1 -0.5
+                root face                                       2  +0 -1
+                nozzle bevel, degrees                          45  +-5
+                nozzle root gap                                 3  +-1
+                outside fillet of a nozzle, leg                 8  +2 -0

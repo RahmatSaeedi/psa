@@ -1,0 +1,24 @@
+% Chapter 32, lesson a: forces on the bed in two steps, kPa.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+
+  \begin{scope}[shift={(0mm,0)}]
+    \fill[cFill] (-16mm,0) rectangle (16mm,44mm); \draw[cInkB,line width=0.7pt] (-16mm,0) rectangle (16mm,44mm);
+    \foreach \x in {-9,0,9}{\draw[flow, draw=c1] (\x mm,14mm)--(\x mm,30mm);}
+    \node[text=cInk, anchor=south] at (0,31mm) {نیروی گاز $4.4$};
+    \draw[flow, line width=1.3pt] (24mm,34mm)--(24mm,20mm) node[pos=0, above] {وزن $11.6$};
+    \draw[flow, line width=1.3pt, draw=c2] (0,-8mm)--(0,-0.6mm);
+    \node[anchor=north, align=center] at (0,-9mm) {نیروی نگه‌دارنده\\$\mathbf{7.2}$};
+    \node[anchor=south] at (0,47mm) {\textbf{خوراک، رو به بالا}};
+  \end{scope}
+  \begin{scope}[shift={(74mm,0)}]
+    \fill[cFill] (-16mm,0) rectangle (16mm,44mm); \draw[cInkB,line width=0.7pt] (-16mm,0) rectangle (16mm,44mm);
+    \foreach \x in {-9,0,9}{\draw[flow, draw=c1] (\x mm,30mm)--(\x mm,14mm);}
+    \node[text=cInk, anchor=south] at (0,31mm) {نیروی گاز $15.9$};
+    \draw[flow, line width=1.3pt] (24mm,34mm)--(24mm,20mm) node[pos=0, above] {وزن $11.6$};
+    \draw[flow, line width=1.3pt, draw=c2] (0,-18mm)--(0,-0.6mm);
+    \node[anchor=north, align=center] at (0,-19mm) {نیروی نگه‌دارنده\\$\mathbf{27.5}$};
+    \node[anchor=south] at (0,47mm) {\textbf{تخلیه فشار، رو به پایین}};
+  \end{scope}\end{tikzpicture}}
+\end{document}

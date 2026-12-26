@@ -1,0 +1,110 @@
+Process design, one train at full load unless stated
+train_count                                    2* 
+train_beds                                     2* 
+train_capacity                                35* Nm3/h
+product_purity                              0.93* 
+recovery_design                             0.45* 
+recovery_factor_ageing                      0.91* 
+vessel_inner_diameter                        0.6* m
+bed_height                                   1.2* m
+bed_guard_height                            0.15* m
+bed_balls_height                            0.15* m
+bed_pellet_diameter                       0.0016* m
+cycle_pressurise_time                          7* s
+cycle_adsorb_time                             32* s
+cycle_equalise_time                            4* s
+feed_pressure                                  6* bar
+feed_valve_full_at                             4* bar
+feed_temperature                              25* C
+feed_pressure_dew_point                        3* C
+train_mtbf                                  2000* h
+train_mttr                                    48* h
+train_common_cause                           0.1* 
+train_planned_hours                          100* h/year
+grid_outage_fraction                        0.05* 
+generator_failure                           0.02* 
+backup_time_decide                             2* h
+backup_time_deliver                           10* h
+backup_time_delay                             12* h
+backup_duration_required                      24* h
+backup_volume                                720* Nm3
+plant_capacity                                70  Nm3/h
+plant_trains_needed                            1  
+plant_load_average                         0.714  
+plant_load_peak                            0.958  
+plant_load_emergency                       0.835  
+plant_event_tank_gas                        2.43  Nm3
+plant_beds                                     4  
+recovery_factor_model                      0.921  
+recovery_factor_dead_gas                   0.879  
+recovery_factor_dead_gas_bed               0.894  
+recovery_factor_dead_gas_filled            0.878  
+recovery_estimate                           0.45  
+feed_flow                                  345.2  Nm3/h
+feed_flow_molar                            4.278  mol/s
+feed_flow_simulated                        343.5  Nm3/h
+feed_product_simulated                      34.8  Nm3/h
+feed_air_factor                             9.86  
+feed_free_air_herat_hot                      454  m3/h
+bed_diameter_needed                        0.595  m
+bed_diameter_needed_site                   0.599  m
+bed_area                                  0.2827  m2
+bed_zeolite_volume                        0.3393  m3
+bed_bulk_density                           631.4  kg/m3
+bed_zeolite_mass                           214.2  kg
+plant_zeolite_mass                           857  kg
+bed_size_factor                            12.24  kg h/Nm3
+bed_guard_mass                              36.9  kg
+vessel_shell_length                          1.5  m
+vessel_volume                             0.4807  m3
+bed_velocity_up_max                        0.258  m/s
+bed_lift_velocity                          0.376  m/s
+bed_lift_ratio                             0.686  
+bed_lift_ratio_full                        0.654  
+bed_lift_ratio_one_stage                   1.009  
+bed_lift_ratio_equalise                    0.615  
+recovery_simulated_project                 0.605  
+bed_velocity_down_max                      0.633  m/s
+feed_valve_start_flow                       5.77  mol/s
+feed_valve_full_flow                        8.48  mol/s
+bed_pressure_drop                         0.0102  bar
+bed_pressure_drop_max                     0.0414  bar
+bed_nitrogen_needed                        0.668  mol/kg
+bed_nitrogen_swing                         0.923  mol/kg
+bed_nitrogen_used                          0.724  
+cycle_time                                    86  s
+cycle_half_time                               43  s
+cycles_per_year                           366698  1/year
+cycles_in_life                           3666977  
+cycle_pressure_low                         1.045  bar
+cycle_pressure_high                        5.931  bar
+product_pressure_min                        5.46  bar
+product_pressure_min_herat                  4.82  bar
+equalise_valve_flow                         7.63  mol/s
+balance_feed_n2                           269.63  Nm3/h
+balance_feed_o2                            72.33  Nm3/h
+balance_feed_ar                             3.23  Nm3/h
+balance_product_n2                             1  Nm3/h
+balance_product_o2                         32.55  Nm3/h
+balance_product_ar                          1.45  Nm3/h
+balance_waste_n2                          268.63  Nm3/h
+balance_waste_o2                           39.78  Nm3/h
+balance_waste_ar                            1.77  Nm3/h
+balance_waste_flow                         310.2  Nm3/h
+balance_waste_o2_fraction                 0.1283  
+water_intake_hot                               4  kg/h
+water_intake_wet                            7.96  kg/h
+water_to_beds                              0.324  kg/h
+water_condensate_hot                        3.67  kg/h
+water_condensate_wet                        7.64  kg/h
+availability_one_train                    0.9651  
+availability_generation                  0.99568  
+outage_hours_generation                     37.9  h/year
+backup_duration_day                         28.8  h
+backup_duration_outbreak                    12.3  h
+backup_duration_outbreak_one_train          30.7  h
+unavailability_common                    0.00234  
+unavailability_double                    0.00044  
+unavailability_planned                   0.00054  
+unavailability_power                       0.001  
+* chosen for teaching

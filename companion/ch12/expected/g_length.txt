@@ -1,0 +1,20 @@
+D_m 3.218e-06, D_K 2.049e-05, D_e 3.059e-07 m2/s; Lambda 9.738
+k for 1.60 mm: 0.704 1/s, pores alone 0.736; Re 133.6 Sc 0.744 k_f 0.0418 m/s
+k for 0.80 mm: 2.763 1/s, pores alone 2.945; Re 66.8 Sc 0.744 k_f 0.0579 m/s
+k for 0.45 mm: 8.553 1/s, pores alone 9.307; Re 37.6 Sc 0.744 k_f 0.0771 m/s
+at 1.5 atm: D_e 9.045e-07, Lambda 26.5; k of 1.6 mm 0.732, of 0.67 mm 4.03 1/s
+  test column       w  32.7 mm/s  zone 0.182 m  t_st 30.58 s  t_b 28.02 s  
+    lost  8.4 %
+  length doubled    w  32.7 mm/s  zone 0.182 m  t_st 61.17 s  t_b 58.60 s  
+    lost  4.2 %
+  velocity halved   w  16.3 mm/s  zone 0.091 m  t_st 61.17 s  t_b 58.60 s  
+    lost  4.2 %
+  pellet halved     w  32.7 mm/s  zone 0.046 m  t_st 30.58 s  t_b 29.94 s  
+    lost  2.1 %
+  k halved          w  32.7 mm/s  zone 0.364 m  t_st 30.58 s  t_b 25.45 s  
+    lost 16.8 %
+D_ax = 4.124e-04 m2/s (molecular part 2.1e-06); k_D = w (v - w)/D_ax = 38.1 
+    1/s; together 0.687 1/s
+  t(y=1%) with dispersion: formula 27.97, numerical 27.91 s; without 28.02
+  zone with dispersion 0.186 m against 0.182
+molecular diffusion at 6.4 atm over the bed, L^2/D: 3.6 days

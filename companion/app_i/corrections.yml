@@ -1,0 +1,69 @@
+# Proposed corrections of glossary/terms-fa-en.csv, found by reading all rows (2026-12-25).
+#
+# apply  : clear cases and the rulings of the coordinator (contract, duplicates, empty chapter, wrong English). glossary_i.py already prints the
+#          appendix with them; `glossary_i.py --write-csv FILE` writes a corrected copy for the coordinator.
+#          An entry whose row is already correct or gone does nothing, so this file can stay.
+# decide : the coordinator decides; nothing is changed in print. Empty since 2026-12-25: every proposal was accepted.
+#
+# do: drop = delete the row (keep: the row that stays) | chapter | en | fa | notes
+
+apply:
+  # two rows for one concept
+  - {do: drop, en: requirements traceability matrix, keep: traceability matrix, why: "one concept, two Persian names; contract 11b chooses «ماتریس ردیابی الزامات»", follow: "ch35 already uses it and names the other only once"}
+  - {do: drop, en: weld procedure specification, keep: welding procedure specification, why: "same document, same Persian, same WPS"}
+  - {do: drop, en: weld heat input, keep: heat input, why: "same quantity (arc energy times efficiency)"}
+  - {do: drop, en: cooling time t8/5, keep: cooling time, why: "same quantity"}
+  - {do: drop, en: radiographic testing, keep: radiographic examination, why: "same method; examination is the word of ch33"}
+  - {do: drop, en: ultrasonic testing, keep: ultrasonic examination, why: "same method"}
+  - {do: drop, en: magnetic particle testing, keep: magnetic particle examination, why: "same method"}
+  - {do: drop, en: liquid penetrant testing, keep: liquid penetrant examination, why: "same method"}
+  - {do: drop, en: probe, keep: ultrasonic probe, why: "same tool, taught in ch33"}
+
+  # contract 11b: statistics نمونه‌گیری, gas نمونه‌برداری
+  - {do: fa, en: random sampling, new: نمونه‌گیری تصادفی, why: "sampling in statistics (contract 11b)", follow: "ch36 lesson h"}
+  - {do: fa, en: operating characteristic curve, new: منحنی مشخصه نمونه‌گیری, why: "sampling in statistics (contract 11b)", follow: "ch35 lesson e; ch36 lesson h"}
+  - {do: fa, en: sampling line, new: خط نمونه‌برداری, why: "taking a gas sample (contract 11b); ch28 already writes it so", follow: "ch15 lesson a; ch27 lesson h; ch39; ch42"}
+
+  # wrong English
+  - {do: en, en: center of gravity, new: center of mass, why: "«مرکز جرم» is the center of mass; center of gravity is «مرکز ثقل» or «گرانیگاه»", follow: "ch37 lesson b, the English in brackets"}
+
+  # rows without a chapter: the chapter that prints the term in bold with its English name
+  - {do: chapter, en: derivative, new: A, why: bold with English there}
+  - {do: chapter, en: partial derivative, new: A, why: bold with English there}
+  - {do: chapter, en: exponential function, new: A, why: bold with English there}
+  - {do: chapter, en: natural logarithm, new: A, why: bold with English there}
+  - {do: chapter, en: integral, new: A, why: bold with English there}
+  - {do: chapter, en: trapezoidal rule, new: A, why: bold with English there}
+  - {do: chapter, en: differential equation, new: A, why: "bold with English there; ch7 teaches the ordinary and the partial one"}
+  - {do: chapter, en: Euler method, new: A, why: bold with English there}
+  - {do: chapter, en: Taylor expansion, new: A, why: bold with English there}
+  - {do: chapter, en: linearization, new: A, why: bold with English there}
+  - {do: chapter, en: matrix, new: A, why: bold with English there}
+  - {do: chapter, en: Gaussian elimination, new: A, why: bold with English there}
+  - {do: chapter, en: tridiagonal matrix, new: A, why: bold with English there}
+  - {do: chapter, en: eigenvalue, new: A, why: bold with English there}
+  - {do: chapter, en: eigenvector, new: A, why: bold with English there}
+  - {do: chapter, en: probability density, new: A, why: bold with English there}
+  - {do: chapter, en: least squares, new: A, why: bold with English there}
+  - {do: chapter, en: t distribution, new: A, why: bold with English there}
+  - {do: chapter, en: forward difference, new: A, why: bold with English there}
+  - {do: chapter, en: central difference, new: A, why: bold with English there}
+  - {do: chapter, en: failure rate, new: "23", why: "defined there, in bold; ch28 gives the English name"}
+  - {do: chapter, en: dimension, new: "4", why: bold with English there}
+  - {do: chapter, en: check valve, new: "25", why: bold with English there}
+  - {do: chapter, en: circuit breaker, new: "29", why: "its two parts are explained there; the English name is only in the opening of ch40", follow: "ch29 lesson i: bold and English name at the first use"}
+  - {do: chapter, en: root face, new: D, why: bold with English there}
+  - {do: chapter, en: back gouging, new: D, why: bold with English there}
+  - {do: chapter, en: geometric unsharpness, new: D, why: bold with English there}
+  - {do: chapter, en: weld metal, new: "33", why: "used there first in its meaning", follow: "ch33: no chapter prints it in bold with its English name"}
+
+  # rulings of the coordinator, 2026-12-25 (contract 11b and 11c); all are applied in the glossary
+  - {do: drop, en: stiff, keep: stiff equation, why: "one idea in two rows"}
+  - {do: drop, en: welder qualification, keep: welder performance qualification, why: "one test, two names (contract 11c)", follow: "App. D"}
+  - {do: fa, en: load/unload control, new: کنترل زیر بار و بی‌بار, why: "«بارگیری» is uptake by the adsorbent (contract 11c)", follow: "ch24; ch44"}
+  - {do: fa, en: escalation, new: ارجاع به سطح بالاتر, why: "contract 11c", follow: "ch42 lesson j"}
+  - {do: fa, en: average flow, new: دبی میانگین, why: "contract 11c", follow: "ch14; ch20; ch23; ch30"}
+  - {do: fa, en: peak flow, new: اوج دبی, why: "contract 11c", follow: "ch20; ch21; ch23"}
+  - {do: fa, en: design flow, new: دبی طراحی, why: "contract 11c", follow: "ch20; ch30; ch39"}
+
+decide: []

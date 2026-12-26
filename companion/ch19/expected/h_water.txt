@@ -1,0 +1,23 @@
+air 25 C, 60 %: 0.765 mol/m3 = 13.8 g/m3
+bead in air at 0.0 m/s: k_f 0.0312 m/s, 1 % after 6.41 s
+bead in air at 0.2 m/s: k_f 0.1211 m/s, 1 % after 1.65 s
+bead in air at 5.0 m/s: k_f 0.6512 m/s, 1 % after 0.31 s
+air that holds the water for 1 %: 0.73 m3 per kg, 98 m3 per drum
+poured bed, void gas 0.62 L/kg brings 0.000853 % water
+breathing 35 to 15 C, 0.897 atm: 0.760 -> 1.107 mol/kg; 46.9 mol = 1279 L
+  the same drum full of sand: 5.7 L
+  water 17.6 g a day; 1 % of 135 kg after 77 days
+  daily swing goes 75 mm into the grains: 46 % of the drum
+  p_N 0.700 p_O 0.188 atm; b_N, b_O at 35 C: 0.690 0.0711; at 15 C: 1.308
+    0.1041 1/atm
+  y_w 0.0209
+  mass of the air taken up, 35 to 15 C: 1.32 kg; 0.066 kg per K at 25 C; 0.283
+    kg after 4.3 K
+  air on 1 kg at 25 C: 26 g
+  tight drum closed at 25 C, now 35 C: pressure x 1.31
+  tight drum closed at 25 C, now 45 C: pressure x 1.69
+  no gas diffuses out: 25 mol a night, N2 at the zeolite 0.50 atm
+N2 on dry LiLSX in air, 25 C, 0.897 atm: 0.900 mol/kg
+  1000 kg: 24.6 m3; 857 kg: 21.0 m3
+  room in which 857 kg take O2 from 20.95 to 19.5 %: 293 m3
+heat of 12.9 mol/kg water, 45 kJ/mol, no loss: 495 K

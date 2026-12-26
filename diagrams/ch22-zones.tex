@@ -1,0 +1,34 @@
+% Chapter 22, lesson c: the vessel to scale (1 m = 62 mm) and the gas outside the zeolite
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=62mm, y=62mm]
+  % heads 2:1 elliptical, depth D/4 = 0.15; shell 1.5, D 0.6
+  \begin{scope}
+    \clip (0,0) -- (0,1.5) arc[start angle=180, end angle=0, x radius=.3, y radius=.15] -- (.6,0) arc[start angle=0, end angle=-180, x radius=.3, y radius=.15] -- cycle;
+    \fill[c2!28] (0,-.2) rectangle (.6,0);
+    \fill[c3!35] (0,0) rectangle (.6,.15);
+    \fill[c1!18] (0,.15) rectangle (.6,1.35);
+    \fill[c2!28] (0,1.35) rectangle (.6,1.57);   % balls end 70 mm above the tangent line
+    \draw[cInkB, line width=.5pt] (0,1.57) -- (.6,1.57);
+  \end{scope}
+  \draw[cInk, line width=.9pt] (0,0) -- (0,1.5) arc[start angle=180, end angle=0, x radius=.3, y radius=.15] -- (.6,0) arc[start angle=0, end angle=-180, x radius=.3, y radius=.15] -- cycle;
+  \foreach \y in {0,.15,1.35} \draw[cInkB, line width=.5pt] (0,\y) -- (.6,\y);
+  \draw[cInk, line width=.8pt] (.255,1.647) -- (.255,1.71) (.345,1.647) -- (.345,1.71) (.27,-.15) -- (.27,-.21) (.33,-.15) -- (.33,-.21);
+  \draw[cInk, line width=.6pt, dash pattern=on 1.6pt off 1.2pt] (.255,1.647) -- (.255,1.57) (.345,1.647) -- (.345,1.57);
+  \draw[cInk, line width=.9pt] (.255,1.57) -- (.345,1.57);
+  \draw[cInkB, line width=.4pt] (.43,1.6) -- (.7,1.6); \node[anchor=west, note] at (.7,1.6) {فضای بدون گلوله، \mbox{$9.9$} لیتر};
+  \node at (.3,.75) {زئولیت};
+  \node at (.3,.075) {آلومینای فعال};
+  \node at (.3,1.46) {گلوله بی‌اثر};
+  \node at (.3,-.07) {گلوله بی‌اثر};
+  \draw[dimline] (.68,.15) -- (.68,1.35); \node[anchor=west] at (.69,.75) {\mbox{$1.20\ \mathrm m$}};
+  \draw[dimline] (.68,0) -- (.68,.15); \node[anchor=west] at (.69,.075) {\mbox{$0.15\ \mathrm m$}};
+  \draw[dimline] (.68,1.35) -- (.68,1.5); \node[anchor=west] at (.69,1.425) {\mbox{$0.15\ \mathrm m$}};
+  \draw[dimline] (0,-.29) -- (.6,-.29); \node[anchor=north] at (.3,-.3) {قطر درونی \mbox{$0.60\ \mathrm m$}};
+  \draw[flow] (.3,-.215) -- (.52,-.215); \draw[flow] (.3,1.72) -- (.52,1.72);
+  \node[anchor=west] at (.53,-.215) {در تخلیه: گاز پسماند};
+  \node[anchor=west] at (.53,1.72) {محصول};
+  \draw[cInkB, line width=.4pt] (.05,1.5) -- (-.1,1.5); \node[anchor=east, align=right, note] at (-.11,1.5) {گاز بالایی:\\اکسیژن‌دار، بخشی هدر می‌رود};
+  \draw[cInkB, line width=.4pt] (.02,.07) -- (-.1,.0); \node[anchor=east, align=right, note] at (-.11,0) {گاز پایینی:\\هوایی که از زئولیت نگذشته است};
+\end{tikzpicture}}
+\end{document}

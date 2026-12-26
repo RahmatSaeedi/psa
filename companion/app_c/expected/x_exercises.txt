@@ -1,0 +1,12 @@
+ex2 477.5
+ex3 3807.6 37.7 e 6 factor 2.5
+ex4 3.34
+ex5 102.4, 192.4 kN, 12.03 kN
+ex6 331 700 279, life in 8 mm 10.8
+ex7 load 52.1, x 1.62: end 43.1, tube 2.70
+ex9 145.2, 88.6
+ex10 0.48
+example 1: 1275.5, 526
+example 2: 24.6, 16.4
+example 3: 1.31
+tests: 12 mm wall 37.7; 70 deg 41.2; wall 20: 1.60; L 2000: 0.622 m3

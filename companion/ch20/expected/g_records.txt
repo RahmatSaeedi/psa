@@ -1,0 +1,19 @@
+one 50 L cylinder, 150 to 10 bar gauge: full 7.417 Nm3, used 6.907 Nm3, Z 
+    0.9361 and 0.9923; ideal gas 6.437 Nm3, 6.8 % less than real; ratio 
+    1.074
+tank content known to 5 m3: flow over 1 h: u = 117.9 L/min
+tank content known to 5 m3: flow over 24 h: u = 4.9 L/min
+tank content known to 5 m3: flow over 7 d: u = 0.7 L/min
+-4500 instead of 570 L/min as two standard uncertainties: u_V = 108 m3 = 
+    0.48 % of the tank (22482 m3), 22 times 5 m3
+records (10.4, 0.5), meter (11.6, 0.8): difference/uncertainty 1.27; 
+    weighted mean 10.74, u 0.42
+records (10.4, 0.5), meter (14.8, 0.8): difference/uncertainty 4.66
+mean of 14 days, m = 38, tau = 4 d: relative u 0.104
+mean of 90 days, m = 38, tau = 4 d: relative u 0.047
+mean of 365 days, m = 38, tau = 4 d: relative u 0.024
+cylinders: 420 a month x 6.907 = 2901 Nm3 = 4.03 Nm3/h
+Spanish hospitals, Nm3 per bed per year -> 200 beds, Nm3/h: 114 -> 2.6, 298 
+    -> 6.8, 319 -> 7.3, 576 -> 13.2
+  sd/mean 0.52; P85/P15 5.04
+  WHO sample: 75*10 + 25*30 = 1500 L/min = 90 m3/h

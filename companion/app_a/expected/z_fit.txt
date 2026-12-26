@@ -1,0 +1,6 @@
+ln P: 1.7918, 1.6134, 1.4231, 1.2499, 1.0578; means 20, 1.4272; Sxx 1000
+Sxy -18.3147
+slope -0.018315 1/min, intercept 1.7935 (P0 = 6.010); tau 54.60 min; time to 3
+     bar 37.94
+weights P^2: tau 54.71 min; time to 3 bar 37.98 min; u(ln P) 0.0033 to 0.0069
+scatter 0.0049; u(slope) 0.000156; relative 0.85 %

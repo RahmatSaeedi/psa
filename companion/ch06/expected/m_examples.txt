@@ -1,0 +1,8 @@
+O2 line: rho 6.564 v 9.931 Re 81484 rel 6.0e-05 f 0.01907 q 323.68
+  sum 35.08 drop 11355 Pa = 0.1136 bar = 2.27 % of 5 bar
+  Haaland 0.01883; 32 mm: 3594 Pa, v 6.06, f 0.0200
+empty vessel 0.2 m3, Kv 12: start 13.12 mol/s, tau 3.666 s
+  choked until 3.333 bar; time 2.155 s; with total 1 bar out
+  numerical: end of choking 2.155 s; 1.05 bar at 7.139 s
+sea: P 6.013 u_mf 0.2399 smallest D with 70 % 0.5608; line drop 206.7 mbar
+Kabul: P 5.816 u_mf 0.2434 smallest D with 70 % 0.5661; line drop 213.7 mbar

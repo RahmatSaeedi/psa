@@ -1,0 +1,15 @@
+% Chapter 23: lesson g: share of a power cut without electricity, two generators
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=0, xmax=24, ymin=0, ymax=32, xtick={0,4.38,8,12,16,20,24}, xticklabels={$0$,$4.4$,$8$,$12$,$16$,$20$,$24$}, ytick={0,10,20,30},
+      xlabel={میانگین مدت هر قطع برق (ساعت)}, ylabel={درصد زمان قطع بدون مولد}]
+    \addplot[s5] table[col sep=comma, x=t, y=poor] {data/ch23-power.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=good] {data/ch23-power.csv};
+    \draw[sLimit] (axis cs:4.38,0) -- (axis cs:4.38,8.24);
+    \node[anchor=south east] at (axis cs:15,21.5) {مولد با نگه‌داری ضعیف};
+    \node[anchor=south east] at (axis cs:23.8,1.9) {مولد با نگه‌داری خوب};
+    \node[anchor=west] at (axis cs:4.7,6.9) {$8.2$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

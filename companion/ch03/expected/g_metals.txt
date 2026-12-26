@@ -1,0 +1,12 @@
+metal   burns kJ/g   to melt kJ/g   burn ratio   smallest returned share
+Al     31.07     1.063      29.2       3.4 %   with 10 % returned: x2.92 per 
+    layer
+Fe      7.38     1.297       5.7      17.6 %   with 10 % returned: x0.57 per 
+    layer
+Cu      2.45     0.673       3.6      27.5 %   with 10 % returned: x0.36 per 
+    layer
+grease 10 mg: 434 J; 10 % melts Al 41 mg -> burns to 1267 J
+  Fe 33 mg -> 247 J;  Cu 64 mg -> 158 J
+five layers of Al: x213; Fe x0.06
+particle of iron: v^2/2c with c = 450 J/(kg K): 30 m/s 1 K, 60 m/s 4 K, 244 
+    m/s 66 K, 320 m/s 114 K

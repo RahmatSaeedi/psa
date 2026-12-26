@@ -1,0 +1,15 @@
+d_p          61.55 58.49 half -1.53 Nm3/h, relative -0.20  True True
+pore_radius  58.98 60.49 half +0.76 Nm3/h, relative +0.02  True True
+qmax         58.59 61.37 half +1.39 Nm3/h, relative +0.38  True True
+b_N          59.79 60.36 half +0.29 Nm3/h, relative +0.10  True True
+eps_b        61.66 58.67 half -1.50 Nm3/h, relative -0.48  True True
+peclet       59.68 60.31 half +0.31 Nm3/h, relative +0.01  True True
+combined 2.70 Nm3/h = 4.5 %; at the grid limit 62.1 +- 5.6 (k = 2): 56.6 to 
+        67.7
+
+selectivity  30.29 Nm3/h (-49.7 %) recovery 31.1 T 16..64 1.70 kWh True
+feed 15 C    55.00 Nm3/h (-8.7 %) recovery 58.4 T 6..44 0.87 kWh True
+feed 40 C    63.85 Nm3/h (+6.0 %) recovery 63.3 T 30..74 0.88 kWh True
+wall 5       59.78 Nm3/h (-0.7 %) recovery 60.3 T 16..52 0.87 kWh True
+purity 0.90  64.50 Nm3/h (+7.1 %) recovery 62.8 T 16..56 0.81 kWh True
+purity 0.95  56.39 Nm3/h (-6.4 %) recovery 58.6 T 15..58 0.92 kWh True

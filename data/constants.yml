@@ -1,0 +1,3045 @@
+# Constants and project values: the only place they are typed. Programs read them with
+# companion/bookdata.py; the text never invents one. The fields are explained there.
+air_nitrogen:
+  value: 0.78084
+  unit: ""
+  note: "mole fraction of N2 in dry air at sea level"
+  tag: document
+  source: "U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)"
+  retrieved: "2026-12-24"
+air_oxygen:
+  value: 0.209476
+  unit: ""
+  note: "mole fraction of O2 in dry air at sea level"
+  tag: document
+  source: "U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)"
+  retrieved: "2026-12-24"
+air_argon:
+  value: 0.00934
+  unit: ""
+  note: "mole fraction of Ar in dry air at sea level"
+  tag: document
+  source: "U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)"
+  retrieved: "2026-12-24"
+zeolite_n2_loading_1atm:
+  value: 1.29
+  unit: "mmol/g"
+  note: "N2 loading at 1 atm and 23 C; LSX powder, 15 % Mg, 80 % Li (equivalents)"
+  tag: document
+  source: "US 5,258,058, Table I, first row (coe1993)"
+  retrieved: "2026-12-24"
+zeolite_n2_working_02_12atm:
+  value: 0.98
+  unit: "mmol/g"
+  note: "N2 loading at 1.2 atm minus loading at 0.2 atm, 23 C; same powder"
+  tag: document
+  source: "US 5,258,058, Table I, first row (coe1993)"
+  retrieved: "2026-12-24"
+cycle_n2_pressure_high:
+  value: 5.0
+  unit: "atm"
+  note: "partial pressure of N2 over the bed at the end of adsorption, first proposal"
+  tag: assumed
+  source: "chosen for teaching (A-001)"
+  retrieved: "2026-12-24"
+cycle_n2_pressure_low:
+  value: 0.8
+  unit: "atm"
+  note: "partial pressure of N2 over the bed at the end of regeneration, first proposal"
+  tag: assumed
+  source: "chosen for teaching (A-001)"
+  retrieved: "2026-12-24"
+lilsx_saturation:
+  value: 2.29
+  unit: "mmol/g"
+  note: "saturation loading of LiLSX granules, 0.45 mm; same for N2 and O2 in the fit"
+  tag: document
+  source: "Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)"
+  retrieved: "2026-12-24"
+lilsx_n2_b0:
+  value: 6.6988e-7
+  unit: "1/kPa"
+  note: "prefactor of b for N2: b = b0 exp(Q/RT)"
+  tag: document
+  source: "Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)"
+  retrieved: "2026-12-24"
+lilsx_n2_heat:
+  value: 23638.76
+  unit: "J/mol"
+  note: "heat of adsorption of N2 in the same fit"
+  tag: document
+  source: "Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)"
+  retrieved: "2026-12-24"
+lilsx_o2_b0:
+  value: 2.8901e-6
+  unit: "1/kPa"
+  note: "prefactor of b for O2"
+  tag: document
+  source: "Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)"
+  retrieved: "2026-12-24"
+lilsx_o2_heat:
+  value: 14071.54
+  unit: "J/mol"
+  note: "heat of adsorption of O2 in the same fit"
+  tag: document
+  source: "Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)"
+  retrieved: "2026-12-24"
+lilsx_heat_capacity:
+  value: 1.172
+  unit: "J/(g K)"
+  note: "heat capacity of the LiLSX granules used in the model of the paper"
+  tag: document
+  source: "Sun et al. 2023, Table 2 (sun2023)"
+  retrieved: "2026-12-24"
+gas_constant:
+  value: 8.314462618
+  unit: "J/(mol K)"
+  note: "molar gas constant, exact since the 2019 SI: product of the exact k and N_A"
+  tag: computed
+  source: "product of the exact SI values of k and N_A"
+  retrieved: "2026-12-24"
+lirelsx_effective_capacity:
+  value: 0.589
+  unit: "mmol/g"
+  note: "N2 loading at 1000 mbar minus loading at 300 mbar, 25 C, LiRELSX powder, example 1"
+  tag: document
+  source: "US 6,436,173, Table 2 (jale2002)"
+  retrieved: "2026-12-24"
+lirelsx_selectivity_1000:
+  value: 6.1
+  unit: ""
+  note: "N2/O2 selectivity for air at 1000 mbar, 25 C, from pure-gas isotherms"
+  tag: document
+  source: "US 6,436,173, Table 2 (jale2002)"
+  retrieved: "2026-12-24"
+lirelsx_selectivity_300:
+  value: 9.3
+  unit: ""
+  note: "N2/O2 selectivity for air at 300 mbar, 25 C, from pure-gas isotherms"
+  tag: document
+  source: "US 6,436,173, Table 2 (jale2002)"
+  retrieved: "2026-12-24"
+cell_reference_volume:
+  value: 100.0
+  unit: "cm3"
+  note: "reference volume of the volumetric apparatus of lesson a"
+  tag: assumed
+  source: "chosen for teaching (A-002)"
+  retrieved: "2026-12-24"
+cell_free_volume:
+  value: 50.0
+  unit: "cm3"
+  note: "gas volume of the sample cell with the sample in it"
+  tag: assumed
+  source: "chosen for teaching (A-002)"
+  retrieved: "2026-12-24"
+cell_sample_mass:
+  value: 2.0
+  unit: "g"
+  note: "mass of dry zeolite in the cell"
+  tag: assumed
+  source: "chosen for teaching (A-002)"
+  retrieved: "2026-12-24"
+adsorption_step_time:
+  value: 30.0
+  unit: "s"
+  note: "adsorption time of one bed in one cycle, lesson h"
+  tag: assumed
+  source: "chosen for teaching (A-003)"
+  retrieved: "2026-12-24"
+cp_nitrogen_298:
+  value: 29.124
+  unit: J/(mol K)
+  note: molar heat capacity of N2 at constant pressure, 298.15 K, ideal gas
+  tag: document
+  source: NIST-JANAF Thermochemical Tables, table N-023, row 298.15 K (janaf)
+  retrieved: '2026-12-24'
+cp_oxygen_298:
+  value: 29.376
+  unit: J/(mol K)
+  note: molar heat capacity of O2 at constant pressure, 298.15 K, ideal gas
+  tag: document
+  source: NIST-JANAF Thermochemical Tables, table O-029, row 298.15 K (janaf)
+  retrieved: '2026-12-24'
+cp_argon_298:
+  value: 20.786
+  unit: J/(mol K)
+  note: molar heat capacity of Ar at constant pressure, 298.15 K, ideal gas
+  tag: document
+  source: NIST-JANAF Thermochemical Tables, table Ar-001, row 298.15 K (janaf)
+  retrieved: '2026-12-24'
+cp_water_vapour_298:
+  value: 33.59
+  unit: J/(mol K)
+  note: molar heat capacity of water vapour at constant pressure, 298.15 K, ideal gas
+  tag: document
+  source: NIST-JANAF Thermochemical Tables, table H-064, row 298.15 K (janaf)
+  retrieved: '2026-12-24'
+molar_mass_water:
+  value: 18.01528
+  unit: g/mol
+  note: molar mass of H2O
+  tag: assumed
+  source: recalled standard value; not opened
+  retrieved: '2026-12-24'
+standard_sea_level_pressure:
+  value: 101325.0
+  unit: Pa
+  note: sea-level pressure of the standard atmosphere
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, p. 12, text after eq 33b (ussa1976)
+  retrieved: '2026-12-24'
+standard_sea_level_temperature:
+  value: 288.15
+  unit: K
+  note: sea-level temperature of the standard atmosphere
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, Table 2, p. 2, and text on p. 4 (ussa1976)
+  retrieved: '2026-12-24'
+standard_lapse_rate:
+  value: 0.0065
+  unit: K/m
+  note: fall of temperature with height, 0 to 11 km
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, Table 4, p. 3 (ussa1976)
+  retrieved: '2026-12-24'
+standard_gravity:
+  value: 9.80665
+  unit: m/s2
+  note: sea-level acceleration of gravity of the standard atmosphere
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, p. 3 (ussa1976)
+  retrieved: '2026-12-24'
+molar_mass_dry_air:
+  value: 0.0289644
+  unit: kg/mol
+  note: mean molar mass of dry air
+  tag: computed
+  source: sum of the fractions and molar masses of U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)
+  retrieved: '2026-12-24'
+elevation_herat:
+  value: 980.0
+  unit: m
+  note: height of Herat above sea level, rounded; published airport values lie between about 977 and 1003 m
+  tag: assumed
+  source: airport values seen in search results only; official AIP not opened
+  retrieved: '2026-12-24'
+elevation_kabul:
+  value: 1790.0
+  unit: m
+  note: height of Kabul above sea level, rounded
+  tag: assumed
+  source: airport value seen in search results only; official AIP not opened
+  retrieved: '2026-12-24'
+lilsx_bed_void:
+  value: 0.39
+  unit: ''
+  note: void fraction of the bed between the LiLSX granules, baseline runs
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+lilsx_pellet_void:
+  value: 0.33
+  unit: ''
+  note: porosity of the LiLSX granules
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+lilsx_bed_density:
+  value: 630.0
+  unit: kg/m3
+  note: bulk density of the bed; the table gives 625 to 630
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+app_a_vessel_volume:
+  value: 0.5
+  unit: m3
+  note: test vessel of appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+app_a_pressure_start:
+  value: 6.0
+  unit: bar
+  note: absolute pressure at t = 0 in the test of appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+app_a_pressure_read:
+  value: 5.0
+  unit: bar
+  note: absolute pressure at the second reading in the test of appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+app_a_pressure_target:
+  value: 3.0
+  unit: bar
+  note: absolute pressure whose time is asked in appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+app_a_time_read:
+  value: 10.0
+  unit: min
+  note: time of the second reading in the test of appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+app_a_pressure_uncertainty:
+  value: 0.02
+  unit: bar
+  note: standard uncertainty of one pressure reading in appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+app_a_time_uncertainty:
+  value: 0.1
+  unit: min
+  note: standard uncertainty of the time of the second reading in appendix A
+  tag: assumed
+  source: chosen for teaching (appendix A, small test vessel)
+  retrieved: '2026-12-24'
+unit_atm:
+  value: 101325.0
+  unit: Pa
+  note: standard atmosphere, exact
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_psi:
+  value: 6894.757
+  unit: Pa
+  note: pound-force per square inch
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_mmhg:
+  value: 133.3224
+  unit: Pa
+  note: conventional millimetre of mercury
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_cmh2o:
+  value: 98.0665
+  unit: Pa
+  note: conventional centimetre of water, exact
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_cubic_foot:
+  value: 0.02831685
+  unit: m3
+  note: cubic foot
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_pound:
+  value: 0.4535924
+  unit: kg
+  note: avoirdupois pound
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_btu:
+  value: 1055.056
+  unit: J
+  note: British thermal unit, International Table
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+unit_horsepower:
+  value: 745.6999
+  unit: W
+  note: horsepower of 550 ft lbf/s
+  tag: document
+  source: NIST SP 811, Appendix B.8 (nist811)
+  retrieved: '2026-12-24'
+sample_compressor_dry_air:
+  value: 10.0
+  unit: mol/s
+  note: dry air through the sample compressor
+  tag: assumed
+  source: chosen for teaching (sample compressor of chapter 5; not a value of the project)
+  retrieved: '2026-12-24'
+sample_compressor_inlet_pressure:
+  value: 1.0
+  unit: bar
+  note: absolute inlet pressure of the sample compressor
+  tag: assumed
+  source: chosen for teaching (sample compressor of chapter 5; not a value of the project)
+  retrieved: '2026-12-24'
+sample_compressor_outlet_pressure:
+  value: 8.0
+  unit: bar
+  note: absolute outlet pressure of the sample compressor
+  tag: assumed
+  source: chosen for teaching (sample compressor of chapter 5; not a value of the project)
+  retrieved: '2026-12-24'
+sample_compressor_inlet_temperature:
+  value: 35.0
+  unit: C
+  note: inlet temperature; the coolers bring the air back to it
+  tag: assumed
+  source: chosen for teaching (sample compressor of chapter 5; not a value of the project)
+  retrieved: '2026-12-24'
+sample_compressor_inlet_humidity:
+  value: 0.65
+  unit: ''
+  note: relative humidity of the inlet air
+  tag: assumed
+  source: chosen for teaching (sample compressor of chapter 5; not a value of the project)
+  retrieved: '2026-12-24'
+sample_compressor_efficiency:
+  value: 0.75
+  unit: ''
+  note: isentropic efficiency of each of the two stages, shaft power basis
+  tag: assumed
+  source: chosen for teaching (sample compressor of chapter 5; not a value of the project)
+  retrieved: '2026-12-24'
+cagi_cpi75_flow:
+  value: 342.7
+  unit: ft3/min
+  note: rated capacity at inlet conditions, CPI 75
+  tag: document
+  source: CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)
+  retrieved: '2026-12-24'
+cagi_cpi75_pressure:
+  value: 125.0
+  unit: psi
+  note: full load operating pressure, gauge, CPI 75
+  tag: document
+  source: CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)
+  retrieved: '2026-12-24'
+cagi_cpi75_power:
+  value: 63.5
+  unit: kW
+  note: total package input power at rated capacity, CPI 75
+  tag: document
+  source: CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)
+  retrieved: '2026-12-24'
+cagi_cpi75_efficiency:
+  value: 0.8106
+  unit: ''
+  note: isentropic efficiency printed on the data sheet, CPI 75
+  tag: document
+  source: CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)
+  retrieved: '2026-12-24'
+tank_volume:
+  value: 2.0
+  unit: m3
+  note: volume of the small tank in the balances of chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+tank_actual_flow:
+  value: 10.0
+  unit: m3/h
+  note: gas flow through that tank, measured at the pressure and temperature of the tank
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+example_bed_void:
+  value: 0.4
+  unit: ''
+  note: void fraction between the pellets in the small examples of chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+example_bed_density:
+  value: 630.0
+  unit: kg/m3
+  note: bulk density of the bed in the small examples of chapter 7
+  tag: document
+  source: 'Sun et al. 2023, Table 2: 625 to 630 kg/m3 (sun2023)'
+  retrieved: '2026-12-24'
+example_ldf_rate:
+  value: 10.0
+  unit: 1/s
+  note: linear-driving-force coefficient in the small examples of chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+example_feed_n2_pressure:
+  value: 0.5
+  unit: atm
+  note: partial pressure of N2 in the feed of the small adsorbing bed of chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+front_bed_length:
+  value: 1.0
+  unit: m
+  note: length of the bed in chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+front_interstitial_velocity:
+  value: 0.1
+  unit: m/s
+  note: interstitial velocity in the bed of chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+front_bead_diameter:
+  value: 0.0017
+  unit: m
+  note: diameter of the non-adsorbing beads in chapter 7
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+front_molecular_diffusivity:
+  value: 2.0e-05
+  unit: m2/s
+  note: round value of the O2-N2 diffusivity near 1 atm and room temperature, recalled
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+oxygen_molar_susceptibility:
+  value: 4.292e-08
+  unit: m3/mol
+  note: molar magnetic susceptibility of O2 at 293.15 K, zero pressure and frequency (SI)
+  tag: document
+  source: NIST record and abstract of Moldover, May, Schmidt 2008 (moldover2008)
+  retrieved: '2026-12-24'
+susceptibility_o2_cgs:
+  value: 3449.0
+  unit: 1e-6 cm3/mol
+  note: molar magnetic susceptibility of O2 at 293 K, cgs
+  tag: document
+  source: Manning et al. 1999, Table 1, quoting Lide 1992 (manning1999)
+  retrieved: '2026-12-24'
+susceptibility_n2_cgs:
+  value: -12.0
+  unit: 1e-6 cm3/mol
+  note: molar magnetic susceptibility of N2, cgs
+  tag: document
+  source: Manning et al. 1999, Table 1, quoting Lide 1992 (manning1999)
+  retrieved: '2026-12-24'
+susceptibility_ar_cgs:
+  value: -19.6
+  unit: 1e-6 cm3/mol
+  note: molar magnetic susceptibility of Ar, cgs
+  tag: document
+  source: Manning et al. 1999, Table 1, quoting Lide 1992 (manning1999)
+  retrieved: '2026-12-24'
+paramagnetic_cross_argon:
+  value: -0.23
+  unit: '% O2'
+  note: reading of a paramagnetic analyser (zero N2, span O2) in 100 % argon at 20 C
+  tag: document
+  source: M&C PMA 05 manual, cross-sensitivity table (mcpma05)
+  retrieved: '2026-12-24'
+galvanic_life:
+  value: 900000.0
+  unit: '% h'
+  note: sensor life, oxygen per cent times hours; galvanic sensor MAX-250E
+  tag: document
+  source: Maxtec OM-25ME manual (maxtecom25)
+  retrieved: '2026-12-24'
+pt100_a:
+  value: 0.0039083
+  unit: 1/C
+  note: coefficient A of the platinum resistance curve, 0 C and above
+  tag: document
+  source: maker's technical reference to IEC 751, Politecnico di Torino copy (iec751note)
+  retrieved: '2026-12-24'
+pt100_b:
+  value: -5.775e-07
+  unit: 1/C2
+  note: coefficient B of the platinum resistance curve, 0 C and above
+  tag: document
+  source: maker's technical reference to IEC 751, Politecnico di Torino copy (iec751note)
+  retrieved: '2026-12-24'
+bohr_magneton:
+  value: 9.2740100657e-24
+  unit: J/T
+  note: Bohr magneton, CODATA 2022
+  tag: document
+  source: NIST, physics.nist.gov/cgi-bin/cuu/Value?mub (nistcuu)
+  retrieved: '2026-12-24'
+vacuum_permeability:
+  value: 1.25663706127e-06
+  unit: N/A2
+  note: vacuum magnetic permeability, CODATA 2022
+  tag: document
+  source: NIST, physics.nist.gov/cgi-bin/cuu/Value?mu0 (nistcuu)
+  retrieved: '2026-12-24'
+lox_density_boiling:
+  value: 1141.2
+  unit: kg/m3
+  note: density of saturated liquid oxygen at 101.325 kPa
+  tag: data
+  source: NIST Chemistry WebBook, fluid data for oxygen, saturation by pressure (nistwebbook)
+  retrieved: '2026-12-24'
+lox_latent_heat:
+  value: 213.1
+  unit: kJ/kg
+  note: 'heat of vaporisation of oxygen at 101.325 kPa: 79.7 + 133.4'
+  tag: data
+  source: NIST Chemistry WebBook, fluid data for oxygen, saturation by pressure (nistwebbook)
+  retrieved: '2026-12-24'
+oxygen_molar_density_150bar_20c:
+  value: 6.5735
+  unit: mol/L
+  note: oxygen at 20 C and 150 bar absolute
+  tag: data
+  source: NIST Chemistry WebBook, fluid data for oxygen, isotherm (nistwebbook)
+  retrieved: '2026-12-24'
+oxygen_molar_density_10bar_20c:
+  value: 0.4131
+  unit: mol/L
+  note: oxygen at 20 C and 10 bar absolute
+  tag: data
+  source: NIST Chemistry WebBook, fluid data for oxygen, isotherm (nistwebbook)
+  retrieved: '2026-12-24'
+oxygen_molar_mass:
+  value: 31.998
+  unit: g/mol
+  note: molar mass of O2
+  tag: data
+  source: NIST Chemistry WebBook, oxygen (nistwebbook)
+  retrieved: '2026-12-24'
+cylinder_water_volume:
+  value: 50.0
+  unit: L
+  note: water volume of the hospital's cylinder
+  tag: assumed
+  source: common size, chosen for teaching (chapter 2)
+  retrieved: '2026-12-24'
+cylinder_tare_mass:
+  value: 60.0
+  unit: kg
+  note: mass of the empty steel cylinder with valve; compare 78 kg full for size N of BOC (200 bar)
+  tag: assumed
+  source: chosen for teaching (chapter 2)
+  retrieved: '2026-12-24'
+cylinder_price_delivered:
+  value: 10.0
+  unit: USD
+  note: price of one delivered full cylinder
+  tag: assumed
+  source: upper figure of a well organised supply in PATH 2021 (path2021business), taken as a base value
+  retrieved: '2026-12-24'
+cylinder_own_price:
+  value: 200.0
+  unit: USD
+  note: price of one steel cylinder kept as reserve
+  tag: assumed
+  source: chosen for teaching (chapter 2)
+  retrieved: '2026-12-24'
+lox_price_per_68m3:
+  value: 5.5
+  unit: USD
+  note: upper bound of the price of 6.8 m3 of oxygen gas delivered as bulk liquid, ten countries
+  tag: document
+  source: PATH and CHAI 2021, Business models in respiratory care, p. 3 (path2021business)
+  retrieved: '2026-12-24'
+truck_cost_20t_500km:
+  value: 945.0
+  unit: USD
+  note: mean road cost for 20 t over 500 km on the CAREC corridors in 2022
+  tag: document
+  source: CAREC CPMM annual report 2022, Table A6, TFI3 road (carec2022)
+  retrieved: '2026-12-24'
+lox_haul_distance:
+  value: 370.0
+  unit: km
+  note: road distance from the liquid oxygen plant to the hospital, one way
+  tag: assumed
+  source: rounded value for Mashhad to Herat, not measured (chapter 2)
+  retrieved: '2026-12-24'
+lox_tank_rent:
+  value: 24000.0
+  unit: USD/yr
+  note: 'annual rent and service of the liquid tank: 40 % of 60 000 USD'
+  tag: assumed
+  source: 'rent up to 40 % a year and tank cost 10 000 to 100 000 USD: PATH 2021 (path2021vie); 60 000 chosen'
+  retrieved: '2026-12-24'
+psa_capital_per_capacity:
+  value: 6000.0
+  unit: USD/(Nm3/h)
+  note: installed price of a PSA plant per capacity, with room and generator
+  tag: assumed
+  source: 'between the two public values of PATH 2021: 3300 and 6600 (path2021psa, path2021business)'
+  retrieved: '2026-12-24'
+psa_maintenance_share:
+  value: 0.06
+  unit: 1/yr
+  note: annual maintenance contract as a share of the purchase price
+  tag: document
+  source: '5 to 7 %: Manhas et al. 2024 (manhas2024); middle value'
+  retrieved: '2026-12-24'
+psa_rule_specific_energy:
+  value: 1.2
+  unit: kWh/Nm3
+  note: electricity of a conventional PSA plant per Nm3 at 65 psig
+  tag: document
+  source: PATH and CHAI 2021, PSA and VSA plant (path2021psa)
+  retrieved: '2026-12-24'
+psa_life:
+  value: 10.0
+  unit: yr
+  note: design life of a PSA plant
+  tag: document
+  source: 'minimum life span 10 years: PATH and CHAI 2021 (path2021psa)'
+  retrieved: '2026-12-24'
+electricity_price_afn:
+  value: 12.0
+  unit: AFN/kWh
+  note: commercial electricity in Herat, words of a trader in a press report, January 2024
+  tag: document
+  source: Pajhwok, 21 January 2024 (pajhwok2024)
+  retrieved: '2026-12-24'
+diesel_price_afn:
+  value: 71.0
+  unit: AFN/L
+  note: diesel in Afghanistan, 21 December 2026
+  tag: document
+  source: GlobalPetrolPrices.com, diesel prices, Afghanistan (gpp2026)
+  retrieved: '2026-12-24'
+diesel_price_usd:
+  value: 1.068
+  unit: USD/L
+  note: the same price in US dollars
+  tag: document
+  source: GlobalPetrolPrices.com, diesel prices, Afghanistan (gpp2026)
+  retrieved: '2026-12-24'
+generator_diesel_flow_100kw:
+  value: 5.8
+  unit: gal/h
+  note: diesel used by a 100 kW generator at 3/4 load, US gallons
+  tag: document
+  source: Generator Source, approximate diesel fuel consumption chart (generatorsource)
+  retrieved: '2026-12-24'
+grid_outage_share:
+  value: 0.1
+  unit: ''
+  note: share of the hours in which the diesel generator feeds the plant
+  tag: assumed
+  source: chosen for teaching (chapter 2)
+  retrieved: '2026-12-24'
+operators_annual_cost:
+  value: 12000.0
+  unit: USD/yr
+  note: operators of the oxygen source, equal for the three sources
+  tag: assumed
+  source: chosen for teaching (chapter 2); equal staff for the three sources as in Manhas et al. 2024
+  retrieved: '2026-12-24'
+reserve_hours:
+  value: 48.0
+  unit: h
+  note: hours of mean demand kept in cylinders, equal for the three sources
+  tag: assumed
+  source: chosen for teaching; chapter 23 sets the real value from the risk
+  retrieved: '2026-12-24'
+psa_outage_share_ch02:
+  value: 0.03
+  unit: ''
+  note: share of the year's oxygen taken from cylinders because the PSA plant is stopped
+  tag: assumed
+  source: chosen for teaching (chapter 2)
+  retrieved: '2026-12-24'
+real_discount_rate:
+  value: 0.08
+  unit: 1/yr
+  note: real discount rate of the comparison
+  tag: assumed
+  source: chosen for teaching (chapter 2); 3 to 15 % is tested
+  retrieved: '2026-12-24'
+purity_supplied_oxygen:
+  value: 0.995
+  unit: ''
+  note: mole fraction of oxygen in cylinder and liquid oxygen
+  tag: document
+  source: '99.5 %: BOC oxygen factsheet (boc2022)'
+  retrieved: '2026-12-24'
+purity_psa_93:
+  value: 0.93
+  unit: ''
+  note: mole fraction of oxygen in the product of the PSA plant
+  tag: document
+  source: '93 % plus or minus 3: WHO 2020 (who2020psa)'
+  retrieved: '2026-12-24'
+air_molar_mass:
+  value: 0.0289644
+  unit: kg/mol
+  note: molar mass of dry air at sea level
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, Table 10, p. 20 (ussa1976)
+  retrieved: '2026-12-24'
+air_heat_capacity_ratio:
+  value: 1.4
+  unit: ''
+  note: ratio of heat capacities of air, exact by definition in the source
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, p. 18 (ussa1976)
+  retrieved: '2026-12-24'
+sutherland_beta:
+  value: 1.458e-06
+  unit: kg/(m s K^0.5)
+  note: constant beta in mu = beta T^1.5/(T + S) for air
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)
+  retrieved: '2026-12-24'
+sutherland_temperature:
+  value: 110.4
+  unit: K
+  note: constant S in mu = beta T^1.5/(T + S) for air
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)
+  retrieved: '2026-12-24'
+steel_pipe_roughness:
+  value: 4.5e-05
+  unit: m
+  note: roughness height of new commercial steel pipe
+  tag: document
+  source: Bentley HAMMER CONNECT help, table of roughness heights (bentley_roughness)
+  retrieved: '2026-12-24'
+lilsx_pellet_density:
+  value: 1035.0
+  unit: kg/m3
+  note: apparent density of the LiLSX granules, pores included
+  tag: document
+  source: Sun et al. 2023, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+lilsx_bed_void_fraction:
+  value: 0.39
+  unit: ''
+  note: void fraction of the bed of LiLSX granules in the experiments of the paper
+  tag: document
+  source: Sun et al. 2023, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+example_flow_feed:
+  value: 10.0
+  unit: mol/s
+  note: air feed of the example plant of chapter 6 (not the hospital project)
+  tag: assumed
+  source: chosen for teaching, chapter 6
+  retrieved: '2026-12-24'
+example_flow_pressure:
+  value: 6.0
+  unit: bar
+  note: absolute pressure of the air receiver in the example of chapter 6
+  tag: assumed
+  source: chosen for teaching, chapter 6
+  retrieved: '2026-12-24'
+example_flow_temperature:
+  value: 300.0
+  unit: K
+  note: temperature of the air in the example of chapter 6
+  tag: assumed
+  source: chosen for teaching, chapter 6
+  retrieved: '2026-12-24'
+example_flow_bed_mass:
+  value: 180.0
+  unit: kg
+  note: zeolite in one bed of the example of chapter 6
+  tag: assumed
+  source: chosen for teaching, chapter 6
+  retrieved: '2026-12-24'
+example_flow_bead_diameter:
+  value: 0.0016
+  unit: m
+  note: bead diameter in the example of chapter 6
+  tag: assumed
+  source: chosen for teaching, chapter 6
+  retrieved: '2026-12-24'
+fluidization_margin:
+  value: 0.7
+  unit: ''
+  note: largest upward velocity / minimum fluidisation velocity, as used in the cases of the source
+  tag: document
+  source: EP 0 846 489 A1, Table 1, cases 1 to 3 (ep846489)
+  retrieved: '2026-12-24'
+lilsx_pellet_void_fraction:
+  value: 0.33
+  unit: ''
+  note: porosity of the LiLSX granules
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+airway_water_pressure:
+  value: 47.0
+  unit: mmHg
+  note: partial pressure of water vapour in the airways, gas saturated at 37 C
+  tag: document
+  source: MSD Manual, Professional, table of the alveolar gas equation (msdalveolar)
+  retrieved: '2026-12-24'
+respiratory_quotient:
+  value: 0.8
+  unit: ''
+  note: CO2 produced per O2 consumed, resting patient on a normal diet
+  tag: document
+  source: MSD Manual, Professional, table of the alveolar gas equation (msdalveolar)
+  retrieved: '2026-12-24'
+alveolar_co2_pressure:
+  value: 40.0
+  unit: mmHg
+  note: normal partial pressure of CO2 in the alveoli at sea level
+  tag: document
+  source: Univ. of Colorado, Oxygenation and oxygen therapy, Table V (cuoxygen)
+  retrieved: '2026-12-24'
+haemoglobin_p50:
+  value: 26.8
+  unit: mmHg
+  note: O2 partial pressure at half saturation of haemoglobin, standard blood, 37 C
+  tag: document
+  source: Dash and Bassingthwaighte 2010, text after eq 1 (dash2010)
+  retrieved: '2026-12-24'
+haemoglobin_hill_exponent:
+  value: 2.7
+  unit: ''
+  note: exponent n of Hill's equation, fitted for saturation 20 to 98 per cent
+  tag: document
+  source: Dash and Bassingthwaighte 2010, text after eq 1 (dash2010)
+  retrieved: '2026-12-24'
+haemoglobin_capacity:
+  value: 1.34
+  unit: mL/g
+  note: oxygen bound by 1 g of fully saturated haemoglobin
+  tag: document
+  source: Univ. of Colorado, Oxygenation and oxygen therapy (cuoxygen)
+  retrieved: '2026-12-24'
+blood_oxygen_solubility:
+  value: 0.003
+  unit: mL/(dL mmHg)
+  note: oxygen dissolved in plasma per mmHg
+  tag: document
+  source: Univ. of Colorado, Oxygenation and oxygen therapy (cuoxygen)
+  retrieved: '2026-12-24'
+fat_skid_volume:
+  value: 2.4
+  unit: m3
+  note: gas volume of the product side of the example skid under leak test
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_leak_gauge:
+  value: 7.0
+  unit: bar
+  note: gauge pressure at the start and at the end of the first leak test
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_leak_t1:
+  value: 12.0
+  unit: C
+  note: gas temperature at the start of the first leak test
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_leak_t2:
+  value: 24.0
+  unit: C
+  note: gas temperature after 12 h
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_leak_atm1:
+  value: 0.92
+  unit: bar
+  note: barometer at the start
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_leak_atm2:
+  value: 0.914
+  unit: bar
+  note: barometer after 12 h
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_leak_hours:
+  value: 12.0
+  unit: h
+  note: duration of the first leak test
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_u_pressure:
+  value: 0.005
+  unit: bar
+  note: standard uncertainty of one absolute pressure reading
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_u_temperature:
+  value: 0.5
+  unit: K
+  note: standard uncertainty of the mean gas temperature
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_vessel_diameter:
+  value: 1000.0
+  unit: mm
+  note: inside diameter of the example vessel
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_vessel_wall:
+  value: 8.0
+  unit: mm
+  note: wall thickness of the example vessel, as built, not corroded
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_vessel_volume:
+  value: 1.9
+  unit: m3
+  note: inside volume of the example vessel
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_vessel_ps:
+  value: 10.0
+  unit: bar
+  note: maximum allowable gauge pressure of the example vessel
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_steel_yield:
+  value: 235.0
+  unit: MPa
+  note: yield strength of the example steel at the test temperature
+  tag: assumed
+  source: chosen for teaching (chapter 36, small example of its own)
+  retrieved: '2026-12-24'
+fat_steel_young:
+  value: 210000.0
+  unit: MPa
+  note: Young's modulus of carbon steel
+  tag: document
+  source: Whyte, out-of-round pipe page (whyteoval)
+  retrieved: '2026-12-24'
+fat_steel_poisson:
+  value: 0.3
+  unit: ''
+  note: Poisson's ratio of carbon steel
+  tag: document
+  source: Whyte, out-of-round pipe page (whyteoval)
+  retrieved: '2026-12-24'
+fat_test_factor_ps:
+  value: 1.43
+  unit: ''
+  note: hydrostatic test pressure over PS, one of two lower limits
+  tag: document
+  source: Directive 2014/68/EU, Annex I (ped2014), 7.4
+  retrieved: '2026-12-24'
+fat_test_factor_loading:
+  value: 1.25
+  unit: ''
+  note: test pressure over the pressure of the maximum loading, other lower limit
+  tag: document
+  source: Directive 2014/68/EU, Annex I (ped2014), 7.4
+  retrieved: '2026-12-24'
+fat_ped_yield_fraction:
+  value: 0.6666667
+  unit: ''
+  note: largest general membrane stress over yield, ferritic steel (2/3)
+  tag: document
+  source: Directive 2014/68/EU, Annex I (ped2014), 7.1.2
+  retrieved: '2026-12-24'
+fat_water_bulk_modulus:
+  value: 2180000000.0
+  unit: Pa
+  note: bulk modulus of water at 20 C
+  tag: document
+  source: Engineering ToolBox table (etbbulk)
+  retrieved: '2026-12-24'
+fat_sound_steel:
+  value: 5890.0
+  unit: m/s
+  note: longitudinal wave velocity, steel 1020
+  tag: document
+  source: Olympus NDT technical notes 2006, table (olympus2006)
+  retrieved: '2026-12-24'
+fat_sound_acrylic:
+  value: 2730.0
+  unit: m/s
+  note: longitudinal wave velocity, acrylic resin; stands for a paint layer
+  tag: document
+  source: Olympus NDT technical notes 2006, table (olympus2006)
+  retrieved: '2026-12-24'
+fat_copper_resistivity:
+  value: 0.0175
+  unit: ohm mm2/m
+  note: resistivity of copper near 20 C, recalled value
+  tag: assumed
+  source: recalled, not opened (chapter 36)
+  retrieved: '2026-12-24'
+molar_mass_nitrogen:
+  value: 0.0280134
+  unit: kg/mol
+  note: molar mass of N2
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)
+  retrieved: '2026-12-24'
+molar_mass_oxygen:
+  value: 0.0319988
+  unit: kg/mol
+  note: molar mass of O2
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)
+  retrieved: '2026-12-24'
+molar_mass_argon:
+  value: 0.039948
+  unit: kg/mol
+  note: molar mass of Ar
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)
+  retrieved: '2026-12-24'
+avogadro_constant:
+  value: 6.02214076e+23
+  unit: 1/mol
+  note: exact, SI definition of the mole
+  tag: document
+  source: SI Brochure, 9th edition, section 2.3.1 (sibrochure)
+  retrieved: '2026-12-24'
+water_saturation_pressure_25c:
+  value: 3.1699
+  unit: kPa
+  note: saturation pressure of water at 25 C
+  tag: document
+  source: NIST Chemistry WebBook, SRD 69 (nistwebbook), saturation table of water
+  retrieved: '2026-12-24'
+water_saturation_pressure_35c:
+  value: 5.629
+  unit: kPa
+  note: saturation pressure of water at 35 C
+  tag: document
+  source: NIST Chemistry WebBook, SRD 69 (nistwebbook), saturation table of water
+  retrieved: '2026-12-24'
+oxygen_critical_temperature:
+  value: 154.58
+  unit: K
+  note: critical temperature of O2, Wagner et al. 1976 as listed
+  tag: document
+  source: NIST Chemistry WebBook, SRD 69 (nistwebbook), phase change data of oxygen
+  retrieved: '2026-12-24'
+oxygen_critical_pressure:
+  value: 50.43
+  unit: bar
+  note: critical pressure of O2, Wagner et al. 1976 as listed
+  tag: document
+  source: NIST Chemistry WebBook, SRD 69 (nistwebbook), phase change data of oxygen
+  retrieved: '2026-12-24'
+offer_a_volume_flow:
+  value: 12.0
+  unit: m3/h
+  note: 'offer A: volume flow at the outlet pressure and temperature'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_a_gauge_pressure:
+  value: 5.0
+  unit: bar
+  note: 'offer A: outlet pressure, gauge'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_a_temperature:
+  value: 35.0
+  unit: C
+  note: 'offer A: outlet temperature'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_b_volume_flow:
+  value: 60.0
+  unit: m3/h
+  note: 'offer B: volume flow at 20 C and 1 atm'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_b_temperature:
+  value: 20.0
+  unit: C
+  note: 'offer B: temperature at which its volume flow is stated'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_c_normal_flow:
+  value: 54.0
+  unit: Nm3/h
+  note: 'offer C: volume flow at 0 C and 1 atm'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_purity:
+  value: 0.93
+  unit: ''
+  note: 'offers A and B: dry mole fraction of oxygen'
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_flow_rel_uncertainty:
+  value: 0.02
+  unit: ''
+  note: relative standard uncertainty of a stated volume flow
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_pressure_uncertainty:
+  value: 0.1
+  unit: bar
+  note: standard uncertainty of the outlet pressure of offer A
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_temperature_uncertainty:
+  value: 2.0
+  unit: K
+  note: standard uncertainty of the outlet temperature of offer A
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+offer_purity_uncertainty:
+  value: 0.005
+  unit: ''
+  note: standard uncertainty of a stated oxygen mole fraction
+  tag: assumed
+  source: chosen for teaching (chapter 4, three offers)
+  retrieved: '2026-12-24'
+sample_column_length:
+  value: 1.0
+  unit: m
+  note: length of the zeolite bed in the test column of chapter 12
+  tag: assumed
+  source: chosen for teaching (test column of chapter 12; not a value of the project)
+  retrieved: '2026-12-24'
+sample_column_velocity:
+  value: 0.2
+  unit: m/s
+  note: superficial velocity of the air at the inlet of the test column
+  tag: assumed
+  source: chosen for teaching (test column of chapter 12; not a value of the project)
+  retrieved: '2026-12-24'
+sample_column_pellet:
+  value: 0.0016
+  unit: m
+  note: pellet diameter in the test column
+  tag: assumed
+  source: chosen for teaching (test column of chapter 12; not a value of the project)
+  retrieved: '2026-12-24'
+sample_column_ldf_rate:
+  value: 0.9
+  unit: 1/s
+  note: linear-driving-force coefficient of N2 and O2 in the test column; rounded from the macropore estimate in
+    companion/ch12
+  tag: assumed
+  source: chosen for teaching (test column of chapter 12; not a value of the project)
+  retrieved: '2026-12-24'
+sample_column_limit:
+  value: 0.01
+  unit: ''
+  note: mole fraction of N2 at the outlet at which adsorption is stopped in the test column
+  tag: assumed
+  source: chosen for teaching (test column of chapter 12; not a value of the project)
+  retrieved: '2026-12-24'
+oxygen_enriched_limit:
+  value: 0.235
+  unit: ''
+  note: oxygen fraction above which an atmosphere is called oxygen-enriched (safety limit, US)
+  tag: document
+  source: 29 CFR 1910.146(b) (osha146); AIGA 060/22, 3.2.11 (aiga060)
+  retrieved: '2026-12-24'
+oxygen_deficient_limit:
+  value: 0.195
+  unit: ''
+  note: oxygen fraction below which an atmosphere is called oxygen-deficient (safety limit, US)
+  tag: document
+  source: 29 CFR 1910.146(b) (osha146); AIGA 060/22, 3.2.10 (aiga060)
+  retrieved: '2026-12-24'
+noise_exposure_limit:
+  value: 85.0
+  unit: dBA
+  note: NIOSH recommended exposure limit for 8 h, exchange rate 3 dB
+  tag: document
+  source: OSHA noise standards page (oshanoise)
+  retrieved: '2026-12-24'
+tnt_specific_energy:
+  value: 4449576.0
+  unit: J/kg
+  note: 1488617 ft lbf per lb of TNT, converted
+  tag: document
+  source: Jefferson Lab ES&H Manual, Pressure Systems Supplement Part 6, 6.1.4.2 (jlab2015)
+  retrieved: '2026-12-24'
+blast_scaled_distance:
+  value: 19.835
+  unit: m/kg^(1/3)
+  note: 50 ft/lb^(1/3), converted; distance for persons in a pneumatic test
+  tag: document
+  source: Jefferson Lab ES&H Manual, Pressure Systems Supplement Part 6, 6.1.5 (jlab2015)
+  retrieved: '2026-12-24'
+water_compressibility:
+  value: 3.916e-10
+  unit: 1/Pa
+  note: 2.7e-6 per psi (value given at 10000 psi), converted
+  tag: document
+  source: Jefferson Lab ES&H Manual, Pressure Systems Supplement Part 6, 6.1.4.3 (jlab2015)
+  retrieved: '2026-12-24'
+oxygen93_co_limit:
+  value: 5.0
+  unit: ppm
+  note: carbon monoxide, Oxygen 93 %, mole (volume) fraction
+  tag: document
+  source: The International Pharmacopoeia, Medicinal Oxygen, QAS/20.867/Rev6, p. 2-3 (who2022oxygen)
+  retrieved: '2026-12-24'
+oxygen93_co2_limit:
+  value: 300.0
+  unit: ppm
+  note: carbon dioxide, Oxygen 93 %
+  tag: document
+  source: The International Pharmacopoeia, Medicinal Oxygen, QAS/20.867/Rev6, p. 2-3 (who2022oxygen)
+  retrieved: '2026-12-24'
+oxygen93_water_limit:
+  value: 67.0
+  unit: ppm
+  note: water, Oxygen 93 %
+  tag: document
+  source: The International Pharmacopoeia, Medicinal Oxygen, QAS/20.867/Rev6, p. 2-3 (who2022oxygen)
+  retrieved: '2026-12-24'
+air_carbon_dioxide_2025:
+  value: 427.35
+  unit: ppm
+  note: annual mean CO2 at Mauna Loa, 2025; clean air, not the air of a city
+  tag: data
+  source: NOAA Global Monitoring Laboratory, co2_annmean_mlo.txt (noaaco2)
+  retrieved: '2026-12-24'
+air_collision_diameter:
+  value: 3.65e-10
+  unit: m
+  note: effective collision diameter of the mean air molecule
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, p. 17 (ussa1976)
+  retrieved: '2026-12-24'
+air_viscosity_sutherland_beta:
+  value: 1.458e-06
+  unit: kg/(s m K^0.5)
+  note: beta in mu = beta T^1.5/(T + S) for air
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)
+  retrieved: '2026-12-24'
+air_viscosity_sutherland_s:
+  value: 110.4
+  unit: K
+  note: Sutherland constant S of air
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)
+  retrieved: '2026-12-24'
+air_conductivity_a:
+  value: 0.00264638
+  unit: W/(m K^1.5)
+  note: a in k = a T^1.5/(T + 245.4 x 10^(-12/T)) for air
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, eq. 53, p. 19 (ussa1976)
+  retrieved: '2026-12-24'
+air_conductivity_b:
+  value: 245.4
+  unit: K
+  note: b in k = a T^1.5/(T + b x 10^(-12/T)) for air
+  tag: document
+  source: U.S. Standard Atmosphere, 1976, eq. 53, p. 19 (ussa1976)
+  retrieved: '2026-12-24'
+diffusion_n2_o2_a:
+  value: 1.13e-05
+  unit: atm cm2/(s K^s)
+  note: A in P D = A T^s for the pair N2-O2, 285 to 10000 K
+  tag: document
+  source: Marrero and Mason 1972, Table 13, p. 35 (marrero1972)
+  retrieved: '2026-12-24'
+diffusion_n2_o2_s:
+  value: 1.724
+  unit: ''
+  note: exponent s in P D = A T^s for the pair N2-O2
+  tag: document
+  source: Marrero and Mason 1972, Table 13, p. 35 (marrero1972)
+  retrieved: '2026-12-24'
+lilsx_tortuosity:
+  value: 3.0
+  unit: ''
+  note: tortuosity of the macropores used in the model of the paper
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 1 (sun2023)
+  retrieved: '2026-12-24'
+lilsx_pellet_conductivity:
+  value: 0.3
+  unit: W/(m K)
+  note: thermal conductivity of the granules used in the model of the paper
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+lilsx_macropore_radius:
+  value: 6.5e-08
+  unit: m
+  note: average macropore radius of commercial LiLSX beads by mercury porosimetry; other beads than those of sun2023
+  tag: document
+  source: Mennitto 2021, thesis, Table 4.3, p. 140, quoting Brandani et al. (mennitto2021)
+  retrieved: '2026-12-24'
+example_gas_viscosity:
+  value: 1.8e-05
+  unit: Pa s
+  note: round value for air near room temperature in the pressure lesson of chapter 7, recalled
+  tag: assumed
+  source: chosen for teaching (chapter 7)
+  retrieved: '2026-12-24'
+alumina_heat_capacity:
+  value: 784.0
+  unit: J/(kg K)
+  note: heat capacity of activated alumina F-200 in a published bed model
+  tag: document
+  source: Shi et al. 2018, accepted manuscript, Table 4 (shi2018)
+  retrieved: '2026-12-24'
+alumina_bulk_density:
+  value: 870.0
+  unit: kg/m3
+  note: bulk density of a bed of activated alumina F-200 in the same model
+  tag: document
+  source: Shi et al. 2018, accepted manuscript, Table 4 (shi2018)
+  retrieved: '2026-12-24'
+alumina_water_heat:
+  value: 54000.0
+  unit: J/mol
+  note: heat of adsorption of water on activated alumina F-200 in the same model
+  tag: document
+  source: Shi et al. 2018, accepted manuscript, Table 4 (shi2018)
+  retrieved: '2026-12-24'
+alumina_water_q1:
+  value: 5.483
+  unit: mol/kg
+  note: 'water on F-200, 5 to 35 C: q = q1 x^(k1 T) + q2 erf(k2/(T ln(1/x))), x = relative humidity'
+  tag: document
+  source: Shi et al. 2018, eq. 12 and Table 1 (shi2018)
+  retrieved: '2026-12-24'
+alumina_water_q2:
+  value: 16.87
+  unit: mol/kg
+  note: capillary part of the same isotherm
+  tag: document
+  source: Shi et al. 2018, Table 1 (shi2018)
+  retrieved: '2026-12-24'
+alumina_water_k1:
+  value: 0.0016
+  unit: 1/K
+  note: exponent coefficient of the same isotherm
+  tag: document
+  source: Shi et al. 2018, Table 1 (shi2018)
+  retrieved: '2026-12-24'
+alumina_water_k2:
+  value: 39.11
+  unit: K
+  note: width of the capillary part of the same isotherm
+  tag: document
+  source: Shi et al. 2018, Table 1 (shi2018)
+  retrieved: '2026-12-24'
+zeolite5a_water_a0:
+  value: 1.106e-08
+  unit: mol/(kg kPa)
+  note: 'water on zeolite 5A, Toth: q = a p/(1+(b p)^t)^(1/t), a = a0 exp(E/T), 0 to 100 C'
+  tag: document
+  source: Knox 2016, Table 4.1, after Wang and LeVan 2009 (knox2016)
+  retrieved: '2026-12-24'
+zeolite5a_water_b0:
+  value: 4.714e-10
+  unit: 1/kPa
+  note: b = b0 exp(E/T) of the same isotherm
+  tag: document
+  source: Knox 2016, Table 4.1 (knox2016)
+  retrieved: '2026-12-24'
+zeolite5a_water_e:
+  value: 9955.0
+  unit: K
+  note: E of the same isotherm; E R is its heat of adsorption at zero loading
+  tag: document
+  source: Knox 2016, Table 4.1 (knox2016)
+  retrieved: '2026-12-24'
+zeolite5a_water_t0:
+  value: 0.3548
+  unit: ''
+  note: t = t0 + c/T of the same isotherm
+  tag: document
+  source: Knox 2016, Table 4.1 (knox2016)
+  retrieved: '2026-12-24'
+zeolite5a_water_c:
+  value: -51.14
+  unit: K
+  note: c in t = t0 + c/T of the same isotherm
+  tag: document
+  source: Knox 2016, Table 4.1 (knox2016)
+  retrieved: '2026-12-24'
+collins_feed_temperature_f:
+  value: 38.0
+  unit: F
+  note: feed air temperature of the bed measured in the Collins patent
+  tag: document
+  source: US 3,973,931, description of Fig. 2 (collins1976)
+  retrieved: '2026-12-24'
+collins_cold_temperature_f:
+  value: -64.0
+  unit: F
+  note: lowest temperature, 3 feet from the support screen at the feed end, same bed
+  tag: document
+  source: US 3,973,931, description of Fig. 2 (collins1976)
+  retrieved: '2026-12-24'
+hdpe_heat_of_combustion:
+  value: 46500.0
+  unit: J/g
+  note: heat of combustion of high-density polyethylene; read as the gross value (liquid water)
+  tag: document
+  source: NASA NSS 1740.15 (1996), Table B-6, p. B-21 (nss1996)
+  retrieved: '2026-12-24'
+hdpe_oxygen_index:
+  value: 0.175
+  unit: ''
+  note: oxygen index of high-density polyethylene, mole fraction
+  tag: document
+  source: NASA NSS 1740.15 (1996), Table B-6, p. B-21 (nss1996)
+  retrieved: '2026-12-24'
+water_condensation_heat_25C:
+  value: 44.0
+  unit: kJ/mol
+  note: 'H2O vapour to liquid at 25 C: -241.83 minus -285.83'
+  tag: document
+  source: NIST Chemistry WebBook, water, JANAF values (nistwebbook)
+  retrieved: '2026-12-24'
+bond_energy_CC:
+  value: 345.0
+  unit: kJ/mol
+  note: average C-C bond energy
+  tag: document
+  source: OpenStax Chemistry 2e, Table 7.2 (openstaxchem)
+  retrieved: '2026-12-24'
+bond_energy_CH:
+  value: 415.0
+  unit: kJ/mol
+  note: average C-H bond energy
+  tag: document
+  source: OpenStax Chemistry 2e, table of bond energies, section 7.5 (openstaxchem)
+  retrieved: '2026-12-24'
+bond_energy_OH:
+  value: 464.0
+  unit: kJ/mol
+  note: average O-H bond energy
+  tag: document
+  source: OpenStax Chemistry 2e, table of bond energies, section 7.5 (openstaxchem)
+  retrieved: '2026-12-24'
+bond_energy_OO_double:
+  value: 498.0
+  unit: kJ/mol
+  note: bond energy of O2
+  tag: document
+  source: OpenStax Chemistry 2e, table of bond energies, section 7.5 (openstaxchem)
+  retrieved: '2026-12-24'
+bond_energy_CO_in_CO2:
+  value: 804.0
+  unit: kJ/mol
+  note: half the energy that separates CO2 into atoms at 25 C
+  tag: computed
+  source: 'GRI-Mech 3.0 enthalpies of C(gas), O and CO2 (gri30): (716.7 + 498.3 + 393.5)/2'
+  retrieved: '2026-12-24'
+oxygen_conductivity_300K:
+  value: 0.0264854
+  unit: W/(m K)
+  note: thermal conductivity of O2 at 300 K, 0.1 MPa
+  tag: document
+  source: NIST Chemistry WebBook, fluid properties of oxygen (nistwebbook)
+  retrieved: '2026-12-24'
+oxygen_conductivity_1000K:
+  value: 0.0715456
+  unit: W/(m K)
+  note: thermal conductivity of O2 at 1000 K, 0.1 MPa
+  tag: document
+  source: NIST Chemistry WebBook, fluid properties of oxygen (nistwebbook)
+  retrieved: '2026-12-24'
+oxygen_alarm_high:
+  value: 0.235
+  unit: ''
+  note: upper alarm limit of oxygen in room air, mole fraction
+  tag: document
+  source: AIGA 005/10, section 8.2 (aiga005)
+  retrieved: '2026-12-24'
+oxygen_alarm_low:
+  value: 0.195
+  unit: ''
+  note: lower alarm limit of oxygen in room air, mole fraction
+  tag: document
+  source: AIGA 005/10, section 8.2 (aiga005)
+  retrieved: '2026-12-24'
+oxygen_clean_limit:
+  value: 220.0
+  unit: mg/m2
+  note: acceptable non-volatile contamination of a surface in oxygen service
+  tag: document
+  source: AIGA 012/19, section 9.1 (aiga012)
+  retrieved: '2026-12-24'
+aluminium_heat_of_combustion:
+  value: 7425.0
+  unit: cal/g
+  note: to Al2O3
+  tag: document
+  source: NASA NSS 1740.15 (1996), Table B-4, p. B-17 (nss1996)
+  retrieved: '2026-12-24'
+iron_heat_of_combustion:
+  value: 1765.0
+  unit: cal/g
+  note: to Fe2O3
+  tag: document
+  source: NASA NSS 1740.15 (1996), Table B-4, p. B-17 (nss1996)
+  retrieved: '2026-12-24'
+copper_heat_of_combustion:
+  value: 585.0
+  unit: cal/g
+  note: to CuO
+  tag: document
+  source: NASA NSS 1740.15 (1996), Table B-4, p. B-17 (nss1996)
+  retrieved: '2026-12-24'
+quadrupole_n2:
+  value: -4.65e-40
+  unit: C m2
+  note: electric quadrupole moment of N2, zz component of the traceless tensor
+  tag: document
+  source: NIST CCCBDB Release 22, experimental quadrupole moments (cccbdb)
+  retrieved: '2026-12-24'
+quadrupole_o2:
+  value: -1.034e-40
+  unit: C m2
+  note: electric quadrupole moment of O2, zz component; table gives -0.310 D angstrom
+  tag: document
+  source: NIST CCCBDB Release 22, experimental quadrupole moments (cccbdb)
+  retrieved: '2026-12-24'
+kinetic_diameter_n2:
+  value: 0.364
+  unit: nm
+  note: kinetic diameter of N2
+  tag: document
+  source: US 7,169,212 B1, description (cms2007)
+  retrieved: '2026-12-24'
+kinetic_diameter_o2:
+  value: 0.346
+  unit: nm
+  note: kinetic diameter of O2
+  tag: document
+  source: US 7,169,212 B1, description (cms2007)
+  retrieved: '2026-12-24'
+polarizability_volume_n2:
+  value: 0.0017703
+  unit: nm3
+  note: mean polarizability volume of N2
+  tag: document
+  source: Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)
+  retrieved: '2026-12-24'
+polarizability_volume_o2:
+  value: 0.0015812
+  unit: nm3
+  note: mean polarizability volume of O2
+  tag: document
+  source: Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)
+  retrieved: '2026-12-24'
+polarizability_volume_ar:
+  value: 0.0016411
+  unit: nm3
+  note: polarizability volume of Ar
+  tag: document
+  source: Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)
+  retrieved: '2026-12-24'
+ionic_radius_lithium:
+  value: 0.076
+  unit: nm
+  note: effective ionic radius of Li+
+  tag: document
+  source: Shannon 1976, 6-coordinate effective radii, as listed in Wikipedia, Ionic radius (shannon1976)
+  retrieved: '2026-12-24'
+ionic_radius_sodium:
+  value: 0.102
+  unit: nm
+  note: effective ionic radius of Na+
+  tag: document
+  source: Shannon 1976, 6-coordinate effective radii, as listed in Wikipedia, Ionic radius (shannon1976)
+  retrieved: '2026-12-24'
+ionic_radius_potassium:
+  value: 0.138
+  unit: nm
+  note: effective ionic radius of K+
+  tag: document
+  source: Shannon 1976, 6-coordinate effective radii, as listed in Wikipedia, Ionic radius (shannon1976)
+  retrieved: '2026-12-24'
+bond_na_n2:
+  value: 33.0
+  unit: kJ/mol
+  note: enthalpy of binding of N2 to a free Na+ ion in the gas phase; measured 1980
+  tag: document
+  source: NIST Chemistry WebBook, ion clustering data of N2 (webbook)
+  retrieved: '2026-12-24'
+bond_na_h2o:
+  value: 87.9
+  unit: kJ/mol
+  note: enthalpy of binding of H2O to a free Na+ ion; one of several values, 82 to 100
+  tag: document
+  source: NIST Chemistry WebBook, ion clustering data of H2O (webbook)
+  retrieved: '2026-12-24'
+ionization_energy_n2:
+  value: 15.581
+  unit: eV
+  note: ionization energy of N2
+  tag: document
+  source: NIST Chemistry WebBook (webbook)
+  retrieved: '2026-12-24'
+ionization_energy_o2:
+  value: 12.0697
+  unit: eV
+  note: ionization energy of O2
+  tag: document
+  source: NIST Chemistry WebBook (webbook)
+  retrieved: '2026-12-24'
+dipole_water:
+  value: 1.857
+  unit: D
+  note: electric dipole moment of water
+  tag: document
+  source: NIST CCCBDB Release 22, experimental dipoles (cccbdb)
+  retrieved: '2026-12-24'
+water_radius:
+  value: 0.14
+  unit: nm
+  note: radius of the water molecule used for the contact distance
+  tag: assumed
+  source: recalled, rounded; taken equal to the radius of the oxide ion (ledger)
+  retrieved: '2026-12-24'
+framework_oxygen_radius:
+  value: 0.135
+  unit: nm
+  note: oxygen radius that defines the free diameter of a ring
+  tag: document
+  source: IZA Database of Zeolite Structures, help page (iza)
+  retrieved: '2026-12-24'
+silicon_oxygen_bond:
+  value: 0.161
+  unit: nm
+  note: length of the Si-O bond
+  tag: assumed
+  source: recalled, rounded (ledger)
+  retrieved: '2026-12-24'
+lta_cell_edge:
+  value: 1.1919
+  unit: nm
+  note: edge of the idealised cubic cell of LTA, 24 T atoms
+  tag: document
+  source: IZA Database of Zeolite Structures, LTA (iza)
+  retrieved: '2026-12-24'
+fau_cell_edge:
+  value: 2.4345
+  unit: nm
+  note: edge of the idealised cubic cell of FAU, 192 T atoms
+  tag: document
+  source: IZA Database of Zeolite Structures, FAU (iza)
+  retrieved: '2026-12-24'
+lix_cell_edge:
+  value: 2.46716
+  unit: nm
+  note: cell edge of dehydrated Li-X, 86 Al per cell, room temperature
+  tag: document
+  source: Forano et al. 1989, abstract (forano1989)
+  retrieved: '2026-12-24'
+lilsx_n2_per_cell_dry:
+  value: 17.4
+  unit: 1/cell
+  note: N2 molecules per unit cell of dry Li-LSX, 298 K, 100 kPa
+  tag: document
+  source: Yang et al. 2001, DE-FG26-98FT40115, chapter 4 (yang2001)
+  retrieved: '2026-12-24'
+wet_water_20c_7bar:
+  value: 0.0036
+  unit: ''
+  note: mole fraction of water in air saturated at 20 C and 6.4 atm
+  tag: assumed
+  source: saturation pressure 2.34 kPa, recalled, divided by 648 kPa (ledger)
+  retrieved: '2026-12-24'
+dried_air_water:
+  value: 2.0e-05
+  unit: ''
+  note: mole fraction of water in the dried air of the example
+  tag: assumed
+  source: chosen for teaching (ledger)
+  retrieved: '2026-12-24'
+ch14_high_pressure:
+  value: 6.0
+  unit: bar
+  note: absolute pressure of adsorption in the example cycle of chapter 14
+  tag: assumed
+  source: chosen for teaching (chapter 14)
+  retrieved: '2026-12-24'
+ch14_low_pressure:
+  value: 1.0
+  unit: bar
+  note: absolute pressure of regeneration in the example cycle of chapter 14
+  tag: assumed
+  source: chosen for teaching (chapter 14)
+  retrieved: '2026-12-24'
+ch14_purge:
+  value: 0.16
+  unit: mol/kg
+  note: purge of the chosen example cycle of chapter 14, per kg in one bed; near the best net product
+  tag: assumed
+  source: chosen from the purge sweep in companion/ch14/cycle_lessons.py
+  retrieved: '2026-12-24'
+patent_o2_1:
+  value: 93.5
+  unit: '%'
+  note: oxygen of a concentrator product at 1 L/min, gas chromatography, table 1
+  tag: document
+  source: US 6960246 (fujimoto2005)
+  retrieved: '2026-12-24'
+patent_ar_1:
+  value: 6.4
+  unit: '%'
+  note: argon of a concentrator product at 1 L/min, gas chromatography, table 1
+  tag: document
+  source: US 6960246 (fujimoto2005)
+  retrieved: '2026-12-24'
+patent_o2_2:
+  value: 94.0
+  unit: '%'
+  note: oxygen of a concentrator product at 2 L/min, gas chromatography, table 1
+  tag: document
+  source: US 6960246 (fujimoto2005)
+  retrieved: '2026-12-24'
+patent_ar_2:
+  value: 5.2
+  unit: '%'
+  note: argon of a concentrator product at 2 L/min, gas chromatography, table 1
+  tag: document
+  source: US 6960246 (fujimoto2005)
+  retrieved: '2026-12-24'
+patent_ar_3:
+  value: 5.4
+  unit: '%'
+  note: argon of a concentrator product at 3 L/min with 93.5 % oxygen, gas chromatography, table 1
+  tag: document
+  source: US 6960246 (fujimoto2005)
+  retrieved: '2026-12-24'
+galvanic_life_typical:
+  value: 2.0
+  unit: a
+  note: sensor life in typical applications ("over 2 years"); same line of the manual as galvanic_life
+  tag: document
+  source: Maxtec OM-25ME manual (maxtecom25)
+  retrieved: '2026-12-24'
+test_column_ldf_rate:
+  value: 0.7
+  unit: 1/s
+  note: linear-driving-force coefficient of N2 and O2 in the test column of chapter 12 (0 to 5 atm N2, 1.6 mm pellets);
+    rounded from 0.70 by the relation of chapter 11 with the boundary layer; replaces sample_column_ldf_rate
+  tag: assumed
+  source: rounded from companion/ch12/bed_waves.py (relation of chapter 11)
+  retrieved: '2026-12-24'
+polarizability_anisotropy_n2:
+  value: 0.000691
+  unit: nm3
+  note: polarizability along the axis minus across it, N2, at the equilibrium bond length
+  tag: document
+  source: Asawaroengchai and Rosenblatt 1980, J. Chem. Phys. 72, abstract (asawaroengchai1980)
+  retrieved: '2026-12-24'
+polarizability_anisotropy_o2:
+  value: 0.00108
+  unit: nm3
+  note: polarizability along the axis minus across it, O2, at the equilibrium bond length
+  tag: document
+  source: Asawaroengchai and Rosenblatt 1980, J. Chem. Phys. 72, abstract (asawaroengchai1980)
+  retrieved: '2026-12-24'
+kinetic_diameter_ar:
+  value: 0.354
+  unit: nm
+  note: kinetic diameter of Ar
+  tag: document
+  source: Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)
+  retrieved: '2026-12-24'
+quadrupole_o2_second_source:
+  value: -1.3e-40
+  unit: C m2
+  note: quadrupole moment of O2, 0.39e-26 esu cm2 in the table; the sign is not given there
+  tag: document
+  source: Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)
+  retrieved: '2026-12-24'
+lta_sodium_dry_cell_edge:
+  value: 1.22775
+  unit: nm
+  note: half of the 2.4555 nm cell of dehydrated sodium type A; one cage per cube of this edge
+  tag: document
+  source: IZA Database of Zeolite Structures, file of Linde Type A dehydrated (iza)
+  retrieved: '2026-12-24'
+lilsx_second_heat_difference:
+  value: 10.46
+  unit: kJ/mol
+  note: heat of adsorption of N2 minus O2 on Li96-X, 5.16 minus 2.66 kcal/mol
+  tag: document
+  source: Yang et al. 2001, DE-FG26-98FT40115, Table 1 on page 73 (yang2001)
+  retrieved: '2026-12-24'
+new_copper_tube_roughness:
+  value: 1.5e-06
+  unit: m
+  note: roughness height of new drawn copper tube, recalled value
+  tag: assumed
+  source: recalled, not opened (chapter 1)
+  retrieved: '2026-12-24'
+oxygen_viscosity_20c:
+  value: 2.03e-05
+  unit: Pa s
+  note: viscosity of oxygen at 20 C and near atmospheric pressure, recalled value
+  tag: assumed
+  source: recalled, not opened (chapter 1)
+  retrieved: '2026-12-24'
+haemoglobin_molar_mass:
+  value: 64500
+  unit: g/mol
+  note: molar mass of haemoglobin with its four binding sites, recalled value
+  tag: assumed
+  source: recalled, not opened (chapter 1)
+  retrieved: '2026-12-24'
+psa_pellet_density:
+  value: 1035.0
+  unit: kg/m3
+  note: density of a LiLSX pellet, pores included
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+psa_pellet_porosity:
+  value: 0.33
+  unit: ''
+  note: void fraction of the LiLSX pellet
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)
+  retrieved: '2026-12-24'
+psa_bed_porosity:
+  value: 0.39
+  unit: ''
+  note: void fraction between the pellets of the bed
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 2 and Fig. 2 (sun2023)
+  retrieved: '2026-12-24'
+psa_tortuosity:
+  value: 3.0
+  unit: ''
+  note: tortuosity of the macropores
+  tag: document
+  source: Sun et al. 2023, Processes 11, 2485, Table 1 (sun2023)
+  retrieved: '2026-12-24'
+psa_pellet_diameter:
+  value: 0.0016
+  unit: m
+  note: pellets of the base case of the simulator
+  tag: assumed
+  source: chosen for teaching
+  retrieved: '2026-12-24'
+psa_pore_radius:
+  value: 1.5e-07
+  unit: m
+  note: mean radius of the macropores of the pellet
+  tag: assumed
+  source: typical size, recalled; no source opened
+  retrieved: '2026-12-24'
+psa_peclet:
+  value: 2.0
+  unit: ''
+  note: d_p v / D_ax at high velocity, base case
+  tag: document
+  source: Zhang et al. 2024, Processes 12, 1015, Eq. 2, limit of high velocity (zhang2024)
+  retrieved: '2026-12-24'
+psa_diffusivity:
+  value: 2.05e-05
+  unit: m2/s
+  note: molecular diffusivity of N2 in O2 at 1 atm and 298 K, varies as T^1.75/P
+  tag: assumed
+  source: recalled; no source opened
+  retrieved: '2026-12-24'
+psa_viscosity:
+  value: 1.84e-05
+  unit: Pa s
+  note: viscosity of air at 298 K, varies as T^0.7
+  tag: assumed
+  source: recalled; no source opened
+  retrieved: '2026-12-24'
+psa_bed_conductivity:
+  value: 0.3
+  unit: W/(m K)
+  note: axial conductivity of the bed without flow
+  tag: assumed
+  source: value of the solid, Sun et al. 2023, Table 2, used for the bed
+  retrieved: '2026-12-24'
+heat_capacity_n2:
+  value: 29.12
+  unit: J/(mol K)
+  note: molar heat capacity of N2 gas at constant pressure, 25 C
+  tag: assumed
+  source: recalled; no source opened
+  retrieved: '2026-12-24'
+heat_capacity_o2:
+  value: 29.38
+  unit: J/(mol K)
+  note: molar heat capacity of O2 gas at constant pressure, 25 C
+  tag: assumed
+  source: recalled; no source opened
+  retrieved: '2026-12-24'
+heat_capacity_ar:
+  value: 20.79
+  unit: J/(mol K)
+  note: molar heat capacity of Ar gas at constant pressure, 5R/2
+  tag: computed
+  source: 5/2 of the gas constant
+  retrieved: '2026-12-24'
+psa_compressor_efficiency:
+  value: 0.65
+  unit: ''
+  note: isentropic work / electric work of compressor and pump
+  tag: assumed
+  source: chosen for teaching
+  retrieved: '2026-12-24'
+ch26_tank_volume:
+  value: 3.0
+  unit: m3
+  note: product tank offered by the vendor
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_tank_high:
+  value: 6.0
+  unit: bar
+  note: highest absolute pressure of the product tank; the plant stops
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_tank_on:
+  value: 5.5
+  unit: bar
+  note: absolute tank pressure at which the plant starts again
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_tank_temperature:
+  value: 298.15
+  unit: K
+  note: temperature of the gas in the tank
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_regulator_drop:
+  value: 0.3
+  unit: bar
+  note: least pressure difference over the line regulator at the design flow
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_plant_flow:
+  value: 45.0
+  unit: Nm3/h
+  note: product flow of the vendor's plant; not the capacity chosen in chapter 23
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_product_fraction:
+  value: 0.55
+  unit: ''
+  note: fraction of a half cycle in which a bed delivers product
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_half_cycle:
+  value: 43.0
+  unit: s
+  note: half cycle of the plant; the base case of companion/psa has the same
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_starts_allowed:
+  value: 4.0
+  unit: 1/h
+  note: largest number of starts per hour of the example plant
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_booster_flow:
+  value: 15.0
+  unit: Nm3/h
+  note: flow of the cylinder-filling booster of the example
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_booster_efficiency:
+  value: 0.6
+  unit: ''
+  note: isentropic work over electric work of the booster
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_stage_efficiency:
+  value: 0.8
+  unit: ''
+  note: isentropic efficiency of an uncooled stage, for its discharge temperature
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_cooler_temperature:
+  value: 313.15
+  unit: K
+  note: temperature of the gas after each cooler of the booster
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_fill_pressure:
+  value: 150.0
+  unit: bar
+  note: absolute pressure of a full cylinder at 20 C
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_residual_pressure:
+  value: 10.0
+  unit: bar
+  note: absolute pressure in the returned cylinder; the same value as in chapter 2
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_cylinder_steel_heat:
+  value: 461.0
+  unit: J/(kg K)
+  note: heat capacity of 34CrMo4 steel at 20 C
+  tag: assumed
+  source: value seen in search results only (matmatch), page not opened
+  retrieved: '2026-12-25'
+ch26_h_inside:
+  value: 100.0
+  unit: W/(m2 K)
+  note: heat transfer coefficient from gas to cylinder wall during filling; 50 and 200 are tested
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_h_outside:
+  value: 10.0
+  unit: W/(m2 K)
+  note: heat transfer coefficient from cylinder to still air
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_area_inside:
+  value: 0.9
+  unit: m2
+  note: inner surface of a 50 L cylinder, about 0.22 m by 1.3 m
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_area_outside:
+  value: 1.05
+  unit: m2
+  note: outer surface of the same cylinder
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_reserve_hours:
+  value: 24.0
+  unit: h
+  note: hours of cylinder supply in the example; chapter 23 sets the real value
+  tag: assumed
+  source: chosen for teaching (chapter 26, vendor's example)
+  retrieved: '2026-12-25'
+ch26_changeover_pressure:
+  value: 14.0
+  unit: bar
+  note: worst-case changeover pressure of a manifold (1400 kPa), read here as absolute
+  tag: document
+  source: HTM 02-01 Part A 2026, par. 5.14 and Table 13 (nhs2026htm0201a)
+  retrieved: '2026-12-25'
+ch26_line_pressure:
+  value: 4.0
+  unit: bar
+  note: nominal gauge pressure of the oxygen pipeline (400 kPa)
+  tag: document
+  source: HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)
+  retrieved: '2026-12-25'
+ch26_alarm_pressure:
+  value: 3.8
+  unit: bar
+  note: gauge pipeline pressure below which the red alarm acts (380 kPa)
+  tag: document
+  source: HTM 02-01 Part A 2026, par. 6.104 (nhs2026htm0201a)
+  retrieved: '2026-12-25'
+ch26_bank_cylinders:
+  value: 10.0
+  unit: ''
+  note: largest number of cylinders in one bank of an automatic manifold
+  tag: document
+  source: HTM 02-01 Part A 2026, par. 5.30 (nhs2026htm0201a)
+  retrieved: '2026-12-25'
+ch26_ringed_limit:
+  value: 170.0
+  unit: C
+  note: recommended highest normal discharge temperature, ringed oxygen compressor
+  tag: document
+  source: EIGA Doc 10/17, High oxygen temperature protection (eiga10)
+  retrieved: '2026-12-25'
+ch26_dry_oxygen:
+  value: 10.0
+  unit: ppm
+  note: 'water in oxygen for which the compressor guide is written: less than this'
+  tag: document
+  source: EIGA Doc 10/17, scope and oxygen purity (eiga10)
+  retrieved: '2026-12-25'
+asm_bed_height:
+  value: 1.5
+  unit: m
+  note: height of the bed chamber, support screen to hold-down plate
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_bag_mass:
+  value: 25.0
+  unit: kg
+  note: adsorbent in one sealed bag
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_bags_ordered:
+  value: 30.0
+  unit: ''
+  note: bags calculated and ordered for the bed
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_bags_loaded:
+  value: 28.0
+  unit: ''
+  note: bags that filled the chamber on the first try
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_pellet_diameter:
+  value: 0.0016
+  unit: m
+  note: pellet diameter
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_pellet_density:
+  value: 1033.0
+  unit: kg/m3
+  note: 'pellet density: bed density 630 over 1 minus void 0.39'
+  tag: computed
+  source: from the bed density and void fraction of Sun et al. 2023 (sun2023)
+  retrieved: '2026-12-25'
+asm_plate_stroke:
+  value: 0.03
+  unit: m
+  note: travel of the hold-down springs, from full load to no load
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_spring_load:
+  value: 6000.0
+  unit: N
+  note: force of all hold-down springs just after closing
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_blowdown_drop:
+  value: 15000.0
+  unit: Pa
+  note: upward pressure difference over the bed in the worst moment of blowdown
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_oil_limit:
+  value: 220.0
+  unit: mg/m2
+  note: upper limit of non-volatile contamination
+  tag: document
+  source: AIGA 012/19, section 9.1 (aiga012)
+  retrieved: '2026-12-25'
+asm_dry_air_flow:
+  value: 60.0
+  unit: m3/h
+  note: dry oil-free air or nitrogen used for drying and purging, at vessel state
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+asm_dry_dew_point:
+  value: -40.0
+  unit: C
+  note: dew point of the drying gas; AIGA 012/19 asks for this or lower
+  tag: document
+  source: AIGA 012/19, definition of oil-free air or nitrogen (aiga012)
+  retrieved: '2026-12-25'
+asm_water_left:
+  value: 1.0
+  unit: kg
+  note: water left in the vessel after draining
+  tag: assumed
+  source: chosen for teaching (chapter 34 example vessel; not a value of the project)
+  retrieved: '2026-12-25'
+diffusion_air_water_a:
+  value: 1.87e-06
+  unit: atm cm2/(s K^s)
+  note: A in P D = A T^s for the pair air-H2O, 282 to 450 K
+  tag: document
+  source: Marrero and Mason 1972, Table 13, p. 35 (marrero1972)
+  retrieved: '2026-12-25'
+diffusion_air_water_s:
+  value: 2.072
+  unit: ''
+  note: exponent s in P D = A T^s for the pair air-H2O
+  tag: document
+  source: Marrero and Mason 1972, Table 13, p. 35 (marrero1972)
+  retrieved: '2026-12-25'
+zeolite13x_water_capacity:
+  value: 0.265
+  unit: kg/kg
+  note: least water uptake of 13X at 55 % relative humidity and 20 C
+  tag: document
+  source: BASF 13X data sheet, typical properties (basf13x)
+  retrieved: '2026-12-25'
+zeolite13x_water_delivered:
+  value: 0.01
+  unit: kg/kg
+  note: largest water content of 13X as delivered
+  tag: document
+  source: BASF 13X data sheet, typical properties (basf13x)
+  retrieved: '2026-12-25'
+packing_loose:
+  value: 0.55
+  unit: ''
+  note: solid fraction of random loose packing of spheres
+  tag: document
+  source: Desmond and Weeks 2009, introduction (desmond2009)
+  retrieved: '2026-12-25'
+packing_close:
+  value: 0.64
+  unit: ''
+  note: solid fraction of random close packing of spheres
+  tag: document
+  source: Desmond and Weeks 2009, introduction (desmond2009)
+  retrieved: '2026-12-25'
+internals_ring_width:
+  value: 50.0
+  unit: mm
+  note: width of the support ring of the example vessel (as in appendix C)
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_ring_thickness:
+  value: 12.0
+  unit: mm
+  note: thickness of the support ring of the example vessel
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_ring_height:
+  value: 100.0
+  unit: mm
+  note: underside of the support ring above the lower tangent line
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_beam_height:
+  value: 80.0
+  unit: mm
+  note: height of the beams and of the rim under the perforated plate
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_beam_width:
+  value: 10.0
+  unit: mm
+  note: thickness of the beams and of the rim
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_beam_gap:
+  value: 250.0
+  unit: mm
+  note: distance between the beams
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_plate:
+  value: 8.0
+  unit: mm
+  note: thickness of the perforated support plate
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_plate_gap:
+  value: 10.0
+  unit: mm
+  note: nominal gap between the edge of the plate and the shell
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_hole:
+  value: 10.0
+  unit: mm
+  note: hole diameter of the perforated support plate
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_pitch:
+  value: 14.0
+  unit: mm
+  note: triangular pitch of the holes
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_alumina:
+  value: 150.0
+  unit: mm
+  note: alumina layer of the example vessel
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_zeolite:
+  value: 1450.0
+  unit: mm
+  note: zeolite layer of the example vessel
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_balls:
+  value: 100.0
+  unit: mm
+  note: ceramic balls on top of the bed
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_ball_density:
+  value: 1400.0
+  unit: kg/m3
+  note: bulk density of ceramic balls
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_dp_design:
+  value: 20.0
+  unit: kPa
+  note: pressure difference across the bed used for the support
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_feed:
+  value: 28.0
+  unit: mol/s
+  note: air feed of the example vessel at 6 bar absolute
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_blowdown:
+  value: 100.0
+  unit: mol/s
+  note: largest flow leaving the vessel at the start of depressurisation
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_blowdown_pressure:
+  value: 5.5
+  unit: bar
+  note: absolute pressure in the bed at that moment
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_bead_min:
+  value: 1.2
+  unit: mm
+  note: smallest bead that must be retained
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_nozzle_bore:
+  value: 98.3
+  unit: mm
+  note: bore of the feed nozzle DN 100 with an 8 mm wall
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_contraction:
+  value: 0.62
+  unit: ''
+  note: contraction coefficient of the jet from a sharp-edged hole
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_deflector:
+  value: 250.0
+  unit: mm
+  note: diameter of the deflector plate above the feed nozzle
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_deflector_height:
+  value: 60.0
+  unit: mm
+  note: distance from the mouth of the nozzle to the deflector plate
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_ovality:
+  value: 0.01
+  unit: ''
+  note: largest minus smallest diameter over the mean diameter
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+internals_steel_density:
+  value: 7850.0
+  unit: kg/m3
+  note: density of carbon steel
+  tag: assumed
+  source: chosen for teaching, chapter 32
+  retrieved: '2026-12-25'
+screen18_opening:
+  value: 1.06
+  unit: mm
+  note: opening of 18 mesh cloth with 0.355 mm wire
+  tag: document
+  source: Robinson Wire Cloth, mesh specifications (robinsonwire)
+  retrieved: '2026-12-25'
+screen18_wire:
+  value: 0.355
+  unit: mm
+  note: wire diameter of the same cloth
+  tag: document
+  source: Robinson Wire Cloth, mesh specifications (robinsonwire)
+  retrieved: '2026-12-25'
+screen_loss_c1:
+  value: 10.76
+  unit: ''
+  note: c1 in K = (1-phi^2)/phi^2 (c1/Re^0.8213 + 0.4537), Re with wire diameter and approach velocity, 2 to 14000,
+    +/-30 %
+  tag: document
+  source: Azizi 2019, eq. 12 (azizi2019)
+  retrieved: '2026-12-25'
+screen_loss_c2:
+  value: 0.4537
+  unit: ''
+  note: constant term of the same correlation
+  tag: document
+  source: Azizi 2019, eq. 12 (azizi2019)
+  retrieved: '2026-12-25'
+screen_loss_n:
+  value: 0.8213
+  unit: ''
+  note: exponent of the Reynolds number in the same correlation
+  tag: document
+  source: Azizi 2019, eq. 12 (azizi2019)
+  retrieved: '2026-12-25'
+janssen_mu:
+  value: 0.5
+  unit: ''
+  note: static friction of glass beads on a PMMA wall, 0.5 +/- 0.1
+  tag: document
+  source: arXiv 1308.5833 (janssen2013)
+  retrieved: '2026-12-25'
+janssen_k:
+  value: 0.75
+  unit: ''
+  note: ratio of horizontal to vertical stress fitted for glass beads in a tube
+  tag: document
+  source: arXiv 1308.5833 (janssen2013)
+  retrieved: '2026-12-25'
+weld_shell_wall:
+  value: 10.0
+  unit: mm
+  note: plate thickness of the shell in the example of chapter 33
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_ring_thickness:
+  value: 40.0
+  unit: mm
+  note: thickness of the nozzle ring in the example of chapter 33
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_start_temperature:
+  value: 20.0
+  unit: C
+  note: steel temperature before the two welds of the opening scene
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_speed_small:
+  value: 2.9
+  unit: mm/s
+  note: travel speed with the 3.2 mm electrode
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_speed_large:
+  value: 2.6
+  unit: mm/s
+  note: travel speed with the 4.0 mm electrode
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_c:
+  value: 0.2
+  unit: '%'
+  note: carbon of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_si:
+  value: 0.3
+  unit: '%'
+  note: silicon of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_mn:
+  value: 1.1
+  unit: '%'
+  note: manganese of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_cr:
+  value: 0.05
+  unit: '%'
+  note: chromium of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_ni:
+  value: 0.05
+  unit: '%'
+  note: nickel of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_mo:
+  value: 0.02
+  unit: '%'
+  note: molybdenum of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_cu:
+  value: 0.1
+  unit: '%'
+  note: copper of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_steel_v:
+  value: 0.003
+  unit: '%'
+  note: vanadium of the example certificate
+  tag: assumed
+  source: chosen for teaching (chapter 33, small example of its own)
+  retrieved: '2026-12-25'
+weld_hydrogen:
+  value: 5.0
+  unit: ml/100g
+  note: typical diffusible hydrogen of manual arc welding with basic electrodes
+  tag: document
+  source: Dillinger help of the welding calculator (dillingerweld)
+  retrieved: '2026-12-25'
+weld_efficiency_smaw:
+  value: 0.8
+  unit: ''
+  note: share of the arc energy that enters the work, manual metal arc
+  tag: document
+  source: Dillinger help of the welding calculator (dillingerweld); same in EN 1011-1 according to TWI
+  retrieved: '2026-12-25'
+weld_current_small:
+  value: 130.0
+  unit: A
+  note: optimum current, E7018 of 3.2 mm
+  tag: document
+  source: Hobart Soft-Arc 7018-1 data sheet (hobart7018)
+  retrieved: '2026-12-25'
+weld_voltage_small:
+  value: 26.5
+  unit: V
+  note: arc voltage at the optimum current, E7018 of 3.2 mm
+  tag: document
+  source: Hobart Soft-Arc 7018-1 data sheet (hobart7018)
+  retrieved: '2026-12-25'
+weld_deposit_small:
+  value: 1.18
+  unit: kg/h
+  note: deposition rate at the optimum current, E7018 of 3.2 mm
+  tag: document
+  source: Hobart Soft-Arc 7018-1 data sheet (hobart7018)
+  retrieved: '2026-12-25'
+weld_current_large:
+  value: 170.0
+  unit: A
+  note: optimum current, E7018 of 4.0 mm
+  tag: document
+  source: Hobart Soft-Arc 7018-1 data sheet (hobart7018)
+  retrieved: '2026-12-25'
+weld_voltage_large:
+  value: 28.0
+  unit: V
+  note: arc voltage at the optimum current, E7018 of 4.0 mm
+  tag: document
+  source: Hobart Soft-Arc 7018-1 data sheet (hobart7018)
+  retrieved: '2026-12-25'
+weld_deposit_large:
+  value: 1.77
+  unit: kg/h
+  note: deposition rate at the optimum current, E7018 of 4.0 mm
+  tag: document
+  source: Hobart Soft-Arc 7018-1 data sheet (hobart7018)
+  retrieved: '2026-12-25'
+weld_melting_energy:
+  value: 10.0
+  unit: J/mm3
+  note: energy that heats and melts one cubic millimetre of steel, round recalled value
+  tag: assumed
+  source: recalled, not opened (chapter 33)
+  retrieved: '2026-12-25'
+weld_steel_expansion:
+  value: 1.22e-05
+  unit: 1/K
+  note: thermal expansion coefficient of ferrite at 200 C, low-alloy steel
+  tag: document
+  source: Yang et al. 2020, Table 1 (yang2020)
+  retrieved: '2026-12-25'
+weld_steel_heat:
+  value: 478.0
+  unit: J/(kg K)
+  note: specific heat of ferrite at 200 C, low-alloy steel
+  tag: document
+  source: Yang et al. 2020, Table 1 (yang2020)
+  retrieved: '2026-12-25'
+weld_steel_density_200:
+  value: 7770.0
+  unit: kg/m3
+  note: density of ferrite at 200 C, low-alloy steel
+  tag: document
+  source: Yang et al. 2020, Table 1 (yang2020)
+  retrieved: '2026-12-25'
+weld_steel_density_20:
+  value: 7810.0
+  unit: kg/m3
+  note: density of ferrite at 20 C, low-alloy steel
+  tag: document
+  source: Yang et al. 2020, Table 1 (yang2020)
+  retrieved: '2026-12-25'
+weld_steel_modulus:
+  value: 206000.0
+  unit: MPa
+  note: elastic modulus of structural steel at ambient temperature
+  tag: document
+  source: NIST Technical Note 1907, eq. 4.1 (nisttn1907)
+  retrieved: '2026-12-25'
+weld_steel_yield:
+  value: 260.0
+  unit: MPa
+  note: lowest yield strength of A516 grade 70 (38 ksi), rounded down
+  tag: document
+  source: SSAB product page (ssab516)
+  retrieved: '2026-12-25'
+weld_hydrogen_d0:
+  value: 0.12
+  unit: cm2/s
+  note: pre-exponential factor of hydrogen diffusion in strained steel below 150 C
+  tag: document
+  source: Kohira et al. 1974, abstract (kohira1974)
+  retrieved: '2026-12-25'
+weld_hydrogen_ea:
+  value: 7800.0
+  unit: cal/mol
+  note: activation energy of the same relation
+  tag: document
+  source: Kohira et al. 1974, abstract (kohira1974)
+  retrieved: '2026-12-25'
+weld_iron_attenuation_200kev:
+  value: 0.146
+  unit: cm2/g
+  note: mass attenuation coefficient of iron for photons of 200 keV
+  tag: document
+  source: NIST XCOM tables (nistxray)
+  retrieved: '2026-12-25'
+weld_hardness_limit:
+  value: 380.0
+  unit: HV10
+  note: highest hardness allowed by ISO 15614-1, steel groups 1 and 2, no heat treatment; read in a second source
+  tag: document
+  source: Dillinger help of the welding calculator (dillingerweld)
+  retrieved: '2026-12-25'
+weld_hardness_scatter:
+  value: 28.0
+  unit: HV
+  note: standard deviation of a comparable hybrid hardness formula against measurements
+  tag: document
+  source: Nicholas and Abson 2008 (nicholas2008)
+  retrieved: '2026-12-25'
+weld_t85_max:
+  value: 25.0
+  unit: s
+  note: upper end of the usual range of cooling time for fine-grained structural steel
+  tag: document
+  source: Dillinger help of the welding calculator (dillingerweld)
+  retrieved: '2026-12-25'
+nax_heat_capacity:
+  value: 0.96
+  unit: J/(g K)
+  note: heat capacity of 13X beads of about 2 mm (Grace MS 544), given by their supplier
+  tag: document
+  source: Jaschik et al. 2020, Data in Brief 30, 105638, section 2.1 (jaschik2020)
+  retrieved: '2026-12-25'
+vessel31_design_pressure:
+  value: 1.0
+  unit: MPa
+  note: design pressure of the adsorber, gauge (10 bar); about twice the highest cycle pressure
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_corrosion_allowance:
+  value: 1.0
+  unit: mm
+  note: metal that may be lost inside during the life; dry air, painted outside
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_joint_efficiency:
+  value: 0.85
+  unit: ''
+  note: joint coefficient for spot (random) radiography
+  tag: document
+  source: Directive 2014/68/EU, Annex I, 7.2 (ped2014)
+  retrieved: '2026-12-25'
+vessel31_yield:
+  value: 260
+  unit: MPa
+  note: least yield strength of plate SA-516 grade 70 (38 ksi)
+  tag: document
+  source: 'SSAB product page A516 Grade 70: 38 ksi (ssab516)'
+  retrieved: '2026-12-25'
+vessel31_tensile:
+  value: 485
+  unit: MPa
+  note: least tensile strength of plate SA-516 grade 70 (70 ksi)
+  tag: document
+  source: 'SSAB product page A516 Grade 70: 70 ksi (ssab516)'
+  retrieved: '2026-12-25'
+vessel31_allowable_stress:
+  value: 138
+  unit: MPa
+  note: allowable stress of SA-516 grade 70 near room temperature; equals tensile strength / 3.5, rounded
+  tag: assumed
+  source: ASME BPVC II-D recalled, not opened; below the limit of 173 MPa of Directive 2014/68/EU, 7.1.2
+  retrieved: '2026-12-25'
+vessel31_pipe_allowable_stress:
+  value: 118
+  unit: MPa
+  note: allowable stress of pipe SA-106 grade B near room temperature
+  tag: assumed
+  source: ASME BPVC II-D recalled, not opened
+  retrieved: '2026-12-25'
+vessel31_life_years:
+  value: 10
+  unit: year
+  note: design life, the least life that WHO asks of the plant
+  tag: document
+  source: WHO 2020, point 1 (who2020psa)
+  retrieved: '2026-12-25'
+vessel31_port_outer_diameter:
+  value: 168.3
+  unit: mm
+  note: outside diameter of DN 150 pipe, side port for emptying the zeolite
+  tag: assumed
+  source: standard pipe size, recalled
+  retrieved: '2026-12-25'
+vessel31_port_wall:
+  value: 10.97
+  unit: mm
+  note: wall of DN 150 pipe, schedule 80
+  tag: assumed
+  source: standard pipe size, recalled
+  retrieved: '2026-12-25'
+vessel31_port_wall_thin:
+  value: 7.11
+  unit: mm
+  note: wall of DN 150 pipe, schedule 40
+  tag: assumed
+  source: standard pipe size, recalled
+  retrieved: '2026-12-25'
+vessel31_ovality:
+  value: 3.0
+  unit: mm
+  note: largest minus smallest diameter allowed on the drawing
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_upsets_per_year:
+  value: 52
+  unit: 1/year
+  note: full rises from zero to the design pressure, one per week
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_balls_nozzles_mass:
+  value: 110
+  unit: kg
+  note: inert balls, nozzles, flanges and grid of one vessel
+  tag: assumed
+  source: estimate for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_quake_acceleration:
+  value: 0.4
+  unit: ''
+  note: horizontal earthquake acceleration as a part of g; not a value of the site
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_centre_height:
+  value: 1.5
+  unit: m
+  note: height of the centre of mass above the base of the skirt
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_compressor_margin:
+  value: 1.25
+  unit: ''
+  note: largest compressor flow over the feed flow of one train
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_relief_coefficient:
+  value: 0.7
+  unit: ''
+  note: discharge coefficient of the relief valve; the maker certifies the real one
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+vessel31_site_pressure:
+  value: 90000
+  unit: Pa
+  note: outdoor pressure at the vessel, rounded, about Herat
+  tag: assumed
+  source: rounded for Ch 31
+  retrieved: '2026-12-25'
+vessel31_toughness:
+  value: 100
+  unit: MPa sqrt(m)
+  note: fracture toughness of the plate, order of magnitude (as in Ch 36)
+  tag: assumed
+  source: recalled, not measured
+  retrieved: '2026-12-25'
+ch18_lobe_factor:
+  value: 0.75
+  unit: ''
+  note: work of an ideal lobe machine over its electric work (leakage; friction; motor)
+  tag: assumed
+  source: chosen for teaching (chapter 18); gives 0.63 and 0.52 against isentropic work, near the 0.73 and 0.55
+    of US 5,415,683
+  retrieved: '2026-12-25'
+ch18_delivery_pressure:
+  value: 5.0
+  unit: bar
+  note: absolute pressure at which both plants of chapter 18 deliver oxygen
+  tag: assumed
+  source: 4 bar gauge; within the 400 to 500 kPa of PATH 2021 (path2021psa)
+  retrieved: '2026-12-25'
+ch18_booster_efficiency:
+  value: 0.6
+  unit: ''
+  note: isentropic work of two cooled stages over electric work, oxygen booster
+  tag: assumed
+  source: same value as ch26_booster_efficiency
+  retrieved: '2026-12-25'
+ch18_electricity_price:
+  value: 0.19
+  unit: USD/kWh
+  note: electricity in the example of chapter 18
+  tag: assumed
+  source: same teaching value as ledger A-117 (chapter 43)
+  retrieved: '2026-12-25'
+ch18_backup_price:
+  value: 1.35
+  unit: USD/Nm3
+  note: extra cost of oxygen taken from cylinders in the example of chapter 18
+  tag: assumed
+  source: same teaching value as ledger A-117 (chapter 43)
+  retrieved: '2026-12-25'
+ch18_machine_mtbf:
+  value: 4000.0
+  unit: h
+  note: mean running time between failures of one rotating machine
+  tag: assumed
+  source: chosen for teaching (chapter 18)
+  retrieved: '2026-12-25'
+ch18_capital_premium:
+  value: 0.15
+  unit: ''
+  note: extra price of a VPSA plant as a share of the PSA price
+  tag: document
+  source: '10 to 20 % premium of VSA over PSA: PATH and CHAI 2021 (path2021psa); middle value'
+  retrieved: '2026-12-25'
+ch18_load_factor:
+  value: 0.5
+  unit: ''
+  note: mean product flow over capacity in the example of chapter 18
+  tag: assumed
+  source: chosen for teaching (chapter 18)
+  retrieved: '2026-12-25'
+ch18_fixed_service:
+  value: 3000.0
+  unit: USD/yr
+  note: yearly service cost of the two extra machines that does not depend on size
+  tag: assumed
+  source: chosen for teaching (chapter 18)
+  retrieved: '2026-12-25'
+asm_bed_conductivity:
+  value: 0.2
+  unit: W/(m K)
+  note: thermal conductivity of the closed bed without flow, example of chapter 34
+  tag: assumed
+  source: chosen between 0.13 and 0.3 (chapter 34); the granule itself has 0.3 in Sun et al. 2023
+  retrieved: '2026-12-25'
+vessel31_ss_herat:
+  value: 0.62
+  unit: ''
+  note: short-period (0.2 s) spectral acceleration on rock at Herat as a part of g; 2 percent in 50 years
+  tag: document
+  source: USGS Open-File Report 2007-1137, table 2 (boyd2007), as read by Ch 37
+  retrieved: '2026-12-25'
+vessel31_ss_kabul:
+  value: 1.13
+  unit: ''
+  note: short-period (0.2 s) spectral acceleration on rock at Kabul as a part of g; 2 percent in 50 years
+  tag: document
+  source: USGS Open-File Report 2007-1137, table 2 (boyd2007), as read by Ch 37
+  retrieved: '2026-12-25'
+vessel31_soil_herat:
+  value: 1.3
+  unit: ''
+  note: soil factor F_a at Herat; the same choice as Ch 37
+  tag: assumed
+  source: chosen for teaching (Ch 37); no soil report of the site
+  retrieved: '2026-12-25'
+vessel31_soil_kabul:
+  value: 1.05
+  unit: ''
+  note: soil factor F_a at Kabul; the same choice as Ch 37
+  tag: assumed
+  source: chosen for teaching (Ch 37); no soil report of the site
+  retrieved: '2026-12-25'
+vessel31_relief_temperature:
+  value: 313.15
+  unit: K
+  note: gas in the vessel when the relief valve blows on the cold day; warmer than that day gives, so the area is
+    on the safe side
+  tag: assumed
+  source: chosen for teaching (Ch 31)
+  retrieved: '2026-12-25'
+weld_interpass_project:
+  value: 110.0
+  unit: C
+  note: highest interpass temperature of the draft procedure WPS-01 of the project vessel (appendix D, A-234)
+  tag: assumed
+  source: appendix D, eq-app-d-interpass (118 C for 25 s), rounded down
+  retrieved: '2026-12-25'

@@ -1,0 +1,19 @@
+% Chapter 38, lesson h: from the reading of the cool day to the contract conditions.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmin=0.4, xmax=4.6, ymin=39, ymax=46, ytick={40,42,44,46}, xtick={1,2,3,4},
+      xticklabels={خوانده‌شده, هوا: 0.899, بازیابی: 1.040, خلوص: 1.013}, xticklabel style={text=cInk}, ylabel={دبی محصول ($\mathrm{Nm^3/h}$)}]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1] table[col sep=comma, x=n, y=v] {data/ch38-correction.csv};
+    \draw[flow] (axis cs:1.08,44.55)--(axis cs:1.93,40.55);
+    \draw[flow] (axis cs:2.08,40.44)--(axis cs:2.92,41.78);
+    \draw[flow] (axis cs:3.1,41.95)--(axis cs:3.9,42.38);
+    \draw[sLimit] (axis cs:0.4,42)--(axis cs:4.6,42);
+    \node[anchor=south] at (axis cs:1,44.95) {44.8};
+    \node[anchor=north] at (axis cs:2,40.1) {40.3};
+    \node[anchor=north] at (axis cs:3,41.7) {41.9};
+    \node[anchor=south] at (axis cs:4,42.6) {42.4};
+    \node[anchor=north] at (axis cs:4.1,41.95) {حد قرارداد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

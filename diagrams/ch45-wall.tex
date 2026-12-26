@@ -1,0 +1,17 @@
+% Chapter 45: wall. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xbar, width=105mm, height=62mm, xmin=0, xmax=9.5, ymin=.4, ymax=3.6,
+      ytick={1,2,3}, yticklabels={{ده سال چرخه،\\نازل روی بدنه},{ده سال چرخه،\\نازل در قله عدسی},{فقط فشار}},
+      yticklabel style={align=right, text=cInk}, xmajorgrids=true, ymajorgrids=false, bar width=9mm, xlabel={ضخامت لازم ورق (میلی‌متر)}]
+    \addplot[draw=c1, fill=c1!30, bar shift=0pt] coordinates {(3.58,3)};
+    \addplot[draw=c2, fill=c2!30, bar shift=0pt] coordinates {(6.45,2) (7.83,1)};
+    \draw[sLimit] (axis cs:8,.4) -- (axis cs:8,3.6);
+    \node[anchor=west] at (axis cs:3.65,3) {3.6};
+    \node[anchor=west] at (axis cs:6.52,2) {6.5};
+    \node[anchor=east] at (axis cs:7.75,1) {7.8};
+    \node[anchor=south, text=cInk] at (axis cs:8,3.6) {ورق انتخابی: ۸};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

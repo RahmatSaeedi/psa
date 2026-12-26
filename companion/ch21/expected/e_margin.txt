@@ -1,0 +1,22 @@
+growth 1.2190; ageing 1.1111; known need 54.28 Nm3/h (1.354 x)
+s(demand) = 0.1492
+s(growth) = 0.0500
+s(ageing) = 0.0799
+s = 0.1764 (plain root sum of squares 0.1772)
+z = 1.6449; margin 1.3367; specified 72.6 Nm3/h
+margins one by one: 1.278, 1.086, 1.140; product 1.582
+  specified 85.9; shortage 0.00464 = 1 in 215 (z 2.60)
+  all three beyond their own limit: 1 in 8000
+growth: 0.05 in the factor = 0.0051 in the yearly rate
+order 73 at 93 %: 67.9 Nm3/h oxygen; 73 at 90 %: 65.7
+six private margins: 2.509; 100.6 Nm3/h
+  as a margin on the known need 1.853
+  shortage 2.37e-04; ratio of the two orders 0.721
+confidence margin flow
+  0.500  1.000  54.3
+  0.800  1.160  63.0
+  0.900  1.254  68.1
+  0.950  1.337  72.6
+  0.990  1.507  81.8
+  0.999  1.725  93.6
+fully linked factors: s = 0.2790, margin 1.582

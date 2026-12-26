@@ -1,0 +1,17 @@
+% Chapter 15, lesson g: from the least work to the electricity bill, per Nm3 of contained oxygen.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=92mm, height=78mm, xbar, bar width=6mm, xmin=0, xmax=1.65, ymin=-0.6, ymax=6.6,
+      ymajorgrids=false, xmajorgrids=true, ytick={6,5,4,3,2,1,0}, xtick={0,0.5,1,1.5},
+      yticklabels={{کمترین کار، پسماند در هوا},{کمترین کار، سه گاز جدا},{تراکم هم‌دما، $\psi=1$},{تراکم آیزنتروپیک، $\psi=1$},
+        {همان تراکم، $\psi=0.4$},{با بازده کلی $0.65$},{با بارهای کمکی}},
+      yticklabel style={text=cInk}, xticklabel style={/pgf/number format/fixed}, xlabel={کیلووات‌ساعت برای هر $\mathrm{Nm^3}$ اکسیژن خالص}]
+    \addplot[draw=c1, fill=c1!30] table[col sep=comma, x=e, y=i] {data/ch15-ladder.csv};
+    \node[anchor=west] at (axis cs:0.05,6) {$0.05$}; \node[anchor=west] at (axis cs:0.09,5) {$0.08$};
+    \node[anchor=west] at (axis cs:0.27,4) {$0.27$}; \node[anchor=west] at (axis cs:0.36,3) {$0.35$};
+    \node[anchor=west] at (axis cs:0.89,2) {$0.88$}; \node[anchor=west] at (axis cs:1.36,1) {$1.36$};
+    \node[anchor=west] at (axis cs:1.415,0) {$1.41$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

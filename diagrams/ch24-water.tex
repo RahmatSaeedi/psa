@@ -1,0 +1,16 @@
+% Chapter 24, lesson d: where the water leaves in four climates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ybar stacked, width=130mm, height=76mm, bar width=13mm, xmin=-0.6, xmax=3.6, ymin=0, ymax=13.5,
+      xtick={0,1,2,3}, xticklabels={{هرات، ظهر\\داغ},{هرات، شب\\نمناک},{کابل، ظهر\\داغ},{ساحل، گرم\\و شرجی}},
+      xticklabel style={align=center}, ytick={0,2,4,6,8,10,12}, enlarge x limits=false,
+      ylabel={آب، کیلوگرم در ساعت}, legend style={at={(0.5,-0.30)}},
+      legend image code/.code={\draw[#1] (0,-1mm) rectangle (4mm,1.6mm);}]
+    \addplot[draw=c1, fill=c1!40] table[col sep=comma, x=k, y=cooler] {data/ch24-water.csv};
+    \addplot[draw=c3, fill=c3!30] table[col sep=comma, x=k, y=dryer] {data/ch24-water.csv};
+    \addplot[draw=c5, fill=c5!70] table[col sep=comma, x=k, y=left] {data/ch24-water.csv};
+    \legend{جداکننده پس از پس‌خنک‌کن, خشک‌کن, همراه هوا به بسترها}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

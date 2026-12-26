@@ -1,0 +1,22 @@
+% Appendix F, summary: the same reading after each filled box, and the retest.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=130mm, height=70mm, xmin=0.4, xmax=5.6, ymin=33.4, ymax=38.8, ytick={34,35,36,37,38}, xtick={1,...,5},
+      xticklabels={برگه نخست,شرایط مرجع,خطای دبی‌سنج,بازه پایا,آزمون دوم}, xticklabel style={font=\footnotesize, text=cInk},
+      ylabel={نرمال متر مکعب در ساعت}]
+    \draw[sLimit] (axis cs:0.4,35)--(axis cs:5.6,35);
+    \draw[c5, line width=0.9pt] (axis cs:0.4,35.545)--(axis cs:5.6,35.545);
+    \addplot[only marks, mark=square*, mark size=2.6pt, color=cMuted] coordinates {(1,37.982) (2,35.391) (3,34.697)};
+    \addplot[only marks, mark=*, mark size=3pt, color=c1, error bars/.cd, y dir=both, y explicit]
+      coordinates {(4,34.256) +- (0,0.331) (5,36.117) +- (0,0.331)};
+    \node[note, anchor=south west] at (axis cs:0.4,35.57) {حد پذیرش};
+    \node[note, anchor=north west] at (axis cs:0.4,34.97) {حد قرارداد};
+    \node[note, text=cInk, anchor=west] at (axis cs:1.08,37.982) {۳۸٫۰};
+    \node[note, text=cInk, anchor=west] at (axis cs:2.06,35.27) {۳۵٫۴};
+    \node[note, text=cInk, anchor=north] at (axis cs:3,34.6) {۳۴٫۷};
+    \node[note, text=cInk, anchor=west] at (axis cs:4.08,34.1) {۳۴٫۳};
+    \node[note, text=cInk, anchor=west] at (axis cs:5.08,36.15) {۳۶٫۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

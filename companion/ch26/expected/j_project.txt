@@ -1,0 +1,34 @@
+RT 2620 J/mol at 315.15 K; tank must hold 5.40 bar; one train 0.4338 mol/s
+from 7 bar: 427 mol = 9.57 Nm3; 1028 s = 17.1 min at the peak
+event: 2.43 Nm3 = 108 mol; tank falls 0.41 to 6.59 bar
+after the event 319 mol are left: 12.8 min at the peak; from 7 bar without
+    heat from the wall 12.7 min
+most starts 1.46 per hour (4.06e-04 1/s)
+restart 15 min: 8.38 Nm3; tank for it, gas kept warm, 6.13 m3
+minutes at the design peak from the start pressure:
+  3.0 m3 in 1: usable 4.10 Nm3; one temperature 7.3, heat from the wall 6.2,
+    no heat 5.4 min
+  6.5 m3 in 2: usable 8.89 Nm3; one temperature 15.9, heat from the wall
+    14.5, no heat 11.8 min
+  7.0 m3 in 2: usable 9.57 Nm3; one temperature 17.1, heat from the wall
+    15.7, no heat 12.7 min
+one vessel of 3.5 m3: bore 1.2 m, shell 2.69 m, over the heads 3.29 m,
+    inside surface 13.28 m2; all vessels h A = 133 W/K; one of 7 m3: over
+    the heads 6.4 m
+hand check of the cooling: gas time scale 4.9 min; 8.0 K colder; 1443 mol
+    left if warm, 38 mol more if cold: 15.6 min
+one vessel alone, one temperature: 8.6 min
+win back: 6.25 Nm3 at the mean flow in 37 min; 8.38 Nm3 at the peak with
+    1.46 Nm3/h spare in 5.7 h
+grid cut during the short event: 11.2 Nm3 needed
+calls of the cylinders per year: 2.9, with the first tank 103; connected 40,
+    in store 68
+filling energy 0.133 kWh/Nm3 x 725 Nm3 = 96 kWh
+the same per Nm3 from the changeover pressure 14 bar instead of 10: factor
+    1.023
+delivery booster: ratio 1.66, r^(2/7) - 1 = 0.156, outlet 103 C, 1.03 kW
+cylinders 107.3 -> 108; to 10 bar 105
+banks 3.48 -> 4; one bank in the outbreak 1.15 h
+refill 725 Nm3: one train 72 h, both trains 48 h; spare flow 10.0, 45.0;
+    both trains without the limit of the booster 16 h
+booster stopped: line set pressure 3.62 bar; cylinders are set to 3.98 bar

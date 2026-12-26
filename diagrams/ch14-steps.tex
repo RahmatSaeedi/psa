@@ -1,0 +1,31 @@
+% Chapter 14: the four steps of the Skarstrom cycle in two beds, read right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small,
+  bedbox/.style={draw=cInkB, line width=0.8pt, rounded corners=1.5pt}]
+  % #1 x, #2 y, #3 height of the nitrogen-loaded part
+  \newcommand{\bed}[3]{\fill[c2!14] (#1,#2) rectangle +(11mm,24mm);
+    \shade[bottom color=c1!60, top color=c1!12] (#1,#2) rectangle +(11mm,#3);
+    \draw[bedbox] (#1,#2) rectangle +(11mm,24mm);}
+  \foreach \x/\t in {105/۱,70/۲,35/۳,0/۴} \node[font=\small\bfseries] at (\x mm+5.5mm,75mm) {مرحله \t};
+  % row A
+  \bed{105mm}{40mm}{11mm}\bed{70mm}{40mm}{19mm}\bed{35mm}{40mm}{15mm}\bed{0mm}{40mm}{8mm}
+  % row B
+  \bed{105mm}{0mm}{15mm}\bed{70mm}{0mm}{8mm}\bed{35mm}{0mm}{11mm}\bed{0mm}{0mm}{19mm}
+  \node[anchor=west] at (122mm,52mm) {بستر $\mathrm{A}$}; \node[anchor=west] at (122mm,12mm) {بستر $\mathrm{B}$};
+  % feed arrows (up) and waste arrows (down)
+  \foreach \x/\y in {105/40,70/40,35/0,0/0} \draw[flow, draw=c4] (\x mm+5.5mm,\y mm-6mm)--(\x mm+5.5mm,\y mm-0.5mm);
+  \foreach \x/\y in {105/0,70/0,35/40,0/40} \draw[flow, draw=c1] (\x mm+5.5mm,\y mm-0.5mm)--(\x mm+5.5mm,\y mm-6mm);
+  % product (up) with the purge branch
+  \draw[flow, draw=c2] (75.5mm,64.5mm)--(75.5mm,71mm);
+  \draw[flow, draw=c2] (75.5mm,67mm)--(88mm,67mm)--(88mm,28mm)--(75.5mm,28mm)--(75.5mm,24.5mm);
+  \draw[flow, draw=c2] (5.5mm,24.5mm)--(5.5mm,31mm);
+  \draw[flow, draw=c2] (5.5mm,27.5mm)--(-7mm,27.5mm)--(-7mm,67mm)--(5.5mm,67mm)--(5.5mm,64.5mm);
+  \foreach \x/\y/\t in {110.5/29.8/هوا,75.5/32/هوا,40.5/-9/هوا,5.5/-9/هوا,110.5/-9/پسماند,75.5/-9/پسماند,40.5/31/پسماند} \node[font=\footnotesize] at (\x mm,\y mm) {\t};
+  \node[font=\footnotesize] at (14mm,36mm) {پسماند};
+  \node[font=\footnotesize, anchor=east] at (74mm,69.5mm) {محصول}; \node[font=\footnotesize, anchor=west] at (7mm,29.8mm) {محصول};
+  \node[font=\footnotesize, rotate=90] at (91mm,47mm) {شست‌وشو}; \node[font=\footnotesize, rotate=90] at (-10mm,47mm) {شست‌وشو};
+  \foreach \x/\a/\b in {105/فشارگیری دوباره/تخلیه فشار,70/جذب سطحی/شست‌وشو,35/تخلیه فشار/فشارگیری دوباره,0/شست‌وشو/جذب سطحی}
+    \node[font=\footnotesize, align=center] at (\x mm+5.5mm,-18mm) {$\mathrm{A}$: \a\\$\mathrm{B}$: \b};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+1: n 3.362 mol/s, 5^(2/7) 1.5838, ideal 5065.4, real 7236.3 J/mol
+   power 24.33 kW, outlet 274 C, rise 174.1 / 248.7 K
+   isothermal 13.41 kW (3989.7 J/mol)
+   two stages, eta .7: 21.54 kW, saving 11.4 %
+2: psat(3) 757.4 Pa, omega 0.000948; psat(-5) over liquid 421.9 Pa, omega 
+    0.000528
+   10 mol/s: 0.004200 mol/s = 6.54 kg/day
+   over ice: psat(-5) 401.6 Pa, omega 0.000502, 6.93 kg/day
+   after reduction to 4 bar: p_w 378.7 Pa, dew point -6.4 C
+3: 59.1 kW; water 15 -> 60 C: 1132 kg/h

@@ -1,0 +1,74 @@
+part,dimension,value,tolerance
+vessel,inside diameter,600.0,girth +-4
+vessel,largest - smallest diameter,3.0,max
+vessel,between tangent lines,1500.0,+-4
+vessel,offset of equal edges,1.0,max
+vessel,"total height, base to face of N2",2550.0,+-8
+shell plate,thickness,8.0,-0
+shell plate,length of the flat plate,1910.1,+-2
+shell plate,width of the plate,1420.0,+-2
+shell plate,"angle of seam L1, degrees",180.0,+-2
+heads,least thickness after forming,8.0,-0
+heads,plate before forming,10.0,-0
+heads,inside depth without the edge,150.0,+6 -0
+heads,straight edge,40.0,+-3
+heads,diameter of the flat disc,782,maker
+girth seams,z of C1,40.0,+-3
+girth seams,z of C2,1460.0,+-3
+insert plate,thickness,12.0,-0
+insert plate,side of the square,360.0,+-2
+insert plate,corner radius,60.0,+-2
+insert plate,"taper outside, length",16.0,min
+insert plate,inside face against shell,0.0,max 1
+N1 feed,pipe outside,114.3,pipe
+N1 feed,pipe wall,8.56,pipe
+N1 feed,z of the flange face,-300.0,+-5
+N1 feed,crown (outside) to face,142.0,+-5
+N2 product,pipe outside,114.3,pipe
+N2 product,pipe wall,8.56,pipe
+N2 product,z of the flange face,1800.0,+-5
+flange DN 100,outside,220,PN 16
+flange DN 100,bolt circle,180,PN 16
+flange DN 100,thickness,20,PN 16
+flange DN 100,height,52,PN 16
+flange DN 100,"hole diameter, 8 holes",18,PN 16
+N3 side port,pipe outside,168.3,pipe
+N3 side port,pipe wall,10.97,pipe
+N3 side port,z of the axis,300.0,+-3
+N3 side port,"angle, degrees",0.0,+-1
+N3 side port,vessel axis to flange face,460.0,+-5
+flange DN 150,outside,285,PN 16
+flange DN 150,bolt circle,240,PN 16
+flange DN 150,thickness,22,PN 16
+flange DN 150,height,55,PN 16
+flange DN 150,"hole diameter, 8 holes",22,PN 16
+strainer,tube outside,88.9,+-0.5
+strainer,tube wall and end plate,3.0,sheet
+strainer,length beyond the inside of the crown,130.0,+-3
+strainer,"the same, N2, end plate without holes",80.0,+-3
+strainer,hole diameter,10.0,+-0.2
+strainer,triangular pitch,14.0,+-0.2
+strainer,opening of the cloth,1.06,18 mesh
+strainer,wire of the cloth,0.355,18 mesh
+skirt,outside diameter,616.0,+-3
+skirt,wall,6.0,plate
+skirt,z of the upper edge,-15.0,+-3
+skirt,width of the pipe opening,300.0,+-5
+skirt,z of the axis of this opening,-500.0,+-5
+base ring,z of the underside,-750.0,+-5
+base ring,outside diameter,780.0,+-3
+base ring,inside diameter,500.0,+-3
+base ring,thickness,16.0,plate
+base ring,"bolt circle, 8 x M16",700.0,+-2
+filling,z of the top of the alumina,150.0,+-5
+filling,z of the top of the zeolite,1350.0,+5 -10
+filling,"z of the top of the upper balls, level",1570.0,+0 -10
+filling,"inert balls below, diameter",13.0,maker
+filling,"alumina beads, diameter",3.0,maker
+filling,"inert balls above, diameter",6.0,maker
+welds,"V angle, degrees",60.0,+-5
+welds,root gap,2.0,+1 -0.5
+welds,root face,2.0,+0 -1
+welds,"nozzle bevel, degrees",45.0,+-5
+welds,nozzle root gap,3.0,+-1
+welds,"outside fillet of a nozzle, leg",8.0,+2 -0

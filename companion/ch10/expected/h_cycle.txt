@@ -1,0 +1,23 @@
+high pN 5.066 pO 1.359; low pN 0.8106 pO 0.2026 bar
+chapter 9 at 303 K: b 0.7962, 0.07703 1/bar; alpha 10.34
+model                qN hi  qN lo  qO hi  qO lo   dqN    dqO   lost%  alpha
+chapter 9 constants   1.798  0.890  0.047  0.022  0.908 0.0251   10.3   10.34
+li100 shared sites    2.299  0.881  0.126  0.030  1.418 0.0961   25.3    4.89
+li100 IAST            2.282  0.899  0.092  0.026  1.383 0.0658   17.7    6.65
+li997 shared sites    2.071  0.742  0.125  0.030  1.329 0.0956   26.8    4.44
+bentonite shared      2.076  0.764  0.115  0.026  1.312 0.0898   25.5    4.83
+graphite shared       1.451  0.465  0.104  0.022  0.986 0.0828   31.3    3.73
+ratio of pO/pN at the two ends, low/high: 0.932
+  chapter 9 constants  alpha high 10.34, low 10.34; lost from the two alphas 
+    10.3 %; 1/alpha high 9.7 %
+  li100 shared sites   alpha high 4.89, low 7.33; lost from the two alphas 
+    25.3 %; 1/alpha high 20.5 %
+  li100 IAST           alpha high 6.65, low 8.53; lost from the two alphas 
+    17.7 %; 1/alpha high 15.0 %
+  li997 shared sites   alpha high 4.44, low 6.27; lost from the two alphas 
+    26.8 %; 1/alpha high 22.5 %
+  bentonite shared     alpha high 4.83, low 7.48; lost from the two alphas 
+    25.5 %; 1/alpha high 20.7 %
+  graphite shared      alpha high 3.73, low 5.37; lost from the two alphas 
+    31.3 %; 1/alpha high 26.8 %
+IAST reference pressure of O2 at the high end: 35.0 bar; Phi 4.09

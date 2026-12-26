@@ -1,0 +1,20 @@
+% Chapter 10, lesson d: two orders of filling that end in the same state.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[flowinfo, solid] (0,0)--(88mm,0) node[anchor=west] {$p_N$};
+  \draw[flowinfo, solid] (0,0)--(0,54mm) node[anchor=south] {$p_O$};
+  \draw[-{Stealth[length=3mm]}, c1, line width=1.4pt] (1mm,1mm)--(68mm,1mm);
+  \draw[-{Stealth[length=3mm]}, c1, line width=1.4pt] (70mm,1mm)--(70mm,38mm);
+  \draw[-{Stealth[length=3mm]}, c2, line width=1.4pt, dash pattern=on 6pt off 2.5pt] (1mm,2mm)--(1mm,40mm);
+  \draw[-{Stealth[length=3mm]}, c2, line width=1.4pt, dash pattern=on 6pt off 2.5pt] (1mm,42mm)--(68mm,42mm);
+  \fill[cInk] (0.5mm,0.5mm) circle (1.3mm); \fill[cInk] (70mm,42mm) circle (1.3mm);
+  \node[anchor=north] at (3mm,-2mm) {خلأ};
+  \node[anchor=south, align=center] at (71mm,45mm) {$4$ بار نیتروژن\\و $4$ بار اکسیژن};
+  \node[anchor=north] at (36mm,-1mm) {نخست نیتروژن};
+  \node[anchor=west, align=center] at (73mm,20mm) {سپس اکسیژن\\$\Phi=3.48$};
+  \node[anchor=east] at (-2mm,22mm) {نخست اکسیژن};
+  \node[anchor=south, align=center] at (32mm,44mm) {سپس نیتروژن: $\Phi=3.57$};
+  \node[text=cInkB, align=center] at (36mm,21mm) {حالت پایانی یکی است،\\ولی دو مقدار $\Phi$ یکی نیست};
+\end{tikzpicture}}
+\end{document}

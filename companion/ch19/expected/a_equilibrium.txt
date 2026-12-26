@@ -1,0 +1,23 @@
+fit to 100 points: q_max 3.771 mol/kg
+b0  N2 3.9671e-04  O2 1.4009e-04 1/bar;  Q  N2 13413  O2 13172 J/mol
+largest miss 0.038 mol/kg; mean 3.5 % of the value
+LiLSX: q_max 2.290, b_N 1.0023, b_O 0.0888 1/atm at 23 C, selectivity 11.29
+NaX: q_max 3.771, b_N 0.0933, b_O 0.0299 1/atm at 23 C, selectivity 3.12
+LiLSX, selectivity 11.29
+  23 C: N2 1.8720 -> 1.0091, O2 0.0445 -> 0.0224; dq_N 0.8628 dq_O 0.0221
+  loss 0.096, useful 0.7803 mol/kg
+  with the heat: dT 13.6 K, dq_N 0.6616 dq_O 0.0237, loss 0.133, useful 0.5734
+NaX, selectivity 3.12
+  23 C: N2 1.1677 -> 0.2605, O2 0.1003 -> 0.0209; dq_N 0.9072 dq_O 0.0795
+  loss 0.326, useful 0.6111 mol/kg
+  with the heat: dT 12.1 K, dq_N 0.7957 dq_O 0.0703, loss 0.329, useful 0.5337
+LiLSX, selectivity 5.10
+  23 C: N2 1.8289 -> 0.9973, O2 0.0962 -> 0.0489; dq_N 0.8315 dq_O 0.0473
+  loss 0.212, useful 0.6552 mol/kg
+  with the heat: dT 13.4 K, dq_N 0.6351 dq_O 0.0505, loss 0.296, useful 0.4470
+NaX, selectivity 2.13
+  23 C: N2 1.1534 -> 0.2598, O2 0.1453 -> 0.0305; dq_N 0.8936 dq_O 0.1148
+  loss 0.479, useful 0.4658 mol/kg
+  with the heat: dT 12.3 K, dq_N 0.7820 dq_O 0.1013, loss 0.483, useful 0.4044
+mass NaX / LiLSX 1.07; at the selectivities of mixtures 1.11
+feed air NaX / LiLSX 1.29; mixtures 1.36

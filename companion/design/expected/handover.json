@@ -1,0 +1,5112 @@
+{
+  "demand_base_average": {
+    "value": 19.06,
+    "unit": "Nm3/h",
+    "note": "ordinary day of the first year: mean flow over 24 hours, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_base_busiest_hour": {
+    "value": 23.12,
+    "unit": "Nm3/h",
+    "note": "ordinary day of the first year: mean flow of the busiest hour, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_base_peak": {
+    "value": 26.18,
+    "unit": "Nm3/h",
+    "note": "ordinary day of the first year: busiest hour plus 1.645 s of patient number, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_base_short_peak": {
+    "value": 37.36,
+    "unit": "Nm3/h",
+    "note": "ordinary day of the first year: peak plus the 15-minute event, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_winter_average": {
+    "value": 20.49,
+    "unit": "Nm3/h",
+    "note": "winter day of the first year: mean flow over 24 hours, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_winter_busiest_hour": {
+    "value": 24.64,
+    "unit": "Nm3/h",
+    "note": "winter day of the first year: mean flow of the busiest hour, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_winter_peak": {
+    "value": 27.81,
+    "unit": "Nm3/h",
+    "note": "winter day of the first year: busiest hour plus 1.645 s of patient number, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_winter_short_peak": {
+    "value": 38.99,
+    "unit": "Nm3/h",
+    "note": "winter day of the first year: peak plus the 15-minute event, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_design_average": {
+    "value": 24.98,
+    "unit": "Nm3/h",
+    "note": "winter day after 10 years of growth: mean flow over 24 hours, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_design_busiest_hour": {
+    "value": 30.03,
+    "unit": "Nm3/h",
+    "note": "winter day after 10 years of growth: mean flow of the busiest hour, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_design_peak": {
+    "value": 33.54,
+    "unit": "Nm3/h",
+    "note": "winter day after 10 years of growth: busiest hour plus 1.645 s of patient number, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_design_short_peak": {
+    "value": 44.72,
+    "unit": "Nm3/h",
+    "note": "winter day after 10 years of growth: peak plus the 15-minute event, product gas",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_emergency_average": {
+    "value": 58.45,
+    "unit": "Nm3/h",
+    "note": "outbreak in winter after 10 years: 40 extra patients, no planned operations; mean flow",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_design_day_volume": {
+    "value": 599.6,
+    "unit": "Nm3/d",
+    "note": "winter day after 10 years of growth: volume of one day",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_design_profile": {
+    "value": [
+      22.79,
+      22.27,
+      21.82,
+      21.46,
+      21.21,
+      21.09,
+      21.11,
+      21.27,
+      27.58,
+      27.98,
+      28.46,
+      28.98,
+      29.52,
+      30.03,
+      26.47,
+      26.83,
+      27.08,
+      27.2,
+      25.17,
+      25.01,
+      24.72,
+      24.33,
+      23.85,
+      23.32
+    ],
+    "unit": "Nm3/h",
+    "note": "winter day after 10 years of growth: mean flow of hours 0 to 23",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_event_volume": {
+    "value": 2.795,
+    "unit": "Nm3",
+    "note": "extra gas of the short event",
+    "tag": "computed",
+    "source": "companion/design/demand.py; illustrative model with assumed inputs",
+    "retrieved": "2026-12-24"
+  },
+  "demand_beds": {
+    "value": 200,
+    "unit": "",
+    "note": "beds",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_occupancy": {
+    "value": 0.85,
+    "unit": "",
+    "note": "occupied part of the beds",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_leak": {
+    "value": 0.05,
+    "unit": "",
+    "note": "part of the supply lost as leaks",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_growth_rate": {
+    "value": 0.02,
+    "unit": "1/year",
+    "note": "growth of demand",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_event_duration": {
+    "value": 15,
+    "unit": "min",
+    "note": "duration of the short event",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_outbreak_duration": {
+    "value": 14,
+    "unit": "d",
+    "note": "duration of the emergency",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_outbreak_patients": {
+    "value": 40,
+    "unit": "",
+    "note": "extra patients in the emergency",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/demand.py)",
+    "retrieved": "2026-12-24"
+  },
+  "demand_horizon": {
+    "value": 10,
+    "unit": "year",
+    "note": "planning horizon: the least life asked of a plant",
+    "tag": "document",
+    "source": "WHO 2020 PSA specification, point 1 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_pressure_standard": {
+    "value": 90.093,
+    "unit": "kPa",
+    "note": "Herat: standard-atmosphere pressure at the height of the city (elevation constant)",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_pressure_measured": {
+    "value": 90.4383,
+    "unit": "kPa",
+    "note": "Herat: mean of the 12 monthly station pressures",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_temperature_mean": {
+    "value": 16.2083,
+    "unit": "C",
+    "note": "Herat: mean of the 12 monthly mean temperatures",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_temperature_hot": {
+    "value": 42,
+    "unit": "C",
+    "note": "Herat: hot design temperature: halfway between the mean daily maximum of the hottest month and the record, rounded up; the rule is assumed",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_temperature_cold": {
+    "value": -15,
+    "unit": "C",
+    "note": "Herat: cold design temperature: halfway between the mean daily minimum of the coldest month and the record, rounded down; the rule is assumed",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_temperature_record_max": {
+    "value": 46.0,
+    "unit": "C",
+    "note": "Herat: highest temperature on record at the station up to 1983",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_temperature_record_min": {
+    "value": -26.7,
+    "unit": "C",
+    "note": "Herat: lowest temperature on record at the station up to 1983",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_water_pressure_hot": {
+    "value": 1.28,
+    "unit": "kPa",
+    "note": "Herat: highest monthly mean water vapour pressure, used on the hot day",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_humidity_hot": {
+    "value": 0.1561,
+    "unit": "",
+    "note": "Herat: relative humidity of the hot design day (fraction)",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_dew_point_hot": {
+    "value": 10.6457,
+    "unit": "C",
+    "note": "Herat: dew point of the outdoor air on the hot design day",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_temperature_wet": {
+    "value": 21.2,
+    "unit": "C",
+    "note": "Herat: wet case: mean daily minimum of the month with most water vapour, taken as saturated (assumed)",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_water_pressure_wet": {
+    "value": 2.5126,
+    "unit": "kPa",
+    "note": "Herat: water vapour pressure of the wet case",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_herat_free_air_hot": {
+    "value": 1.3163,
+    "unit": "m3/Nm3",
+    "note": "Herat: outdoor air volume that holds one Nm3 of dry air on the hot design day",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_pressure_standard": {
+    "value": 81.5903,
+    "unit": "kPa",
+    "note": "Kabul: standard-atmosphere pressure at the height of the city (elevation constant)",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_pressure_measured": {
+    "value": 82.0042,
+    "unit": "kPa",
+    "note": "Kabul: mean of the 12 monthly station pressures",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_temperature_mean": {
+    "value": 12.05,
+    "unit": "C",
+    "note": "Kabul: mean of the 12 monthly mean temperatures",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_temperature_hot": {
+    "value": 35,
+    "unit": "C",
+    "note": "Kabul: hot design temperature: halfway between the mean daily maximum of the hottest month and the record, rounded up; the rule is assumed",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_temperature_cold": {
+    "value": -17,
+    "unit": "C",
+    "note": "Kabul: cold design temperature: halfway between the mean daily minimum of the coldest month and the record, rounded down; the rule is assumed",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_temperature_record_max": {
+    "value": 37.7,
+    "unit": "C",
+    "note": "Kabul: highest temperature on record at the station up to 1983",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_temperature_record_min": {
+    "value": -25.5,
+    "unit": "C",
+    "note": "Kabul: lowest temperature on record at the station up to 1983",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_water_pressure_hot": {
+    "value": 1.08,
+    "unit": "kPa",
+    "note": "Kabul: highest monthly mean water vapour pressure, used on the hot day",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_humidity_hot": {
+    "value": 0.1923,
+    "unit": "",
+    "note": "Kabul: relative humidity of the hot design day (fraction)",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_dew_point_hot": {
+    "value": 8.1185,
+    "unit": "C",
+    "note": "Kabul: dew point of the outdoor air on the hot design day",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_temperature_wet": {
+    "value": 15.3,
+    "unit": "C",
+    "note": "Kabul: wet case: mean daily minimum of the month with most water vapour, taken as saturated (assumed)",
+    "tag": "data",
+    "source": "WMO climate normals, NOAA tables (wmonormals)",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_water_pressure_wet": {
+    "value": 1.7351,
+    "unit": "kPa",
+    "note": "Kabul: water vapour pressure of the wet case",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "site_kabul_free_air_hot": {
+    "value": 1.4198,
+    "unit": "m3/Nm3",
+    "note": "Kabul: outdoor air volume that holds one Nm3 of dry air on the hot design day",
+    "tag": "computed",
+    "source": "companion/design/outdoor.py",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_purity_min": {
+    "value": 0.9,
+    "unit": "",
+    "note": "lowest oxygen fraction of oxygen 93; WHO asks for 93 +/- 3 % and an alarm below 90 %",
+    "tag": "document",
+    "source": "WHO 2020, p. 1 and points 1 and 2 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_purity_nominal": {
+    "value": 0.93,
+    "unit": "",
+    "note": "nominal oxygen fraction, dry",
+    "tag": "document",
+    "source": "WHO 2020, point 1 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_purity_max": {
+    "value": 0.96,
+    "unit": "",
+    "note": "highest oxygen fraction of oxygen 93",
+    "tag": "document",
+    "source": "WHO 2020, p. 1, both pharmacopoeias as quoted there (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_purity_alarm_uk": {
+    "value": 0.94,
+    "unit": "",
+    "note": "United Kingdom only: the plant is isolated below 94 %, stricter than WHO",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, par. 6.122 (nhs2026htm0201a)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_analyser_error": {
+    "value": 0.01,
+    "unit": "",
+    "note": "accuracy asked of the oxygen monitor, +/-",
+    "tag": "document",
+    "source": "WHO 2020, point 2 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_dew_point": {
+    "value": -46,
+    "unit": "C",
+    "note": "product drier than this, at atmospheric pressure (67 ppm water by volume)",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, table of gas quality, row Oxygen (PSA plant) (nhs2026htm0201a)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_product_dew_point_measured": {
+    "value": -79,
+    "unit": "C",
+    "note": "dew point measured in the product of a pilot plant fed with air of +3 C pressure dew point",
+    "tag": "document",
+    "source": "Sulc and Kos 2023, Table 2 (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_delivery_pressure_min": {
+    "value": 300,
+    "unit": "kPa",
+    "note": "lowest outlet pressure, gauge (gauge is our reading: the text does not say); alarm below it",
+    "tag": "document",
+    "source": "WHO 2020, point 2 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_delivery_pressure_max": {
+    "value": 600,
+    "unit": "kPa",
+    "note": "highest outlet pressure, gauge (our reading)",
+    "tag": "document",
+    "source": "WHO 2020, point 2 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_delivery_pipeline_nominal": {
+    "value": 400,
+    "unit": "kPa",
+    "note": "nominal pressure of the oxygen pipeline, gauge",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_delivery_pipeline_loss": {
+    "value": 0.05,
+    "unit": "",
+    "note": "largest pressure loss from the plant to the outlet, as a part of the nominal pressure",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, par. 4.7 and 4.47 (nhs2026htm0201a)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_delivery_ward_test_flow": {
+    "value": 40,
+    "unit": "L/min",
+    "note": "test flow of one ordinary oxygen outlet",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_feed_air_compressor_pressure_min": {
+    "value": 750,
+    "unit": "kPa",
+    "note": "least pressure of the feed-air compressor, gauge (our reading)",
+    "tag": "document",
+    "source": "WHO 2020, point 2 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_feed_air_dryer_alarm": {
+    "value": 3,
+    "unit": "C",
+    "note": "alarm when the pressure dew point of the dryer is above this",
+    "tag": "document",
+    "source": "WHO 2020, point 4 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_feed_air_generator_inlet_dew_point": {
+    "value": 3,
+    "unit": "C",
+    "note": "pressure dew point of the feed that a maker asks for (ISO 8573-1 class 1.4.1)",
+    "tag": "document",
+    "source": "Inmatec PO series data sheets, note 5 (inmatec2025)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_feed_air_air_factor": {
+    "value": 11.0,
+    "unit": "",
+    "note": "Nm3 of feed air per Nm3 of product at 93 %, models PO 220 N to PO 2000 N; 10.9 to 15.3 for the smaller models",
+    "tag": "document",
+    "source": "Inmatec PO series data sheets (inmatec2025)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_feed_air_air_factor_second": {
+    "value": 11.0,
+    "unit": "",
+    "note": "the same at 93 % and 7 bar, model IM-GO 120 (11.5 Nm3/h)",
+    "tag": "document",
+    "source": "Ideal Makina IM-GO 120 data sheet (idealmakina2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_site_limits_temperature_min": {
+    "value": 10,
+    "unit": "C",
+    "note": "lowest outdoor temperature at which WHO asks for full output (minimum range)",
+    "tag": "document",
+    "source": "WHO 2020, point 8 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_site_limits_temperature_max": {
+    "value": 40,
+    "unit": "C",
+    "note": "highest outdoor temperature at which WHO asks for full output (minimum range)",
+    "tag": "document",
+    "source": "WHO 2020, point 8 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_site_limits_elevation_who": {
+    "value": 1000,
+    "unit": "m",
+    "note": "highest site of the minimum range of WHO",
+    "tag": "document",
+    "source": "WHO 2020, point 8 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_site_limits_elevation_path": {
+    "value": 2000,
+    "unit": "m",
+    "note": "elevation that the PATH brief asks a plant to reach at least",
+    "tag": "document",
+    "source": "PATH 2021, p. 1 (path2021psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_specific_typical": {
+    "value": 1.2,
+    "unit": "kWh/Nm3",
+    "note": "conventional PSA plant, product at 65 psig (4.5 bar gauge); 'notable variation'",
+    "tag": "document",
+    "source": "PATH 2021, p. 2 (path2021psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_specific_vsa": {
+    "value": 0.39,
+    "unit": "kWh/Nm3",
+    "note": "VSA, product at only 2.7 psig, before any booster; per Nm3 of 'total flow'",
+    "tag": "document",
+    "source": "PATH 2021, p. 2 (path2021psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_small_unit_low": {
+    "value": 1450,
+    "unit": "kWh/t",
+    "note": "measured, small generator with zeolite 5A, 95 %, 5.5 bar gauge: low end",
+    "tag": "document",
+    "source": "Gizicki and Banaszkiewicz 2020 as quoted by Sulc and Kos 2023, p. 223; original not opened (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_small_unit_high": {
+    "value": 1530,
+    "unit": "kWh/t",
+    "note": "the same: high end",
+    "tag": "document",
+    "source": "Gizicki and Banaszkiewicz 2020 as quoted by Sulc and Kos 2023, p. 223; original not opened (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_compression_only": {
+    "value": 0.621,
+    "unit": "kWh/Nm3",
+    "note": "CALCULATED compression work of a pilot plant per Nm3 of O2 at 93.3 %, efficiency 0.76; no dryer, no losses, so a lower bound",
+    "tag": "document",
+    "source": "Sulc and Kos 2023, Table 5, set 8 (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_compressor_overall_efficiency": {
+    "value": 0.76,
+    "unit": "",
+    "note": "overall efficiency (against isentropic) taken from a maker's data sheet of small screw compressors",
+    "tag": "document",
+    "source": "Sulc and Kos 2023, p. 228 (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_adsorbent_column_mass": {
+    "value": 8.69,
+    "unit": "kg",
+    "note": "zeolite in ONE of the two columns of the pilot plant",
+    "tag": "document",
+    "source": "Sulc and Kos 2023, p. 224 (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_adsorbent_product_flow": {
+    "value": 1.7,
+    "unit": "kg/h",
+    "note": "product of the pilot plant at 93.3 %",
+    "tag": "document",
+    "source": "Sulc and Kos 2023, Table 2, set 8 (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_adsorbent_recovery": {
+    "value": 0.39,
+    "unit": "",
+    "note": "recovery of oxygen of the pilot plant at 93.3 %; 0.32 at 94.7 % and 0.44 at 89.4 %",
+    "tag": "document",
+    "source": "Sulc and Kos 2023, abstract and Table 5, set 8 (sulc2023)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_adsorbent_rapid_low": {
+    "value": 41,
+    "unit": "kg/(t/d)",
+    "note": "bed size factor of a laboratory rapid cycle of 3 to 9 s; not a hospital plant",
+    "tag": "document",
+    "source": "TechConnect Briefs 2015, medical concentrator (techconnect2015)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_valves_service_soft": {
+    "value": 1500000.0,
+    "unit": "cycles",
+    "note": "first check of a VSA butterfly valve; bearings and seals of its actuator are replaced",
+    "tag": "document",
+    "source": "Valmet VMR009EN, 2022 (valmet2022)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_valves_service_seat": {
+    "value": 3000000.0,
+    "unit": "cycles",
+    "note": "replacement of bearings, seals and seat of the same valve",
+    "tag": "document",
+    "source": "Valmet VMR009EN, 2022 (valmet2022)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_valves_cycle_time": {
+    "value": 120,
+    "unit": "s",
+    "note": "example of a full cycle of a two-bed plant, to count strokes",
+    "tag": "assumed",
+    "source": "chosen for teaching",
+    "retrieved": "2026-12-24"
+  },
+  "rule_valves_hours_per_year": {
+    "value": 8760,
+    "unit": "h",
+    "note": "a plant that runs all year",
+    "tag": "assumed",
+    "source": "chosen for teaching",
+    "retrieved": "2026-12-24"
+  },
+  "rule_life_plant": {
+    "value": 10,
+    "unit": "year",
+    "note": "least life asked of the plant",
+    "tag": "document",
+    "source": "WHO 2020, point 1 (who2020psa)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_feed_air_recovery": {
+    "value": 0.4036,
+    "unit": "",
+    "note": "recovery that an air factor of 11 means at 93 %",
+    "tag": "computed",
+    "source": "companion/design/rules.py, from Inmatec data sheets",
+    "retrieved": "2026-12-24"
+  },
+  "rule_adsorbent_per_flow": {
+    "value": 14.7,
+    "unit": "kg/(Nm3/h)",
+    "note": "zeolite of both columns per Nm3/h of product, pilot plant at 93.3 %; the published bed size factor counts one column only",
+    "tag": "computed",
+    "source": "companion/design/rules.py, from Sulc and Kos 2023",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_small_unit_low_per_nm3": {
+    "value": 2.07,
+    "unit": "kWh/Nm3",
+    "note": "low end of the small generator, per Nm3 of oxygen",
+    "tag": "computed",
+    "source": "companion/design/rules.py, from Sulc and Kos 2023",
+    "retrieved": "2026-12-24"
+  },
+  "rule_energy_small_unit_high_per_nm3": {
+    "value": 2.184,
+    "unit": "kWh/Nm3",
+    "note": "high end of the small generator, per Nm3 of oxygen",
+    "tag": "computed",
+    "source": "companion/design/rules.py, from Sulc and Kos 2023",
+    "retrieved": "2026-12-24"
+  },
+  "rule_compressor_minimum_efficiency_300cfm": {
+    "value": 0.6923,
+    "unit": "",
+    "note": "least package isentropic efficiency allowed in the USA, air-cooled, fixed speed, 300 cfm (510 m3/h)",
+    "tag": "computed",
+    "source": "companion/design/rules.py, from 10 CFR 431.345 (cfr431345)",
+    "retrieved": "2026-12-24"
+  },
+  "rule_valves_strokes_per_year": {
+    "value": 262800.0,
+    "unit": "1/year",
+    "note": "openings of one valve in a year at the example cycle",
+    "tag": "computed",
+    "source": "companion/design/rules.py, from the assumed cycle",
+    "retrieved": "2026-12-24"
+  },
+  "train_count": {
+    "value": 2,
+    "unit": "",
+    "note": "equal trains: one on duty + one reserve",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "train_beds": {
+    "value": 2,
+    "unit": "",
+    "note": "beds of one train",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "train_capacity": {
+    "value": 35.0,
+    "unit": "Nm3/h",
+    "note": "product of ONE train, 93 % O2",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "product_purity": {
+    "value": 0.93,
+    "unit": "",
+    "note": "mole fraction of O2, dry",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "recovery_design": {
+    "value": 0.45,
+    "unit": "",
+    "note": "psi, rounded from recovery_estimate",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "recovery_factor_ageing": {
+    "value": 0.91,
+    "unit": "",
+    "note": "f_age: water, ageing, flow",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "vessel_inner_diameter": {
+    "value": 0.6,
+    "unit": "m",
+    "note": "D, the same for every bed",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "bed_height": {
+    "value": 1.2,
+    "unit": "m",
+    "note": "L of the zeolite",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "bed_guard_height": {
+    "value": 0.15,
+    "unit": "m",
+    "note": "activated alumina at the feed end",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "bed_balls_height": {
+    "value": 0.15,
+    "unit": "m",
+    "note": "inert balls above the zeolite",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "bed_pellet_diameter": {
+    "value": 0.0016,
+    "unit": "m",
+    "note": "d_p of the zeolite",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "cycle_pressurise_time": {
+    "value": 7.0,
+    "unit": "s",
+    "note": "t_pr",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "cycle_adsorb_time": {
+    "value": 32.0,
+    "unit": "s",
+    "note": "t_ad",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "cycle_equalise_time": {
+    "value": 4.0,
+    "unit": "s",
+    "note": "t_eq",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "feed_pressure": {
+    "value": 6.0,
+    "unit": "bar",
+    "note": "receiver, absolute",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "feed_valve_full_at": {
+    "value": 4.0,
+    "unit": "bar",
+    "note": "bed pressure (absolute) at which the feed valve opens fully",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "feed_temperature": {
+    "value": 25.0,
+    "unit": "C",
+    "note": "air to the beds",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "feed_pressure_dew_point": {
+    "value": 3.0,
+    "unit": "C",
+    "note": "air after the dryer",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "train_mtbf": {
+    "value": 2000.0,
+    "unit": "h",
+    "note": "mean time between failures of one train",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "train_mttr": {
+    "value": 48.0,
+    "unit": "h",
+    "note": "mean time to repair of one train",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "train_common_cause": {
+    "value": 0.1,
+    "unit": "",
+    "note": "beta: failures that stop both",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "train_planned_hours": {
+    "value": 100.0,
+    "unit": "h/year",
+    "note": "t_p, planned work",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "grid_outage_fraction": {
+    "value": 0.05,
+    "unit": "",
+    "note": "u_grid, time without grid",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "generator_failure": {
+    "value": 0.02,
+    "unit": "",
+    "note": "u_gen, chance it fails",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "backup_time_decide": {
+    "value": 2.0,
+    "unit": "h",
+    "note": "to notice and to order",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "backup_time_deliver": {
+    "value": 10.0,
+    "unit": "h",
+    "note": "normal delivery of cylinders",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "backup_time_delay": {
+    "value": 12.0,
+    "unit": "h",
+    "note": "closed road or closed supplier",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "backup_duration_required": {
+    "value": 24.0,
+    "unit": "h",
+    "note": "decide + deliver + delay",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "backup_volume": {
+    "value": 720.0,
+    "unit": "Nm3",
+    "note": "max(24 h x design mean, 12 h x outbreak mean), rounded up",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/process.py)"
+  },
+  "plant_capacity": {
+    "value": 70.0,
+    "unit": "Nm3/h",
+    "note": "trains x capacity of one train; both running",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_trains_needed": {
+    "value": 1,
+    "unit": "",
+    "note": "N = ceil(peak / train capacity); the plant has N + 1",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_load_average": {
+    "value": 0.714,
+    "unit": "",
+    "note": "design-day mean / capacity of the duty train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_load_peak": {
+    "value": 0.958,
+    "unit": "",
+    "note": "design peak / capacity of the duty train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_load_emergency": {
+    "value": 0.835,
+    "unit": "",
+    "note": "outbreak mean / capacity of both trains; no reserve left",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_event_tank_gas": {
+    "value": 2.43,
+    "unit": "Nm3",
+    "note": "(short peak - train capacity) x event time; from the tank",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_beds": {
+    "value": 4,
+    "unit": "",
+    "note": "trains x beds per train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_factor_model": {
+    "value": 0.921,
+    "unit": "",
+    "note": "measured / simulated recovery, Sun et al. 2023: 31.4 / 34.1",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_factor_dead_gas": {
+    "value": 0.879,
+    "unit": "",
+    "note": "(1 - x_top)/(1 + x_low), gas in heads and guard layer",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_factor_dead_gas_bed": {
+    "value": 0.894,
+    "unit": "",
+    "note": "the same with the flows of the 0.60 m bed itself; sensitivity only, the design keeps recovery_factor_dead_gas",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_factor_dead_gas_filled": {
+    "value": 0.878,
+    "unit": "",
+    "note": "flows of the bed, and no balls above the end of the strainer of N2: the vessel as it can be filled",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_estimate": {
+    "value": 0.45,
+    "unit": "",
+    "note": "psi_sim f_model f_dead f_age; the design value is rounded",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_flow": {
+    "value": 345.2,
+    "unit": "Nm3/h",
+    "note": "F = y_P P / (y_F psi), dry air to one train at full load",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_flow_molar": {
+    "value": 4.278,
+    "unit": "mol/s",
+    "note": "the same flow in moles",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_flow_simulated": {
+    "value": 343.5,
+    "unit": "Nm3/h",
+    "note": "g_F A f: air that the simulator lets into the 0.60 m bed in the project cycle, f = 0.979 of the base cycle; feed_flow is what the balance asks for",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_product_simulated": {
+    "value": 34.8,
+    "unit": "Nm3/h",
+    "note": "F_sim y_F psi/y_P: product with that air and recovery 0.45, sea level",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_air_factor": {
+    "value": 9.86,
+    "unit": "",
+    "note": "F / P, Nm3 of dry air per Nm3 of product",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_free_air_herat_hot": {
+    "value": 454,
+    "unit": "m3/h",
+    "note": "F x outdoor m3 per Nm3; one train, hot day in Herat",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_diameter_needed": {
+    "value": 0.595,
+    "unit": "m",
+    "note": "D = sqrt(4 n_F / (pi g_F)), g_F from the simulator",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_diameter_needed_site": {
+    "value": 0.599,
+    "unit": "m",
+    "note": "D x sqrt(g_F,base / g_F), small feed valve, Herat pressure",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_area": {
+    "value": 0.2827,
+    "unit": "m2",
+    "note": "A = pi D^2 / 4",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_zeolite_volume": {
+    "value": 0.3393,
+    "unit": "m3",
+    "note": "V = A L",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_bulk_density": {
+    "value": 631.4,
+    "unit": "kg/m3",
+    "note": "rho_b = (1 - eps_b) rho_p",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_zeolite_mass": {
+    "value": 214.2,
+    "unit": "kg",
+    "note": "m = rho_b A L, one bed",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "plant_zeolite_mass": {
+    "value": 857,
+    "unit": "kg",
+    "note": "m x beds of the plant",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_size_factor": {
+    "value": 12.24,
+    "unit": "kg h/Nm3",
+    "note": "zeolite of one train / its capacity",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_guard_mass": {
+    "value": 36.9,
+    "unit": "kg",
+    "note": "alumina of one bed, bulk density x A x height",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_shell_length": {
+    "value": 1.5,
+    "unit": "m",
+    "note": "cylindrical part: guard layer + zeolite + inert balls",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_volume": {
+    "value": 0.4807,
+    "unit": "m3",
+    "note": "A x shell length + 2 heads of pi D^3 / 24 (2:1 elliptical)",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_velocity_up_max": {
+    "value": 0.258,
+    "unit": "m/s",
+    "note": "u = C P_F R T / P when the feed valve opens, superficial; P of the sea-level base case",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_lift_velocity": {
+    "value": 0.376,
+    "unit": "m/s",
+    "note": "Ergun gradient = weight of the bed, same pressure",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_lift_ratio": {
+    "value": 0.686,
+    "unit": "",
+    "note": "u / u_mf at opening; allowed up to fluidization_margin",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_lift_ratio_full": {
+    "value": 0.654,
+    "unit": "",
+    "note": "the same when the second stage opens the valve fully",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_lift_ratio_one_stage": {
+    "value": 1.009,
+    "unit": "",
+    "note": "the same if the valve opened fully at once: NOT allowed",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_lift_ratio_equalise": {
+    "value": 0.615,
+    "unit": "",
+    "note": "largest u / u_mf while equalising, from the simulator",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_simulated_project": {
+    "value": 0.605,
+    "unit": "",
+    "note": "simulator with the project cycle, fast grid; base case 0.594",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_velocity_down_max": {
+    "value": 0.633,
+    "unit": "m/s",
+    "note": "u = C_eq P_H R T / P_L, start of equalisation, downwards",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_valve_start_flow": {
+    "value": 5.77,
+    "unit": "mol/s",
+    "note": "C P_F A, choked, first stage, one bed",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "feed_valve_full_flow": {
+    "value": 8.48,
+    "unit": "mol/s",
+    "note": "C P_F A, choked, fully open, one bed",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_pressure_drop": {
+    "value": 0.0102,
+    "unit": "bar",
+    "note": "Ergun x L, adsorption at full load",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_pressure_drop_max": {
+    "value": 0.0414,
+    "unit": "bar",
+    "note": "Ergun x L, choked feed valve; upper bound",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_nitrogen_needed": {
+    "value": 0.668,
+    "unit": "mol/kg",
+    "note": "(n_N,F - n_N,P) t_half / m",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_nitrogen_swing": {
+    "value": 0.923,
+    "unit": "mol/kg",
+    "note": "equilibrium swing + void gas, isothermal",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "bed_nitrogen_used": {
+    "value": 0.724,
+    "unit": "",
+    "note": "needed / swing",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cycle_time": {
+    "value": 86,
+    "unit": "s",
+    "note": "2 (t_pr + t_ad + t_eq)",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cycle_half_time": {
+    "value": 43,
+    "unit": "s",
+    "note": "t_pr + t_ad + t_eq",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_per_year": {
+    "value": 366698,
+    "unit": "1/year",
+    "note": "8760 x 3600 / t_cycle, a train that never stops",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cycles_in_life": {
+    "value": 3666977,
+    "unit": "",
+    "note": "cycles per year x 10 years, never stopped: upper bound",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cycle_pressure_low": {
+    "value": 1.045,
+    "unit": "bar",
+    "note": "lowest mean bed pressure, absolute, simulated at sea level",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cycle_pressure_high": {
+    "value": 5.931,
+    "unit": "bar",
+    "note": "highest mean bed pressure, absolute, simulated",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "product_pressure_min": {
+    "value": 5.46,
+    "unit": "bar",
+    "note": "lowest tank pressure, absolute, sea level, large feed valve",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "product_pressure_min_herat": {
+    "value": 4.82,
+    "unit": "bar",
+    "note": "the same in Herat with the small feed valve only: lower bound",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "equalise_valve_flow": {
+    "value": 7.63,
+    "unit": "mol/s",
+    "note": "C P A, choked, first moment, upper bound",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_feed_n2": {
+    "value": 269.63,
+    "unit": "Nm3/h",
+    "note": "y_i,air F, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_feed_o2": {
+    "value": 72.33,
+    "unit": "Nm3/h",
+    "note": "y_i,air F, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_feed_ar": {
+    "value": 3.23,
+    "unit": "Nm3/h",
+    "note": "y_i,air F, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_product_n2": {
+    "value": 1.0,
+    "unit": "Nm3/h",
+    "note": "y_i,P P, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_product_o2": {
+    "value": 32.55,
+    "unit": "Nm3/h",
+    "note": "y_i,P P, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_product_ar": {
+    "value": 1.45,
+    "unit": "Nm3/h",
+    "note": "y_i,P P, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_waste_n2": {
+    "value": 268.63,
+    "unit": "Nm3/h",
+    "note": "feed - product, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_waste_o2": {
+    "value": 39.78,
+    "unit": "Nm3/h",
+    "note": "feed - product, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_waste_ar": {
+    "value": 1.77,
+    "unit": "Nm3/h",
+    "note": "feed - product, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_waste_flow": {
+    "value": 310.2,
+    "unit": "Nm3/h",
+    "note": "F - P, dry, one train",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "balance_waste_o2_fraction": {
+    "value": 0.1283,
+    "unit": "",
+    "note": "O2 in the waste / dry waste",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "water_intake_hot": {
+    "value": 4.0,
+    "unit": "kg/h",
+    "note": "F p_w/(P - p_w) M_w, one train, hot day in Herat",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "water_intake_wet": {
+    "value": 7.96,
+    "unit": "kg/h",
+    "note": "the same in the wet case of Herat",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "water_to_beds": {
+    "value": 0.324,
+    "unit": "kg/h",
+    "note": "F p_s/(P - p_s) M_w at the dryer dew point, 6.5 bar",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "water_condensate_hot": {
+    "value": 3.67,
+    "unit": "kg/h",
+    "note": "intake - to beds, hot day",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "water_condensate_wet": {
+    "value": 7.64,
+    "unit": "kg/h",
+    "note": "intake - to beds, wet case",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "availability_one_train": {
+    "value": 0.9651,
+    "unit": "",
+    "note": "1 - MTTR/(MTBF + MTTR) - t_p/8760",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "availability_generation": {
+    "value": 0.99568,
+    "unit": "",
+    "note": "1 - U, at least one train runs with power",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "outage_hours_generation": {
+    "value": 37.9,
+    "unit": "h/year",
+    "note": "U x 8760: hours on stored gas",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "backup_duration_day": {
+    "value": 28.8,
+    "unit": "h",
+    "note": "backup volume / design-day mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "backup_duration_outbreak": {
+    "value": 12.3,
+    "unit": "h",
+    "note": "backup volume / outbreak mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "backup_duration_outbreak_one_train": {
+    "value": 30.7,
+    "unit": "h",
+    "note": "backup volume / (outbreak mean - one train)",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "unavailability_common": {
+    "value": 0.00234,
+    "unit": "",
+    "note": "term of U: beta U1, one cause stops both trains",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "unavailability_double": {
+    "value": 0.00044,
+    "unit": "",
+    "note": "term of U: ((1 - beta) U1)^2, two separate failures",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "unavailability_planned": {
+    "value": 0.00054,
+    "unit": "",
+    "note": "term of U: 2 (t_p/8760) U1, failure during planned work",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "unavailability_power": {
+    "value": 0.001,
+    "unit": "",
+    "note": "term of U: u_grid u_gen, no electricity",
+    "tag": "computed",
+    "source": "companion/design/process.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_suction_flow": {
+    "value": 510.0,
+    "unit": "m3/h",
+    "note": "plate of the machine",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_motor_power": {
+    "value": 55.0,
+    "unit": "kW",
+    "note": "nameplate, shaft output",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_rated_gauge": {
+    "value": 7.5,
+    "unit": "bar",
+    "note": "gauge; the least value that WHO asks for",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_stages": {
+    "value": 1,
+    "unit": "",
+    "note": "one oil-injected screw stage, fixed speed",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_intake_drop": {
+    "value": 0.015,
+    "unit": "bar",
+    "note": "intake filter",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_air_lost": {
+    "value": 0.03,
+    "unit": "",
+    "note": "l: drains, leaks, control air",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_flow_tolerance": {
+    "value": 0.05,
+    "unit": "",
+    "note": "d: maker's tolerance",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "compressor_cooler_approach": {
+    "value": 10.0,
+    "unit": "K",
+    "note": "aftercooler - outdoors",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "dryer_plate": {
+    "value": 1200.0,
+    "unit": "m3/h",
+    "note": "refrigerated dryer, chosen size; holds ONLY if aftercooler and condenser take outdoor air by duct",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "filter_fine_grade": {
+    "value": 0.01,
+    "unit": "um",
+    "note": "fine coalescing filter",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "filter_coarse_grade": {
+    "value": 1.0,
+    "unit": "um",
+    "note": "coarse coalescing filter",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "filter_oil_limit": {
+    "value": 0.01,
+    "unit": "mg/m3",
+    "note": "total oil at the beds",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "air_receiver_volume": {
+    "value": 6.0,
+    "unit": "m3",
+    "note": "one per train, behind dryer and filters",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "valve_count_train": {
+    "value": 10,
+    "unit": "",
+    "note": "2 x (two parallel feed valves, waste, product) + purge + equalising",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "valve_waste_kv": {
+    "value": 60.0,
+    "unit": "m3/h",
+    "note": "waste valve alone",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "valve_silencer_kv": {
+    "value": 80.0,
+    "unit": "m3/h",
+    "note": "clean silencer",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "line_air_bore": {
+    "value": 0.053,
+    "unit": "m",
+    "note": "compressor to receiver, DN 50",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "line_feed_bore": {
+    "value": 0.053,
+    "unit": "m",
+    "note": "receiver to bed, DN 50",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "line_waste_bore": {
+    "value": 0.065,
+    "unit": "m",
+    "note": "bed to silencer, DN 65",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "line_vent_bore": {
+    "value": 0.154,
+    "unit": "m",
+    "note": "silencer to the open air, DN 150",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "line_equalise_bore": {
+    "value": 0.041,
+    "unit": "m",
+    "note": "bed to bed, DN 40",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "line_product_bore": {
+    "value": 0.021,
+    "unit": "m",
+    "note": "bed to buffer, DN 20",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_buffer_volume": {
+    "value": 1.0,
+    "unit": "m3",
+    "note": "one per train, at bed pressure",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_volume": {
+    "value": 7.0,
+    "unit": "m3",
+    "note": "delivery tank of the plant, all vessels together",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_count": {
+    "value": 2,
+    "unit": "",
+    "note": "equal vessels side by side, both open; one can be shut for a test",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_volume_each": {
+    "value": 3.5,
+    "unit": "m3",
+    "note": "one vessel",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_bore": {
+    "value": 1.2,
+    "unit": "m",
+    "note": "inside diameter of one vessel",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_wall_heat": {
+    "value": 5.0,
+    "unit": "W/(m2 K)",
+    "note": "h, still gas to the wall while the tank empties",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "first_tank_volume": {
+    "value": 3.0,
+    "unit": "m3",
+    "note": "before revision 2; only for the comparison",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "first_generator_size": {
+    "value": 100,
+    "unit": "kVA",
+    "note": "before revision 2; only for the comparison",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "plant_restart_time": {
+    "value": 15.0,
+    "unit": "min",
+    "note": "t_re, from a grid cut to accepted product; to be measured",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_start": {
+    "value": 7.0,
+    "unit": "bar",
+    "note": "a train starts, absolute",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "oxygen_tank_stop": {
+    "value": 8.0,
+    "unit": "bar",
+    "note": "the train idles, absolute",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "delivery_booster_motor": {
+    "value": 2.2,
+    "unit": "kW",
+    "note": "one per train, oil-free; a non-return bypass lets gas pass it",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "filling_booster_flow": {
+    "value": 15.0,
+    "unit": "Nm3/h",
+    "note": "one for the plant; only spare product is filled",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "filling_booster_stages": {
+    "value": 4,
+    "unit": "",
+    "note": "N, cooled between",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "filling_booster_motor": {
+    "value": 5.5,
+    "unit": "kW",
+    "note": "nameplate",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "motor_efficiency": {
+    "value": 0.957,
+    "unit": "",
+    "note": "ABB IE4, 55 kW, read by Ch 29",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "motor_power_factor": {
+    "value": 0.83,
+    "unit": "",
+    "note": "the same motor",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "motor_rated_current": {
+    "value": 100.0,
+    "unit": "A",
+    "note": "the same motor, 400 V",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "motor_start_ratio": {
+    "value": 7.8,
+    "unit": "",
+    "note": "k = I_start/I_n, same motor",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "cable_section": {
+    "value": 35,
+    "unit": "mm2",
+    "note": "copper, to the compressor",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "cable_length": {
+    "value": 60.0,
+    "unit": "m",
+    "note": "board to compressor",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "generator_dip_allowed": {
+    "value": 0.25,
+    "unit": "",
+    "note": "largest dip of the voltage",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/equipment.py)"
+  },
+  "bed_air_temperature_hot": {
+    "value": 43.25,
+    "unit": "C",
+    "note": "outdoor 42 + aftercooler 10 - 8.75 at the dryer: air to the beds, hot day, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_suction_needed": {
+    "value": 501,
+    "unit": "m3/h",
+    "note": "V = F (P0/(P1 - p_w)) (T1/T0)/((1 - l)(1 - d)), hot day, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_discharge_pressure": {
+    "value": 7.1,
+    "unit": "bar",
+    "note": "P2 = P_receiver + swing/2 + losses at the end of filter life",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_discharge_gauge": {
+    "value": 6.2,
+    "unit": "bar",
+    "note": "P2 - P_atm in Herat, gauge; the set pressure",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_pressure_ratio": {
+    "value": 8.01,
+    "unit": "",
+    "note": "P2/(P_atm - dP_filter), Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_package_efficiency": {
+    "value": 0.736,
+    "unit": "",
+    "note": "isentropic / electric power of the package, sheet of GA45VSD",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_power_duty": {
+    "value": 45.3,
+    "unit": "kW",
+    "note": "P1 V 3.5 (r^(2/7) - 1)/eta, electric, full product, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_power_rated": {
+    "value": 53.8,
+    "unit": "kW",
+    "note": "the same with the full plate and 7.5 bar gauge: for the supply",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_shaft_power": {
+    "value": 49.4,
+    "unit": "kW",
+    "note": "(package - fan) x motor efficiency; must be below the nameplate",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_motor_limit_herat": {
+    "value": 54.2,
+    "unit": "kW",
+    "note": "nameplate x factor of ABB for 42 C (below 1000 m)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_isentropic_temperature": {
+    "value": 298,
+    "unit": "C",
+    "note": "T1 r^(2/7), dry one-stage machine: too hot, so oil injection",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_two_stage_saving": {
+    "value": 0.148,
+    "unit": "",
+    "note": "1 - 2 (r^(1/7) - 1)/(r^(2/7) - 1), ideal gas work",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_delivery_cold": {
+    "value": 472,
+    "unit": "Nm3/h",
+    "note": "V (P1/P0)(T0/T1) at the cold design temperature: most air that the relief valves can meet",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_heat": {
+    "value": 45.3,
+    "unit": "kW",
+    "note": "all electric power leaves as heat in the cooling air",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_idle_share": {
+    "value": 0.265,
+    "unit": "",
+    "note": "power unloaded / loaded, sheet of a GA 250-5.2",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_vsd_saving": {
+    "value": 2.45,
+    "unit": "kW",
+    "note": "fixed speed - variable speed (4 % worse at full flow), mean day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_condensate_wet": {
+    "value": 6.16,
+    "unit": "kg/h",
+    "note": "intake - saturated air behind the aftercooler, wet case",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "compressor_condensate_hot": {
+    "value": 0.0,
+    "unit": "kg/h",
+    "note": "the same on the hot day: the air stays unsaturated",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_condensate_wet": {
+    "value": 1.47,
+    "unit": "kg/h",
+    "note": "water behind the cooler - water to the beds, wet case",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_condensate_hot": {
+    "value": 3.67,
+    "unit": "kg/h",
+    "note": "the same on the hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_inlet_temperature": {
+    "value": 52,
+    "unit": "C",
+    "note": "outdoor + approach of the aftercooler, hot day, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_flow": {
+    "value": 387,
+    "unit": "m3/h",
+    "note": "F/(1 - l) at 20 C and 1 bar, the state of the maker's plate",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_factor": {
+    "value": 0.349,
+    "unit": "",
+    "note": "f_in f_room f_pressure, table of a maker, hot day, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_plate_needed": {
+    "value": 1110,
+    "unit": "m3/h",
+    "note": "V_plate = V/(f_in f_room f_pressure), Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_plate_full_flow": {
+    "value": 1189,
+    "unit": "m3/h",
+    "note": "the same for the whole delivery of the compressor",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_plate_room_air": {
+    "value": 1280,
+    "unit": "m3/h",
+    "note": "the same if aftercooler and condenser take the 44 C air of the room: more than the chosen plate, so both must have outdoor air",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_power": {
+    "value": 2.1,
+    "unit": "kW",
+    "note": "1100 W per 630 m3/h of the plate, scaled from one sheet",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filter_loss_new": {
+    "value": 0.41,
+    "unit": "bar",
+    "note": "sum of the losses, compressor to receiver, clean",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filter_loss_old": {
+    "value": 0.95,
+    "unit": "bar",
+    "note": "the same when the filters must be changed",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filter_oil_before": {
+    "value": 10.17,
+    "unit": "kg/year",
+    "note": "3 mg/m3 x flow x 8760 h, behind the compressor",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filter_oil_after": {
+    "value": 0.034,
+    "unit": "kg/year",
+    "note": "0.01 mg/m3 x flow x 8760 h, class 1 of oil",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "air_receiver_volume_needed": {
+    "value": 5.23,
+    "unit": "m3",
+    "note": "V = R T dn_max/dP, range of the running surplus of the feed",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "air_receiver_swing": {
+    "value": 0.26,
+    "unit": "bar",
+    "note": "R T dn_max/V with the chosen volume",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "air_receiver_feed_peak": {
+    "value": 2.03,
+    "unit": "",
+    "note": "largest / mean flow into the beds",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "air_receiver_load_cycle": {
+    "value": 100,
+    "unit": "s",
+    "note": "4 V dP/(R T n_c), shortest load cycle of the compressor",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_feed_kv_start": {
+    "value": 5.26,
+    "unit": "m3/h",
+    "note": "C A 1e5/sonic(1), first stage of the feed path",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_feed_kv_full": {
+    "value": 7.73,
+    "unit": "m3/h",
+    "note": "the same, fully open",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_feed_kv_second": {
+    "value": 2.47,
+    "unit": "m3/h",
+    "note": "full - first stage: the second of the two parallel feed valves",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_waste_kv_simulated": {
+    "value": 18.6,
+    "unit": "m3/h",
+    "note": "the whole waste path of the simulator; the least size",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_waste_path_kv": {
+    "value": 40.4,
+    "unit": "m3/h",
+    "note": "(sum 1/Kv^2)^(-1/2) of valve, pipe and silencer",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_waste_time": {
+    "value": 11.6,
+    "unit": "s",
+    "note": "sum (dn/dP) dP/n, from the equalised pressure to 1.2 bar",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_product_kv": {
+    "value": 4.64,
+    "unit": "m3/h",
+    "note": "C A 1e5/sonic(1)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_purge_kv": {
+    "value": 0.309,
+    "unit": "m3/h",
+    "note": "the same; set by an orifice",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_equalise_kv": {
+    "value": 6.96,
+    "unit": "m3/h",
+    "note": "the same; smaller than in the base case, so the bed is not lifted",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_openings_once": {
+    "value": 366698,
+    "unit": "1/year",
+    "note": "8760 x 3600/t_cycle: each feed, waste and product valve",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_openings_twice": {
+    "value": 733395,
+    "unit": "1/year",
+    "note": "twice that: purge and equalising valve",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_openings_train": {
+    "value": 4400372,
+    "unit": "1/year",
+    "note": "12 openings a cycle, all ten valves: 8 x 1 + 2 x 2",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_service_years_once": {
+    "value": 4.09,
+    "unit": "year",
+    "note": "1.5 million/openings, first service, never stopped",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "valve_service_years_twice": {
+    "value": 2.05,
+    "unit": "year",
+    "note": "the same for purge and equalising valve",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "instrument_air_flow": {
+    "value": 0.33,
+    "unit": "Nm3/h",
+    "note": "10 strokes of 75 x 20 mm + 2 of 90 x 26 mm a cycle, 7 bar/(R T)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_air_velocity": {
+    "value": 7.6,
+    "unit": "m/s",
+    "note": "n R T/(P A), compressor to receiver, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_air_drop": {
+    "value": 0.025,
+    "unit": "bar",
+    "note": "(f L/D + 30 f n_elbow + 1.5) rho v^2/2, compressor to receiver, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_feed_velocity": {
+    "value": 16.3,
+    "unit": "m/s",
+    "note": "n R T/(P A), receiver to bed, peak flow",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_feed_drop": {
+    "value": 0.057,
+    "unit": "bar",
+    "note": "(f L/D + 30 f n_elbow + 1.5) rho v^2/2, receiver to bed, peak flow",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_equalise_velocity": {
+    "value": 23.9,
+    "unit": "m/s",
+    "note": "n R T/(P A), first moment, upper bound",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_equalise_drop": {
+    "value": 0.098,
+    "unit": "bar",
+    "note": "(f L/D + 30 f n_elbow + 1.5) rho v^2/2, first moment, upper bound",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_velocity": {
+    "value": 5.7,
+    "unit": "m/s",
+    "note": "n R T/(P A), bed to buffer, mean over the 39 s of the feed step; not the largest, see the peak",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_drop": {
+    "value": 0.011,
+    "unit": "bar",
+    "note": "(f L/D + 30 f n_elbow + 1.5) rho v^2/2, bed to buffer, mean over the 39 s of the feed step; not the largest, see the peak",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_peak_velocity": {
+    "value": 15.4,
+    "unit": "m/s",
+    "note": "n R T/(P A), bed to buffer, largest flow",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_peak_drop": {
+    "value": 0.072,
+    "unit": "bar",
+    "note": "(f L/D + 30 f n_elbow + 1.5) rho v^2/2, bed to buffer, largest flow",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_peak_flow": {
+    "value": 1.2,
+    "unit": "mol/s",
+    "note": "(peak/mean) n_P t_half/t_o, t_o = line_product_open_time",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_peak_pressure": {
+    "value": 5.6,
+    "unit": "bar",
+    "note": "bed pressure at that moment, absolute, simulated",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_open_time": {
+    "value": 18.9,
+    "unit": "s",
+    "note": "part of a half cycle in which gas passes the product valve",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_product_bore_needed": {
+    "value": 0.015,
+    "unit": "m",
+    "note": "sqrt(4 n R T/(pi P v_max)), largest flow, v_max 30 m/s",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "line_vent_velocity": {
+    "value": 39,
+    "unit": "m/s",
+    "note": "n R T/(P A) behind the silencer, first moment of the blowdown",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_pressure_needed": {
+    "value": 5.4,
+    "unit": "bar",
+    "note": "P_atm + pipeline set pressure + regulator drop, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_volume_needed": {
+    "value": 1.78,
+    "unit": "m3",
+    "note": "gas of the 15-minute event between start and needed pressure",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_gas": {
+    "value": 9.57,
+    "unit": "Nm3",
+    "note": "V (P_start - P_need)/P0 x T0/T, worst moment, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_event_pressure": {
+    "value": 6.59,
+    "unit": "bar",
+    "note": "start pressure - event gas x P0 T/(V T0)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_time_peak": {
+    "value": 17.1,
+    "unit": "min",
+    "note": "gas/design peak, no train running",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_time_average": {
+    "value": 23.0,
+    "unit": "min",
+    "note": "gas/design-day mean, no train running",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_shell_length": {
+    "value": 2.69,
+    "unit": "m",
+    "note": "(V - pi D^3/12)/(pi D^2/4), one vessel, 2:1 heads, D 1.2 m",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_restart_gas": {
+    "value": 8.38,
+    "unit": "Nm3",
+    "note": "Q_peak t_re: design peak x 15 min, no train running",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_volume_restart": {
+    "value": 6.13,
+    "unit": "m3",
+    "note": "restart gas x P0 T/((P_start - P_need) T0), gas kept warm",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_time_cooling": {
+    "value": 15.7,
+    "unit": "min",
+    "note": "covered at the design peak if the gas cools, h A = 5 W/(m2 K) x inside surface: sizes the tank",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_time_adiabatic": {
+    "value": 12.7,
+    "unit": "min",
+    "note": "P1 V/(R T) (1 - (P2/P1)^(1/1.4))/n: no heat at all, a bound",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_refill_time": {
+    "value": 37,
+    "unit": "min",
+    "note": "15 min of design-day mean/(capacity - mean), one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "reserve_calls": {
+    "value": 2.9,
+    "unit": "1/year",
+    "note": "stops of the plant + grid cuts x share of hours in which the tank is too small; design day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "grid_cut_count": {
+    "value": 100,
+    "unit": "1/year",
+    "note": "u_grid x 8760 h/mean cut of 4.38 h",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "first_tank_gas": {
+    "value": 4.1,
+    "unit": "Nm3",
+    "note": "before revision 2: usable gas of the 3 m3 tank",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "first_tank_time_peak": {
+    "value": 7.3,
+    "unit": "min",
+    "note": "before revision 2: gas/design peak",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "first_reserve_calls": {
+    "value": 102.9,
+    "unit": "1/year",
+    "note": "before revision 2: every grid cut called the cylinders",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "oxygen_tank_starts": {
+    "value": 1.46,
+    "unit": "1/h",
+    "note": "R T n/(4 V dP), most loadings per hour, at half demand",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "delivery_booster_ratio": {
+    "value": 1.66,
+    "unit": "",
+    "note": "stop pressure of the tank/lowest buffer pressure, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "delivery_booster_power": {
+    "value": 1.03,
+    "unit": "kW",
+    "note": "n R T 3.5 (r^(2/7) - 1)/eta, shaft, one stage",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "delivery_booster_temperature": {
+    "value": 103,
+    "unit": "C",
+    "note": "T (1 + (r^(2/7) - 1)/eta_s), outlet, not cooled",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "delivery_booster_energy": {
+    "value": 0.03,
+    "unit": "kWh/Nm3",
+    "note": "shaft work per Nm3 at the largest ratio",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filling_booster_stages_needed": {
+    "value": 4,
+    "unit": "",
+    "note": "ln(P2/P1)/ln(r_max), r_max for the temperature limit",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filling_booster_stage_ratio": {
+    "value": 2.15,
+    "unit": "",
+    "note": "(P2/P1)^(1/N)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filling_booster_temperature": {
+    "value": 136,
+    "unit": "C",
+    "note": "T (1 + (r^(2/7) - 1)/eta_s), hottest stage outlet",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filling_booster_energy": {
+    "value": 0.133,
+    "unit": "kWh/Nm3",
+    "note": "shaft work, mean over the filling from 10 to 150 bar",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "filling_booster_power": {
+    "value": 2.76,
+    "unit": "kW",
+    "note": "shaft power at the end of the filling",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_connected": {
+    "value": 125.1,
+    "unit": "kW",
+    "note": "sum of all inputs: two trains and the one filling booster",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_active": {
+    "value": 64.1,
+    "unit": "kW",
+    "note": "sum P, one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_reactive": {
+    "value": 43.3,
+    "unit": "kvar",
+    "note": "sum P tan(phi)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_apparent": {
+    "value": 77.3,
+    "unit": "kVA",
+    "note": "sqrt(P^2 + Q^2)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_current": {
+    "value": 112,
+    "unit": "A",
+    "note": "S/(sqrt(3) x 400 V)",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_generator_active": {
+    "value": 60.9,
+    "unit": "kW",
+    "note": "one train without the filling booster",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "load_generator_apparent": {
+    "value": 73.5,
+    "unit": "kVA",
+    "note": "the same, S",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "motor_start_current_direct": {
+    "value": 780,
+    "unit": "A",
+    "note": "k I_n",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "motor_start_current_star": {
+    "value": 260,
+    "unit": "A",
+    "note": "k I_n/3",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "motor_start_power_direct": {
+    "value": 540,
+    "unit": "kVA",
+    "note": "sqrt(3) U k I_n",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "motor_start_power_star": {
+    "value": 180,
+    "unit": "kVA",
+    "note": "one third of it: star-delta start",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cable_drop_running": {
+    "value": 0.0147,
+    "unit": "",
+    "note": "sqrt(3) I L (r cos + x sin)/U at the rated current",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cable_drop_start": {
+    "value": 0.0179,
+    "unit": "",
+    "note": "the same at the star-delta starting current, cos 0.3",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_limit_alternator": {
+    "value": 74,
+    "unit": "kVA",
+    "note": "S/f_alternator, Herat, one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_limit_engine": {
+    "value": 91,
+    "unit": "kVA",
+    "note": "P/(0.8 f_engine), Herat, one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_limit_start": {
+    "value": 108,
+    "unit": "kVA",
+    "note": "X S_start (1 - d)/d, star-delta",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_size": {
+    "value": 125,
+    "unit": "kVA",
+    "note": "next size sold above the largest limit; one train, Herat",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_size_two_trains": {
+    "value": 200,
+    "unit": "kVA",
+    "note": "the same if both trains must run on it: needed in an outbreak with a grid cut, open decision of the hospital",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_limit_engine_two_trains": {
+    "value": 182,
+    "unit": "kVA",
+    "note": "P/(0.8 f_engine), Herat, both trains",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_dip": {
+    "value": 0.224,
+    "unit": "",
+    "note": "X/(X + S_set/S_start), X 0.20",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "first_generator_dip": {
+    "value": 0.265,
+    "unit": "",
+    "note": "the same with the 100 kVA set of the first design: too much",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_load_share": {
+    "value": 0.729,
+    "unit": "",
+    "note": "P/(0.8 S f_engine), Herat, one train, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_step_start": {
+    "value": 0.39,
+    "unit": "",
+    "note": "S_start cos_0 (1 - d)^2/(0.8 S f_engine), cos_0 = 0.3, star",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_step_load": {
+    "value": 0.473,
+    "unit": "",
+    "note": "(1 - x0) P_screw/(0.8 S f_engine): idling -> load; the maker must confirm this step",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_engine_factor_herat": {
+    "value": 0.836,
+    "unit": "",
+    "note": "1 - 0.015 h/100 - 0.005 (t - 25)/5, engine without turbocharger",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_fuel_flow": {
+    "value": 15.5,
+    "unit": "L/h",
+    "note": "fuel per kWh x P/(eta rho), one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "room_heat": {
+    "value": 64.1,
+    "unit": "kW",
+    "note": "all electric input, one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "room_duct_flow": {
+    "value": 2.88,
+    "unit": "m3/s",
+    "note": "0.9 Q/(rho cp 20 K), exhaust duct of the package, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "room_air_flow": {
+    "value": 1.07,
+    "unit": "m3/s",
+    "note": "0.1 Q/(rho cp 6 K), room air, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "room_air_for_waste_leak": {
+    "value": 1423,
+    "unit": "Nm3/h",
+    "note": "W (0.195 - y_W)/(y_air - 0.195), all waste gas in the room",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "room_air_for_product_leak": {
+    "value": 956,
+    "unit": "Nm3/h",
+    "note": "P (y_P - 0.235)/(0.235 - y_air), all product in the room",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "energy_specific_full": {
+    "value": 1.401,
+    "unit": "kWh/Nm3",
+    "note": "(P_plate (x0 + (1 - x0) x) + rest)/product, x = V/V_plate: the larger compressor idles; full load, mean temperature",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "energy_specific_design_day": {
+    "value": 1.613,
+    "unit": "kWh/Nm3",
+    "note": "the same at the design-day mean, compressor idles in between",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "energy_specific_first_year": {
+    "value": 1.842,
+    "unit": "kWh/Nm3",
+    "note": "the same at the mean demand of the first year",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "energy_compressor_specific": {
+    "value": 1.199,
+    "unit": "kWh/Nm3",
+    "note": "P_plate (x0 + (1 - x0) x)/C, compressor package alone, idling included, full load",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "energy_year_first": {
+    "value": 308,
+    "unit": "MWh/year",
+    "note": "mean power x 8760 h, first year, one train; no cylinder filling",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "energy_year_design": {
+    "value": 353,
+    "unit": "MWh/year",
+    "note": "the same at the design-day mean: upper value, tenth year",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_recovery_factor": {
+    "value": 1.0089,
+    "unit": "",
+    "note": "recovery Kabul/Herat, simulator, same gauge pressure",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_air_factor": {
+    "value": 0.9255,
+    "unit": "",
+    "note": "dry air in the same suction volume, Kabul/Herat, hot days",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_train_product": {
+    "value": 33.2,
+    "unit": "Nm3/h",
+    "note": "capacity x plate/plate needed there, hot day, worst tolerance",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_train_product_mean": {
+    "value": 36.3,
+    "unit": "Nm3/h",
+    "note": "the same at the mean temperature; at most what the beds give",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_beds_product": {
+    "value": 36.3,
+    "unit": "Nm3/h",
+    "note": "what the beds could give with enough air, simulator",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_suction_needed": {
+    "value": 537,
+    "unit": "m3/h",
+    "note": "suction volume for the full capacity in Kabul, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_power_factor": {
+    "value": 0.956,
+    "unit": "",
+    "note": "power Kabul/Herat, same plate and same gauge pressure",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_compressor_power_rated": {
+    "value": 54.1,
+    "unit": "kW",
+    "note": "package with the larger suction at 7.5 bar gauge",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_compressor_shaft_power": {
+    "value": 49.7,
+    "unit": "kW",
+    "note": "(package - fan) x motor efficiency, larger machine",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_motor_limit": {
+    "value": 53.3,
+    "unit": "kW",
+    "note": "nameplate x ABB factors for 1790 m and 35 C",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_dryer_plate_needed": {
+    "value": 717,
+    "unit": "m3/h",
+    "note": "V/(f_in f_room f_pressure) in Kabul: the dryer is large enough",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_limit_engine": {
+    "value": 101,
+    "unit": "kVA",
+    "note": "P/(0.8 f_engine), Kabul, one train",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_size": {
+    "value": 125,
+    "unit": "kVA",
+    "note": "next size sold, one train, Kabul",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_size_two_trains": {
+    "value": 250,
+    "unit": "kVA",
+    "note": "the same for both trains",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_limit_engine_larger": {
+    "value": 106,
+    "unit": "kVA",
+    "note": "the same with the larger compressor that Kabul needs",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_dip": {
+    "value": 0.224,
+    "unit": "",
+    "note": "X/(X + S_set/S_start), one train, Kabul",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_load_share": {
+    "value": 0.81,
+    "unit": "",
+    "note": "P/(0.8 S f_engine), Kabul, one train, hot day",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_generator_step_load": {
+    "value": 0.523,
+    "unit": "",
+    "note": "(1 - x0) P_screw/(0.8 S f_engine), Kabul",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_engine_factor": {
+    "value": 0.722,
+    "unit": "",
+    "note": "1 - 0.015 h/100 - 0.005 (t - 25)/5",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "kabul_room_duct_flow": {
+    "value": 2.99,
+    "unit": "m3/s",
+    "note": "0.9 Q/(rho cp 20 K) in the thinner air of Kabul",
+    "tag": "computed",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "generator_reactance": {
+    "value": 0.2,
+    "unit": "",
+    "note": "X, per unit of the set; four points of the printed dip curve of a 150 kVA set give it",
+    "tag": "document",
+    "retrieved": "2026-12-25",
+    "source": "data sheet of a 150 kVA set, p. 3, as read for chapter 29 (kohlerb165)"
+  },
+  "line_product_velocity_limit": {
+    "value": 30.0,
+    "unit": "m/s",
+    "note": "v_max of oxygen where it hits a wall, 3 to 15 bar absolute",
+    "tag": "document",
+    "retrieved": "2026-12-25",
+    "source": "AIGA 021 (aiga021), as read for chapter 25"
+  },
+  "load_list": {
+    "value": [
+      [
+        "compressor package",
+        53.85,
+        0.83,
+        1,
+        1
+      ],
+      [
+        "refrigerated dryer",
+        2.1,
+        0.75,
+        1,
+        1
+      ],
+      [
+        "delivery booster",
+        1.21,
+        0.8,
+        1,
+        1
+      ],
+      [
+        "filling booster",
+        3.18,
+        0.82,
+        1,
+        0
+      ],
+      [
+        "room fan",
+        1.79,
+        0.78,
+        1,
+        1
+      ],
+      [
+        "control and valves",
+        0.5,
+        0.95,
+        1,
+        1
+      ],
+      [
+        "lights and sockets",
+        1.5,
+        0.95,
+        1,
+        1
+      ]
+    ],
+    "unit": "kW",
+    "note": "rows: name, electric input (kW), cos phi, runs normally, runs on the generator; one train, hot day, Herat",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/equipment.py; illustrative, with assumed inputs"
+  },
+  "pipeline_set_pressure": {
+    "value": 4.2,
+    "unit": "bar",
+    "note": "P_set1, plant regulator, gauge",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_set_pressure": {
+    "value": 3.98,
+    "unit": "bar",
+    "note": "P_set2, manifold, gauge",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_droop": {
+    "value": 0.1,
+    "unit": "bar",
+    "note": "d_r, regulator at design flow",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_valve_loss": {
+    "value": 0.05,
+    "unit": "bar",
+    "note": "d_v, non-return valve",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_gap": {
+    "value": 0.1,
+    "unit": "bar",
+    "note": "d_g, distance between two sources",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_regulator_drop": {
+    "value": 0.3,
+    "unit": "bar",
+    "note": "dP_reg, least drop over the plant regulator",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_connected_time": {
+    "value": 4.0,
+    "unit": "h",
+    "note": "t_c, least time of the connected cylinders in the outbreak",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_store_temperature": {
+    "value": 20.0,
+    "unit": "C",
+    "note": "heated cylinder room",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_drop_length": {
+    "value": 1035,
+    "unit": "m",
+    "note": "207 patient places x 5 m of 15 mm tube, one outlet each",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_drop_count": {
+    "value": 207,
+    "unit": "",
+    "note": "beds + operating rooms + recovery places",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m1_length": {
+    "value": 120,
+    "unit": "m",
+    "note": "length of main M1",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m2_length": {
+    "value": 45,
+    "unit": "m",
+    "note": "length of main M2",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m3_length": {
+    "value": 45,
+    "unit": "m",
+    "note": "length of main M3",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m4_length": {
+    "value": 60,
+    "unit": "m",
+    "note": "length of main M4",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m5_length": {
+    "value": 110,
+    "unit": "m",
+    "note": "length of main M5",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m1_size": {
+    "value": 42,
+    "unit": "mm",
+    "note": "outside diameter of main M1",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m2_size": {
+    "value": 35,
+    "unit": "mm",
+    "note": "outside diameter of main M2",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m3_size": {
+    "value": 35,
+    "unit": "mm",
+    "note": "outside diameter of main M3",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m4_size": {
+    "value": 35,
+    "unit": "mm",
+    "note": "outside diameter of main M4",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_m5_size": {
+    "value": 35,
+    "unit": "mm",
+    "note": "outside diameter of main M5",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_emergency_length": {
+    "value": 30,
+    "unit": "m",
+    "note": "length of the branch from node 1",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_theatres_length": {
+    "value": 30,
+    "unit": "m",
+    "note": "length of the branch from node 1",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_family_length": {
+    "value": 40,
+    "unit": "m",
+    "note": "length of the branch from node 2",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_wards_length": {
+    "value": 40,
+    "unit": "m",
+    "note": "length of the branch from node 3",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_high_dependency_length": {
+    "value": 25,
+    "unit": "m",
+    "note": "length of the branch from node 4",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_intensive_care_length": {
+    "value": 25,
+    "unit": "m",
+    "note": "length of the branch from node 4",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/hospital.py)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_outlet_pressure_min": {
+    "value": 3.7,
+    "unit": "bar",
+    "note": "P_min, least pressure at the bed, gauge",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, par. 4.55, as read for chapters 26 and 30 (nhs2026htm0201a)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_loss_allowed": {
+    "value": 0.2,
+    "unit": "bar",
+    "note": "0.05 x 4 bar, source to outlet",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, par. 4.7, as read for chapters 26 and 30 (nhs2026htm0201a)",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_bank_size": {
+    "value": 10,
+    "unit": "",
+    "note": "largest bank of an automatic manifold",
+    "tag": "document",
+    "source": "HTM 02-01 Part A 2026, par. 5.30, as read for chapters 26 and 30 (nhs2026htm0201a)",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_flow_first": {
+    "value": 977,
+    "unit": "L/min",
+    "note": "flow of the main M1, first year; 20 C, 101.325 kPa",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_flow_design": {
+    "value": 1191,
+    "unit": "L/min",
+    "note": "flow of the main M1, after 10 years; 20 C, 101.325 kPa",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_flow_outbreak": {
+    "value": 1442,
+    "unit": "L/min",
+    "note": "flow of the main M1, outbreak, 30 severe patients more; 20 C, 101.325 kPa",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_flow_design_nm3h": {
+    "value": 66.6,
+    "unit": "Nm3/h",
+    "note": "the design flow of M1 in the reference state",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_supply_flow": {
+    "value": 1488,
+    "unit": "L/min",
+    "note": "1.25 x flow after 10 years: line from the sources to M1",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_supply_bore_needed": {
+    "value": 34.9,
+    "unit": "mm",
+    "note": "D from Darcy at the allowed loss per metre; M1 is 39.6 mm",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_loss_gradient": {
+    "value": 67.8,
+    "unit": "Pa/m",
+    "note": "g = 0.05 x 4 bar / 295 m, loss allowed per metre of path",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_loss_normal": {
+    "value": 0.038,
+    "unit": "bar",
+    "note": "worst outlet, first year, ring closed; P1^2 - P2^2 = 1.3 f L G^2 R T/(D M)",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_loss_first": {
+    "value": 0.072,
+    "unit": "bar",
+    "note": "the same with the worst section of the ring shut",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_loss_design": {
+    "value": 0.102,
+    "unit": "bar",
+    "note": "the same after 10 years, worst section shut",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_loss_outbreak": {
+    "value": 0.153,
+    "unit": "bar",
+    "note": "the same in the outbreak, worst section shut",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_outlet_pressure_plant": {
+    "value": 3.95,
+    "unit": "bar",
+    "note": "P_set1 - d_r - d_v - dP, gauge, farthest outlet, after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_outlet_pressure_backup": {
+    "value": 3.73,
+    "unit": "bar",
+    "note": "P_set2 - d_r - d_v - dP, gauge, the same on the manifold",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_outlet_pressure_outbreak": {
+    "value": 3.68,
+    "unit": "bar",
+    "note": "the same on the manifold in the outbreak, gauge",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_set_min": {
+    "value": 3.952,
+    "unit": "bar",
+    "note": "P_min + dP + d_v + d_r, gauge, flows after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_set_max": {
+    "value": 4.0,
+    "unit": "bar",
+    "note": "P_set1 - d_r - d_g, gauge",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "changeover_time": {
+    "value": 4.9,
+    "unit": "s",
+    "note": "V (P_set1 - P_set2)/(P_b Q), gas of the pipes only",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_hold_time": {
+    "value": 11.1,
+    "unit": "s",
+    "note": "V (P_set1 - P_min)/(P_b Q), no source at all, design flow",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_volume": {
+    "value": 447,
+    "unit": "L",
+    "note": "sum pi D^2 L/4, mains and branches, without the 15 mm drops",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_tank_pressure_needed": {
+    "value": 5.4,
+    "unit": "bar",
+    "note": "P_atm + P_set1 + dP_reg, absolute, Herat; full set pressure",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_tank_pressure_margin": {
+    "value": -0.58,
+    "unit": "bar",
+    "note": "product_pressure_min_herat - needed, before the delivery booster; negative = the booster is needed",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_set_fallback": {
+    "value": 3.62,
+    "unit": "bar",
+    "note": "product_pressure_min_herat - P_atm - dP_reg, gauge: set pressure that this pressure can hold if the booster stands still",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_outlet_pressure_fallback": {
+    "value": 3.37,
+    "unit": "bar",
+    "note": "farthest outlet with that set pressure, gauge; WHO minimum 3.0",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_cylinder_gas": {
+    "value": 6.712,
+    "unit": "Nm3",
+    "note": "V_c (rho_150 - rho_14) v_n, real gas, 20 C; one 50 L cylinder",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_cylinder_gas_cold": {
+    "value": 6.618,
+    "unit": "Nm3",
+    "note": "the same cylinder emptied at -15 C",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_cylinder_count": {
+    "value": 108,
+    "unit": "",
+    "note": "ceil(backup volume / gas of one cylinder)",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_gas_total": {
+    "value": 724.9,
+    "unit": "Nm3",
+    "note": "count x gas of one",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_bank_count": {
+    "value": 4,
+    "unit": "",
+    "note": "even number >= Q_outbreak t_c / (10 V_u); two banks each manifold",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_cylinders_connected": {
+    "value": 40,
+    "unit": "",
+    "note": "banks x 10",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_cylinders_stored": {
+    "value": 68,
+    "unit": "",
+    "note": "count - connected; full, in the store",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_bank_gas": {
+    "value": 67.1,
+    "unit": "Nm3",
+    "note": "10 x gas of one",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_bank_time_day": {
+    "value": 2.69,
+    "unit": "h",
+    "note": "one bank / design-day mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_bank_time_outbreak": {
+    "value": 1.15,
+    "unit": "h",
+    "note": "one bank / outbreak mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_connected_time_day": {
+    "value": 10.7,
+    "unit": "h",
+    "note": "connected gas / design-day mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_connected_time_outbreak": {
+    "value": 4.6,
+    "unit": "h",
+    "note": "connected gas / outbreak mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_total_time_day": {
+    "value": 29.0,
+    "unit": "h",
+    "note": "all cylinders / design-day mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_total_time_outbreak": {
+    "value": 12.4,
+    "unit": "h",
+    "note": "all cylinders / outbreak mean, no train runs",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_total_time_outbreak_one_train": {
+    "value": 30.9,
+    "unit": "h",
+    "note": "all cylinders / (outbreak mean - one train)",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "manifold_refill_time": {
+    "value": 72,
+    "unit": "h",
+    "note": "all cylinders / min(train capacity - design mean, booster flow)",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_emergency_size": {
+    "value": 22,
+    "unit": "mm",
+    "note": "outside diameter: first tube with D >= D needed, >= 22",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_emergency_flow": {
+    "value": 83,
+    "unit": "L/min",
+    "note": "design flow of the branch after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_theatres_size": {
+    "value": 22,
+    "unit": "mm",
+    "note": "outside diameter: first tube with D >= D needed, >= 22",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_theatres_flow": {
+    "value": 115,
+    "unit": "L/min",
+    "note": "design flow of the branch after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_family_size": {
+    "value": 22,
+    "unit": "mm",
+    "note": "outside diameter: first tube with D >= D needed, >= 22",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_family_flow": {
+    "value": 43,
+    "unit": "L/min",
+    "note": "design flow of the branch after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_wards_size": {
+    "value": 28,
+    "unit": "mm",
+    "note": "outside diameter: first tube with D >= D needed, >= 22",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_wards_flow": {
+    "value": 140,
+    "unit": "L/min",
+    "note": "design flow of the branch after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_high_dependency_size": {
+    "value": 22,
+    "unit": "mm",
+    "note": "outside diameter: first tube with D >= D needed, >= 22",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_high_dependency_flow": {
+    "value": 122,
+    "unit": "L/min",
+    "note": "design flow of the branch after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_intensive_care_size": {
+    "value": 35,
+    "unit": "mm",
+    "note": "outside diameter: first tube with D >= D needed, >= 22",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "pipeline_intensive_care_flow": {
+    "value": 731,
+    "unit": "L/min",
+    "note": "design flow of the branch after 10 years",
+    "tag": "computed",
+    "source": "companion/design/hospital.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_design_pressure": {
+    "value": 10.0,
+    "unit": "bar",
+    "note": "P_d, gauge",
+    "tag": "assumed",
+    "source": "chosen for teaching (Ch 31)",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_corrosion_allowance": {
+    "value": 1.0,
+    "unit": "mm",
+    "note": "c_a, inside",
+    "tag": "assumed",
+    "source": "chosen for teaching (Ch 31)",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_joint_efficiency": {
+    "value": 0.85,
+    "unit": "",
+    "note": "E, spot radiography",
+    "tag": "document",
+    "source": "Directive 2014/68/EU, Annex I, 7.2 (ped2014)",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_allowable_stress": {
+    "value": 138,
+    "unit": "MPa",
+    "note": "S of SA-516 grade 70; ASME table not opened",
+    "tag": "assumed",
+    "source": "ASME BPVC II-D recalled, not opened; below the limit of 173 MPa of Directive 2014/68/EU, 7.1.2",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_yield": {
+    "value": 260,
+    "unit": "MPa",
+    "note": "SA-516 grade 70, least value",
+    "tag": "document",
+    "source": "SSAB product page A516 Grade 70: 38 ksi (ssab516)",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_tensile": {
+    "value": 485,
+    "unit": "MPa",
+    "note": "SA-516 grade 70, least value",
+    "tag": "document",
+    "source": "SSAB product page A516 Grade 70: 70 ksi (ssab516)",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_pipe_allowable_stress": {
+    "value": 118,
+    "unit": "MPa",
+    "note": "SA-106 grade B; ASME table not opened",
+    "tag": "assumed",
+    "source": "ASME BPVC II-D recalled, not opened",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_port_outer_diameter": {
+    "value": 168.3,
+    "unit": "mm",
+    "note": "N3, DN 150, side port for emptying and inspection",
+    "tag": "assumed",
+    "source": "standard pipe size, recalled",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_port_wall": {
+    "value": 10.97,
+    "unit": "mm",
+    "note": "N3, schedule 80",
+    "tag": "assumed",
+    "source": "standard pipe size, recalled",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_wall": {
+    "value": 8.0,
+    "unit": "mm",
+    "note": "shell and heads, set by fatigue; heads: least after forming",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_insert_wall": {
+    "value": 12.0,
+    "unit": "mm",
+    "note": "plate around the side port",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_insert_size": {
+    "value": 360.0,
+    "unit": "mm",
+    "note": "side of the square insert",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_head_plate": {
+    "value": 10.0,
+    "unit": "mm",
+    "note": "plate before forming a head",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_head_edge": {
+    "value": 40.0,
+    "unit": "mm",
+    "note": "straight edge of a head; part of the shell length",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_temperature_max": {
+    "value": 90.0,
+    "unit": "C",
+    "note": "design metal temperature; above the hottest bed on the hot day, see hot_bed()",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_temperature_min": {
+    "value": -30.0,
+    "unit": "C",
+    "note": "lowest metal temperature, below the records of Herat and Kabul; impact test 27 J there",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_nozzle_outer_diameter": {
+    "value": 114.3,
+    "unit": "mm",
+    "note": "N1 feed, N2 product: DN 100, crown of the heads",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_nozzle_wall": {
+    "value": 8.56,
+    "unit": "mm",
+    "note": "schedule 80, recalled size",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_port_height": {
+    "value": 300.0,
+    "unit": "mm",
+    "note": "axis of N3 above the lower tangent line",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_nozzle_count": {
+    "value": 3,
+    "unit": "",
+    "note": "N1, N2, N3; gauge, relief and drain sit on the pipes, since each nozzle adds a weld under cycles",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_skirt_wall": {
+    "value": 6.0,
+    "unit": "mm",
+    "note": "skirt, outside diameter = shell",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_base_height": {
+    "value": 750.0,
+    "unit": "mm",
+    "note": "lower tangent line above the underside of the base ring",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_anchor_bolts": {
+    "value": 8,
+    "unit": "",
+    "note": "M16 on a circle of 700 mm",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_strainer_length": {
+    "value": 130.0,
+    "unit": "mm",
+    "note": "N1, part inside the head",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_strainer_length_top": {
+    "value": 80.0,
+    "unit": "mm",
+    "note": "N2, part inside the head; end plate closed, balls up to its end",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_ball_low": {
+    "value": 13.0,
+    "unit": "mm",
+    "note": "inert balls of the lower head",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_ball_top": {
+    "value": 6.0,
+    "unit": "mm",
+    "note": "inert balls above the zeolite",
+    "tag": "assumed",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching (companion/design/vessel.py)"
+  },
+  "vessel_material": {
+    "value": "SA-516 grade 70",
+    "unit": "",
+    "tag": "assumed",
+    "note": "plate of shell and heads, normalised; pipe SA-106 grade B, flanges SA-105",
+    "retrieved": "2026-12-25",
+    "source": "chosen for teaching; strengths from ssab516"
+  },
+  "vessel_wall_needed": {
+    "value": 2.579,
+    "unit": "mm",
+    "note": "P R/(S E - 0.6 P), corroded R, without allowance",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_head_needed": {
+    "value": 2.568,
+    "unit": "mm",
+    "note": "P D/(2 S E - 0.2 P), corroded D, without allowance",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_mawp_shell": {
+    "value": 26.9,
+    "unit": "bar",
+    "note": "S E t/(R + 0.6 t), corroded, gauge; the plate still says 10",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_mawp_head": {
+    "value": 27.2,
+    "unit": "bar",
+    "note": "2 S E t/(D + 0.2 t), corroded, gauge",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_test_pressure": {
+    "value": 14.3,
+    "unit": "bar",
+    "note": "max(1.43 P, 1.25 P), gauge, water; ped2014 7.4",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_test_stress": {
+    "value": 55.1,
+    "unit": "MPa",
+    "note": "(P_T + water column)(D + t)/(2 t), new wall",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_test_of_yield": {
+    "value": 0.212,
+    "unit": "",
+    "note": "test stress / yield strength",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_crown_area_ratio": {
+    "value": 3.08,
+    "unit": "",
+    "note": "metal present / metal needed at N1, N2; must be >= 1",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_port_area_ratio": {
+    "value": 5.07,
+    "unit": "",
+    "note": "metal present / metal needed at N3; must be >= 1",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_pressure_range": {
+    "value": 4.886,
+    "unit": "bar",
+    "note": "highest - lowest bed pressure in one cycle",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_cycles_design": {
+    "value": 3666977,
+    "unit": "",
+    "note": "cycles per year x 10 years, one per cycle time",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_hoop_range": {
+    "value": 21.25,
+    "unit": "MPa",
+    "note": "dP (D + 2 c_a + t_c)/(2 t_c)",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_crown": {
+    "value": 28.0,
+    "unit": "year",
+    "note": "1/Miner sum, K = 2, class 90/1.35: the weld that decides",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_crown_herat": {
+    "value": 22.7,
+    "unit": "year",
+    "note": "the same with vessel_pressure_range_herat; write: about 22 years (a life is rounded down)",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_pressure_range_herat": {
+    "value": 5.1,
+    "unit": "bar",
+    "note": "P_F - P_atm: upper bound in Herat, 6.0 - 0.90",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_port": {
+    "value": 85,
+    "unit": "year",
+    "note": "the same, K = 2.5, 12 mm plate",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_insert": {
+    "value": 46,
+    "unit": "year",
+    "note": "the same, K = hole x offset of the middle lines",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_seams": {
+    "value": 47,
+    "unit": "year",
+    "note": "the same, worst of L1 and C1, both welded from two sides",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_closing": {
+    "value": 74,
+    "unit": "year",
+    "note": "the same, closing girth seam C2: K 1.30, class 71 (assumed), root fully fused from outside",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_life_skirt": {
+    "value": 182,
+    "unit": "year",
+    "note": "the same, class 71 (assumed)",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_bed_load": {
+    "value": 32.1,
+    "unit": "kPa",
+    "note": "g sum(m)/A + dp of 20 kPa, at the lower tangent line",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_bed_load_force": {
+    "value": 9.09,
+    "unit": "kN",
+    "note": "bed load x A; carried by the balls and the lower head",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_bed_drop_down": {
+    "value": 13.2,
+    "unit": "kPa",
+    "note": "largest loss with downward flow; below 20 kPa",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_strainer_open_ratio": {
+    "value": 2.05,
+    "unit": "",
+    "note": "open area of the clean strainer of N1 / bore of its tube",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_strainer_open_ratio_top": {
+    "value": 1.07,
+    "unit": "",
+    "note": "the same for N2: phi 4 d l/(d - 2 t)^2, side only; must be >= 1",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_nozzle_velocity_blowdown": {
+    "value": 33.9,
+    "unit": "m/s",
+    "note": "n R T/(P a_n), chosen waste path fully open at once, N1",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_nozzle_velocity_equalise": {
+    "value": 33.2,
+    "unit": "m/s",
+    "note": "u_down A/a_n, first moment, N2 of the empty bed",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_shell_blank": {
+    "value": 1910.1,
+    "unit": "mm",
+    "note": "pi (D + t)",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_head_blank": {
+    "value": 782,
+    "unit": "mm",
+    "note": "sqrt(4 A_head/pi + 4 d_m s_f), first estimate",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_ball_mass": {
+    "value": 138.5,
+    "unit": "kg",
+    "note": "bulk density x (2 heads + top layer), both heads full; used for loads, upper bound",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_ball_mass_poured": {
+    "value": 124.7,
+    "unit": "kg",
+    "note": "that - bulk density x vessel_top_free_volume: what goes in",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_top_free_volume": {
+    "value": 9.9,
+    "unit": "L",
+    "note": "pi a^2 b (2/3 - x + x^3/3), x = (b - l)/b: head above the end of the strainer of N2, no balls",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_zeolite_space": {
+    "value": 1350,
+    "unit": "mm",
+    "note": "height above the alumina up to the tangent line; the zeolite needs 1200, the balls give the reserve",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_mass_steel": {
+    "value": 372,
+    "unit": "kg",
+    "note": "sum of rho x area x thickness, skirt included",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_mass_operating": {
+    "value": 761,
+    "unit": "kg",
+    "note": "steel + filling with both heads full: upper bound",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_mass_test": {
+    "value": 852,
+    "unit": "kg",
+    "note": "steel + water, no filling",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_centre_height": {
+    "value": 1340,
+    "unit": "mm",
+    "note": "sum(m z)/sum(m) above the underside of the base, full",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_overturning_moment": {
+    "value": 4.0,
+    "unit": "kN m",
+    "note": "a_e W h_c, a_e = 0.4 g",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_skirt_stress": {
+    "value": 3.91,
+    "unit": "MPa",
+    "note": "W/(pi d t) + 4 M/(pi d^2 t), pipe opening included",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_anchor_pull": {
+    "value": 1.92,
+    "unit": "kN",
+    "note": "4 M/(n d_b) - W/n, one bolt, a_e = 0.4 g",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_anchor_pull_herat": {
+    "value": 3.5,
+    "unit": "kN",
+    "note": "the same with 0.62 g, spectral value of Herat",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_weld_metal": {
+    "value": 4.46,
+    "unit": "kg",
+    "note": "sum of groove section x length, without caps",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "vessel_weld_length_pressure": {
+    "value": 8.98,
+    "unit": "m",
+    "note": "all welds that hold the pressure",
+    "tag": "computed",
+    "source": "companion/design/vessel.py; illustrative, with assumed inputs",
+    "retrieved": "2026-12-25"
+  },
+  "cost_study_years": {
+    "value": 10,
+    "unit": "year",
+    "note": "N, study period",
+    "tag": "assumed",
+    "source": "PATH 2021 (path2021psa): 10 years is the least life; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_discount_rate": {
+    "value": 0.08,
+    "unit": "1/year",
+    "note": "r, real rate",
+    "tag": "assumed",
+    "source": "chosen for teaching; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_plant_price_per_capacity": {
+    "value": 6000.0,
+    "unit": "USD/(Nm3/h)",
+    "note": "k, installed, with room and generator",
+    "tag": "assumed",
+    "source": "PATH 2021 gives 3300 and 6600 (path2021psa, path2021business); value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_maintenance_share": {
+    "value": 0.06,
+    "unit": "1/year",
+    "note": "m, contract as a part of the price; we take filters and valve kits as included",
+    "tag": "assumed",
+    "source": "5 to 7 % in Manhas et al. 2024 (manhas2024); value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_zeolite_price": {
+    "value": 15.0,
+    "unit": "USD/kg",
+    "note": "p_z, lithium zeolite, delivered",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/cost.py); no public price could be opened, 5 to 30 is tested",
+    "retrieved": "2026-12-25"
+  },
+  "cost_zeolite_life": {
+    "value": 5,
+    "unit": "year",
+    "note": "years between two new fillings",
+    "tag": "assumed",
+    "source": "chosen for teaching (companion/design/cost.py); no public value read",
+    "retrieved": "2026-12-25"
+  },
+  "cost_electricity_grid": {
+    "value": 0.1805,
+    "unit": "USD/kWh",
+    "note": "price of the grid",
+    "tag": "assumed",
+    "source": "12 AFN/kWh, a trader in a press report, Herat, January 2024 (pajhwok2024), rate of exchange from gpp2026; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_electricity_diesel": {
+    "value": 0.3126,
+    "unit": "USD/kWh",
+    "note": "fuel only, generator at 3/4 load",
+    "tag": "assumed",
+    "source": "gpp2026 and generatorsource; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_cylinder_price": {
+    "value": 10.0,
+    "unit": "USD",
+    "note": "one full 50 L cylinder, delivered",
+    "tag": "assumed",
+    "source": "PATH 2021: below 10 in an optimised system (path2021business); value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_cylinder_steel": {
+    "value": 200.0,
+    "unit": "USD",
+    "note": "one steel cylinder of the reserve",
+    "tag": "assumed",
+    "source": "chosen for teaching; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_liquid_price": {
+    "value": 0.8532,
+    "unit": "USD/Nm3",
+    "note": "p_L, bulk liquid. The source gives a DELIVERED price, an upper bound; we add the long road, so a part of the road is counted twice (see cost_liquid_unit_delivered)",
+    "tag": "assumed",
+    "source": "PATH 2021: below 5.50 per 6.8 m3 (path2021business), read as gas at 15 C; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_liquid_distance": {
+    "value": 370.0,
+    "unit": "km",
+    "note": "one way, liquid plant to hospital",
+    "tag": "assumed",
+    "source": "chosen for teaching; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_liquid_road_km": {
+    "value": 1.89,
+    "unit": "USD/km",
+    "note": "c, truck of 20 t",
+    "tag": "assumed",
+    "source": "CAREC 2022, 945 for 500 km (carec2022); value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_liquid_tank_rent": {
+    "value": 24000.0,
+    "unit": "USD/year",
+    "note": "R, rent and service of the tank",
+    "tag": "assumed",
+    "source": "PATH 2021, up to 40 % of the tank price a year (path2021vie); value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_operators": {
+    "value": 12000.0,
+    "unit": "USD/year",
+    "note": "the same for every source",
+    "tag": "assumed",
+    "source": "chosen for teaching; value of chapter 2 (data/constants.yml)",
+    "retrieved": "2026-12-25"
+  },
+  "cost_electricity_mean": {
+    "value": 0.1871,
+    "unit": "USD/kWh",
+    "note": "p_e = (1 - s_d) p_grid + s_d p_diesel, s_d = 0.05",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_gas": {
+    "value": 1.49,
+    "unit": "USD/Nm3",
+    "note": "p_g = cylinder price/gas of one cylinder, 99.5 % O2",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_road": {
+    "value": 0.0998,
+    "unit": "USD/Nm3",
+    "note": "p_road = 2 L c/n, n = gas of 20 t",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_oxygen_first_year": {
+    "value": 155301,
+    "unit": "Nm3/year",
+    "note": "O_1 = 8760 q_1 y_P, contained oxygen",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_oxygen_last_year": {
+    "value": 185599,
+    "unit": "Nm3/year",
+    "note": "O_N = O_1 (1 + g)^(N - 1)",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_annuity_factor": {
+    "value": 6.7101,
+    "unit": "year",
+    "note": "a = (1 - (1 + r)^-N)/r",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_oxygen_discounted": {
+    "value": 1126888,
+    "unit": "Nm3",
+    "note": "sum of O_t/(1 + r)^t",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_first_year_maintenance": {
+    "value": 25200,
+    "unit": "USD/year",
+    "note": "maintenance: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_first_year_electricity": {
+    "value": 57303,
+    "unit": "USD/year",
+    "note": "electricity: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_first_year_stops": {
+    "value": 1005,
+    "unit": "USD/year",
+    "note": "stops: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_first_year": {
+    "value": 95509,
+    "unit": "USD/year",
+    "note": "C_1, all payments of year 1, operators included",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_present_price": {
+    "value": 420000,
+    "unit": "USD",
+    "note": "price: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_present_zeolite": {
+    "value": 8747,
+    "unit": "USD",
+    "note": "zeolite: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_present_maintenance": {
+    "value": 169094,
+    "unit": "USD",
+    "note": "maintenance: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_present_electricity": {
+    "value": 399365,
+    "unit": "USD",
+    "note": "electricity: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_present_stops": {
+    "value": 7296,
+    "unit": "USD",
+    "note": "stops: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_lcc": {
+    "value": 1106623,
+    "unit": "USD",
+    "note": "LCC = C_0 + sum of C_t/(1 + r)^t",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_equal_year": {
+    "value": 164919,
+    "unit": "USD/year",
+    "note": "LCC/a, equal payment every year",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_plant_unit": {
+    "value": 0.982,
+    "unit": "USD/Nm3",
+    "note": "LCC/sum of O_t/(1 + r)^t, per Nm3 of contained oxygen",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_first_year_gas": {
+    "value": 232537,
+    "unit": "USD/year",
+    "note": "gas: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_first_year": {
+    "value": 244537,
+    "unit": "USD/year",
+    "note": "C_1, all payments of year 1, operators included",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_present_gas": {
+    "value": 1687326,
+    "unit": "USD",
+    "note": "gas: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_lcc": {
+    "value": 1789447,
+    "unit": "USD",
+    "note": "LCC = C_0 + sum of C_t/(1 + r)^t",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_equal_year": {
+    "value": 266680,
+    "unit": "USD/year",
+    "note": "LCC/a, equal payment every year",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_cylinder_unit": {
+    "value": 1.588,
+    "unit": "USD/Nm3",
+    "note": "LCC/sum of O_t/(1 + r)^t, per Nm3 of contained oxygen",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_first_year_rent": {
+    "value": 24000,
+    "unit": "USD/year",
+    "note": "rent: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_first_year_gas": {
+    "value": 133175,
+    "unit": "USD/year",
+    "note": "gas: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_first_year_road": {
+    "value": 15582,
+    "unit": "USD/year",
+    "note": "road: item of C_1",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_first_year": {
+    "value": 184757,
+    "unit": "USD/year",
+    "note": "C_1, all payments of year 1, operators included",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_present_rent": {
+    "value": 161042,
+    "unit": "USD",
+    "note": "rent: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_present_gas": {
+    "value": 966337,
+    "unit": "USD",
+    "note": "gas: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_present_road": {
+    "value": 113064,
+    "unit": "USD",
+    "note": "road: present value over N years",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_lcc": {
+    "value": 1342565,
+    "unit": "USD",
+    "note": "LCC = C_0 + sum of C_t/(1 + r)^t",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_equal_year": {
+    "value": 200082,
+    "unit": "USD/year",
+    "note": "LCC/a, equal payment every year",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_unit": {
+    "value": 1.191,
+    "unit": "USD/Nm3",
+    "note": "LCC/sum of O_t/(1 + r)^t, per Nm3 of contained oxygen",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_common_operators": {
+    "value": 80521,
+    "unit": "USD",
+    "note": "present value a x yearly cost, in every source",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_common_reserve": {
+    "value": 21600,
+    "unit": "USD",
+    "note": "manifold_cylinder_count x cost_cylinder_steel, in every source",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_zeolite_charge": {
+    "value": 12853,
+    "unit": "USD",
+    "note": "M p_z, all beds of the plant",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_liquid_unit_delivered": {
+    "value": 1.091,
+    "unit": "USD/Nm3",
+    "note": "the same LCC with p_road = 0: p_L already pays the road",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_saving_liquid_delivered": {
+    "value": 122877,
+    "unit": "USD",
+    "note": "D = LCC(liquid, p_road = 0) - LCC(plant)",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_saving_cylinder": {
+    "value": 682824,
+    "unit": "USD",
+    "note": "D = LCC(cylinder) - LCC(plant)",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_payback_cylinder": {
+    "value": 3.2,
+    "unit": "year",
+    "note": "t at which the discounted savings have paid the price",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_return_cylinder": {
+    "value": 0.358,
+    "unit": "1/year",
+    "note": "r at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_flow_cylinder": {
+    "value": 10.28,
+    "unit": "Nm3/h",
+    "note": "first-year mean product flow at which D = 0, same plant",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_plant_price_cylinder": {
+    "value": 12955,
+    "unit": "USD/(Nm3/h)",
+    "note": "k at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_electricity_cylinder": {
+    "value": 0.517,
+    "unit": "USD/kWh",
+    "note": "price of the grid at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_saving_liquid": {
+    "value": 235942,
+    "unit": "USD",
+    "note": "D = LCC(liquid) - LCC(plant)",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_payback_liquid": {
+    "value": 5.8,
+    "unit": "year",
+    "note": "t at which the discounted savings have paid the price",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_return_liquid": {
+    "value": 0.187,
+    "unit": "1/year",
+    "note": "r at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_flow_liquid": {
+    "value": 13.92,
+    "unit": "Nm3/h",
+    "note": "first-year mean product flow at which D = 0, same plant",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_plant_price_liquid": {
+    "value": 8403,
+    "unit": "USD/(Nm3/h)",
+    "note": "k at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_electricity_liquid": {
+    "value": 0.297,
+    "unit": "USD/kWh",
+    "note": "price of the grid at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_cylinder_price": {
+    "value": 5.94,
+    "unit": "USD",
+    "note": "price of a delivered cylinder at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_liquid_price": {
+    "value": 0.645,
+    "unit": "USD/Nm3",
+    "note": "p_L at which D = 0",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_even_flow_cylinder_liquid": {
+    "value": 5.46,
+    "unit": "Nm3/h",
+    "note": "R/(8760 (y_P/y_S)(p_g - p_L - p_road)), cylinders = liquid, product flow",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  },
+  "cost_sensitivity": {
+    "value": [
+      [
+        "p_cylinder",
+        3.8,
+        25.0,
+        -358795,
+        3202870,
+        240465,
+        224998
+      ],
+      [
+        "p_liquid",
+        0.4,
+        1.7,
+        682824,
+        682824,
+        -277376,
+        1194940
+      ],
+      [
+        "k",
+        3300.0,
+        10000.0,
+        947917,
+        290095,
+        501034,
+        -156788
+      ],
+      [
+        "distance",
+        100.0,
+        1000.0,
+        682824,
+        682824,
+        153435,
+        428456
+      ],
+      [
+        "rate",
+        0.03,
+        0.15,
+        996499,
+        394232,
+        422454,
+        64405
+      ],
+      [
+        "p_grid",
+        0.09,
+        0.36,
+        866339,
+        318880,
+        419456,
+        -128003
+      ],
+      [
+        "upkeep",
+        0.05,
+        0.1,
+        711007,
+        570095,
+        264124,
+        123212
+      ],
+      [
+        "stop",
+        0.0,
+        0.1,
+        688386,
+        559763,
+        241503,
+        112880
+      ],
+      [
+        "zeolite_price",
+        5.0,
+        30.0,
+        688656,
+        674077,
+        241773,
+        227194
+      ],
+      [
+        "scale",
+        0.7,
+        1.3,
+        238032,
+        1127616,
+        -26473,
+        498356
+      ]
+    ],
+    "unit": "USD",
+    "note": "rows: input, low, high, D against cylinders at low and high, D against liquid at low and high; one input at a time",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "source": "companion/design/cost.py; illustrative, with assumed prices"
+  }
+}

@@ -1,0 +1,13 @@
+slope of the isotherm at zero N2: 0.03556 m3/kg; rho_b slope / eps = 57.4
+share of time in the gas 0.0171
+trace of N2 in O2: speed 8.78 mm/s, crosses 1 m in 114.0 s
+slope at feed concentration: 0.002324 m3/kg; ratio 3.75; speed 107.9 mm/s, 1 m
+     in 9.3 s
+  p_N = 0.00 atm: slope 0.03556 speed   8.78 mm/s  time  114.0 s
+  p_N = 0.50 atm: slope 0.02133 speed  14.46 mm/s  time   69.1 s
+  p_N = 1.00 atm: slope 0.01420 speed  21.42 mm/s  time   46.7 s
+  p_N = 2.00 atm: slope 0.00759 speed  38.68 mm/s  time   25.9 s
+  p_N = 3.00 atm: slope 0.00471 speed  59.55 mm/s  time   16.8 s
+  p_N = 4.00 atm: slope 0.00321 speed  82.95 mm/s  time   12.1 s
+  p_N = 5.00 atm: slope 0.00232 speed 107.87 mm/s  time    9.3 s
+O2 trace in O2: slope 0.00315

@@ -1,0 +1,19 @@
+% Chapter 37, lesson h: one opening and two openings.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \s/\n in {0/a,78mm/b} {\begin{scope}[xshift=\s]
+    \draw[c1, fill=c1!8, line width=0.9pt, rounded corners=6mm] (0,0) rectangle (26mm,62mm);
+    \draw[c1, fill=c1!8, line width=0.9pt] (10mm,62mm) rectangle (16mm,69mm);
+    \draw[c1, fill=c1!8, line width=0.9pt] (10mm,-7mm) rectangle (16mm,0);
+    \foreach \x in {5,9,13,17,21} \foreach \y in {12,16,20,24,28,32} {\fill[c3!55] (\x mm,\y mm) circle (1.2mm);}
+  \end{scope}}
+  \draw[cInk, line width=2pt] (8mm,-7.5mm)--(18mm,-7.5mm);
+  \draw[flowinfo] (13mm,78mm)--(13mm,64mm); \node[anchor=west, align=right] at (19mm,74mm) {پخش: ۰٫۰۲ گرم\\در ساعت};
+  \draw[flow, draw=c5, line width=1.3pt] (91mm,64mm)--(91mm,80mm); \draw[flow, draw=c5, line width=1.3pt] (91mm,-20mm)--(91mm,-5mm);
+  \draw[flow, draw=c5, line width=1.3pt] (91mm,36mm)--(91mm,54mm);
+  \node[anchor=west, align=right] at (97mm,74mm) {کشش هوا: ۰٫۵ گرم\\در ساعت};
+  \draw[dimline] (110mm,-7mm)--(110mm,66mm); \node[anchor=west] at (111mm,28mm) {$H$};
+  \node at (13mm,-26mm) {(الف) یک دهانه باز}; \node at (91mm,-26mm) {(ب) دو دهانه باز};
+\end{tikzpicture}}
+\end{document}

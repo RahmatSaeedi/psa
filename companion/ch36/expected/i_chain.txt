@@ -1,0 +1,10 @@
+6.0 bar on 0-10: 13.60 mA; panel 0-16 shows 9.60 bar
+alarm at 7.5 shown = 4.69 bar true
+loop errors 0.05, 0.03, 0.02 bar: 0.0616
+bond wire 10 m, 6 mm2: 0.0292 ohm; 10 A: 0.292 V; measured 0.35 ohm: 3.5 V
+200 A fault: 5.8 V and 70 V
+230 V, rest of the loop 230/200 - R: healthy 200 A 5.8 V; measured 156 A 55 V
+10 valves: 1024 states, 45 pairs
+dead time: close 0.05-0.35 s, open delay at least 0.10 s, margin 0.10: 0.35 s
+insulation 50 loops of 100 Mohm in parallel: 2.0 Mohm; one of 1 Mohm added:
+    0.67

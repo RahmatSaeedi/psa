@@ -1,0 +1,17 @@
+(1 + 1/1)^1 = 2.00000
+(1 + 1/10)^10 = 2.59374
+(1 + 1/100)^100 = 2.70481
+(1 + 1/1000)^1000 = 2.71692
+e = 2.71828
+ln(6/5) = 0.18232; time constant 54.848 min = 3291 s; half-life 38.018 min
+t =   0: P = 6.000, ln P = 1.7918
+t =  10: P = 5.000, ln P = 1.6094
+t =  20: P = 4.167, ln P = 1.4271
+t =  30: P = 3.472, ln P = 1.2448
+t =  40: P = 2.894, ln P = 1.0625
+6^(0.4/1.4) = exp(0.2857 x 1.7918) = 1.6685
+ln 10 = 2.3026
+after 1 time constants: 36.79 % left
+after 2 time constants: 13.53 % left
+after 3 time constants: 4.98 % left
+after 5 time constants: 0.67 % left

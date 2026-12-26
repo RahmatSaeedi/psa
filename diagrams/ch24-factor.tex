@@ -1,0 +1,15 @@
+% Chapter 24, lesson e: the maker's correction factor and the heat balance.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=72mm, xmin=29, xmax=56, ymin=0.3, ymax=1.35, xtick={30,35,40,45,50,55},
+      ytick={0.4,0.6,0.8,1,1.2}, xlabel={دمای هوای ورودی خشک‌کن، $\mathrm{{}^\circ C}$}, ylabel={ظرفیت / ظرفیت پلاک}]
+    \addplot[name path=A, s1] table[col sep=comma, x=t, y=fixed] {data/ch24-model.csv};
+    \addplot[name path=B, s2] table[col sep=comma, x=t, y=share] {data/ch24-model.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] table[col sep=comma, x=t, y=sheet] {data/ch24-factor.csv};
+    \node[note, anchor=west] at (axis cs:42.6,0.86) {موازنه، $\Delta T_a$ ثابت};
+    \node[note, anchor=west] at (axis cs:32.4,1.26) {موازنه، $\Delta T_a$ متناسب با $T_1-T_3$};
+    \node[note, anchor=west] at (axis cs:31,0.62) {نقطه‌ها: جدول سازنده};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

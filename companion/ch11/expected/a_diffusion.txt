@@ -1,0 +1,7 @@
+mean speed of N2 at 23 C 473.1 m/s; molar volume 24301 cm3/mol
+free path 1 atm 68.2 nm; 6.403 atm 10.65 nm
+lambda v/3 at 1 atm 1.075e-05; measured correlation 2.060e-05 m2/s; at feed 
+    3.218e-06
+hard spheres, exact theory, same diameter 1.900e-05; T^1.724 18234
+straight flight over 1 mm 2.11 us; L^2/2D 1 atm 24.3 ms; feed 155 ms; 1 m: 6.7
+     h

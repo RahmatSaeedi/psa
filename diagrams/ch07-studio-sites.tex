@@ -1,0 +1,30 @@
+% Chapter 7, design studio of Part 1: the two places for the oxygen plant (not to scale).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % hospital and basement
+  \draw[cInkB, line width=0.6pt, fill=cFill] (0,0) rectangle (50,34);
+  \node at (25,27) {ساختمان بیمارستان};
+  \draw[c5, line width=0.9pt, fill=c5!7] (0,-24) rectangle (50,-3);
+  \node[align=center] at (25,-13.5) {زیرزمین، $90\ \mathrm{m^3}$\\\footnotesize با هواکش خاموش:\\\footnotesize $0.5$ تعویض هوا در ساعت};
+  % inlet of the network
+  \node[blkB, minimum width=34mm, minimum height=8mm] (in) at (25,12) {ورودی شبکه اکسیژن};
+  \draw[flow, c1] (8,-3)-- (8,12);
+  \node[note, anchor=west] at (9,3) {لوله ۲۰ متر};
+  % ducts
+  \draw[c4, line width=2.4pt] (50,-14)--(57,-14)--(57,25);
+  \draw[flow, c4] (57,25)--(57,32);
+  \node[note, anchor=west, align=center] at (58.5,23) {کانال رفت و برگشت،\\مجموعاً ۵۰ متر};
+  % ground
+  \draw[cInkB, line width=0.8pt] (50,0)--(55.8,0) (58.2,0)--(150,0);
+  % yard house
+  \draw[c3, line width=0.9pt, fill=c3!10] (106,0) rectangle (150,22);
+  \node[align=center] at (128,11) {ساختمان حیاط، $120\ \mathrm{m^3}$\\\footnotesize با هواکش خاموش:\\\footnotesize $6$ تعویض هوا در ساعت};
+  \foreach \y in {4,11,18} {\draw[flow, c3] (156,\y)--(150.5,\y);}
+  \node[note, anchor=south] at (146,23.5) {هوای آزاد از دریچه‌ها};
+  % pipe in the ground
+  \draw[flow, c1, line width=1.2pt] (128,0)--(128,-7)--(68,-7)--(68,12)--(42.5,12);
+  \draw[dimline] (68,-13)--(128,-13);
+  \node[note, anchor=north] at (98,-14) {لوله اکسیژن و کابل برق، ۲۴۰ متر};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+% Chapter 22, lesson f: four beds that make the same product in the same cycle, to scale
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=1mm, y=1mm]
+  % scale: 1 m = 34 mm
+  \draw[cRule] (-4,0) -- (124,0);
+  \foreach \x/\L/\D/\Lt/\Dt/\r/\s in {12/0.9/0.71/0.9\ \mathrm m/0.71\ \mathrm m/0.51/c1!18, 48/1.2/0.59/1.2\ \mathrm m/0.59\ \mathrm m/0.69/c3!35, 80/1.6/0.50/1.6\ \mathrm m/0.50\ \mathrm m/0.91/c1!18, 110/2.0/0.45/2.0\ \mathrm m/0.45\ \mathrm m/1.14/c1!18} {
+    \draw[cInkB, fill=\s] (\x-17*\D,0) rectangle (\x+17*\D,34*\L);
+    \draw[dimline] (\x+17*\D+2,0) -- (\x+17*\D+2,34*\L);
+    \node[anchor=west] at (\x+17*\D+2.5,17*\L) {\mbox{$\Lt$}};
+    \node[anchor=north] at (\x,-2) {\mbox{$D=\Dt$}};
+    \node[anchor=north] at (\x,-9) {\mbox{$u/u_{mf}=\r$}};
+  }
+\end{tikzpicture}}
+\end{document}

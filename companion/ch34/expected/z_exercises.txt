@@ -1,0 +1,17 @@
+example 1: need with 168 kg 1180 N; spring 1500 N, 25 mm, 60 N/mm: allowed
+    sink 5.3 mm
+self-test a3: internals 90 h: end 119 h
+self-test c3: half the retained liquid: factor 7.4
+self-test d3: dew point -60: 0.014 g/m3; time 1.0 % shorter
+self-test e3: rain 3.6 h
+self-test g3: 78 mm
+self-test i3: 1.5 bar, 0 C, tight: 1.37 bar
+self-test j3: 654 kg/m3, solid 0.633; 40 mm hold 21 kg
+1: inspector 10 h late and sample test 95 h: end 121 h
+2: pipe 50 mm, 12 m: 1.88 m2, 415 mg
+3: 224 +- 34 mg/m2
+5: 2.5 kg spoils at most 30 kg of zeolite
+6: k 1.5 m of still air 1.67e-05: 0.54 g/h
+8: spring 50 N/mm, sink 56 mm: F0 = 7226 N, pressed by 145 mm
+10: 2.9 bar at 25 C, at 10 C: with zeolite 2.01 bar, empty 2.75 bar
+9: dead end 0.15 m: 0.61 h

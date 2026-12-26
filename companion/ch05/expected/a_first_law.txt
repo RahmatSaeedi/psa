@@ -1,0 +1,6 @@
+cv = 5/2 R = 20.786, cp = 7/2 R = 29.101 J/(mol K), gamma = 1.400
+cp of dry air at 298.15 K from the tables: 29.099; gamma 1.4000
+cp water vapour 33.59 = 4.040 R
+cp per kg of dry air: 1005 J/(kg K)
+1 kJ of work on 1 mol: 48.1 K;  RT at 35 C = 2562.1 J/mol
+syringe 60 -> 20 mL from 20 C: T2 = 454.9 K = 182 C, P ratio 4.66

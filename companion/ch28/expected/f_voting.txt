@@ -1,0 +1,9 @@
+lam t_p = 0.1, beta = 0.1, false trips 0.2 per year, repair 3 days
+group   exact     short     common cause   false trips: indep., common
+1oo1   0.04837   0.05000      0.05000          0.20000      0.20000
+1oo2   0.00309   0.00333      0.00770          0.40000      0.38000
+2oo2   0.09365   0.10000      0.09500          0.00066      0.02053
+2oo3   0.00884   0.01000      0.01310          0.00197      0.02160
+one device at the end of the interval: 0.09516
+exact mean of one device 0.04837
+common cause term 0.00500, independent term 0.00270

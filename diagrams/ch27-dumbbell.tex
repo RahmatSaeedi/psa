@@ -1,0 +1,20 @@
+% Chapter 27, lesson d: magneto-mechanical cell seen along its suspension wire (schematic).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!14] (7mm,24mm) circle (9mm);
+  \fill[c1!14] (75mm,-8mm) circle (9mm);
+  \foreach \x/\y in {1/25,4/29,4/21,7/26,7/19,9/30,10/22,12/27,13/23,6/23,3/18.5,11/18.5}{\fill[c1] (\x mm,\y mm) circle (0.75mm);}
+  \foreach \x/\y in {69/-9,72/-5,72/-13,75/-8,75/-15,77/-4,78/-12,80/-7,81/-11,74/-11,71/-1.5,79/-15}{\fill[c1] (\x mm,\y mm) circle (0.75mm);}
+  \foreach \x/\y in {28/22,45/27,62/24,83/20,-6/-6,20/-9,38/-14,52/-6,30/-2,90/2}{\fill[c1] (\x mm,\y mm) circle (0.75mm);}
+  \draw[cInkB, line width=1.2pt] (11mm,8mm)--(71mm,8mm);
+  \draw[c2, fill=c2!15, line width=1pt] (7mm,8mm) circle (5mm) (75mm,8mm) circle (5mm);
+  \node at (7mm,8mm) {$\mathrm{N_2}$}; \node at (75mm,8mm) {$\mathrm{N_2}$};
+  \draw[cInkB, fill=white, line width=0.9pt] (41mm,8mm) circle (1.6mm); \fill[cInkB] (41mm,8mm) circle (0.6mm);
+  \node[anchor=south, align=center] at (41mm,10.5mm) {سیم آویز، عمود بر صفحه};
+  \draw[flow, draw=c2, line width=1.3pt] (7mm,2.5mm)--(7mm,-9mm); \node[anchor=west] at (8mm,-6mm) {$F$};
+  \draw[flow, draw=c2, line width=1.3pt] (75mm,13.5mm)--(75mm,25mm); \node[anchor=east] at (74mm,21mm) {$F$};
+  \node[anchor=south, align=center] at (7mm,34mm) {میدان مغناطیسی قوی:\\مولکول اکسیژن بیشتر};
+  \node[anchor=north, align=center] at (75mm,-18mm) {میدان مغناطیسی قوی:\\مولکول اکسیژن بیشتر};
+\end{tikzpicture}}
+\end{document}

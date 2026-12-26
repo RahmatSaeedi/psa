@@ -1,0 +1,19 @@
+% Chapter 21: lesson f: limits of purity
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{scope}[x=9mm]
+  \foreach \y/\a/\b/\c/\lab in {30/90/96/c1/{اکسیژن ۹۳: از ۹۰ تا ۹۶}, 18/99/100/c4/{بیش از ۹۹}, 7/88/95.7/c3/{}}{
+    \fill[\c!50] (\a-88,\y mm) rectangle (\b-88,\y mm+5mm);
+    \node[anchor=south] at (\a/2+\b/2-88,\y mm+5mm) {\lab};
+  }
+  \fill[cInk!20] (2,0) rectangle (7.7,3mm);
+  \node[anchor=west, text=cInkB] at (7.9,2mm) {بازه مجاز: ۹۰ تا ۹۵٫۷};
+  \draw[cInkB, densely dashed] (2,0)--(2,36mm); \draw[cInkB, densely dashed] (7.7,0)--(7.7,36mm);
+  \node[anchor=west] at (7.9,9.5mm) {ممکن با ماندن آرگون: تا ۹۵٫۷};
+  \draw[cInkB] (0,0)--(12,0);
+  \foreach \t in {88,90,92,94,96,98,100}{\draw[cInkB] (\t-88,0)--(\t-88,-1.2mm); \node[anchor=north] at (\t-88,-1.5mm) {$\t$};}
+  \node[anchor=north, text=cInkB] at (6,-7mm) {خلوص اکسیژن (درصد مولی، خشک)};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

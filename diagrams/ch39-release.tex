@@ -1,0 +1,21 @@
+% Chapter 39, lesson h: states of the product after a failed or doubtful result. Right to left.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=31mm, minimum height=14mm}]
+  \node[blkC] (ok) at (114mm,0) {در سرویس};
+  \node[blkWarn] (q) at (76mm,0) {قرنطینه: پشتیبان در مدار،\\شیر خروجی محصول بسته};
+  \node[blk] (m) at (38mm,0) {بررسی نمونه‌برداری\\و سنجنده};
+  \node[blk] (c) at (0,0) {یافتن و رفع علت};
+  \node[blk] (f) at (0,-26mm) {شست‌وشوی مخزن\\و خط};
+  \node[blkA] (t) at (42mm,-26mm) {آزمون دوباره همه\\ویژگی‌های اثرپذیرفته};
+  \node[blkD] (s) at (90mm,-26mm) {بازبینی و امضای\\شخص مجاز};
+  \draw[flow] (ok)--(q); \draw[flow] (q)--(m); \draw[flow] (m)--(c); \draw[flow] (c)--(f); \draw[flow] (f)--(t); \draw[flow] (t)--(s);
+  \draw[flow] (s.east) -| (ok.south);
+  \draw[flowinfo] ([xshift=-12mm]t.north)--(30mm,-13mm) -| ([xshift=8mm]c.south);
+  \draw[flow] (45mm,-7mm)--(45mm,-19mm);
+  \node[note, anchor=west, align=center] at (46mm,-13mm) {خطای معین\\در اندازه‌گیری};
+  \node[note, anchor=south] at (19mm,-13mm) {رد شد};
+  \node[note, anchor=north] at (95mm,-7.5mm) {نتیجه مردود یا مشکوک، هشدار};
+  \draw[cMuted, densely dotted] (95mm,-7.5mm)--(95mm,-1mm);
+\end{tikzpicture}}
+\end{document}

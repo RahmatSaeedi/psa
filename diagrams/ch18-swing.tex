@@ -1,0 +1,15 @@
+% Chapter 18. Data: companion/ch18/better.py
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=7, ymin=0, ymax=2.2, xtick={0,1,2,3,4,5,6,7}, ytick={0,0.5,1,1.5,2},
+      yticklabel style={/pgf/number format/fixed}, xlabel={فشار مطلق هوا (بار)}, ylabel={گاز روی سطح ($\mathrm{mol/kg}$)}]
+    \addplot[s1] table[col sep=comma, x=P, y=q] {data/ch18-swing.csv};
+    \draw[c2, line width=1pt] (axis cs:1,1.0118)--(axis cs:6,1.0118)--(axis cs:6,1.8917);
+    \draw[c4, line width=1pt, densely dashed] (axis cs:0.4,0.5508)--(axis cs:1.5,0.5508)--(axis cs:1.5,1.2430);
+    \node[anchor=west] at (axis cs:6.03,1.45) {$0.88$}; \node[anchor=east] at (axis cs:1.47,0.72) {$0.69$};
+    \node[anchor=north] at (axis cs:3.9,1.0) {از $1$ تا $6$ بار};
+    \node[anchor=west] at (axis cs:1.55,0.55) {از $0.4$ تا $1.5$ بار};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,15 @@
+1000 mol dry air: N2 780.8, O2 209.5, Ar 9.3 mol
+O2 : Ar = 22.4; Ar/O2 = 0.04459
+all N2 removed: 218.8 mol left; O2 95.73 %, Ar 4.27 %
+argon mole fraction rises 4.57 times
+N2 removed (%)  O2 (%)   (no oxygen or argon lost)
+     0.0      20.95
+    90.0      70.55
+    95.0      81.24
+    99.0      92.43
+    99.5      94.05
+   100.0      95.73
+O2 90 %: N2 removed 98.22 %; product N2 5.99 %, Ar 4.01 %
+O2 93 %: N2 removed 99.18 %; product N2 2.85 %, Ar 4.15 %
+half of O2 and half of Ar lost: ceiling 95.73 %
+99.5 % O2 with no N2 left: 11.3 % of argon may stay, 88.7 % must go

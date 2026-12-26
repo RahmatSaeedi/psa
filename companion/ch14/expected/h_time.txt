@@ -1,0 +1,15 @@
+share returned 0.4698; no net product below k t = 1.020
+best k t = 2.407: capture 0.835; net product 0.688 of equilibrium
+k t = 1.5: rate 0.727 of the best, amount 0.312
+k t = 2: rate 0.962 of the best, amount 0.550
+k t = 3: rate 0.957 of the best, amount 0.821
+k t = 4: rate 0.815 of the best, amount 0.932
+k t = 6: rate 0.577 of the best, amount 0.991
+k t = 8: rate 0.437 of the best, amount 0.999
+k = 0.797 1/s: best 3.02 s, no product below 1.279 s, 0.3 s is x = 0.24
+k = 12.180 1/s: best 0.20 s, no product below 0.084 s, 0.3 s is x = 3.65
+2 mm, 0.3 s: share used, exact sphere 0.307, linear 0.119; exact share 0.47 
+    needs 0.78 s
+example cycle: x = 25.5
+with 8 s to pressurise: x_p 6.38, best x 3.684, time 4.62 s, cycle 25.2 s, 
+    used 0.9510, net 0.1639, mass for 1 mol/s 77 kg against 222

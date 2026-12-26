@@ -1,0 +1,17 @@
+% Chapter 4, lesson e: each gas alone in the same volume, then together; the pressures add.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\Boxx}[4]{\begin{scope}[shift={(#1,0)}]\draw[cInkB, line width=0.8pt, rounded corners=2pt] (0,0) rectangle (26mm,26mm);
+     \node[font=\small\bfseries] at (13mm,31mm) {#2}; \node at (13mm,-5mm) {#3}; #4\end{scope}}
+  \newcommand{\Nit}{\foreach \x/\y in {4/5,10/4,17/6,22/4,6/11,13/10,20/12,3/17,9/18,16/17,23/18,5/23,12/23,19/22}{\fill[c1] (\x mm,\y mm) circle (1mm);}}
+  \newcommand{\Oxy}{\foreach \x/\y in {7/8,16/13,22/9,12/20}{\fill[c2] (\x mm-1mm,\y mm-1mm) rectangle ++(2mm,2mm);}}
+  \Boxx{98mm}{فقط نیتروژن}{$0.781\ \mathrm{atm}$}{\Nit}
+  \Boxx{58mm}{فقط اکسیژن}{$0.209\ \mathrm{atm}$}{\Oxy}
+  \Boxx{0mm}{هوای خشک}{$1\ \mathrm{atm}$}{\Nit\Oxy}
+  \node[font=\large] at (91mm,13mm) {$+$}; 
+  \node[align=center] at (48mm,13mm) {$+$ آرگون\\$0.009$};
+  \draw[flow] (39mm,13mm)--(29mm,13mm);
+  \node[note] at (62mm,-13mm) {حجم و دما در همه ظرف‌ها یکسان است.};
+\end{tikzpicture}}
+\end{document}

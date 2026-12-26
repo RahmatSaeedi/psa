@@ -1,0 +1,27 @@
+% Chapter 34, lesson g: a loose bed before and after shaking; sink against the number of shocks.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[xshift=118mm, yshift=4mm]
+    \draw[draw=cInkB, line width=1pt] (0,0) -- (0,50mm) (22mm,0) -- (22mm,50mm);
+    \fill[c2!22] (0,0) rectangle (22mm,42mm); \draw[draw=cInk, line width=1.6pt] (0,42.8mm) -- (22mm,42.8mm);
+    \node[align=center] at (11mm,20mm) {۷۰۰\\کیلوگرم\\سست};
+    \node[anchor=north] at (11mm,-2mm) {روز بستن};
+  \end{scope}
+  \begin{scope}[xshift=88mm, yshift=4mm]
+    \draw[draw=cInkB, line width=1pt] (0,0) -- (0,50mm) (22mm,0) -- (22mm,50mm);
+    \fill[c1!22] (0,0) rectangle (22mm,34mm); \draw[draw=cInk, line width=1.6pt] (0,42mm) -- (22mm,42mm);
+    \draw[dimline] (4mm,34mm) -- (4mm,41.4mm); \node[anchor=west] at (5mm,37.8mm) {$\Delta L$};
+    \node[align=center] at (11mm,16mm) {۷۰۰\\کیلوگرم\\متراکم};
+    \node[anchor=north] at (11mm,-2mm) {پس از لرزش};
+  \end{scope}
+  \begin{axis}[bookplot, xmode=log, width=84mm, height=66mm, xmin=1, xmax=1e5, ymin=0, ymax=128, xtick={1,100,1e4}, ytick={0,30,60,90,120},
+     xlabel={تعداد ضربه}, ylabel={نشست (میلی‌متر)}]
+    \addplot[s1] table[col sep=comma, x=n, y=sink] {data/ch34-taps.csv};
+    \addplot[sLimit, domain=1:1e5] {30};
+    \addplot[s5, domain=1:1e5] {5.4};
+    \node[anchor=south east] at (axis cs:9e4,31) {پایان حرکت فنر};
+    \node[anchor=south east] at (axis cs:9e4,6) {نیروی فنر کافی نیست};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

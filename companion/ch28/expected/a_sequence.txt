@@ -1,0 +1,13 @@
+valves 8, combinations 256, used by the sequence 5
+combinations forbidden by the two rules: 176
+forbidden among steps: 0, among changeovers: 0
+cycle 70 s
+changeovers 6, of which 4 close one valve and open another
+dead time 0.75 s; 4 gaps = 3.0 s make the cycle 4.3 % longer
+plant logic: 1024 cases tried, 0 rules broken
+fault injected in SUPPLY           next state cycle
+purity below limit                 LOCKED     stops
+analyser signal invalid            LOCKED     stops
+valve not in commanded position    LOCKED     stops
+low air pressure or wet air        LOCKED     stops
+power failure                      STOP       stops

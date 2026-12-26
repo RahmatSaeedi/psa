@@ -1,0 +1,14 @@
+water %  dry kg of 1000  capacity as dry kg
+  0.5          995              915
+  1.0          990              851
+  1.5          985              788
+  2.0          980              725
+  3.0          970              601
+plant 857 kg = 7 drums of 135 kg
+one bad drum in 7, chance to see it: 1:0.14 2:0.29 3:0.43 7:1.00
+1 % water in a drum: 1.35 kg on the scale
+mean of 25 beads, scatter 0.363: +- 15.0 % (t 2.064)
+mean of 25 beads, scatter 0.194: +- 8.0 % (t 2.064)
+mean of 100 beads, scatter 0.363: +- 7.2 % (t 1.984)
+mean of 100 beads, scatter 0.194: +- 3.8 % (t 1.984)
+capacity test: u of one result 2 %, difference of two: 5.7 % at 2u

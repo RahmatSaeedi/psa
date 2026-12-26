@@ -1,0 +1,35 @@
+target hardness 352 HV; longest cooling time 25 s
+ring: T0, Q min, Q max
+   75  4.00  4.00
+  100  2.33  4.00
+  125  1.15  4.00
+  150  1.05  4.00
+  175  0.96  4.00
+  200  0.87  3.92
+  225  0.78  3.52
+  250  0.69  3.13
+shell: T0, Q min, Q max
+   50  0.69  1.47
+   75  0.66  1.39
+  100  0.61  1.30
+  125  0.58  1.23
+  150  0.54  1.15
+  175  0.51  1.06
+  200  0.50  0.98
+  225  0.50  0.90
+  250  0.50  0.82
+shell, Q = 0.95, start 50: t8/5 = 10.5 s
+shell, Q = 0.95, start 150: t8/5 = 17.2 s
+shell, Q = 0.95, start 175: t8/5 = 19.9 s
+shell, Q = 0.95, start 200: t8/5 = 23.3 s
+shell, Q = 0.95, start 250: t8/5 = 33.3 s
+bend, former 3 t: strain 25 %
+bend, former 4 t: strain 20 %
+bend, former 6 t: strain 14 %
+tensile load at 485 MPa, 19 x 10 mm: 92.15 kN
+a at 100 C: 54.0/(473 x 7790) = 14.7 mm2/s; time for 40 mm 109 s
+x at 352 HV gives 5.52 s
+ring 125 C: Q min 1.14
+shell, Q min and max: 50 C 0.69, 1.47; 200 C 0.46, 0.98
+shell at 50 C, Q min with the finite plate: 0.77
+ring at 250 C, Q = 1.46: 11.7 s

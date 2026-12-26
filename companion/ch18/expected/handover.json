@@ -1,0 +1,66 @@
+{
+  "pressure_after_equalisation": {
+    "value": 2.374,
+    "unit": "bar",
+    "note": "two equal beds with air at 6 and 1 bar, 23 C, one-gas balance",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "psa_energy": {
+    "value": 0.866,
+    "unit": "kWh/Nm3",
+    "note": "simulator, 6 bar, 93 %, sea level, efficiency 0.65, delivered at 5 bar",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "vpsa_energy": {
+    "value": 0.431,
+    "unit": "kWh/Nm3",
+    "note": "simulator, 1.5/0.4 bar, 93 %, sea level, with booster to 5 bar, efficiency 0.65",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "vpsa_energy_lobe": {
+    "value": 0.492,
+    "unit": "kWh/Nm3",
+    "note": "the same with ideal lobe machines / 0.75",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "vpsa_recovery": {
+    "value": 0.795,
+    "unit": "",
+    "note": "simulator, 20 cells, 1.5/0.4 bar, 93 %",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "vpsa_bed_size": {
+    "value": 11.97,
+    "unit": "kg h/Nm3",
+    "note": "zeolite of both beds, same run",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "recovery_without_equalisation": {
+    "value": 0.384,
+    "unit": "",
+    "note": "simulator, 20 cells, 6 bar, 93 %, best of four purge valves",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  },
+  "longest_repair_time": {
+    "value": 34.7,
+    "unit": "h",
+    "note": "mean repair time above which VPSA loses; one train, mean flow 20 Nm3/h, example of lesson h",
+    "tag": "computed",
+    "source": "companion/ch18/better.py",
+    "retrieved": "2026-12-25"
+  }
+}

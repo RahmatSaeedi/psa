@@ -1,0 +1,14 @@
+b_N 0.98923, b_O 0.087657, B (air) 0.79161 1/bar; v 0.038036 mol/(kg bar)
+6 bar: voids 0.2282, surface 1.8917, N 2.1199 mol/kg
+1 bar: voids 0.0380, surface 1.0118, N 1.0499
+mean 1.5849; c 0.5962; root 0.7391
+P_e 2.3737 bar (straight isotherm 3.5)
+vented without / with: 1.0701 / 0.5350 mol/kg
+one bed vented only to P_e: pressure span 0.2747
+slope of N at 1 and 6 bar: 0.6028 0.0929
+1.5 and 0.4 bar: N 1.3002 0.5659, P_e 0.8207, mean 0.950
+4.9 and 0.9 bar: N 2.0070 0.9870, P_e 2.0571, mean 2.900
+6 and 1 bar, beds full of oxygen: P_e 3.1794 bar
+simulator psa: 4.03 and 1.94 bar after the step; one-gas balance 2.41
+simulator eq_4: 2.82 and 2.82 bar after the step; one-gas balance 2.41
+simulator eq_long: 2.83 and 2.83 bar after the step; one-gas balance 2.41

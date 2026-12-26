@@ -1,0 +1,66 @@
+{
+  "idle_share_screw": {
+    "value": 0.26545,
+    "unit": "",
+    "note": "power at zero flow / rated power, CAGI sheet GA 250-5.2 (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "vsd_intercept": {
+    "value": 0.070365,
+    "unit": "",
+    "note": "power fraction = a + b x: a, from six points of GA45VSD-175AP (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "vsd_slope": {
+    "value": 0.92117,
+    "unit": "",
+    "note": "power fraction = a + b x: b (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_factor_herat": {
+    "value": 0.38997,
+    "unit": "",
+    "note": "refrigerated dryer, 52 C inlet, 42 C room, 7.5 bar gauge (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "dryer_plate_herat": {
+    "value": 1115.4,
+    "unit": "m3/h",
+    "note": "plate capacity at 20 C, 1 bar (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "pressure_price_herat": {
+    "value": 7.2116,
+    "unit": "%/bar",
+    "note": "d ln w / dP2, one stage, 7.5 bar gauge (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "plate_over_intake": {
+    "value": 1.1036,
+    "unit": "",
+    "note": "intake filter 15 mbar, 3 % lost, 5 % tolerance (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  },
+  "oil_vapour_heat": {
+    "value": 114.33,
+    "unit": "kJ/mol",
+    "note": "from the factor 20 between 20 and 40 C of Atlas Copco (example line of ch 24, 400 Nm3/h)",
+    "tag": "computed",
+    "source": "companion/ch24/line24.py",
+    "retrieved": "2026-12-25"
+  }
+}

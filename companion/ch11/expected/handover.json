@@ -1,0 +1,58 @@
+{
+  "effective_pore_diffusivity_feed": {
+    "value": 3.059e-07,
+    "unit": "m2/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "per area of pellet, eps_p D/tau; N2, LiLSX pellet, step 0.8 to 5 atm N2, 23 C, 6.40 atm air",
+    "source": "companion/ch11/kinetics.py"
+  },
+  "effective_pore_diffusivity_1atm": {
+    "value": 1.13e-06,
+    "unit": "m2/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same pellet, 1 atm",
+    "source": "companion/ch11/kinetics.py"
+  },
+  "pellet_storage_ratio": {
+    "value": 5.497,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "Lambda = eps_p + rho_p dq/dc over the step; N2, LiLSX pellet, step 0.8 to 5 atm N2, 23 C, 6.40 atm air",
+    "source": "companion/ch11/kinetics.py"
+  },
+  "ldf_n2_pellet_0p5mm": {
+    "value": 12.18,
+    "unit": "1/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "pore and film in series, u 0.15 m/s; N2, LiLSX pellet, step 0.8 to 5 atm N2, 23 C, 6.40 atm air",
+    "source": "companion/ch11/kinetics.py"
+  },
+  "ldf_n2_pellet_1mm": {
+    "value": 3.126,
+    "unit": "1/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "pore and film in series, u 0.15 m/s; N2, LiLSX pellet, step 0.8 to 5 atm N2, 23 C, 6.40 atm air",
+    "source": "companion/ch11/kinetics.py"
+  },
+  "ldf_n2_pellet_2mm": {
+    "value": 0.7971,
+    "unit": "1/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "pore and film in series, u 0.15 m/s; N2, LiLSX pellet, step 0.8 to 5 atm N2, 23 C, 6.40 atm air",
+    "source": "companion/ch11/kinetics.py"
+  },
+  "axial_dispersion_1mm": {
+    "value": 0.0001944,
+    "unit": "m2/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "(0.45 + 0.55 eps_b) Dm + v d/2, u 0.15 m/s, uniform packing (lower bound for small pellets); N2, LiLSX pellet, step 0.8 to 5 atm N2, 23 C, 6.40 atm air",
+    "source": "companion/ch11/kinetics.py"
+  }
+}

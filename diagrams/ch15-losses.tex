@@ -1,0 +1,20 @@
+% Chapter 15, lesson d: where the oxygen of the feed goes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[after end axis/.code={
+    \node at (axis cs:35,2) {$70$}; \node at (axis cs:79.6,2) {$19$}; \node at (axis cs:94.6,2) {$11$};
+    \node at (axis cs:28,1) {$56$}; \node at (axis cs:63,1) {$14$}; \node at (axis cs:79.6,1) {$19$}; \node at (axis cs:94.6,1) {$11$};
+    \node at (axis cs:21,0) {$42$}; \node at (axis cs:56,0) {$28$}; \node at (axis cs:79.6,0) {$19$}; \node at (axis cs:94.6,0) {$11$};},
+    bookplot, width=112mm, height=62mm, xbar stacked, bar width=9mm, xmin=0, xmax=100, ymin=-0.6, ymax=2.6,
+      ymajorgrids=false, xmajorgrids=true, ytick={0,1,2},
+      yticklabels={{$g=0.4$},{$g=0.2$},{بدون شست‌وشو}}, yticklabel style={text=cInk},
+      xlabel={درصد از اکسیژن خوراک}, legend style={at={(0.5,-0.3)}}, legend image code/.code={\draw[#1] (0,-1mm) rectangle (4mm,1.2mm);}]
+    \addplot[draw=white, fill=c1!55] table[col sep=comma, x=product, y=i] {data/ch15-losses.csv};
+    \addplot[draw=white, fill=c4!40] table[col sep=comma, x=purge, y=i] {data/ch15-losses.csv};
+    \addplot[draw=white, fill=c2!55] table[col sep=comma, x=voids, y=i] {data/ch15-losses.csv};
+    \addplot[draw=white, fill=c3!50] table[col sep=comma, x=surface, y=i] {data/ch15-losses.csv};
+    \legend{محصول, شست‌وشو, فضای خالی, سطح زئولیت}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

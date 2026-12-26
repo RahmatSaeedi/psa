@@ -1,0 +1,12 @@
+100 cells, explicit upwind: factor of an alternating deviation 1 - 2 Co
+  Co 0.5: factor  0.00; largest |c|         1; after 400 steps         1
+  Co 1.0: factor -1.00; largest |c|         1; after 400 steps         1
+  Co 1.2: factor -1.40; largest |c|  1.46e+16; after 400 steps         1
+100 cells, explicit, van Leer face value
+  Co 0.25: largest c    1.000
+  Co 0.50: largest c    1.000
+  Co 0.60: largest c    1.216
+  Co 0.80: largest c   13.336
+with D_ax: v/dz = 10.00, 2 D_ax/dz2 = 2.02 1/s; limit 0.083 s
+  step 1.0 x limit: largest |c|         1
+  step 1.2 x limit: largest |c|   2.1e+22

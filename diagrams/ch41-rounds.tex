@@ -1,0 +1,17 @@
+% Chapter 41, lesson a: a fault is visible for a time before it stops the plant; rounds must fall in it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[line width=0.6pt, cInkB, ->] (0,0) -- (128mm,0) node[below=1mm, anchor=north east] {زمان};
+  \fill[c5!10] (42mm,0) rectangle (90mm,46mm);
+  \draw[s1] (3mm,38mm) -- (42mm,38mm) .. controls (62mm,37mm) and (76mm,32mm) .. (90mm,12mm) -- (96mm,3mm);
+  \draw[sLimit] (0,12mm) -- (112mm,12mm) node[right, text=cInkB, font=\footnotesize, align=center] {حد\\کارکرد};
+  \fill[c2] (42mm,38mm) circle (1.3mm); \fill[c5] (90mm,12mm) circle (1.3mm);
+  \node[anchor=south, align=center] at (30mm,39.5mm) {نخستین نشانه};
+  \node[anchor=west, align=center] at (93mm,18mm) {خرابی};
+  \draw[dimline] (42mm,49mm) -- (90mm,49mm) node[midway, above] {فاصله آشکار شدن تا خرابی: $W$};
+  \foreach \x in {8,28,48,68,88,108} \draw[c3, line width=1.4pt] (\x mm,-1.5mm) -- (\x mm,4mm);
+  \draw[dimline] (48mm,-6mm) -- (68mm,-6mm) node[midway, below] {فاصله دو گشت: $\Delta$};
+  \node[note, anchor=north] at (20mm,-5mm) {خط سبز: گشت بازدید};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+p_w in 3.6514 kPa, y 0.0365, omega 0.03790
+p_w after 8 x: 29.21 kPa; pressure dew point 68.3 C (Magnus); allowed at 35 C:
+     5.618
+omega out 0.00707; stays 18.7 %; condensed 81.3 %
+condensate: 0.1763 + 0.1319 = 0.3083 mol/s = 5.553 g/s = 20.0 kg/h
+stays in the air: 4.59 kg/h; intermediate omega 0.02026; P_i 2.8284 bar
+8 bar cooled to 45 C: omega 0.012134, left 7.87 kg/h, removed 68.0 %
+8 bar cooled to 25 C: omega 0.003968, left 2.57 kg/h, removed 89.5 %
+8 bar cooled to 10 C: omega 0.001535, left 1.00 kg/h, removed 95.9 %
+8 bar cooled to 3 C: omega 0.000948, left 0.61 kg/h, removed 97.5 %
+pressure dew point with the reference equation: 68.5 C
+dew point 3 C at 8 bar = -23.3 C at 1 bar; p_w 757.4 -> 94.7 Pa
+dew point -40 C at 8 bar: p_w 19.0 Pa (over liquid), y 24 ppm; 3 C: 947 ppm
+frost point of the same air at 1 bar: -20.9 C
+intercooler: condensation starts at p_w 10.33 kPa, 46.4 C
+aftercooler: condensation starts at p_w 15.89 kPa, 55.1 C
+enhancement factor at 35 C, 8 bar, eqs 20, 22, 24: 1.0374, 1.0284, 1.0264

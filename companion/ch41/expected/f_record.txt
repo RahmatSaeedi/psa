@@ -1,0 +1,11 @@
+5 failed [9, 16, 20, 24, 29], 7 not failed [6, 10, 12, 15, 20, 24, 26]
+total time 211 months; exponential mean 42.2; mean of the failed only 19.6
+shape 3: sum t^3 = 96757, failed part 51038
+fit: shape 3.642, scale 26.25, mean 23.66
+95 % likelihood interval of the shape: 1.61 to 6.74
+same rule for the scale: 21 to 40 months
+shape  1.61: scale  31.82, mean  28.51, best age 13.31
+shape  3.00: scale  26.85, mean  23.97, best age 11.17
+shape  3.64: scale  26.25, mean  23.66, best age 11.80
+shape  6.74: scale  25.73, mean  24.03, best age 14.88
+fit without the running parts: shape 3.28, scale 21.93

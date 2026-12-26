@@ -1,0 +1,135 @@
+# Dari supplement of appendix I. Every pair with `src` was read in the opened document at the PDF page `p`
+# (page of the file, not the printed number), 2026-12-25. A pair without `src` is recalled from memory and is
+# printed as «وارسی نشده». Never add a source that was not opened. A Dari-speaking professional has NOT read this list.
+# ir: word of this book or usual Iranian word; da: Dari; en: English; p: page of the PDF file.
+
+sources:
+  chem9: {key: afgmoechem9, short: کیمیای ۹, full: "کیمیا، صنف نهم"}
+  chem10: {key: afgmoechem10, short: کیمیای ۱۰, full: "کیمیا، صنف دهم"}
+  chem11: {key: afgmoechem11, short: کیمیای ۱۱, full: "کیمیا، صنف یازدهم"}
+  chem12: {key: afgmoechem12, short: کیمیای ۱۲, full: "کیمیا، صنف دوازدهم"}
+  phys9: {key: afgmoephys9, short: فزیک ۹, full: "فزیک، صنف نهم"}
+  phys10: {key: afgmoephys10, short: فزیک ۱۰, full: "فزیک، صنف دهم"}
+  phys11: {key: afgmoephys11, short: فزیک ۱۱, full: "فزیک، صنف یازدهم"}
+  phys12: {key: afgmoephys12, short: فزیک ۱۲, full: "فزیک، صنف دوازدهم"}
+  math10: {key: afgmoemath10, short: ریاضی ۱۰, full: "ریاضی، صنف دهم"}
+  tech: {key: temori2016, short: تأسیسات, full: "کتاب دانشگاهی تأسیسات ساختمان، کابل"}
+  energy: {key: temori2019, short: انرژی, full: "کتاب دانشگاهی بهره‌وری انرژی در ساختمان، کابل"}
+  heart: {key: afgmoph2020oxygen, short: شفاخانه, full: "اسناد مناقصه واحد اکسیژن، خلأ و هوای پزشکی یک بیمارستان کودکان"}
+  anest: {key: afgmoph2017anesthesia, short: بیهوشی, full: "پرسش‌های آزمون رشته بیهوشی، وزارت صحت عامه"}
+  gen: {key: dab2021generator, short: جنراتور, full: "اسناد مناقصه مولد برق، بانک مرکزی"}
+  ac: {key: dab2020aircon, short: تهویه, full: "اسناد مناقصه تعمیر دستگاه‌های تهویه، بانک مرکزی"}
+
+groups:
+  - title: بیمارستان
+    slug: hospital
+    rows:
+      - {ir: بیمارستان, da: شفاخانه, en: hospital, src: heart, p: 1}
+      - {ir: بخش بیمارستان, da: وارد, en: ward, src: heart, p: 1}
+      - {ir: تخت بیمارستان, da: بستر, en: hospital bed, src: anest, p: 31}
+      - {ir: کودکان, da: اطفال, en: children, src: heart, p: 1}
+      - {ir: بیمار, da: مریض, en: patient, src: anest, p: 9}
+      - {ir: پزشک, da: داکتر, en: physician, src: phys11, p: 190}
+      - {ir: درمان, da: تداوی, en: treatment, src: anest, p: 1}
+      - {ir: عمل جراحی, da: عملیات, en: surgical operation, src: anest, p: 25}
+      - {ir: سیلندر اکسیژن, da: سلندر، بالون اکسجن, en: oxygen cylinder, src: anest, p: 29}
+      - {ir: بهداشت عمومی, da: صحت عامه, en: public health, src: heart, p: 1}
+      - {ir: آزمایشگاه, da: لابراتوار, en: laboratory, src: chem12, p: 123}
+      - {ir: پرستار, da: نرس, en: nurse}
+  - title: گاز و شیمی
+    slug: chemistry
+    rows:
+      - {ir: اکسیژن, da: آکسیجن، اکسیجن, en: oxygen, src: chem10, p: 35}
+      - {ir: نیتروژن, da: نایتروجن, en: nitrogen, src: chem11, p: 54}
+      - {ir: هیدروژن, da: هایدروجن, en: hydrogen, src: chem11, p: 14}
+      - {ir: آرگون, da: ارگون، آرگون, en: argon, src: chem10, p: 147}
+      - {ir: کربن دی‌اکسید, da: کاربن دای اکساید, en: carbon dioxide, src: chem10, p: 102}
+      - {ir: مولکول, da: مالیکول, en: molecule, src: chem10, p: 112}
+      - {ir: اتم, da: اتوم, en: atom, src: chem10, p: 74}
+      - {ir: یون, da: آیون, en: ion, src: chem11, p: 87}
+      - {ir: کاتیون, da: کتیون, en: cation, src: chem10, p: 75}
+      - {ir: یاخته واحد, da: حجره واحد, en: unit cell, src: chem10, p: 145}
+      - {ir: شیمی, da: کیمیا, en: chemistry, src: chem11, p: 4}
+      - {ir: واکنش شیمیایی, da: تعامل کیمیاوی, en: chemical reaction, src: chem10, p: 167}
+      - {ir: ترکیب شیمیایی, da: مرکب, en: chemical compound, src: chem9, p: 34}
+      - {ir: کاتالیزگر, da: کتلست, en: catalyst, src: chem11, p: 64}
+      - {ir: اسید, da: تیزاب, en: acid, src: chem11, p: 105}
+      - {ir: حلال, da: محلل, en: solvent, src: chem12, p: 123}
+      - {ir: جوشیدن, da: غلیان, en: boiling, src: chem10, p: 129}
+  - title: کمیت و محاسبه
+    slug: quantities
+    rows:
+      - {ir: فیزیک, da: فزیک, en: physics, src: phys11, p: 1}
+      - {ir: دما, da: درجه حرارت, en: temperature, src: phys12, p: 88}
+      - {ir: گرما, da: حرارت, en: heat, src: phys12, p: 84}
+      - {ir: جرم, da: کتله, en: mass, src: phys10, p: 26}
+      - {ir: چگالی, da: کثافت, en: density, src: phys11, p: 199}
+      - {ir: نیرو, da: قوه, en: force, src: phys11, p: 113}
+      - {ir: شتاب, da: تعجیل, en: acceleration, src: phys11, p: 69}
+      - {ir: توان, da: طاقت, en: power, src: phys11, p: 152}
+      - {ir: بازده, da: مؤثریت, en: efficiency, src: phys11, p: 153}
+      - {ir: گران‌روی, da: لزوجیت, en: viscosity, src: phys11, p: 216}
+      - {ir: بسامد, da: فریکونسی, en: frequency, src: phys11, p: 99}
+      - {ir: ولتاژ, da: ولتیج, en: voltage, src: phys9, p: 50}
+      - {ir: بار الکتریکی, da: چارج برقی, en: electric charge, src: phys12, p: 150}
+      - {ir: مدار الکتریکی, da: سرکت, en: electric circuit, src: phys10, p: 192}
+      - {ir: درصد, da: فیصد, en: per cent, src: heart, p: 20}
+      - {ir: میانگین, da: اوسط, en: mean, src: math10, p: 379}
+      - {ir: انحراف معیار, da: انحراف معیاری, en: standard deviation, src: math10, p: 389}
+      - {ir: نمودار, da: گراف, en: graph, src: math10, p: 109}
+      - {ir: بیشینه، بیشترین, da: اعظمی, en: maximum, src: math10, p: 133}
+      - {ir: کمینه، کمترین, da: اصغری, en: minimum, src: math10, p: 133}
+      - {ir: لگاریتم, da: لوگارتم, en: logarithm, src: chem11, p: 103}
+      - {ir: انتگرال, da: انتیگرال, en: integral, src: phys11, p: 158}
+      - {ir: نماد, da: سمبول, en: symbol, src: math10, p: 389}
+      - {ir: دماسنج, da: ترمامتر, en: thermometer, src: chem11, p: 36}
+  - title: کارگاه، برق و قرارداد
+    slug: workshop
+    rows:
+      - {ir: مهندس, da: انجنیر, en: engineer, src: tech, p: 149}
+      - {ir: فنی, da: تخنیکی, en: technical, src: heart, p: 34}
+      - {ir: استاندارد, da: ستندرد، استندرد, en: standard, src: tech, p: 141}
+      - {ir: کارخانه, da: فابریکه, en: factory, src: tech, p: 118}
+      - {ir: ساختمان, da: تعمیر, en: building, src: energy, p: 101}
+      - {ir: تعمیر, da: ترمیم, en: repair, src: ac, p: 35}
+      - {ir: نگه‌داری, da: حفظ و مراقبت, en: maintenance, src: tech, p: 154}
+      - {ir: قطعه‌های یدکی, da: پرزه‌جات, en: spare parts, src: gen, p: 24}
+      - {ir: لوله, da: نل, en: pipe, src: tech, p: 85}
+      - {ir: شیر صنعتی, da: وال, en: valve, src: tech, p: 84}
+      - {ir: شیر اطمینان, da: وال اطمینان, en: safety valve, src: tech, p: 72}
+      - {ir: فیلتر, da: فلتر, en: filter, src: chem11, p: 28}
+      - {ir: افت فشار, da: سقوط فشار, en: pressure drop, src: tech, p: 126}
+      - {ir: دیگ, da: بایلر, en: boiler, src: tech, p: 260}
+      - {ir: جوشکاری, da: ولدنگ‌کاری, en: welding, src: chem10, p: 209}
+      - {ir: بتن, da: کانکریت, en: concrete, src: tech, p: 98}
+      - {ir: انبار, da: گدام, en: storehouse, src: tech, p: 112}
+      - {ir: خودرو, da: موتر, en: car, src: phys11, p: 80}
+      - {ir: مولد برق, da: جنراتور, en: generator, src: gen, p: 1}
+      - {ir: ترانسفورماتور, da: ترانسفارمر, en: transformer, src: phys10, p: 245}
+      - {ir: کلید برق, da: سویچ, en: switch, src: phys9, p: 55}
+      - {ir: کابل, da: کیبل, en: cable, src: energy, p: 168}
+      - {ir: کنترل, da: کنترول, en: control, src: tech, p: 212}
+      - {ir: مناقصه, da: داوطلبی, en: tender, src: heart, p: 1}
+      - {ir: اسناد مناقصه, da: شرطنامه, en: tender documents, src: heart, p: 1}
+      - {ir: پیمانکار, da: قراردادی, en: contractor, src: ac, p: 32}
+      - {ir: روش اجرایی, da: طرزالعمل, en: procedure, src: heart, p: 13}
+      - {ir: ضمانت‌نامه کالا, da: وارنتی، ورانتی, en: warranty, src: gen, p: 62}
+      - {ir: شیر یک‌طرفه, da: شیردهن یک‌طرفه, en: check valve, src: tech, p: 19}
+      - {ir: تنظیم‌کننده فشار, da: ریگولاتور, en: pressure regulator}
+      - {ir: هشدار, da: الارم, en: alarm}
+      - {ir: خشک‌کن هوا, da: درایر, en: air dryer}
+
+# The dangerous ones: the same written word, another meaning.
+traps:
+  - {w: تعمیر, ir: درست کردن چیز خراب, da: ساختمان, src: gen, p: 1}
+  - {w: بستر, ir: دانه‌های جاذب درون مخزن, da: تخت بیمارستان یا هتل, src: anest, p: 31}
+  - {w: تراکم, ir: فشرده شدن گاز, da: چگالش بخار, src: tech, p: 31}
+  - {w: تراکم, ir: فشرده شدن گاز, da: غلظت یک گاز در هوا, src: energy, p: 101}
+  - {w: وارد, ir: داخل‌شونده, da: بخش بیمارستان, src: heart, p: 1}
+  - {w: قیمت, ir: بهای کالا, da: مقدار عددی یک کمیت؛ بهای کالا هم, src: math10, p: 6}
+  - {w: کثافت, ir: آلودگی و چرک, da: چگالی, src: phys11, p: 199}
+  - {w: تعامل, ir: اثر دو چیز بر هم, da: واکنش شیمیایی, src: chem10, p: 167}
+  - {w: ضایعات, ir: مواد دورریختنی, da: تلفات انرژی یا فشار, src: energy, p: 168}
+  - {w: طاقت, ir: تاب و تحمل, da: توان، یعنی کار بر زمان, src: phys11, p: 152}
+  - {w: استقامت, ir: پایداری و تاب, da: راستا و جهت, src: phys11, p: 93}
+  - {w: حجره, ir: اتاق کوچک, da: یاخته و سلول, src: anest, p: 13}

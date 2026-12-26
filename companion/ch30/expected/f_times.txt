@@ -1,0 +1,4 @@
+pipe volume 378.3 L; zone of intensive care 20.7 L
+plant stops, 4.2 to 3.7 bar at 977: 11.5 s
+zone closed at 150 L/min: 4.1 to 3.8 2.46 s, 4.1 to 3.7 3.28 s
+volume for 60 s at 150 L/min and 0.4 bar: 380 L

@@ -1,0 +1,43 @@
+% Chapter 43: one input at a time
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cGridline] (-12.0mm,4mm)--(-12.0mm,-68mm) (12.0mm,4mm)--(12.0mm,-68mm) (24.0mm,4mm)--(24.0mm,-68mm) (36.0mm,4mm)--(36.0mm,-68mm) (48.0mm,4mm)--(48.0mm,-68mm) (60.0mm,4mm)--(60.0mm,-68mm) (72.0mm,4mm)--(72.0mm,-68mm);
+  \fill[c1!55] (-11.08mm,-2.2mm) rectangle (91.28*0.24mm,2.2mm);
+  \fill[c2!65] (91.28*0.24mm,-2.2mm) rectangle (76.56mm,2.2mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-0.0mm) {زمان توقف الف: $10$ تا $120$ روز};
+  \fill[c1!55] (6.32mm,-9.2mm) rectangle (91.28*0.24mm,-4.8mm);
+  \fill[c2!65] (91.28*0.24mm,-9.2mm) rectangle (61.74mm,-4.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-7.0mm) {قیمت گاز سیلندر: $0.9$ تا $2.5$ دلار};
+  \fill[c1!55] (4.12mm,-16.2mm) rectangle (91.28*0.24mm,-11.8mm);
+  \fill[c2!65] (91.28*0.24mm,-16.2mm) rectangle (51.50mm,-11.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-14.0mm) {نرخ خرابی: $0.5$ تا $2$ در سال};
+  \fill[c1!55] (37.65mm,-23.2mm) rectangle (91.28*0.24mm,-18.8mm);
+  \fill[c2!65] (91.28*0.24mm,-23.2mm) rectangle (9.26mm,-18.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-21.0mm) {نرخ تنزیل: $3$ تا $15$ درصد};
+  \fill[c1!55] (9.83mm,-30.2mm) rectangle (91.28*0.24mm,-25.8mm);
+  \fill[c2!65] (91.28*0.24mm,-30.2mm) rectangle (33.99mm,-25.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-28.0mm) {مصرف: $15$ تا \mbox{$25\ \mathrm{Nm^3/h}$}};
+  \fill[c1!55] (24.09mm,-37.2mm) rectangle (91.28*0.24mm,-32.8mm);
+  \fill[c2!65] (91.28*0.24mm,-37.2mm) rectangle (6.26mm,-32.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-35.0mm) {زمان توقف ب: $3$ تا $20$ روز};
+  \fill[c1!55] (28.07mm,-44.2mm) rectangle (91.28*0.24mm,-39.8mm);
+  \fill[c2!65] (91.28*0.24mm,-44.2mm) rectangle (11.64mm,-39.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-42.0mm) {نگه‌داری ب: $12$ تا $20$ هزار دلار};
+  \fill[c1!55] (26.63mm,-51.2mm) rectangle (91.28*0.24mm,-46.8mm);
+  \fill[c2!65] (91.28*0.24mm,-51.2mm) rectangle (17.19mm,-46.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-49.0mm) {انرژی ویژه ب: $1.08$ تا $1.22$};
+  \fill[c1!55] (21.08mm,-58.2mm) rectangle (91.28*0.24mm,-53.8mm);
+  \fill[c2!65] (91.28*0.24mm,-58.2mm) rectangle (23.31mm,-53.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-56.0mm) {قیمت برق: $0.09$ تا $0.36$ دلار};
+  \fill[c1!55] (21.81mm,-65.2mm) rectangle (91.28*0.24mm,-60.8mm);
+  \fill[c2!65] (91.28*0.24mm,-65.2mm) rectangle (22.26mm,-60.8mm);
+  \node[anchor=east, font=\footnotesize] at (-19mm,-63.0mm) {رشد قیمت برق: $-1$ تا $3$ درصد};
+  \draw[cInk, line width=0.9pt] (0,4mm)--(0,-68mm);
+  \draw[sLimit] (91.28*0.24mm,4mm)--(91.28*0.24mm,-68mm);
+  \foreach \x in {-50,0,50,100,150,200,250,300} \node[note, anchor=north] at (\x*0.24mm,-68.5mm) {$\x$};
+  \node[note, anchor=north] at (32mm,-74mm) {هزینه الف منهای هزینه ب (هزار دلار)};
+  \fill[c1!55] (52mm,-52mm) rectangle (57mm,-48mm); \node[anchor=west, font=\footnotesize] at (58mm,-50mm) {حد کم ورودی};
+  \fill[c2!65] (52mm,-59mm) rectangle (57mm,-55mm); \node[anchor=west, font=\footnotesize] at (58mm,-57mm) {حد زیاد ورودی};
+\end{tikzpicture}}
+\end{document}

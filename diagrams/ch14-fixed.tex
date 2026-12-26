@@ -1,0 +1,13 @@
+% Chapter 14: purity against the purge when the net product is fixed.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0, xmax=0.36, ymin=50, ymax=102, xtick={0,0.1,0.2,0.3}, ytick={60,70,80,93},
+      xticklabel style={/pgf/number format/fixed}, xlabel={گاز شست‌وشو در هر چرخه ($\mathrm{mol/kg}$)}, ylabel={خلوص اکسیژن محصول (درصد)}]
+    \addplot[s2] table[col sep=comma, x=purge, y=purity] {data/ch14-fixed.csv};
+    \addplot[sLimit, domain=0:0.36] {95.73};
+    \node[anchor=south, text=cInkB] at (axis cs:0.18,96) {سقف خلوص با آرگون: $95.7$};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(0,56.74)}; \node[anchor=west] at (axis cs:0.012,56.7) {شیر شست‌وشو بسته};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

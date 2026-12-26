@@ -1,0 +1,23 @@
+B = 0.7427 1/bar, eps_t = 0.5913, rho_b = 631.4 kg/m3, Q = 23.40 kJ/mol
+P bar   storage ratio   adiabatic   dP/dT closed bar/K   empty
+ 1.5       10.073        7.402         0.0437         0.0050
+ 2.0        7.288        5.406         0.0565         0.0067
+ 3.0        4.320        3.299         0.0790         0.0101
+ 4.0        2.855        2.243         0.0973         0.0134
+ 5.0        2.026        1.632         0.1115         0.0168
+ 6.0        1.512        1.243         0.1224         0.0201
+
+seconds from 6 to 5 bar: empty vessel, isothermal, adiabatic, simulator
+leak 0.25 %:   174.0   479.8   422.6   389.7
+leak 1.00 %:    43.5   120.0   105.7    97.5
+leak 3.50 %:    12.4    34.3    30.2    27.9
+   bed colder by 1.77 K at the end (55 s, 4.28 bar)
+3.5 %, all gases with the same b and Q: simulator 29.8 s
+
+27.9 s; volume 0.2356 m3; slope 3584 Pa/s at 5.5 bar; ratio 1.741, adiab.
+    1.417
+empty vessel  C = 3.663e-07 mol/(s Pa), at 6 bar 0.2198 mol/s = 17.7 Nm3/h
+isothermal    C = 1.004e-06 mol/(s Pa), at 6 bar 0.6024 mol/s = 48.6 Nm3/h
+adiabatic     C = 8.853e-07 mol/(s Pa), at 6 bar 0.5312 mol/s = 42.9 Nm3/h
+put in        C = 8.247e-07 mol/(s Pa), at 6 bar 0.4948 mol/s = 39.9 Nm3/h
+1 K at 5 bar = 0.112 bar; in one hour that looks like 0.043 Nm3/h

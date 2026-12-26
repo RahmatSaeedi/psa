@@ -1,0 +1,8 @@
+1: 90 % full at 8.98 atm
+2: p1 2.5, pe 1.2 atm: 1.440 mmol/g
+5: 20 K warmer, 23 to 43 C: b(N2) x 0.545, b(O2) x 0.697
+6: working 1.2 with high 5: low loading 0.709, low pressure 0.447 atm
+7: heat capacity doubled: dT 7.7 K, working 0.751 (+13 %)
+8: b ten times ours: working 0.209; loading at 5 atm 2.245
+d self-test: selectivity 3: O2 0.1589 to 0.0819, working 0.0770; N2 0.7940; O2
+     lost 36 % of the O2 fed (ours 9.6 %)

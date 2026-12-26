@@ -1,0 +1,15 @@
+% Appendix D, lesson c: temperature on the weld line, same heat input. Data: companion/app_d/weld_docs.py.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=90, ymin=0, ymax=1450, clip=true,
+      xtick={0,20,40,60,80}, ytick={0,500,800,1200}, xlabel={زمان پس از گذشتن قوس (ثانیه)}, ylabel={دما (درجه سلسیوس)}]
+    \fill[c2!9] (axis cs:0,500) rectangle (axis cs:90,800);
+    \addplot[s2] table[col sep=comma, x=t, y=T] {data/app-d-curve3.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=T] {data/app-d-curve8.csv};
+    \draw[dimline] (axis cs:4.7,860)--(axis cs:12.3,860);
+    \node[anchor=west, font=\footnotesize] at (axis cs:34,870) {ورق ۳ میلی‌متری: ۵۴ ثانیه از ۸۰۰ تا ۵۰۰};
+    \node[anchor=west, font=\footnotesize] at (axis cs:17,130) {ورق ۸ میلی‌متری: \mbox{۷٫۶ ثانیه}};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

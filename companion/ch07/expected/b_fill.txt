@@ -1,0 +1,12 @@
+1 to 6 bar, gas 25 C: T = 391.3 K = 118.2 C
+from vacuum: T = 417.4 K = 144.3 C (gamma T_in)
+by 20000 small portions: 391.3 K
+pressure after cooling to 25 C: 4.57 bar
+bed: eps 0.4, rho_b 630.0, c_s 1172: rise 0.271 K for 5 bar
+heat of adsorption of 0.662 mol/kg N2 alone: 13.4 K
+  p/p0 =   1: T =   25.0 C
+  p/p0 =   2: T =   74.7 C
+  p/p0 =   3: T =   95.2 C
+  p/p0 =   6: T =  118.2 C
+  p/p0 =  10: T =  128.2 C
+  p/p0 = 100: T =  142.6 C

@@ -1,0 +1,21 @@
+design                              PFD       events/year  years between
+A shared analyser, yearly test            -     0.11050       9.0
+  random simulation 9.7 years
+B separate function, yearly test    0.07100     0.04260      23.5
+  random simulation 29.7 years
+C separate function, monthly test   0.00592     0.00355     281.7
+  random simulation 286.9 years
+D like B, two analysers 1oo2        0.02870     0.01722      58.1
+E like D, monthly test              0.00219     0.00131     762.6
+control and safety analyser share 10% of their failures:
+  B yearly                   0.05260 per year, 19 years
+  C monthly                  0.01355 per year, 74 years
+  D two analysers, yearly    0.02722 per year, 37 years
+  E two analysers, monthly   0.01131 per year, 88 years
+  random simulation of C: 76 years
+design A never tested: 0.142 per year, 7.0 years
+  with the wait for a demand, 1/(1/lam + 1/W): 7.2 years
+design A, analyser always stuck, yearly test: 0.0355 per year, 28 years
+first estimate, the two rates multiplied: 0.050 per year, once in 20 years
+design B with the exact event rate: 28.4 years
+100 plants: A 11.1, C 0.36 events per year

@@ -1,0 +1,8 @@
+doubling the volume of 1 mol: R ln 2 = 5.763 J/(mol K); reversible work at 303
+     K 1746 J
+adsorbing 1 mol N2 at 23 C: Q/T = 79.8 J/(mol K) = 13.9 halvings
+RT at 303 K = 2519.3 J/mol; mu(4 bar) - mu(0.8 bar) = 4055 J/mol
+least work for 1 mol O2 from air to pure at the same pressure: 3938 J/mol
+  = 0.0488 kWh per m3 at 0 C and 1 atm
+product 93 % O2, 4 % Ar, 3 % N2: 3393 J per mol of product, 3648 J per mol of 
+    O2 in it

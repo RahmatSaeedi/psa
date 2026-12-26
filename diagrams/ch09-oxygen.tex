@@ -1,0 +1,18 @@
+% Chapter 9, lesson d: oxygen loading alone and in air, against total pressure.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=68mm, xmin=0, xmax=8.2, ymin=0, ymax=0.32,
+      xtick={0,2,4,6.4,8}, ytick={0,0.1,0.2,0.3}, yticklabel style={/pgf/number format/fixed},
+      xlabel={فشار کل هوا (اتمسفر)}, ylabel={بارگذاری اکسیژن (میلی‌مول بر گرم)}]
+    \addplot[s2] table[col sep=comma, x=p, y=alone] {data/ch09-oxygen.csv};
+    \addplot[s1] table[col sep=comma, x=p, y=mixed] {data/ch09-oxygen.csv};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c2] coordinates {(6.404,0.2438)};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(6.404,0.0445)};
+    \draw[dimline] (axis cs:6.404,0.052)--(axis cs:6.404,0.236);
+    \node[anchor=south east] at (axis cs:5.6,0.225) {اکسیژن تنها، همان فشار جزئی};
+    \node[anchor=south east] at (axis cs:5.6,0.05) {اکسیژن در هوا، کنار نیتروژن};
+    \node[anchor=west, note] at (axis cs:6.5,0.145) {کاهش بارگذاری اکسیژن\\بر اثر نیتروژن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

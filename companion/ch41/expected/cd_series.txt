@@ -1,0 +1,6 @@
+drift starts after day 40; first point below the limit: day 60
+CUSUM over 0.8: day 50; last day at zero before it: 43
+max CUSUM in the first 40 days 0.56; lowest of first 40 93.65
+purity on day 50: line 93.80
+hand table  y :  94.1  93.8  93.7  93.9  93.5  93.6  93.6
+            C :  0.00  0.10  0.30  0.30  0.70  1.00  1.30

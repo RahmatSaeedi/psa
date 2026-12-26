@@ -1,0 +1,16 @@
+% Chapter 16, lesson a: what the program keeps in a cell
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x/\f in {0/cFill, 42/c1!12, 84/cFill}{ \draw[cInkB, line width=0.8pt, fill=\f] (\x mm,0) rectangle ({\x mm+42mm},34mm); }
+  \node at (21mm,29mm) {سلول $j-1$};
+  \node at (63mm,29mm) {سلول $j$};
+  \node at (105mm,29mm) {سلول $j+1$};
+  \node[align=center] at (63mm,14mm) {در مرکز سلول:\\ \mbox{$c_{i}\quad q_{i}\quad T$}\\ و از آن‌ها $P$};
+  \draw[flow, line width=1.4pt] (31mm,-6mm)--(53mm,-6mm);
+  \draw[flow, line width=1.4pt] (73mm,-6mm)--(95mm,-6mm);
+  \node[anchor=north, align=center] at (42mm,-8mm) {روی وجه ورودی:\\ \mbox{$J_{j-1/2}\quad H_{j-1/2}$}};
+  \node[anchor=north, align=center] at (84mm,-8mm) {روی وجه خروجی:\\ \mbox{$J_{j+1/2}\quad H_{j+1/2}$}};
+  \draw[dimline] (42mm,38mm)--(84mm,38mm); \node[anchor=south] at (63mm,38.5mm) {$\Delta z$};
+\end{tikzpicture}}
+\end{document}

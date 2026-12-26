@@ -1,0 +1,14 @@
+n1 10.3790, n2 10.2026 mol/s; stage ideal 3101.8 J/mol, real 4135.7 J/mol
+power 42.92 + 42.20 = 85.12 kW
+L at 35 C 43.562 kJ/mol = 2418 kJ/kg; latent 13.43 kW
+  intercooler 7.68, aftercooler 5.75 kW
+coolers 98.55 kW; coolers/shaft 1.158
+dry air of the same machine: 82.71 kW
+with cp of vapour 33.59: 85.06 kW
+isothermal work of 10 mol/s dry air: 53.3 kW = 63 % of the shaft
+air leaving 15 K hotter (gas only): 4.40 kW less; 45 kg/h check: cooling water
+     10 K: 2.36 kg/s
+losses: isothermal 53.28, two ideal stages 62.04, with eta 82.71, with vapour 
+    85.12 kW
+aftercooler to 50 C: omega 0.0157, latent 9.67, air 4.43, coolers 90.4 kW
+energy per Nm3 of dry air: 0.1055 kWh

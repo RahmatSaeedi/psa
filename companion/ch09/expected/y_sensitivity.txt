@@ -1,0 +1,26 @@
+pass 1: swing in 0.0 K, N2 1.872 - 1.009 = 0.863, swing out 17.7 K
+pass 2: swing in 17.7 K, N2 1.775 - 1.176 = 0.599, swing out 12.4 K
+pass 3: swing in 12.4 K, N2 1.805 - 1.125 = 0.681, swing out 14.0 K
+pass 4: swing in 14.0 K, N2 1.796 - 1.140 = 0.656, swing out 13.5 K
+pass 5: swing in 13.5 K, N2 1.799 - 1.135 = 0.663, swing out 13.7 K
+pass 6: swing in 13.7 K, N2 1.798 - 1.137 = 0.661, swing out 13.6 K
+cold end at 23 C: 0.700; hot end at 23 C: 0.619 mmol/g
+mean 13 C: 0.592; mean 33 C: 0.711 mmol/g
+mass: this cycle 156; one temperature 120; regenerated to 0.4/0.1 atm 108 (dq 
+    0.951); lost O2 made good 180 kg
+O2 lost from the surface, gas after regeneration (0.8, 0.2): one temperature 
+    10 %, with heat 13 %
+O2 lost from the surface, gas after regeneration (0.9, 0.1): one temperature 
+    16 %, with heat 22 %
+O2 lost from the surface, gas after regeneration (0.8, 0.0): one temperature 
+    19 %, with heat 27 %
+heat capacity of the air of one cycle: 1.11 mmol/g x 29 J/(mol K) = 0.032 J/(g
+     K) = 3 % of the zeolite
+O2 share of the first swing 0.3 K
+powder at 5 atm 2.159; 1 cm3 error 4.8 %
+at the best b: filled 0.714 to 0.286
+energy of N2 on the site Q - RT = 21.2 kJ/mol; RT = 2.46
+free volume of the adsorbed molecule: N2 0.0074 nm3 (side 0.20 nm), O2 0.0321 
+    nm3; gas at 1 atm 40.4 nm3 per molecule
+  ratio for N2 5420
+air at N2 2 atm, O2 0.537 atm: 1.504, 0.0358 mmol/g

@@ -1,0 +1,19 @@
+% Chapter 40, lesson k: oxygen of the unventilated room after a vessel has emptied into it.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=72mm, xmin=0, xmax=14, ymin=20.5, ymax=29.8, xtick={0,2,4,6,8,10,12,14}, ytick={21,23.5,26,29},
+      xlabel={گاز آزادشده در اتاق (متر مکعب، در فشار هوا)}, ylabel={اکسیژن هوای اتاق (درصد)}]
+    \addplot[s2] table[col sep=comma, x=v, y=pure] {data/ch40-release.csv};
+    \addplot[s1] table[col sep=comma, x=v, y=product] {data/ch40-release.csv};
+    \addplot[sLimit] coordinates {(0,23.5) (14,23.5)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(4.33,23.5) (5.88,24.73) (11.82,27.70)};
+    \node[anchor=south east, align=center] at (axis cs:5.7,24.9) {یک سیلندر $40$ لیتری:\\$24.7$ درصد};
+    \node[anchor=north west, align=center] at (axis cs:10.6,27.1) {مخزن محصول:\\$27.7$ درصد};
+    \node[anchor=north west] at (axis cs:4.4,23.4) {$4.3$};
+    \node[anchor=east] at (axis cs:11.6,28.5) {اکسیژن خالص};
+    \node[anchor=north west] at (axis cs:7.3,25) {محصول $93$ درصد};
+    \node[anchor=north east, note] at (axis cs:14,23.4) {مرز هوای غنی: $23.5$ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

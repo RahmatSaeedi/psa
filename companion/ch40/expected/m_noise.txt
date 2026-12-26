@@ -1,0 +1,6 @@
+88 and 85 dBA together: 89.76 dBA; two equal sources: +3.01 dB
+allowed: 85 -> 8.00 h, 88 -> 4.00, 89.76 -> 2.661 h, 94 -> 1.00 h, 100 -> 15.0
+     min
+2 h at the total: dose 0.752; 3 h: 1.127
+without the 88 dBA source: 3 h is 0.375; without the 85 dBA source 0.750
+same energy rule with 10 log2 = 3.01 dB: 2.671 h

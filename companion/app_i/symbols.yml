@@ -1,0 +1,87 @@
+# Symbols of the whole book, from outline/contract.md, sections 2 and 11b. A symbol that only one chapter
+# uses is explained in that chapter and is not here. s: LaTeX; fa: meaning; u: unit (LaTeX, "" = none);
+# c: chapter that builds the idea. test_app_i.py checks that no symbol of the contract is missing.
+
+groups:
+  - title: گاز و جریان
+    rows:
+      - {s: 'P', fa: "فشار کل، مطلق", u: '\mathrm{bar}', c: 4}
+      - {s: 'p_i', fa: "فشار جزئی گاز $i$", u: '\mathrm{bar}', c: 4}
+      - {s: 'y_i', fa: "کسر مولی گاز $i$", u: '', c: 4}
+      - {s: 'c_i', fa: "غلظت مولی گاز $i$", u: '\mathrm{mol/m^3}', c: 4}
+      - {s: 'c', fa: "غلظت مولی کل", u: '\mathrm{mol/m^3}', c: 4}
+      - {s: 'n', fa: "مقدار ماده", u: '\mathrm{mol}', c: 4}
+      - {s: '\dot n', fa: "دبی مولی", u: '\mathrm{mol/s}', c: 4}
+      - {s: '\dot m', fa: "دبی جرمی", u: '\mathrm{kg/s}', c: 4}
+      - {s: '\dot V', fa: "دبی حجمی، در شرایط مرجع یا شرایط نوشته‌شده", u: '\mathrm{Nm^3/h}', c: 4}
+      - {s: 'R', fa: "ثابت گازها", u: '\mathrm{J/(mol\,K)}', c: 4}
+      - {s: 'T', fa: "دما", u: '\mathrm{K}', c: 4}
+      - {s: '\rho', fa: "چگالی گاز", u: '\mathrm{kg/m^3}', c: 4}
+      - {s: '\phi', fa: "رطوبت نسبی", u: '', c: 5}
+      - {s: 'p_s', fa: "فشار بخار اشباع آب", u: '\mathrm{kPa}', c: 5}
+      - {s: 'c_p', fa: "ظرفیت گرمایی بر واحد جرم، در فشار ثابت", u: '\mathrm{J/(kg\,K)}', c: 5}
+      - {s: 'C_p', fa: "ظرفیت گرمایی مولی، در فشار ثابت", u: '\mathrm{J/(mol\,K)}', c: 5}
+      - {s: '\gamma', fa: "نسبت ظرفیت‌های گرمایی", u: '', c: 5}
+      - {s: '\eta', fa: "بازده", u: '', c: 5}
+      - {s: '\dot Q', fa: "آهنگ انتقال گرما", u: '\mathrm{W}', c: 5}
+      - {s: '\mu', fa: "گران‌روی", u: '\mathrm{Pa\,s}', c: 6}
+      - {s: 'f', fa: "ضریب اصطکاک دارسی، نه فانینگ", u: '', c: 6}
+      - {s: 'K', fa: "ضریب افت موضعی", u: '', c: 6}
+  - title: بستر و جذب سطحی
+    rows:
+      - {s: 't', fa: "زمان", u: '\mathrm{s}', c: 7}
+      - {s: 'z', fa: "مکان در طول بستر", u: '\mathrm{m}', c: 7}
+      - {s: 'L', fa: "طول", u: '\mathrm{m}', c: 6}
+      - {s: 'D', fa: "قطر", u: '\mathrm{m}', c: 6}
+      - {s: 'A', fa: "مساحت", u: '\mathrm{m^2}', c: 6}
+      - {s: 'u', fa: "سرعت ظاهری", u: '\mathrm{m/s}', c: 6}
+      - {s: 'v', fa: "سرعت میان‌دانه‌ای، $v=u/\\varepsilon_b$", u: '\mathrm{m/s}', c: 6}
+      - {s: '\varepsilon_b', fa: "کسر فضای خالی بستر", u: '', c: 6}
+      - {s: '\varepsilon_p', fa: "کسر فضای خالی دانه", u: '', c: 8}
+      - {s: 'd_p', fa: "قطر دانه", u: '\mathrm{mm}', c: 6}
+      - {s: '\rho_b', fa: "چگالی توده‌ای بستر", u: '\mathrm{kg/m^3}', c: 12}
+      - {s: '\rho_p', fa: "چگالی دانه", u: '\mathrm{kg/m^3}', c: 8}
+      - {s: 'q_i', fa: "بارگذاری گاز $i$", u: '\mathrm{mol/kg}', c: 9}
+      - {s: 'q_i^*', fa: "بارگذاری تعادلی گاز $i$", u: '\mathrm{mol/kg}', c: 9}
+      - {s: 'q_{\max}', fa: "بیشترین بارگذاری در مدل لانگمویر", u: '\mathrm{mol/kg}', c: 9}
+      - {s: 'b', fa: "ثابت لانگمویر", u: '\mathrm{bar^{-1}}', c: 9}
+      - {s: '\alpha', fa: "گزینش‌پذیری", u: '', c: 9}
+      - {s: 'Q', fa: "گرمای جذب سطحی، مثبت", u: '\mathrm{J/mol}', c: 9}
+      - {s: 'k_i', fa: "ضریب نیروی محرک خطی", u: '\mathrm{s^{-1}}', c: 11}
+      - {s: 'D_{ax}', fa: "ضریب پراکندگی محوری", u: '\mathrm{m^2/s}', c: 11}
+      - {s: 'D_m', fa: "ضریب پخش مولکولی", u: '\mathrm{m^2/s}', c: 11}
+      - {s: 'D_e', fa: "ضریب پخش مؤثر در دانه", u: '\mathrm{m^2/s}', c: 11}
+  - title: چرخه و واحد
+    rows:
+      - {s: 'n_G', fa: "مقدار گاز شست‌وشو", u: '\mathrm{mol}', c: 14}
+      - {s: 'n_E', fa: "همه گازی که از سر محصول بیرون می‌آید", u: '\mathrm{mol}', c: 14}
+      - {s: '\psi', fa: "بازیابی اکسیژن", u: '', c: 15}
+      - {s: '\Pi', fa: "بهره‌وری: اکسیژن بر جرم جاذب و زمان", u: '\mathrm{mol/(kg\,s)}', c: 15}
+      - {s: 'e', fa: "انرژی ویژه", u: '\mathrm{kWh/Nm^3}', c: 15}
+      - {s: 'A_v', fa: "دسترس‌پذیری", u: '', c: 23}
+      - {s: 't_p', fa: "فاصله زمانی آزمون دوره‌ای", u: '\mathrm{yr}', c: 28}
+      - {s: 's', fa: "انحراف معیار", u: '', c: 4}
+      - {s: 'u_c', fa: "عدم قطعیت استاندارد مرکب", u: '', c: 27}
+  - title: مخزن تحت فشار
+    rows:
+      - {s: 'P_d', fa: "فشار طراحی", u: '\mathrm{MPa}', c: 31}
+      - {s: 'S', fa: "تنش مجاز", u: '\mathrm{MPa}', c: 31}
+      - {s: 'E', fa: "ضریب جوش", u: '', c: 31}
+      - {s: 'c_a', fa: "اضافه ضخامت خوردگی", u: '\mathrm{mm}', c: 31}
+      - {s: 't_w', fa: "ضخامت دیواره مخزن", u: '\mathrm{mm}', c: 31}
+      - {s: '\sigma', fa: "تنش", u: '\mathrm{MPa}', c: 31}
+
+subscripts:
+  - {s: '\mathrm{N},\ \mathrm{O},\ \mathrm{Ar},\ \mathrm{w}', fa: "نیتروژن، اکسیژن، آرگون، آب"}
+  - {s: 'F,\ P,\ W', fa: "خوراک، محصول، گاز پسماند"}
+  - {s: 'H,\ L', fa: "فشار زیاد و فشار کم چرخه"}
+
+# One letter, two meanings: from the notes of the glossary, seen in these chapters.
+second:
+  - {s: '\gamma', a: "نسبت ظرفیت‌های گرمایی", ca: 5, b: "ضریب فعالیت، با زیرنویس گاز", cb: 10}
+  - {s: '\mu', a: "گران‌روی", ca: 6, b: "پتانسیل شیمیایی، با زیرنویس گاز", cb: 10}
+  - {s: 'K', a: "ضریب افت موضعی", ca: 6, b: "ضریب شدت تنش", cb: 36}
+  - {s: 'e', a: "انرژی ویژه", ca: 15, b: "خروج از مرکز بار", cb: 37}
+  - {s: 'E', a: "ضریب جوش", ca: 31, b: "بازده تک‌لیف", cb: 24}
+  - {s: 'r', a: "ضریب جدایی", ca: 12, b: "نرخ تعمیر", cb: 23}
+  - {s: 'U', a: "ضریب کلی انتقال گرما", ca: 13, b: "عدم قطعیت گسترده", cb: 27}

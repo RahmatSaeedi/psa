@@ -1,0 +1,20 @@
+% Appendix F, lesson b: life of five open items and the number open on each day (forms_f.ITEMS).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, name=u, width=122mm, height=56mm, xmin=0, xmax=20.5, ymin=0.3, ymax=5.9, ytick={1,...,5},
+      xtick={0,5,10,15,20}, xticklabels={}, ymajorgrids=false, ylabel={شماره کار باز}]
+    \draw[c1, line width=5pt] (axis cs:0,1)--(axis cs:4,1); \node[note, anchor=south] at (axis cs:2.0,1.12) {۴ روز};
+    \draw[c1, line width=5pt] (axis cs:2,2)--(axis cs:12,2); \node[note, anchor=south] at (axis cs:7.0,2.12) {۱۰ روز};
+    \draw[c1, line width=5pt] (axis cs:5,3)--(axis cs:8,3); \node[note, anchor=south] at (axis cs:6.5,3.12) {۳ روز};
+    \draw[c1, line width=5pt] (axis cs:9,4)--(axis cs:20,4); \node[note, anchor=south] at (axis cs:14.5,4.12) {۱۱ روز};
+    \draw[c1, line width=5pt] (axis cs:12,5)--(axis cs:16,5); \node[note, anchor=south] at (axis cs:14.0,5.12) {۴ روز};
+  \end{axis}
+  \begin{axis}[bookplot, at={(u.south west)}, anchor=north west, yshift=-7mm, width=122mm, height=42mm, xmin=0, xmax=20.5,
+      ymin=0, ymax=2.6, ytick={0,1,2}, xtick={0,5,10,15,20}, xlabel={روز}, ylabel={تعداد کار باز}]
+    \addplot[const plot, s1, fill=c1!12] coordinates {(0,1) (1,1) (2,2) (3,2) (4,1) (5,2) (6,2) (7,2) (8,1) (9,2) (10,2) (11,2) (12,2) (13,2) (14,2) (15,2) (16,1) (17,1) (18,1) (19,1) (20,0)} \closedcycle;
+    \draw[sLimit] (axis cs:0,1.6)--(axis cs:20,1.6);
+    \node[note, anchor=south west, fill=white, inner sep=1pt] at (axis cs:16.3,1.68) {میانگین: ۱٫۶};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

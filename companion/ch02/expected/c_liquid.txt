@@ -1,0 +1,14 @@
+expansion at 0 C: 799.4; at 20 C: 857.9; at 21 C: 860.8
+tank   gross m3  net m3   %/day   heat W   gas Nm3/h   content Nm3  days at 10
+     Nm3/h
+1500     6.208    5.981    0.35     61.2      0.724         4781     19.9
+3000    11.924   11.470    0.25     83.9      0.993         9169     38.2
+6000    22.750   21.842    0.15     96.1      1.137        17460     72.8
+3000 tank, rate on the net volume: 81 W
+volume ratio 3.665; size law predicts rate ratio 0.649, data sheet 0.429
+  predicted for the large tank 0.227 %/day
+  heat leak ratio: size law 2.377, data sheet 1.571
+evaporated in a year with no use, 3000 tank: 91 % of the content
+tank for 10 Nm3/h, 14 days + 7 days: 6.64 m3; liquid used 300 L/day
+  price 5.5 USD per 6.8 m3 at 15 C: 0.8532 USD/Nm3
+  vaporising 10 Nm3/h: 0.845 kW

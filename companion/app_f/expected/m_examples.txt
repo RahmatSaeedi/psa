@@ -1,0 +1,11 @@
+sensor: limit passed on day 56.2; error on day 80 0.71; 91.2 -> 90.49
+power: mean 61.68, slope -0.100 +/- 0.040, bound 1.47 %
+  slope alone 0.65 %
+close 18 to 2 in 3 weeks, 4 new a week: 9.33 a week; life then 3.5 d
+display at 15 C, 50.0: 47.4 Nm3/h
+30 boxes, 1 %: 0.740; for 90 %: 0.35 %
+40 boxes, second reader finds 80 %: 0.852
+sensor -0.1 to 0.9, limit 0.5, 6 months: 3.6 months
+four readings: slope 0.080 +/- 0.0424, bound 1.96 %
+log: availability 0.9877, between failures 618 h, down 7.71 h
+only the meter changed: R5, R7, R8, R10, R12

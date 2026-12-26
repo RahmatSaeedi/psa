@@ -1,0 +1,9 @@
+d mm  single mm2  double mm2  passes(single)  passes(double)
+  10       57.0        38.5            4              3
+  20      227.1       133.5           16             10
+  40      913.7       496.8           64             35
+passes, 10 mm: 3.94 -> 4; arc time 22.6 min per metre
+fillet leg 5.38 mm, throat 3.80 mm; twice the throat needs 57.9 mm2
+E = 1.0: wall 3.85 mm (1.0 MPa, 1000 mm, S = 130 MPa)
+E = 0.85: wall 4.52 mm (1.0 MPa, 1000 mm, S = 130 MPa)
+E = 0.7: wall 5.49 mm (1.0 MPa, 1000 mm, S = 130 MPa)

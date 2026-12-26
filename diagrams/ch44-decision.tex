@@ -1,0 +1,16 @@
+% Chapter 44, lesson j: a decision, its test and the way back.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=30mm, minimum height=14mm}]
+  \node[blk]  (q) at (120mm,0) {پرسش، گزینه‌ها\\و معیارها};
+  \node[blkA] (e) at (80mm,0)  {شاهد و\\فرض‌ها};
+  \node[blkA] (d) at (40mm,0)  {تصمیم\\ثبت‌شده};
+  \node[blk]  (v) at (0,0)     {وارسی:\\آزمون};
+  \node[blk]  (c) at (0,-28mm) {درخواست تغییر};
+  \node[blk]  (h) at (40mm,-28mm) {بازبینی خطر و\\مرزهای مشترک};
+  \draw[flow] (q)--(e); \draw[flow] (e)--(d); \draw[flow] (d)--(v);
+  \draw[flow] (v)--node[right, note]{حد پذیرش برقرار نیست} (c);
+  \draw[flow] (c)--(h);
+  \draw[flow] (h)-|node[pos=0.25, below, note]{شاهد تازه} (e);
+\end{tikzpicture}}
+\end{document}

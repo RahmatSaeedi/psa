@@ -1,0 +1,18 @@
+% Chapter 33: lesson f: stress of a bar between rigid walls during heating and cooling.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=330, ymin=-320, ymax=340, xtick={0,103.45,206.9,300}, xticklabels={$0$,$103$,$207$,$300$},
+     ytick={-260,0,260}, xlabel={گرم‌تر از آغاز (کلوین)}, ylabel={تنش میله (مگاپاسکال)}]
+    \addplot[s2, -{Stealth[length=2.4mm]}] coordinates {(0,0) (103.5,-260)};
+    \addplot[s2, -{Stealth[length=2.4mm]}] coordinates {(103.5,-260) (300,-260)};
+    \addplot[s1, -{Stealth[length=2.4mm]}] coordinates {(300,-260) (93,260)};
+    \addplot[s1, -{Stealth[length=2.4mm]}] coordinates {(93,260) (0,260)};
+    \draw[cRule] (axis cs:0,0)--(axis cs:330,0);
+    \node[anchor=south, text=cInk] at (axis cs:205,-255) {فشرده شدن ماندگار};
+    \node[anchor=west, text=cInk] at (axis cs:205,20) {سرد شدن};
+    \node[anchor=west, text=cInk] at (axis cs:62,-105) {گرم شدن};
+    \node[anchor=south, text=cInk] at (axis cs:60,263) {تنش پسماند کششی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

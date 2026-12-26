@@ -1,0 +1,14 @@
+% Chapter 17: what the 33.6 Nm3/h may mean (companion/ch17/expected/i_sensitivity.txt, g_compare.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=2.6mm, y=1mm]
+  \draw[cRule] (10,0)--(42,0);
+  \foreach \x in {10,15,20,25,30,35,40} {\draw[cRule] (\x,0)--(\x,-1.5); \node[anchor=north, text=cMuted] at (\x,-1.5) {\x};}
+  \node[anchor=north, text=cInkB] at (26,-7) {محصول ۹۳ درصد بستر نیم‌متری (متر مکعب نرمال در ساعت)};
+  \fill[c1] (30.2,24) rectangle (37.0,29); \node[anchor=east, align=right] at (29.6,26.5) {خطای فرض‌شده ورودی‌ها\\(یک عدم قطعیت استاندارد)};
+  \fill[c2!45] (22.5,9) rectangle (32.0,14); \fill[c2!85!black] (24.0,9) rectangle (25.2,14);
+  \node[anchor=west, align=left] at (32.6,11.5) {اگر خطای مدل در دستگاه\\بزرگ به اندازه آزمایش باشد};
+  \node[anchor=east] at (21.4,11.5) {پررنگ: خلوص ۹۳ درصد};
+  \draw[sInk, dashed] (33.6,20)--(33.6,35); \node[anchor=south] at (33.6,35) {نتیجه برنامه: ۳۳٫۶};
+\end{tikzpicture}}
+\end{document}

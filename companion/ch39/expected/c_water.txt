@@ -1,0 +1,6 @@
+heat of sublimation                51.09 kJ/mol; L/R 6145 K
+67 ppm at 1.013 bar: p_w 6.79 Pa; frost -45.5 C (IAPWS -45.50 C)
+67 ppm at 5.000 bar: p_w 33.50 Pa; frost -31.2 C (IAPWS -31.21 C)
+ice at -40 C: 12.84 Pa; Clausius-Clapeyron 12.88 Pa
+-40 C at 1 atm 127 ppm; at 5 bar abs 25.8 ppm
+-46 C 6.40 Pa; CC 6.42 Pa

@@ -1,0 +1,16 @@
+% Chapter 16, lesson d: cells, conductances and the row of cell j
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{cel/.style={draw=c1, fill=c1!9, line width=0.7pt, minimum width=22mm, minimum height=16mm, align=center}}
+  \node[cel] (a) at (0,0) {$P_{j-1}$}; \node[cel] (b) at (40mm,0) {$P_{j}$}; \node[cel] (c) at (80mm,0) {$P_{N}$};
+  \node[blkB, minimum width=20mm] (v) at (122mm,0) {مخزن\\ \mbox{$P_{v}$}};
+  \draw[flow] (-30mm,0)--(a) node[pos=0.35, above] {$F$};
+  \draw[flow] (a)--(b) node[midway, above] {$g_{j-1/2}$};
+  \draw[flow, dashed] (b)--(c);
+  \draw[flow] (c)--(v) node[midway, above] {$g_{v}$};
+  \node[anchor=north, align=center] at (-20mm,-11mm) {دبی معلوم};
+  \node[anchor=north, align=center] at (20mm,-11mm) {رابطه ارگون:\\ \mbox{$J=g\,(P_{j-1}-P_{j})$}};
+  \node[anchor=north, align=center] at (101mm,-11mm) {رابطه شیر:\\ \mbox{$J=g_v\,(P_N-P_v)$}};
+\end{tikzpicture}}
+\end{document}

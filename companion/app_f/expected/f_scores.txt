@@ -1,0 +1,6 @@
+distinct products, scores 1-5: 30; scores 1-10: 120
+(3,3,3): product 27, risk 1; (5,5,1): product 25, risk 100
+pairs with different risk 6937, wrong order 165 = 2.4 %
+largest wrong order: 2 decades
+different risk, equal product: 60 = 0.9 %, apart by 1 decade
+rounding: one score 3.2 times, three scores 32 times

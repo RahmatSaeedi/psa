@@ -1,0 +1,18 @@
+feed 345.3 Nm3/h (published 345.2); dry air 4.278 mol/s
+condensate by the relation of the chapter 7.66 kg/h; published 7.63 kg/h = 183
+    kg/day
+vessel 372 kg of steel, 761 kg filled: W 7.46 kN, centre 1340 mm, lam 0.793
+deep anchors: k 0.322, pull 1.56 kN, shear 0.30 kN; full weight kept (lam 1):
+    1.37 kN
+shallow anchors: k 0.645, pull 3.87 kN, shear 0.60 kN; full weight kept (lam
+    1): 3.67 kN
+M16: 8 diameters = 128 mm; bolts 268 mm apart, three depths 384 mm; published
+    pull 1.92 (0.4 g) and 3.5 kN (0.62 g)
+heat 64.1 kW: duct 2.88 m3/s (published 2.88), room 1.07 m3/s (published 1.07)
+    = 3844 m3/h; larger leak needs 1847 m3/h
+waste 310.2 Nm3/h, mean O2 0.1283; outlet 154 mm: to 19.5 % 5.8 m at the start
+    of the blowdown (10 % assumed), 4.3 m with the mean; each point of oxygen
+    less at the start 0.53 m more, no oxygen at all 11.1 m
+closed vessel: gas volume between 0.252 and 0.342 m3, zeolite 214.2 kg; 0.95
+    bar at -15 C needs 3.42 to 3.64 bar abs at 30 C; at 42 C up to 4.7 bar;
+    filled to 1.12 bar at 30 C it falls to 0.23 to 0.24 bar

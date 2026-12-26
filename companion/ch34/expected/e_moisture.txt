@@ -1,0 +1,10 @@
+air 25 C, 50 %: 11.49 g/m3; D 25.1 mm2/s; Sc 0.62
+calm, 0.30 m of still air: k 8.351e-05 m/s, 2.71 g/h; for 0.75 kg 11.5 days
+wind 1 m/s, 1 m: Re 64516, k 3.600e-03 m/s, 117 g/h; 6.4 h; ratio 43
+wet layer in the wind 0.88 mm/h (capacity 0.265)
+humid air that holds 0.75 kg: 65 m3; vessel gas 1.9 m3 holds 22 g
+capacity lost by 0.1 %: 1.2 %; delivered 1 % max: 12 %
+0.75 kg concentrated at the capacity spoils 2.8 kg = 0.38 % of the bed
+heat: 3.6 % water, no loss: 75 K; full 26.5 %: 554 K
+bag 25 kg open 0.12 m2 wind: 50 min to 0.1 %; k 6.09e-03
+rainy air 25 C, 90 %: 20.7 g/m3

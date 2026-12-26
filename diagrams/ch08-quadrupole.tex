@@ -1,0 +1,21 @@
+% Chapter 8: end-on and side-on nitrogen near a cation, and the energy against the angle
+\input{_preamble}
+\begin{document}
+\newcommand{\Mol}[3]{\begin{scope}[shift={(#1,#2)}, rotate=#3]
+  \draw[cInkB, line width=0.6pt, fill=cFill] (0,0) ellipse (13mm and 7mm);
+  \node[text=c1, font=\small\bfseries] at (-9mm,0) {$-$}; \node[text=c5, font=\small\bfseries] at (0,0) {$+$}; \node[text=c1, font=\small\bfseries] at (9mm,0) {$-$};\end{scope}}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \y in {38,6} \node[circle, draw=c5, fill=c5!15, minimum size=10mm, inner sep=0] at (0,\y mm) {$+$};
+  \Mol{27mm}{38mm}{0} \Mol{22mm}{6mm}{90}
+  \draw[flow, draw=c1] (13mm,38mm)--(6mm,38mm); \draw[flow, draw=c5] (31mm,6mm)--(38mm,6mm);
+  \node[align=center] at (16mm,51mm) {محور رو به کاتیون: ربایش};
+  \node[align=center] at (16mm,-12mm) {محور عمود: دافعه};
+  \begin{axis}[bookplot, at={(62mm,-10mm)}, anchor=south west, width=92mm, height=74mm, xmin=0, xmax=90, ymin=-26, ymax=16,
+     xtick={0,30,60,90}, ytick={-20,-10,0,10}, xlabel={زاویه محور با راستای کاتیون (درجه)}, ylabel={انرژی چهارقطبی (کیلوژول بر مول)}]
+    \addplot[s1] table[col sep=comma, x=deg, y=n2] {data/ch08-turn.csv};
+    \addplot[s2] table[col sep=comma, x=deg, y=o2] {data/ch08-turn.csv};
+    \draw[cRule] (axis cs:0,0)--(axis cs:90,0);
+    \node[anchor=west] at (axis cs:29,-15) {نیتروژن}; \node[anchor=south east] at (axis cs:42,1) {اکسیژن};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,34 @@
+{
+  "example_leak_rate": {
+    "value": 61.56,
+    "unit": "NL/h",
+    "note": "first leak test of the example skid",
+    "tag": "computed",
+    "source": "companion/ch36/factory.py",
+    "retrieved": "2026-12-24"
+  },
+  "example_leak_share_uncertainty": {
+    "value": 0.002597,
+    "unit": "",
+    "note": "standard uncertainty of the lost share",
+    "tag": "computed",
+    "source": "companion/ch36/factory.py",
+    "retrieved": "2026-12-24"
+  },
+  "example_test_pressure": {
+    "value": 14.3,
+    "unit": "bar",
+    "note": "gauge hydrostatic test pressure, example vessel",
+    "tag": "computed",
+    "source": "companion/ch36/factory.py",
+    "retrieved": "2026-12-24"
+  },
+  "example_gas_energy": {
+    "value": 3925654,
+    "unit": "J",
+    "note": "air in the example vessel at the test pressure",
+    "tag": "computed",
+    "source": "companion/ch36/factory.py",
+    "retrieved": "2026-12-24"
+  }
+}

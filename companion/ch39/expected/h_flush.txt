@@ -1,0 +1,2 @@
+tank content 11.04 Nm3; time constant 22.1 min
+4.2 -> 1.0 ppm with inlet 0.54: 46 min, 2.07 time constants

@@ -1,0 +1,16 @@
+% Chapter 27, lesson e: voltage of the zirconia cell against oxygen, logarithmic axis.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, xmode=log, log basis x=10, width=122mm, height=70mm, xmin=0.1, xmax=100, ymin=-40, ymax=115,
+      xtick={0.1,1,10,20.95,92}, xticklabels={0.1,1,10,21,92}, ytick={-29,0,60}, yticklabels={$-29$,$0$,$60$},
+      xlabel={اکسیژن نمونه (درصد مولی، مقیاس لگاریتمی)}, ylabel={ولتاژ سلول (میلی‌ولت)}]
+    \addplot[s1] table[col sep=comma, x=y, y=E] {data/ch27-nernst.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(1,60.489) (20.95,0) (92,-29.424)};
+    \node[anchor=south west, align=right] at (axis cs:1.15,62) {خطای $0.1$ میلی‌ولت: $0.005$ واحد درصد};
+    \node[anchor=north, align=center] at (axis cs:4.2,-14) {خطای $0.1$ میلی‌ولت: $0.46$ واحد درصد};
+    \draw[flowinfo] (axis cs:32,-22)--(axis cs:80,-28.5);
+    \node[anchor=south west] at (axis cs:17,8) {هوا در برابر هوا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

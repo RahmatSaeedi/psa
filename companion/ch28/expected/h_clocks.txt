@@ -1,0 +1,4 @@
+drift 15 ppm: 1.30 s per day, 39 s in 30 days
+synchronised every 1000 s from 0.01 s: error 0.025 s
+error 0.9 s is reached after 60000 s = 16.7 h
+interval for 0.05 s: 2667 s = 44 min

@@ -1,0 +1,18 @@
+% Appendix G, lesson d: the purity ceiling and the two pharmacopoeia ranges.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, x=11.5mm, y=1mm]
+  % x = percent - 89
+  \draw[draw=cRule, line width=0.8pt] (0,0)--(11.2,0);
+  \foreach \t/\l in {1/90,3/92,5/94,7/96,9/98,11/100}
+    {\draw[draw=cRule] (\t,0)--(\t,-2); \node[font=\footnotesize, text=cMuted] at (\t,-5.5) {\l};}
+  \node[note] at (5.6,-12) {درصد مولی اکسیژن در گاز خشک};
+  \draw[fill=c1!18, draw=c1] (1,4) rectangle (7,14) node[pos=.5] {اکسیژن ۹۳ درصد: ۹۰ تا ۹۶};
+  \draw[fill=c2!25, draw=c2] (10.5,4) rectangle (11,14);
+  \node[note, anchor=south] at (10.1,15) {اکسیژن ۹۹٫۵ درصد};
+  \draw[line width=1.2pt, draw=c5, densely dashed] (6.73,0)--(6.73,27);
+  \node[note, anchor=south, text=cInk] at (6.73,27) {سقف جداسازی نیتروژن: $95.7$};
+  \draw[flow, draw=c3] (1,20)--(6.6,20);
+  \node[note, fill=white] at (3.7,20) {محصول واحد این کتاب};
+\end{tikzpicture}}
+\end{document}

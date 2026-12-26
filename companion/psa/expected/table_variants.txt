@@ -1,0 +1,11 @@
+                      O2 recov.  prod.   bed  kWh/  air/ P_low    T   T   up
+                       %      %    (a)  size   Nm3  prod   bar  min max  m/s
+base                93.0   59.4   2.06   9.1  0.87   7.5  1.04   16  56 0.33
+no equalisation     92.8   27.9   1.18  15.9  1.84  15.9  1.04   17  40 0.61 *
+same, purge x 2     93.0   38.0   1.77  10.6  1.35  11.7  1.09   17  47 0.58 *
+product backfill    93.0   60.4   2.11   8.9  0.85   7.3  1.04   15  58 0.33
+pellets 1.0 mm      93.0   62.6   2.19   8.6  0.82   7.1  1.05   16  61 0.33
+pellets 2.2 mm      93.0   54.1   1.85  10.1  0.95   8.2  1.04   16  53 0.33
+wall 10 W/(m2 K)    93.0   58.2   2.03   9.2  0.88   7.6  1.04   16  48 0.34
+VPSA 1.5 / 0.4 bar  93.0   72.6   1.64  11.4  0.40   6.1  0.41   16  53 0.97 *
+(a) mol/s per m2 of one bed; bed size: kg per Nm3/h

@@ -1,0 +1,14 @@
+film at the foot of 2.09 m after 60 s: 60 um, mean 40 um, on 8.72 m2: 0.35 L;
+    film speed Re 0.7
+60 L in 1: factor 61.0^1; c = 32.79 mg/L, level 3.76 mg/m2
+60 L in 2: factor 31.0^2; c = 2.081 mg/L, level 0.239 mg/m2
+60 L in 3: factor 21.0^3; c = 0.216 mg/L, level 0.0248 mg/m2
+60 L in 4: factor 16.0^4; c = 0.03052 mg/L, level 0.0035 mg/m2
+60 L in 6: factor 11.0^6; c = 0.001129 mg/L, level 0.000129 mg/m2
+start level 229 mg/m2
+limit of many small rinses exp(-60) = 8.8e-27
+one rinse for a factor 1000: 999 L; three: 27 L
+rinse water 300 mg/L: residue 34 mg/m2; three rinses give c 300.2 mg/L;
+    demineralised 5 mg/L: 0.57 mg/m2
+exercise: left 0.5 L, 30 L in 2: 1.041 mg/L; in 1: 16.39
+pocket 0.05 L never mixed at 2000 mg/L = 100 mg

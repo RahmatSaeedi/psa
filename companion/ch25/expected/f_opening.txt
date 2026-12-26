@@ -1,0 +1,32 @@
+Ergun a, b, w: 1.962 bar 6753, 25784, 6178; 2 bar 6753, 26283, 6177; 4 bar
+    6753, 52567, 6163; 5 bar 6753, 65708, 6156
+pilot Kv 0.1: 0.01828 mol/(s bar); filling 88 cm3 by 4.6 bar from 7 bar: 0.128
+    s
+P 1.013: u_mf 0.474 m/s; lift flow 5.47; 70 % 3.83 mol/s
+P 2: u_mf 0.373 m/s; lift flow 8.51; 70 % 5.96 mol/s
+P 3: u_mf 0.319 m/s; lift flow 10.92; 70 % 7.64 mol/s
+P 4: u_mf 0.284 m/s; lift flow 12.96; 70 % 9.07 mol/s
+P 5: u_mf 0.259 m/s; lift flow 14.77; 70 % 10.34 mol/s
+P 6: u_mf 0.240 m/s; lift flow 16.40; 70 % 11.48 mol/s
+largest Kv that may open at once at 2 bar: 5.43; at 1.013 bar 3.49
+project: first stage Kv 5.26 (5.77 mol/s), full 7.73 (8.48 mol/s) from 4.0 bar
+Kv 5.26: choked 5.77 mol/s = 0.68 of the lift flow at 2 bar; linear opening
+    needed for 70 %: 0.0 s
+Kv 7.73: choked 8.48 mol/s = 1.00 of the lift flow at 2 bar; linear opening
+    needed for 70 %: 15.5 s
+Kv 13.30: choked 14.59 mol/s = 1.71 of the lift flow at 2 bar; linear opening
+    needed for 70 %: 26.9 s
+full opening allowed above 3.26 bar; choked while P < 1.80 bar
+fill one: 3, 4.0, 5, 5.5 bar at 6.4, 11.0, 15.2, 17.5 s; largest flow / lift
+    flow 1.00
+fill ramp: 3, 4.0, 5, 5.5 bar at 7.4, 12.0, 16.2, 18.5 s; largest flow / lift
+    flow 0.96
+fill two: 3, 4.0, 5, 5.5 bar at 9.4, 16.2, 20.4, 22.7 s; largest flow / lift
+    flow 0.68
+fill only: 3, 4.0, 5, 5.5 bar at 9.4, 16.2, 22.3, 25.7 s; largest flow / lift
+    flow 0.68
+opening in 2 s by hand: 8.48 mol in, C(2) 67.1: rise 0.126 bar; lift flow
+    8.84; ratio 0.959
+at 4.0 bar the full valve passes 7.38 mol/s = 0.570 of the lift flow; if
+    choked 0.654
+first stage at 1.962 bar: 0.686 of the lift flow

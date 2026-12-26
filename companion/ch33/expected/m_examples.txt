@@ -1,0 +1,19 @@
+steel B: CE 0.3224, CET 0.2547, preheat 16 mm -0.8 C
+16 mm, Q 1.5: thick 7.14, thin 8.99, HV 217 (steel A 301)
+16 mm, finite plate: 7.88 s, HV 224
+steel B: hm 434.4 hb 180.3 tM 0.275 tB 28.92
+25 mm, Q 1.2, 20 C: 4.25 s, HV 379; 100 C: 5.34 s, HV 355
+25 mm preheat 84.6 C; terms 223.6 98.1 108.9 -18.0 -328.0
+Q for t8/5 = 6 s on 25 mm at 100 C: 1.348 kJ/mm; speed at 4760 W: 2.82 mm/s
+20 mm: single 227.1, double 133.5 mm2, shrinkage 2.50 and 1.56 mm
+ring at 20 C with Q 1.5: HV 356
+escape from 10 mm at 125 C: time constant 17.9 h
+exercise 1: arc 1056 J/mm, heat input 845 J/mm
+exercise 3: transition thickness at 150 C 16.0 mm
+exercise 4: elastic span for 150 K 377 MPa, left 117 MPa
+exercise 6: preheat with 15 ml instead of 5: + 51 C
+exercise 8: Q 1.300 at 175 C on 10 mm: 37.3 s; preheat 29 C
+exercise 9: tilt for a path of 1.5 mm: 1.9 deg
+self tests: 80 mm ring preheat 147 C
+110 A, 26 V, 4 mm/s: 572 J/mm; HV at 5.5 s 352, at 6 s 343
+halving the hydrogen term: 5 -> 3 lowers preheat by 17.8 C

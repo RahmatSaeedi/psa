@@ -1,0 +1,14 @@
+% Chapter 42, lesson d: air of each half cycle, Nm3/h (expected/hand.txt).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=66mm, ybar, bar width=7mm, xmin=0.4, xmax=4.6, ymin=200, ymax=290,
+      ytick={200,220,240,260,280}, xtick={1,2,3,4}, xticklabels={{سالم},{زئولیت\\ازکارافتاده},{کمپرسور\\ضعیف},{نشت شیر\\تخلیه بستر ۱}},
+      xticklabel style={align=center, text=cInk}, ylabel={هوای بستر، مقیاس از ۲۰۰ ($\mathrm{Nm^3/h}$)}]
+    \addplot[fill=c1, draw=none] table[col sep=comma, x=k, y=one] {data/ch42-symmetry.csv};
+    \addplot[fill=c2, draw=none] table[col sep=comma, x=k, y=two] {data/ch42-symmetry.csv};
+  \end{axis}
+  \fill[c1] (30mm,55mm) rectangle (33mm,58mm); \node[note, anchor=west] at (34mm,56.5mm) {نیم‌چرخه بستر ۱};
+  \fill[c2] (62mm,55mm) rectangle (65mm,58mm); \node[note, anchor=west] at (66mm,56.5mm) {نیم‌چرخه بستر ۲};
+\end{tikzpicture}}
+\end{document}

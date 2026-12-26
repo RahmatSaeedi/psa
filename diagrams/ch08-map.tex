@@ -1,0 +1,23 @@
+% Chapter 8: map of the lessons
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{q/.style={blk, minimum width=33mm, minimum height=14mm, text width=31mm, font=\footnotesize}}
+  \foreach \x/\t in {117/ساختار جامد, 78/نیروی میان ذره‌ها, 39/نسبت دو بارگذاری, 0/زئولیت در دستگاه}
+    \node[font=\small\bfseries, text=cInk] at (\x mm,11mm) {\t};
+  \node[q, draw=c1, fill=c1!9] (a) at (117mm,0) {پنجره حفره از مولکول بزرگ‌تر است یا کوچک‌تر؟};
+  \node[q, draw=c1, fill=c1!9] (b) at (117mm,-19mm) {چارچوب چگونه ساخته می‌شود؟};
+  \node[q, draw=c1, fill=c1!9] (c) at (117mm,-38mm) {چند کاتیون هست و چرا؟};
+  \node[q, draw=c2, fill=c2!9] (d) at (78mm,0) {نیروی مشترک همه مولکول‌ها};
+  \node[q, draw=c2, fill=c2!9] (e) at (78mm,-19mm) {پخش بار در مولکول نیتروژن};
+  \node[q, draw=c2, fill=c2!9] (f) at (78mm,-38mm) {انرژی کنار لیتیم، سدیم و پتاسیم};
+  \node[q, draw=c3, fill=c3!10] (g) at (39mm,0) {کدام کاتیون‌ها در دسترس‌اند؟};
+  \node[q, draw=c3, fill=c3!10] (h) at (39mm,-19mm) {از انرژی تا گزینش‌پذیری};
+  \node[q, draw=c4, fill=c4!8] (i) at (0,0) {آب با کاتیون‌ها چه می‌کند؟};
+  \node[q, draw=c4, fill=c4!8] (j) at (0,-19mm) {از بلور تا دانه و بستر};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (d)--(e); \draw[flow] (e)--(f); \draw[flow] (g)--(h); \draw[flow] (i)--(j);
+  \draw[flow] (c.west)--++(-1.5mm,0)|-(d.east);
+  \draw[flow] (f.west)--++(-1.5mm,0)|-(g.east);
+  \draw[flow] (h.west)--++(-1.5mm,0)|-(i.east);
+\end{tikzpicture}}
+\end{document}

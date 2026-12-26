@@ -1,0 +1,24 @@
+% Chapter 3, lesson e: heat production and heat loss of a thin layer against its temperature.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=78mm, xmin=374, xmax=484, ymin=0, ymax=2.6, clip=false, ytick=\empty,
+      xtick={380,400,420,440,460,480}, ymajorgrids=false,
+      xlabel={دمای لایه (درجه سلسیوس)}, ylabel={آهنگ تولید یا اتلاف گرما (بدون مقیاس)}]
+    \addplot[s2, restrict y to domain=0:2.6] table[col sep=comma, x=T, y=make] {data/ch03-ignition.csv};
+    \addplot[s1, restrict y to domain=0:2.6] table[col sep=comma, x=T, y=low] {data/ch03-ignition.csv};
+    \addplot[sInk, restrict y to domain=0:2.6] table[col sep=comma, x=T, y=mid] {data/ch03-ignition.csv};
+    \addplot[s4, restrict y to domain=0:2.6] table[col sep=comma, x=T, y=high] {data/ch03-ignition.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(427.2,1)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(396.2,0.30) (451.3,2.33)};
+    \draw[cInkB, line width=0.4pt] (axis cs:427.2,1)--(axis cs:436,0.62) node[anchor=north west, inner sep=1pt, text=cInk] {نقطه تماس};
+    \draw[cInkB, line width=0.4pt] (axis cs:396.2,0.30)--(axis cs:398,0.80) node[anchor=south, inner sep=1pt, text=cInk] {حالت پایا};
+    \draw[cInkB, line width=0.4pt] (axis cs:451.3,2.33)--(axis cs:438,2.33) node[anchor=east, inner sep=1pt, text=cInk] {مرز ناپایدار};
+    \node[anchor=south west] at (axis cs:378,0.25) {تولید گرما};
+    \node[anchor=south, text=c1] at (axis cs:457.5,2.6) {$388$};
+    \node[anchor=south, text=cInk] at (axis cs:470,2.6) {$400$};
+    \node[anchor=south, text=c4] at (axis cs:480,2.6) {$408$};
+    \node[anchor=south east] at (axis cs:452,2.6) {اتلاف گرما برای دمای دیواره (درجه سلسیوس):};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

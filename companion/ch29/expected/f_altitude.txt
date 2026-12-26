@@ -1,0 +1,20 @@
+p Herat 90.09, Kabul 81.59 kPa; density 0.996, 0.922; sea 20 C 1.204
+h 1000: ABB 100, model fixed .2 100.0, .3 100.0, .4 100.0; heat 100.0
+h 1500: ABB 96, model fixed .2 97.0, .3 96.5, .4 95.9; heat 95.2
+h 2000: ABB 92, model fixed .2 94.0, .3 93.1, .4 91.9; heat 90.6
+h 2500: ABB 88, model fixed .2 91.0, .3 89.6, .4 87.8; heat 86.2
+h 3000: ABB 84, model fixed .2 88.0, .3 86.2, .4 83.6; heat 82.0
+h 3500: ABB 80, model fixed .2 85.1, .3 82.7, .4 79.5; heat 77.9
+h 4000: ABB 76, model fixed .2 82.1, .3 79.2, .4 75.2; heat 74.0
+T 30: ABB 107, model .3 110.5
+T 40: ABB 100, model .3 100.0
+T 45: ABB 96.5, model .3 94.5
+T 50: ABB 93, model .3 88.9
+T 55: ABB 90, model .3 83.0
+T 60: ABB 86.5, model .3 76.9
+T 70: ABB 79, model .3 63.3
+T 80: ABB 70, model .3 46.9
+motor in Kabul: altitude 0.9368, 35 C 103.5; 55 x altitude = 51.5 kW
+  model, both at once .3: 0.997; Herat 42 C ABB 98.6
+alternator 0.9526; engine 0.7215; engine Herat 42 0.8360
+soft starter 0.9473; same volume of air carries 92.6 % of Herat

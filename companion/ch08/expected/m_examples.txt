@@ -1,0 +1,7 @@
+1: Ca5Na2: 1675 g/mol; cations 4.18 mmol/g; density with a 1.22775 nm: 1.50
+   cations in 8-rings: 12 - x cations in the cell, 8 six-rings: open for x >= 
+    4
+2: K+ N2 -12.3 -11.7 = -24.0; O2 -3.0 -11.7 = -14.7; difference 9.3
+   K+ r 0.320 and 0.311
+3: 180 kg, half of 2.65 mmol/g: 238 mol = 4.29 kg water; 10 mol/s with 2e-5, 
+    1/2 of the time: 28 days

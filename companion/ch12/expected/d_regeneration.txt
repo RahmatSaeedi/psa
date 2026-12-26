@@ -1,0 +1,16 @@
+at 6.40 atm and 0.2 m/s of pure O2: first change 9.3 s, last N2 114.0 s
+ratio of last time to loading time 3.73; 1/r = 3.91
+p = 6.40 atm: slope 0.0356 m3/kg, volume of gas 22.8 m3 per m3 of bed, 6005 
+    mol/m3
+p = 1.00 atm: slope 0.0512 m3/kg, volume of gas 32.7 m3 per m3 of bed, 1344 
+    mol/m3
+ratio of moles 4.47
+r at 1 atm (N2 up to 0.8 atm): 0.598; r at 6.40: 0.256
+at 1 atm, 0.2 m/s: last N2 163 s
+bed in equilibrium with air, swept with O2; numerical, changing velocity, k = 
+    4 1/s:
+  outlet p_N 4.48 atm (y 0.7): formula   10.5 s, numerical    3.8 s
+  outlet p_N 2.56 atm (y 0.4): formula   20.0 s, numerical   12.5 s
+  outlet p_N 1.28 atm (y 0.2): formula   38.7 s, numerical   31.1 s
+  outlet p_N 0.32 atm (y 0.05): formula   81.5 s, numerical   78.4 s
+  outlet p_N 0.06 atm (y 0.01): formula  106.0 s, numerical  109.7 s

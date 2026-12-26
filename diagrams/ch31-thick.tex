@@ -1,0 +1,21 @@
+% Chapter 31, lesson c: thickness from the thin wall, from Lame and from the code form.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=0.55, ymin=0, ymax=0.9, xtick={0,.1,.2,.3,.385,.5},
+      xticklabels={0,0.1,0.2,0.3,0.385,0.5}, ytick={0,.2,.4,.6,.8},
+      xlabel={فشار، تقسیم بر $S\,E$}, ylabel={ضخامت، تقسیم بر شعاع درونی}]
+    \addplot[sLimit] coordinates {(.3846,0) (.3846,.8)};
+    \addplot[s3, restrict x to domain=0:.55] table[col sep=comma, x=x, y=thin] {data/ch31-thick.csv};
+    \addplot[s1, restrict x to domain=0:.55] table[col sep=comma, x=x, y=lame] {data/ch31-thick.csv};
+    \addplot[s2, restrict x to domain=0:.55] table[col sep=comma, x=x, y=code] {data/ch31-thick.csv};
+    \node[anchor=west, text=cInk] at (axis cs:.47,.37) {دیواره نازک};
+    \node[anchor=east, text=cInk] at (axis cs:.485,.82) {لامه};
+    \node[anchor=west, text=cInk] at (axis cs:.50,.62) {رابطه کد};
+    \node[anchor=south, text=cInkB] at (axis cs:.3846,.8) {مرز کاربرد};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(.0085,.0086)};
+    \draw[flowinfo] (axis cs:.06,.30)--(axis cs:.011,.03);
+    \node[anchor=south, text=cInk] at (axis cs:.075,.30) {مخزن ما};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

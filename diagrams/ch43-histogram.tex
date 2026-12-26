@@ -1,0 +1,16 @@
+% Chapter 43: distribution of the difference
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=-250, xmax=1000, ymin=0, ymax=13.5, xtick={-200,0,200,400,600,800,1000}, ytick={0,4,8,12},
+      xlabel={هزینه الف منهای هزینه ب (هزار دلار)}, ylabel={درصد حالت‌ها در هر $50$ هزار دلار}]
+    \addplot[ybar interval, draw=c1, fill=c1!30] table[col sep=comma, x=x, y=p] {data/ch43-histogram.csv};
+    \addplot[const plot, s2] table[col sep=comma, x=x, y=q] {data/ch43-histogram.csv};
+    \draw[cInk, line width=1pt] (axis cs:0,0)--(axis cs:0,13.3);
+    \node[note, anchor=east] at (axis cs:-15,12.8) {الف ارزان‌تر};
+    \node[note, anchor=west] at (axis cs:15,12.8) {ب ارزان‌تر};
+    \node[anchor=west] at (axis cs:330,9) {ستون‌ها: فقط ورودی‌ها دارای عدم قطعیت};
+    \node[anchor=west] at (axis cs:330,7.6) {خط‌چین: ورودی‌ها و خرابی‌های تصادفی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

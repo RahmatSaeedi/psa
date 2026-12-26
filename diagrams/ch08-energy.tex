@@ -1,0 +1,13 @@
+% Chapter 8: energies near a cation with the framework behind it (back = 0.20 nm)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=76mm, ybar stacked, bar width=9mm, ymin=0, ymax=37, xmin=0.3, xmax=8.7,
+     xtick={1,2,4,5,7,8}, xticklabels={نیتروژن,اکسیژن,نیتروژن,اکسیژن,نیتروژن,اکسیژن}, ylabel={انرژی ربایش (کیلوژول بر مول)},
+     legend style={at={(0.5,-0.16)}}]
+    \addplot[draw=c1, fill=c1!55] table[col sep=comma, x=x, y=quad] {data/ch08-energy.csv}; \addlegendentry{چهارقطبی}
+    \addplot[draw=c2, fill=c2!25] table[col sep=comma, x=x, y=ind] {data/ch08-energy.csv}; \addlegendentry{القا}
+    \node at (axis cs:1.5,35.5) {لیتیم}; \node at (axis cs:4.5,35.5) {سدیم}; \node at (axis cs:7.5,35.5) {پتاسیم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

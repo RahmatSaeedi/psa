@@ -1,0 +1,20 @@
+% Chapter 5, lesson i: energy balance of the whole sample compressor.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[boundary] (30mm,-18mm) rectangle (96mm,18mm);
+  \node[blkA, minimum width=30mm, minimum height=20mm] at (63mm,0) {کمپرسور\\و دو خنک‌کن};
+  \draw[flow] (128mm,6mm)--(79mm,6mm);
+  \node[note, anchor=south] at (113mm,7mm) {هوا، $35$ درجه، $1$ بار};
+  \draw[flow, c3] (128mm,-6mm)--(79mm,-6mm);
+  \node[note, anchor=north] at (113mm,-7mm) {بخار آب، $24.6$ کیلوگرم\\در ساعت};
+  \draw[flow] (47mm,6mm)--(-6mm,6mm);
+  \node[note, anchor=south] at (10mm,7mm) {هوا، $35$ درجه، $8$ بار\\با $4.6$ کیلوگرم بخار در ساعت};
+  \draw[flow, c3] (47mm,-6mm)--(-6mm,-6mm);
+  \node[note, anchor=north] at (10mm,-7mm) {آب مایع، $20.0$ کیلوگرم\\در ساعت، $35$ درجه};
+  \draw[flow, c5, line width=3.4pt, -{Stealth[length=5mm]}] (63mm,34mm)--(63mm,10.5mm);
+  \node[anchor=west] at (66mm,28mm) {توان محور: $85.1$ کیلووات};
+  \draw[flow, c2, line width=4pt, -{Stealth[length=5.5mm]}] (63mm,-10.5mm)--(63mm,-36mm);
+  \node[anchor=west] at (66mm,-28mm) {آب خنک‌کن: $98.6$ کیلووات};
+\end{tikzpicture}}
+\end{document}

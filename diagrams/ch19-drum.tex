@@ -1,0 +1,23 @@
+% Chapter 19, lesson g: a leaking drum of zeolite breathes.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x/\c in {84mm/c1, 0mm/c2}{
+    \draw[draw=cInkB, fill=white, line width=0.9pt] (\x,0) rectangle (\x+34mm,46mm);
+    \fill[\c!16] (\x+0.6mm,0.6mm) rectangle (\x+33.4mm,38mm);
+    \draw[draw=cInkB, line width=1.6pt] (\x-1mm,46mm)--(\x+27mm,46mm);
+    \foreach \a in {4,10,16,22,28}{\foreach \b in {5,12,19,26,33}{\fill[\c!70] (\x+\a mm+1mm,\b mm) circle (0.9mm);}}
+  }
+  \draw[flow, line width=1.4pt] (115mm,62mm)--(115mm,40mm);
+  \draw[flow, line width=1.4pt] (31mm,40mm)--(31mm,62mm);
+  \node[anchor=south] at (100mm,64mm) {شب، ۱۵ درجه};
+  \node[anchor=south] at (16mm,64mm) {روز، ۳۵ درجه};
+  \node[note, anchor=east] at (113mm,55mm) {هوا با آب\\به درون می‌آید};
+  \node[note, anchor=east] at (29mm,55mm) {هوای خشک\\بیرون می‌رود};
+  \node[anchor=north] at (101mm,-1mm) {بارگذاری ۱٫۱۱ مول بر کیلوگرم};
+  \node[anchor=north] at (17mm,-1mm) {بارگذاری ۰٫۷۶ مول بر کیلوگرم};
+  \draw[flow] (80mm,20mm) to[bend left=20] node[midway, below, note] {گرم شدن} (38mm,20mm);
+  \draw[flow] (38mm,29mm) to[bend left=20] node[midway, above, note] {سرد شدن} (80mm,29mm);
+  \node[anchor=north, align=center] at (59mm,-9mm) {هر شبانه‌روز حداکثر ۴۷ مول هوا می‌آید و می‌رود؛ ۱۸ گرم آب می‌ماند};
+\end{tikzpicture}}
+\end{document}

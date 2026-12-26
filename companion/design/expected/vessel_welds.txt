@@ -1,0 +1,19 @@
+Main welds of one vessel (mm); every pressure weld has full penetration
+
+mark joint                   preparation                  t length   mm2
+L1   longitudinal seam       V 60, gap 2, face 2          8   1420  36.8
+C1   lower head to shell     V 60, gap 2, face 2          8   1910  36.8
+C2   upper head, closing     V 60, gap 2, face 2          8   1910  36.8
+P1   insert plate to shell   V 60, gap 2, face 2          8   1337  36.8
+N1   feed nozzle to head     bevel 45, gap 3, fillet 8    8    359  88.0
+N2   product nozzle to head  bevel 45, gap 3, fillet 8    8    359  88.0
+N3   side port to insert     bevel 45, gap 3, fillet 8   12    529 140.0
+F1   neck to flange, N1      V 60, gap 2, face 2       8.56    332  42.0
+F2   neck to flange, N2      V 60, gap 2, face 2       8.56    332  42.0
+F3   neck to flange, N3      V 60, gap 2, face 2       10.97    494  68.4
+S1   skirt to lower head     bevel 45, gap 2              6   1935  30.0
+S2   skirt to base ring      2 fillets, leg 6             6   1935  36.0
+
+order: L1, P1, N3, F3, C1, S1; N2 in the loose upper head; C2
+last, root from outside with argon behind it; S2 before the skirt
+is fitted

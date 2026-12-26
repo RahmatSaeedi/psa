@@ -1,0 +1,15 @@
+example 1: 834 s; bed 738360 J/(m3 K)
+example 2: fall 25.56 K, nB/nP 9.79, difference 2.61 K; recovery 0.60: 6.16,
+    fall 16.1 K
+example 3: y 2043 ppm, theta 1.862, theta V 0.559, decay 2.16 cm, ln 7.62,
+    layer 16.5 cm
+exercise 1: 11.4 K
+exercise 2: feed 652 mol/m2; 2.8 cm per cycle, 5.4 cycles for 15 cm
+exercise 4: recovery 0.35: nB/nP 11.68, fall 46.7 K
+exercise 4: recovery 0.55: nB/nP 7.07, fall 28.3 K
+exercise 5: D 1.5 m, decay 3.03 m; D for 1 m: 0.49 m
+exercise 6: p 2.333 kPa, y 3.60e-03, 5A 14.2 mol/kg, 3.1 days for 1.2 m, 0.76
+    for a quarter
+exercise 7: V ratio 0.333, limit 14.3 K; at 82 kPa and 4 x 101.325 kPa: 0.270,
+    limit 16.9 K
+exercise 8: 0.75 and 0.19 cm; 6 cm hold e^-8.0 and e^-32.0

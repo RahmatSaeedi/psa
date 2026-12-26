@@ -1,0 +1,50 @@
+{
+  "pressure_herat": {
+    "value": 0.9009,
+    "unit": "bar",
+    "note": "standard-atmosphere pressure at 980 m",
+    "tag": "computed",
+    "source": "companion/ch05/chapter5.py",
+    "retrieved": "2026-12-24"
+  },
+  "pressure_kabul": {
+    "value": 0.8159,
+    "unit": "bar",
+    "note": "standard-atmosphere pressure at 1790 m",
+    "tag": "computed",
+    "source": "companion/ch05/chapter5.py",
+    "retrieved": "2026-12-24"
+  },
+  "cp_air": {
+    "value": 29.1006,
+    "unit": "J/(mol K)",
+    "note": "molar heat capacity of air, 7/2 R",
+    "tag": "computed",
+    "source": "companion/ch05/chapter5.py",
+    "retrieved": "2026-12-24"
+  },
+  "sample_shaft_power": {
+    "value": 85.12,
+    "unit": "kW",
+    "note": "shaft power of the sample compressor, 10 mol/s dry air",
+    "tag": "computed",
+    "source": "companion/ch05/chapter5.py",
+    "retrieved": "2026-12-24"
+  },
+  "sample_cooler_heat": {
+    "value": 98.55,
+    "unit": "kW",
+    "note": "heat taken by both coolers of the sample compressor",
+    "tag": "computed",
+    "source": "companion/ch05/chapter5.py",
+    "retrieved": "2026-12-24"
+  },
+  "sample_condensate": {
+    "value": 19.99,
+    "unit": "kg/h",
+    "note": "condensate of the sample compressor",
+    "tag": "computed",
+    "source": "companion/ch05/chapter5.py",
+    "retrieved": "2026-12-24"
+  }
+}

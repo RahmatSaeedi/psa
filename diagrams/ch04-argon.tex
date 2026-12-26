@@ -1,0 +1,32 @@
+% Chapter 4, lesson d: 1000 mol of dry air before and after removal of all nitrogen; each bar is 100 %.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % right bar = air (read first, right to left); height 60 mm = 100 %
+  \begin{scope}[shift={(78mm,0)}]
+    \fill[c1!22] (0,0) rectangle (26mm,46.85mm);
+    \fill[c2!45] (0,46.85mm) rectangle (26mm,59.42mm);
+    \fill[c4!75] (0,59.42mm) rectangle (26mm,60mm);
+    \draw[cInkB, line width=0.6pt] (0,0) rectangle (26mm,60mm);
+    \draw[cInkB, line width=0.4pt] (0,46.85mm)--(26mm,46.85mm);
+    \node[align=center] at (13mm,23mm) {نیتروژن\\$780.8\ \mathrm{mol}$};
+    \node[align=center] at (13mm,53mm) {اکسیژن\\$209.5\ \mathrm{mol}$};
+    \draw[cInkB, line width=0.4pt] (26mm,59.7mm)--(31mm,59.7mm);
+    \node[anchor=west, align=center] at (31mm,58mm) {آرگون\\$9.3\ \mathrm{mol}$};
+    \node[font=\small\bfseries] at (13mm,66mm) {هوای خشک};
+    \node[text=cInkB] at (13mm,-5mm) {$1000\ \mathrm{mol}$};
+  \end{scope}
+  \draw[flow] (70mm,30mm)--(36mm,30mm);
+  \node[text=cInkB, align=center] at (53mm,37mm) {همه نیتروژن\\جدا می‌شود};
+  \begin{scope}
+    \fill[c2!45] (0,0) rectangle (26mm,57.44mm);
+    \fill[c4!75] (0,57.44mm) rectangle (26mm,60mm);
+    \draw[cInkB, line width=0.6pt] (0,0) rectangle (26mm,60mm);
+    \node[align=center] at (13mm,29mm) {اکسیژن\\$209.5\ \mathrm{mol}$\\[1mm]$95.7\,\%$};
+    \draw[cInkB, line width=0.4pt] (0,58.7mm)--(-5mm,58.7mm);
+    \node[anchor=east, align=center] at (-5mm,56mm) {آرگون\\$9.3\ \mathrm{mol}$\\$4.3\,\%$};
+    \node[font=\small\bfseries] at (13mm,66mm) {گاز باقی‌مانده};
+    \node[text=cInkB] at (13mm,-5mm) {$218.8\ \mathrm{mol}$};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

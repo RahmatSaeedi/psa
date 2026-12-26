@@ -1,0 +1,1 @@
+line 207 mbar, valve 99 mbar, bed 27 mbar, total 333 mbar; bed share 8 %

@@ -1,0 +1,21 @@
+tank: 0.72 Nm3 usable per m3; cylinder 134; usable part 0.912
+cylinder filled in 5 min: content 0.852, usable 5.62 Nm3, for 24 h 106.6
+    cylinders
+cylinder filled in 4.5 h: content 0.972, usable 6.51 Nm3, for 24 h 92.1
+    cylinders
+heat capacity: gas 6481 (ideal n), steel 27660 J/K; times 72 s, 2634 s
+RT: 2479.0 at 25 C, 2437.4 at 20 C, 2603.7 at 313.15 K, 2645.2 at 45 C,
+    2562.1 at 35 C
+ratio limit 2.728, ln 1.0037, T max 443 K
+least work 6507 J/mol = 0.0806 kWh/Nm3; plant and booster 40.0 and 48.5
+    Nm3/h
+density at 10 and 14 bar 413, 580 mol/m3; 0 C against 35 C at 150 bar 1.19
+water in a full cylinder 0.0220 mol
+answers: 1: 3.72 mol, 4608 Pa; 2: 0.3098 mol/s, 1192 s; 8: ratio 2.37; 10:
+    2.5 starts per hour
+restart, 15 min at the peak: 8.38 Nm3; tank 11.6 m3 from 6.0 bar, 31.0 m3
+    from 5.5 bar, 3.3 m3 from 8.0 bar
+short event of chapter 23: 2.43 Nm3; tank 3.4 m3 from 6.0 bar, 9.0 m3 from
+    5.5 bar, 1.0 m3 from 8.0 bar
+reserve of chapter 23: 720 Nm3 / 6.712 = 107.3 cylinders; refill 48 h;
+    project tank in Herat at least 4.82 bar, needed 5.20

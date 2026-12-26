@@ -1,0 +1,8 @@
+grid 0.1805 USD/kWh; diesel 0.2927 L/kWh = 0.3126 USD/kWh (fuel only)
+mean price with 10 % diesel hours: 0.1937 USD/kWh
+rule 1.2 kWh/Nm3: 0.2166 USD/Nm3 on grid; ratio to cylinder 6.69
+public prices: 120000 USD for 36 m3/h = 3333; 800000 USD for 4114 kg/day = 
+    120.1 Nm3/h = 6663 USD/(Nm3/h)
+600 L/min at 20 C: 33.5 Nm3/h, 3577 USD/(Nm3/h)
+exponent through both: 1.57
+yearly share of the capital: crf 0.1490 + 0.06 = 0.2090

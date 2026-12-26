@@ -1,0 +1,21 @@
+RT 2.462 kJ/mol; exp(9.567/2.462) = 48.7; prefactors 0.2318; product 11.29
+back None: N2 depth 23.5 kJ/mol = 9.54 RT; fraction 0.0363; 1/(3a) 0.0350; 
+    mean energy above best 2.57 kJ/mol
+back None: O2 depth 5.8 kJ/mol = 2.36 RT; fraction 0.1740; 1/(3a) 0.1413; mean
+     energy above best 2.87 kJ/mol
+  ratio of fractions 0.209
+back 0.2: N2 depth 19.3 kJ/mol = 7.83 RT; fraction 0.0447; 1/(3a) 0.0426; mean
+     energy above best 2.60 kJ/mol
+back 0.2: O2 depth 4.8 kJ/mol = 1.96 RT; fraction 0.2154; 1/(3a) 0.1704; mean 
+    energy above best 2.74 kJ/mol
+  ratio of fractions 0.207
+pure loadings at 1 atm: 11.29 x (1 + b_O p)/(1 + b_N p) = 6.1; at 100 kPa, 298
+     K 6.2
+depth 1 RT .. fraction 0.410
+angle at which 1 RT is lost, N2 behind framework: 17 deg
+selectivity 3.6 -> 11.3 is RT ln = 2.81 kJ/mol
+ln 11.3 x RT = 5.97 kJ/mol
+-20 C: 21.8
+0 C: 15.7
+23 C: 11.3
+43 C: 8.8

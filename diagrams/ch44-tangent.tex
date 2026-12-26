@@ -1,0 +1,18 @@
+% Chapter 44, lesson d: how the spread of an input becomes the spread of the output.
+\input{_preamble}
+\input{data/ch44-marks}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=110mm, height=72mm, xmin=0.95, xmax=2.45, ymin=8, ymax=32,
+      xlabel={عامل $f_O$}, ylabel={ظرفیت ($\mathrm{Nm^3/h}$)}, legend style={at={(0.5,-0.22)}}]
+    \addplot[s1] table[col sep=comma, x=f, y=y] {data/ch44-tangent.csv};
+    \addplot[s2] table[col sep=comma, x=f, y=line] {data/ch44-tangent.csv};
+    \legend{ظرفیت از مدل, خط مماس در میانگین}
+    \draw[cInkB, line width=0.5pt] (axis cs:\FA,8)--(axis cs:\FA,\YA)--(axis cs:0.95,\YA);
+    \draw[cInkB, line width=0.5pt] (axis cs:\FB,8)--(axis cs:\FB,\YB)--(axis cs:0.95,\YB);
+    \fill[cInk] (axis cs:\FM,\YM) circle (1.6pt);
+    \draw[dimline] (axis cs:\FA,9.6)--node[above]{$2u_i$}(axis cs:\FB,9.6);
+    \draw[dimline] (axis cs:1.03,\YA)--node[right]{$2\lvert c_i\rvert u_i$}(axis cs:1.03,\YB);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,21 @@
+T (C)  b(N2)   b(O2)   selectivity  q(5)   q(0.8)  working (pure N2, one 
+    temperature)
+    3  2.009   0.1344     14.95      2.083    1.412    0.671
+   13  1.402   0.1085     12.93      2.004    1.211    0.794
+   23  1.002   0.0888     11.29      1.909    1.019    0.890
+   33  0.733   0.0737      9.94      1.799    0.846    0.953
+   43  0.546   0.0619      8.83      1.676    0.696    0.980
+   53  0.414   0.0525      7.89      1.545    0.570    0.974
+10 K warmer multiplies b(N2) by 0.731, b(O2) by 0.830
+Q/RT: N2 9.600, O2 5.715; difference of heats 9.57 kJ/mol
+first guess: 0.863 mmol/g x 23.64 kJ/mol / 1.172 = 17.4 K
+swing solved: dT = 13.63 K (29.8 C hot, 16.2 C cold)
+b(N2) hot 0.8077, cold 1.2566
+b(O2) hot 0.0781, cold 0.1016
+loading N2 hot 1.7981, cold 1.1365; working 0.6616
+loading O2 hot 0.0466, cold 0.0230
+working O2 0.0237; heat N2 15.64 J/g, O2 0.33 J/g
+loss against one temperature 23 %; share of data sheet value 35 %
+first proposal  with heat: 0.6616 (+0 %), dT 13.6 K
+high doubled    with heat: 0.8136 (+23 %), dT 16.8 K
+low halved      with heat: 0.9510 (+44 %), dT 19.6 K

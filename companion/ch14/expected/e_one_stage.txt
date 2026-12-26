@@ -1,0 +1,4 @@
+stage at the product end after blowdown: y 0.3209, purge gas 0.0285, P 1 bar
+s = 1.3770; dNt/dy 1.0889, dNn/dy 1.3376, S_y 0.9882 mol/kg
+0.1 mol per kg of the stage enters: dy -0.02959, leaves 0.13222 mol/kg
+program: dy -0.02959, leaves 0.13222

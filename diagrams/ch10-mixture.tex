@@ -1,0 +1,19 @@
+% Chapter 10, lesson f: selectivity at 4 bar and 30 C against composition, models and measurement.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=78mm, xmin=0.05, xmax=1.0, ymin=3, ymax=9.2,
+      xtick={0.2,0.4,0.6,0.818}, xticklabels={0.2,0.4,0.6,0.82}, ytick={3,4,5,6,7,8,9},
+      xlabel={کسر مولی نیتروژن در گاز}, ylabel={گزینش‌پذیری نیتروژن به اکسیژن}]
+    \addplot[sLimit] table[col sep=comma, x=y, y=ext] {data/ch10-mix.csv};
+    \addplot[s2] table[col sep=comma, x=y, y=iast] {data/ch10-mix.csv};
+    \addplot[s1] table[col sep=comma, x=y, y=sites] {data/ch10-mix.csv};
+    \draw[cRule, line width=0.6pt] (axis cs:0.818,3)--(axis cs:0.818,5.08);
+    \addplot[only marks, mark=*, mark size=2.8pt, color=cInk] table[col sep=comma, x=y, y=a] {data/ch10-mix-measured.csv};
+    \node[anchor=south west] at (axis cs:0.45,7.72) {نظریه محلول ایدئال};
+    \node[anchor=north east] at (axis cs:0.30,6.8) {لانگمویر گسترده};
+    \node[anchor=west] at (axis cs:0.6,6.4) {مدل دوجایگاهی مشترک};
+    \node[anchor=north] at (axis cs:0.69,5.35) {اندازه‌گیری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,6 @@
+depth 3: area 17.2 mm2, opening 7.5 mm, beads 1.03
+depth 7: area 56.3 mm2, opening 12.1 mm, beads 3.37
+ratio of areas 3.27, of depths 2.33
+example 12 mm: depth 5: 34.4; depth 9: 82.8
+exercise wall 45 deg, depth 3: 21.0, opening 10
+remaining wall 5 mm: hoop 60 MPa; 1 mm: 300 MPa

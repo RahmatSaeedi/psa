@@ -1,0 +1,21 @@
+dual-site, both temperatures: m1 0.6480, m2 2.7727, b(296) 1.1466, 0.10897;
+  b(318) 0.5510, 0.06876; Q1 26067, Q2 16383 J/mol; rms 0.0031
+1 % error in one pressure: 356 J/mol
+q     p(296)  p(318)  Q separate fits  Q dual-site  | O2: p, p, Q
+0.1   0.1048   0.1911    21365    22848 |   0.515   0.790   15220
+0.2   0.2273   0.4146    21385    22383 |   1.058   1.623   15234
+0.4   0.5366   0.9718    21129    21357 |   2.237   3.436   15263
+0.6   0.9517   1.6946    20525    20313 |   3.560   5.473   15296
+0.8   1.4958   2.6048    19732    19385 |   5.055   7.778   15334
+1.0   2.1919   3.7308    18921    18644 |   6.757  10.410   15377
+1.2   3.0666   5.1160    18206    18091 |   8.712  13.442   15426
+1.5   4.8008   7.8363    17430    17534
+1.8   7.2461  11.7042    17057    17191
+2.0   9.4712  15.2983    17057    17036
+limit of zero loading 23267 J/mol
+heat from q = 0.5 to 1.35: 16.18 J/g; mean 19.04 J/mmol; with the zero-loading
+     value 19.78 J/g
+  filled fractions at 0.5: 0.4560 0.0738; at 1.35: 0.8158 0.2962; sum of Q m 
+    dtheta 16.18 J/g
+separate fits: zero loading 21255 J/mol; integral 16.37 J/g; with the 
+    zero-loading value 18.07 J/g (10 % more; joint fit 22 %)

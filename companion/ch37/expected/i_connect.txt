@@ -1,0 +1,2 @@
+one cylinder 5.15 Nm3; 12 Nm3/h, 3 h, factor 2: 14 cylinders; lasts 6.0 h
+orders of 4 lines 24; wrong ones 23

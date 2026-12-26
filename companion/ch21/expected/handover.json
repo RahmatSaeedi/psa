@@ -1,0 +1,26 @@
+{
+  "days_above_42c_per_year_herat": {
+    "value": 0.46,
+    "unit": "1/year",
+    "tag": "computed",
+    "note": "days with a recorded maximum above 42 C (rule: v > 42); with the days recorded as exactly 42: 1.65; NOAA GSOD station 409380, 2008-2018; supports the hot design value",
+    "source": "companion/ch21/basis21.py",
+    "retrieved": "2026-12-24"
+  },
+  "practice_specified_flow": {
+    "value": 72.6,
+    "unit": "Nm3/h",
+    "tag": "computed",
+    "note": "practice case of chapter 21 only, product of 93 %; not the plant of the project",
+    "source": "companion/ch21/basis21.py",
+    "retrieved": "2026-12-24"
+  },
+  "standard_revision_rate": {
+    "value": 0.0708,
+    "unit": "1/year",
+    "tag": "computed",
+    "note": "nine ended editions of five lines of ISO standards",
+    "source": "companion/ch21/basis21.py",
+    "retrieved": "2026-12-24"
+  }
+}

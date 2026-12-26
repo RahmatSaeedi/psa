@@ -1,0 +1,7 @@
+handhole above plate: 50.85 mm; worst +-8.3, rss +-4.19; left behind 35 kg
+plate in shell: diameter from girth +-4: +-1.27; oval +-5.0; plate +-4;
+    clearance 20 worst +-10.3 (9.7 to 30.3), rss +-6.5
+overlap on the ring, plate pushed aside: 19.7 mm
+plate made 996: clearance 4, least -6.3
+chain of 6 equal steps +-3: worst 18, rss 7.3; from a datum: 3, between two 6
+    or 4.2

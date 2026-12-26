@@ -1,0 +1,34 @@
+{
+  "sodium_mass_ratio": {
+    "value": 1.328,
+    "unit": "",
+    "note": "zeolite mass NaX over LiLSX for the same product, simulator, best purge of each",
+    "tag": "computed",
+    "source": "companion/ch19/choice.py",
+    "retrieved": "2026-12-25"
+  },
+  "sodium_energy_penalty": {
+    "value": 0.2678,
+    "unit": "kWh/Nm3",
+    "note": "extra energy of NaX, simulator, 6 bar, sea level",
+    "tag": "computed",
+    "source": "companion/ch19/choice.py",
+    "retrieved": "2026-12-25"
+  },
+  "break_even_price_ratio": {
+    "value": 8.901,
+    "unit": "",
+    "note": "LiLSX over NaX, price per kg, equal life cost in ten years, teaching prices",
+    "tag": "computed",
+    "source": "companion/ch19/choice.py",
+    "retrieved": "2026-12-25"
+  },
+  "ageing_slope": {
+    "value": 0.4599,
+    "unit": "",
+    "note": "loss of product flow at 93 % per loss of capacity over the whole bed, first 10 %",
+    "tag": "computed",
+    "source": "companion/ch19/choice.py",
+    "retrieved": "2026-12-25"
+  }
+}

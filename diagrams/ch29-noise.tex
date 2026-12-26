@@ -1,0 +1,13 @@
+% Chapter 29: level against distance
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=70mm, xmode=log, log ticks with fixed point, xmin=1, xmax=200, ymin=10, ymax=85, xtick={1,2,5,10,20,50,100,200},
+     xlabel={فاصله (متر)}, ylabel={تراز فشار صدا ($\mathrm{dB}$)}]
+    \addplot[s1] table[col sep=comma, x=r, y=one] {data/ch29-noise.csv};
+    \addplot[s2] table[col sep=comma, x=r, y=wall] {data/ch29-noise.csv};
+    \draw[sLimit] (axis cs:1,40)--(axis cs:200,40); \node[anchor=west] at (axis cs:205,40) {هدف: ۴۰};
+    \node[anchor=west] at (axis cs:6,66) {بدون دیوار}; \node[anchor=east] at (axis cs:14,30) {با دیوار ۲۰ دسی‌بلی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

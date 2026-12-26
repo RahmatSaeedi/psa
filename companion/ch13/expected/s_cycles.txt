@@ -1,0 +1,44 @@
+cyclic bed: steps (7.0, 11.0, 10.0, 7.0, 3.0, 18.0) s: equalisation, filling, 
+      feed 20 mol/(m2 s), equalisation, blowdown, purge; 6.0, 3.4, 1.0 atm; 10
+       cm of alumina; no heat through the wall; lift: largest upward velocity 
+      over the lifting velocity, steps 1 to 6
+A3, cells of 12.50 mm: 0.75 m, purge 30 mol/m2, k 1.40 1/s: feed 338, product 
+      63.5 mol/m2, N2 26.28 %, recovery 0.631
+  N2 working loading 0.416 mol/kg, bed 1 to 29 C, N2 balance 0.00 %, last 
+      cycle 2.7e-04 K; lift 0.00 0.35 0.32 0.42 0.00 0.00
+A3, cells of 6.25 mm: 0.75 m, purge 30 mol/m2, k 1.40 1/s: feed 337, product 
+      64.8 mol/m2, N2 27.95 %, recovery 0.632
+  N2 working loading 0.414 mol/kg, bed 0 to 27 C, N2 balance 0.00 %, last 
+      cycle 3.4e-04 K; lift 0.00 0.35 0.32 0.42 0.00 0.00
+A4, cells of 12.50 mm: 0.75 m, purge 40 mol/m2, k 1.40 1/s: feed 360, product 
+      32.1 mol/m2, N2 0.52 %, recovery 0.405
+  N2 working loading 0.437 mol/kg, bed -7 to 49 C, N2 balance -0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.39 0.33 0.36 0.03 0.00
+A4, cells of 6.25 mm: 0.75 m, purge 40 mol/m2, k 1.40 1/s: feed 360, product 
+      31.6 mol/m2, N2 0.08 %, recovery 0.400
+  N2 working loading 0.435 mol/kg, bed -8 to 48 C, N2 balance 0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.39 0.33 0.36 0.03 0.00
+A3.5 long, cells of 12.50 mm: 0.85 m, purge 35 mol/m2, k 1.40 1/s: feed 382, 
+      product 29.7 mol/m2, N2 0.19 %, recovery 0.355
+  N2 working loading 0.406 mol/kg, bed -7 to 53 C, N2 balance 0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.45 0.32 0.38 0.00 0.00
+A3.5 long, cells of 6.25 mm: 0.85 m, purge 35 mol/m2, k 1.40 1/s: feed 381, 
+      product 29.3 mol/m2, N2 0.02 %, recovery 0.351
+  N2 working loading 0.403 mol/kg, bed -8 to 52 C, N2 balance 0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.45 0.32 0.38 0.00 0.00
+B2.5, cells of 12.50 mm: 0.75 m, purge 25 mol/m2, k 2.66 1/s: feed 386, 
+      product 41.4 mol/m2, N2 0.18 %, recovery 0.488
+  N2 working loading 0.497 mol/kg, bed -12 to 45 C, N2 balance -0.00 %, last 
+      cycle 3.8e-04 K; lift 0.00 0.64 0.45 0.65 0.01 0.00
+B2.5, cells of 6.25 mm: 0.75 m, purge 25 mol/m2, k 2.66 1/s: feed 386, product
+       40.5 mol/m2, N2 0.02 %, recovery 0.478
+  N2 working loading 0.496 mol/kg, bed -13 to 44 C, N2 balance 0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.63 0.45 0.65 0.01 0.00
+B3, cells of 12.50 mm: 0.75 m, purge 30 mol/m2, k 2.66 1/s: feed 388, product 
+      34.7 mol/m2, N2 0.05 %, recovery 0.408
+  N2 working loading 0.504 mol/kg, bed -15 to 52 C, N2 balance -0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.62 0.45 0.62 0.00 0.00
+B3, cells of 6.25 mm: 0.75 m, purge 30 mol/m2, k 2.66 1/s: feed 388, product 
+      34.0 mol/m2, N2 0.00 %, recovery 0.400
+  N2 working loading 0.503 mol/kg, bed -16 to 51 C, N2 balance 0.00 %, last 
+      cycle 3.9e-04 K; lift 0.00 0.62 0.45 0.62 0.00 0.00

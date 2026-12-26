@@ -1,0 +1,20 @@
+% Chapter 38, lesson d: cold start of the simulator, purity and mean bed temperature.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, name=top, width=122mm, height=50mm, xmin=0, xmax=12.2, ymin=92.6, ymax=93.9, xtick={0,2,4,6,8,10,12}, xticklabels={}, ytick={93.0,93.4,93.8},
+      yticklabels={93.0,93.4,93.8}, ylabel={خلوص محصول (درصد)}, restrict y to domain=92.6:94]
+    \addplot[s1] table[col sep=comma, x=h, y=y] {data/ch38-steady.csv};
+    \draw[sLimit] (axis cs:0,93.0)--(axis cs:12,93.0);
+    \draw[c3, line width=0.9pt] (axis cs:3.73,92.6)--(axis cs:3.73,93.67);
+    \node[anchor=south west] at (axis cs:3.9,93.66) {تقریباً ثابت، ولی نه پایا};
+    \node[anchor=north east] at (axis cs:12.1,92.98) {مقدار نهایی};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.south west)}, anchor=north west, yshift=-8mm, width=122mm, height=50mm, xmin=0, xmax=12.2, ymin=29, ymax=36, xtick={0,2,4,6,8,10,12}, ytick={30,32,34},
+      xlabel={زمان پس از روشن شدن (ساعت)}, ylabel={دمای بستر (درجه)}]
+    \addplot[s2] table[col sep=comma, x=h, y=T] {data/ch38-steady.csv};
+    \draw[c3, line width=0.9pt] (axis cs:3.73,29)--(axis cs:3.73,36);
+    \node[anchor=south west] at (axis cs:6.1,33.9) {بستر هنوز سرد می‌شود};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

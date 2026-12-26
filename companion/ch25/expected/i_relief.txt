@@ -1,0 +1,12 @@
+set 10 bar gauge; relieving pressure 12.01 bar absolute; Cd 0.7
+mm2 per Kv at equal pressures: 22.6 / Cd = 32.3
+cylinder bank, regulator stuck open: Kv 0.3 from 150 bar: 8.23 mol/s, 121 mm2,
+    d 12.4 mm
+the same, orifice of Kv 0.05 before it: Kv 0.05 from 150 bar: 1.37 mol/s, 20
+    mm2, d 5.1 mm
+feed flow 4.278 mol/s: 64.5 mm2; cold day 5.85 mol/s at 11.9 bar: 89.1 mm2
+    (chapter 31: 89)
+with the air receiver, 6.0 m3: it takes 1210 mol from 6 to 11 bar; time 301 s,
+    on the cold day 220 s
+time from 6 to 11.01 bar abs, all outlets closed: bed 18.0 s; without zeolite
+    9.5 s; moles 77.0

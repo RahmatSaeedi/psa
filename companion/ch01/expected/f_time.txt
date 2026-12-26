@@ -1,0 +1,5 @@
+network 60 L, 4.2 to 3.7 bar: 29.6 L, 6.6 s; to 3.2 bar 13.2 s
+tank 3000 L, 7.0 to 4.7 bar: 6810 L, 25.2 min
+12 cylinders of 47.2 L, 150 to 7 bar: 79936 L, 296 min = 4.9 h
+one cylinder: 6661 L
+network time constant 69 s; pressure falls to 3.7 bar in 6.9 s

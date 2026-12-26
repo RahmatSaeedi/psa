@@ -1,0 +1,27 @@
+% Chapter 36, lesson a: stages of building the vessel and the skid, and what the next stage hides.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=26mm, minimum height=13mm},
+    hide/.style={font=\footnotesize, text=cInkB, align=center, anchor=north, text width=29mm}]
+  \node[blkWarn] (a) at (124mm,0) {ورق و\\گواهی};
+  \node[blk]     (b) at (93mm,0)  {برش و نورد};
+  \node[blkWarn] (c) at (62mm,0)  {آماده‌سازی\\لبه جوش};
+  \node[blkA]    (d) at (31mm,0)  {جوشکاری};
+  \node[blkWarn] (e) at (0,0)     {آزمون\\هیدرواستاتیک};
+  \node[blk]     (f) at (0,-36mm)    {خشک کردن\\و رنگ};
+  \node[blkA]    (g) at (36mm,-36mm) {مونتاژ و\\آزمون نشت};
+  \node[blkWarn] (h) at (72mm,-36mm) {آزمون برق\\و کنترل};
+  \node[blkWarn] (i) at (112mm,-36mm){آزمون عملکرد،\\بررسی پرونده};
+  \foreach \u/\v in {a/b,b/c,c/d,d/e,f/g,g/h,h/i}{\draw[flow] (\u)--(\v);}
+  \draw[flow] (e.west) -- ++(-5mm,0) |- (f.west);
+  \node[hide] at (124mm,-8mm) {برش، شماره ورق را\\از قطعه جدا می‌کند};
+  \node[hide] at (93mm,-8mm) {نورد، شکل را\\تغییر می‌دهد};
+  \node[hide] at (62mm,-8mm) {جوش، لبه را\\می‌پوشاند};
+  \node[hide] at (0,-8mm) {رنگ، سطح جوش را\\می‌پوشاند};
+  \node[hide] at (36mm,-44mm) {عایق و تابلو،\\اتصال‌ها را می‌پوشانند};
+  \node[hide] at (112mm,-44mm) {ارسال، تجهیز را از\\کارخانه دور می‌کند};
+  \node[blkWarn, minimum width=9mm, minimum height=5mm] at (112mm,-62mm) {}; \node[anchor=east] at (106mm,-62mm) {نقطه توقف};
+  \node[blkA, minimum width=9mm, minimum height=5mm] at (72mm,-62mm) {}; \node[anchor=east] at (66mm,-62mm) {نقطه حضور};
+  \node[blk, minimum width=9mm, minimum height=5mm] at (30mm,-62mm) {}; \node[anchor=east] at (24mm,-62mm) {فقط ثبت مدرک};
+\end{tikzpicture}}
+\end{document}

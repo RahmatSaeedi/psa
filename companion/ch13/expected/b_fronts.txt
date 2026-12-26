@@ -1,0 +1,9 @@
+mean heat of water on 5A from dry to 12.9 mol/kg: 51 kJ/mol
+front              gas for front   gas for heat   speed ratio   step of T
+                      mol/m3          mol/m3    heat/front        K
+N2 on LiLSX              639.6      2.537e+04       0.0252        12.3
+    limits: Q dq/c_s = 12.0, Q dy/C_p = 634.3 K; gas space 158 mol/m3
+water on alumina     3.171e+06      2.344e+04          135         2.5
+    limits: Q dq/c_s = 337.2, Q dy/C_p = 2.5 K; gas space 158 mol/m3
+water on 5A           6.06e+06      2.537e+04          239         2.4
+    limits: Q dq/c_s = 565.4, Q dy/C_p = 2.4 K; gas space 158 mol/m3

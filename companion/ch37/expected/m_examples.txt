@@ -1,0 +1,4 @@
+receiver in Kabul: W 4.903 k 0.949 lam 0.742 F 4.65 T 2.96 kN V 1.16; the same
+    in Herat T 1.63 kN
+two hooks 900 kg: W 8.826 angles 30.3 47.3  F1 6.64 F2 4.55 kN
+corner 1.2/1.2, w 0.8: 1.794 m;  1.2/1.5: 2.200 m

@@ -1,0 +1,1052 @@
+row,table,key,value,unit,tag,source,retrieved
+1,constants,gas_constant,8.314462618,J/(mol K),computed,product of the exact SI values of k and N_A,2026-12-24
+2,constants,avogadro_constant,6.02214076e+23,1/mol,document,"SI Brochure, 9th edition, section 2.3.1 (sibrochure)",2026-12-24
+3,constants,bohr_magneton,9.2740100657e-24,J/T,document,"NIST, physics.nist.gov/cgi-bin/cuu/Value?mub (nistcuu)",2026-12-24
+4,constants,vacuum_permeability,1.25663706127e-06,N/A2,document,"NIST, physics.nist.gov/cgi-bin/cuu/Value?mu0 (nistcuu)",2026-12-24
+5,constants,unit_atm,101325.0,Pa,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+6,constants,unit_psi,6894.757,Pa,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+7,constants,unit_mmhg,133.3224,Pa,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+8,constants,unit_cmh2o,98.0665,Pa,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+9,constants,unit_cubic_foot,0.02831685,m3,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+10,constants,unit_pound,0.4535924,kg,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+11,constants,unit_btu,1055.056,J,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+12,constants,unit_horsepower,745.6999,W,document,"NIST SP 811, Appendix B.8 (nist811)",2026-12-24
+13,constants,air_nitrogen,0.78084,,document,"U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+14,constants,air_oxygen,0.209476,,document,"U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+15,constants,air_argon,0.00934,,document,"U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+16,constants,air_carbon_dioxide_2025,427.35,ppm,data,"NOAA Global Monitoring Laboratory, co2_annmean_mlo.txt (noaaco2)",2026-12-24
+17,constants,standard_sea_level_pressure,101325.0,Pa,document,"U.S. Standard Atmosphere, 1976, p. 12, text after eq 33b (ussa1976)",2026-12-24
+18,constants,standard_sea_level_temperature,288.15,K,document,"U.S. Standard Atmosphere, 1976, Table 2, p. 2, and text on p. 4 (ussa1976)",2026-12-24
+19,constants,standard_lapse_rate,0.0065,K/m,document,"U.S. Standard Atmosphere, 1976, Table 4, p. 3 (ussa1976)",2026-12-24
+20,constants,standard_gravity,9.80665,m/s2,document,"U.S. Standard Atmosphere, 1976, p. 3 (ussa1976)",2026-12-24
+21,constants,elevation_herat,980.0,m,assumed,airport values seen in search results only; official AIP not opened,2026-12-24
+22,constants,elevation_kabul,1790.0,m,assumed,airport value seen in search results only; official AIP not opened,2026-12-24
+23,constants,molar_mass_dry_air,0.0289644,kg/mol,computed,"sum of the fractions and molar masses of U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+24,constants,air_molar_mass,0.0289644,kg/mol,document,"U.S. Standard Atmosphere, 1976, Table 10, p. 20 (ussa1976)",2026-12-24
+25,constants,air_heat_capacity_ratio,1.4,,document,"U.S. Standard Atmosphere, 1976, p. 18 (ussa1976)",2026-12-24
+26,constants,sutherland_beta,1.458e-06,kg/(m s K^0.5),document,"U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)",2026-12-24
+27,constants,sutherland_temperature,110.4,K,document,"U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)",2026-12-24
+28,constants,air_viscosity_sutherland_beta,1.458e-06,kg/(s m K^0.5),document,"U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)",2026-12-24
+29,constants,air_viscosity_sutherland_s,110.4,K,document,"U.S. Standard Atmosphere, 1976, eq. 51, p. 19 (ussa1976)",2026-12-24
+30,constants,air_collision_diameter,3.65e-10,m,document,"U.S. Standard Atmosphere, 1976, p. 17 (ussa1976)",2026-12-24
+31,constants,air_conductivity_a,0.00264638,W/(m K^1.5),document,"U.S. Standard Atmosphere, 1976, eq. 53, p. 19 (ussa1976)",2026-12-24
+32,constants,air_conductivity_b,245.4,K,document,"U.S. Standard Atmosphere, 1976, eq. 53, p. 19 (ussa1976)",2026-12-24
+33,constants,molar_mass_nitrogen,0.0280134,kg/mol,document,"U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+34,constants,molar_mass_oxygen,0.0319988,kg/mol,document,"U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+35,constants,oxygen_molar_mass,31.998,g/mol,data,"NIST Chemistry WebBook, oxygen (nistwebbook)",2026-12-24
+36,constants,molar_mass_argon,0.039948,kg/mol,document,"U.S. Standard Atmosphere, 1976, Table 3, p. 3 (ussa1976)",2026-12-24
+37,constants,molar_mass_water,18.01528,g/mol,assumed,recalled standard value; not opened,2026-12-24
+38,constants,cp_nitrogen_298,29.124,J/(mol K),document,"NIST-JANAF Thermochemical Tables, table N-023, row 298.15 K (janaf)",2026-12-24
+39,constants,cp_oxygen_298,29.376,J/(mol K),document,"NIST-JANAF Thermochemical Tables, table O-029, row 298.15 K (janaf)",2026-12-24
+40,constants,cp_argon_298,20.786,J/(mol K),document,"NIST-JANAF Thermochemical Tables, table Ar-001, row 298.15 K (janaf)",2026-12-24
+41,constants,cp_water_vapour_298,33.59,J/(mol K),document,"NIST-JANAF Thermochemical Tables, table H-064, row 298.15 K (janaf)",2026-12-24
+42,constants,water_saturation_pressure_25c,3.1699,kPa,document,"NIST Chemistry WebBook, SRD 69 (nistwebbook), saturation table of water",2026-12-24
+43,constants,water_saturation_pressure_35c,5.629,kPa,document,"NIST Chemistry WebBook, SRD 69 (nistwebbook), saturation table of water",2026-12-24
+44,constants,water_condensation_heat_25C,44.0,kJ/mol,document,"NIST Chemistry WebBook, water, JANAF values (nistwebbook)",2026-12-24
+45,constants,water_compressibility,3.916e-10,1/Pa,document,"Jefferson Lab ES&H Manual, Pressure Systems Supplement Part 6, 6.1.4.3 (jlab2015)",2026-12-24
+46,constants,oxygen_critical_temperature,154.58,K,document,"NIST Chemistry WebBook, SRD 69 (nistwebbook), phase change data of oxygen",2026-12-24
+47,constants,oxygen_critical_pressure,50.43,bar,document,"NIST Chemistry WebBook, SRD 69 (nistwebbook), phase change data of oxygen",2026-12-24
+48,constants,oxygen_molar_density_150bar_20c,6.5735,mol/L,data,"NIST Chemistry WebBook, fluid data for oxygen, isotherm (nistwebbook)",2026-12-24
+49,constants,oxygen_molar_density_10bar_20c,0.4131,mol/L,data,"NIST Chemistry WebBook, fluid data for oxygen, isotherm (nistwebbook)",2026-12-24
+50,constants,lox_density_boiling,1141.2,kg/m3,data,"NIST Chemistry WebBook, fluid data for oxygen, saturation by pressure (nistwebbook)",2026-12-24
+51,constants,lox_latent_heat,213.1,kJ/kg,data,"NIST Chemistry WebBook, fluid data for oxygen, saturation by pressure (nistwebbook)",2026-12-24
+52,constants,oxygen_viscosity_20c,2.03e-05,Pa s,assumed,"recalled, not opened (chapter 1)",2026-12-24
+53,constants,oxygen_conductivity_300K,0.0264854,W/(m K),document,"NIST Chemistry WebBook, fluid properties of oxygen (nistwebbook)",2026-12-24
+54,constants,oxygen_conductivity_1000K,0.0715456,W/(m K),document,"NIST Chemistry WebBook, fluid properties of oxygen (nistwebbook)",2026-12-24
+55,constants,diffusion_n2_o2_a,1.13e-05,atm cm2/(s K^s),document,"Marrero and Mason 1972, Table 13, p. 35 (marrero1972)",2026-12-24
+56,constants,diffusion_n2_o2_s,1.724,,document,"Marrero and Mason 1972, Table 13, p. 35 (marrero1972)",2026-12-24
+57,constants,quadrupole_n2,-4.65e-40,C m2,document,"NIST CCCBDB Release 22, experimental quadrupole moments (cccbdb)",2026-12-24
+58,constants,quadrupole_o2,-1.034e-40,C m2,document,"NIST CCCBDB Release 22, experimental quadrupole moments (cccbdb)",2026-12-24
+59,constants,quadrupole_o2_second_source,-1.3e-40,C m2,document,"Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)",2026-12-24
+60,constants,kinetic_diameter_n2,0.364,nm,document,"US 7,169,212 B1, description (cms2007)",2026-12-24
+61,constants,kinetic_diameter_o2,0.346,nm,document,"US 7,169,212 B1, description (cms2007)",2026-12-24
+62,constants,kinetic_diameter_ar,0.354,nm,document,"Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)",2026-12-24
+63,constants,polarizability_volume_n2,0.0017703,nm3,document,"Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)",2026-12-24
+64,constants,polarizability_volume_o2,0.0015812,nm3,document,"Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)",2026-12-24
+65,constants,polarizability_volume_ar,0.0016411,nm3,document,"Chem. Sci. 2022, 13, 10216, Table 1 (chemsci2022air)",2026-12-24
+66,constants,polarizability_anisotropy_n2,0.000691,nm3,document,"Asawaroengchai and Rosenblatt 1980, J. Chem. Phys. 72, abstract (asawaroengchai1980)",2026-12-24
+67,constants,polarizability_anisotropy_o2,0.00108,nm3,document,"Asawaroengchai and Rosenblatt 1980, J. Chem. Phys. 72, abstract (asawaroengchai1980)",2026-12-24
+68,constants,ionization_energy_n2,15.581,eV,document,NIST Chemistry WebBook (webbook),2026-12-24
+69,constants,ionization_energy_o2,12.0697,eV,document,NIST Chemistry WebBook (webbook),2026-12-24
+70,constants,dipole_water,1.857,D,document,"NIST CCCBDB Release 22, experimental dipoles (cccbdb)",2026-12-24
+71,constants,water_radius,0.14,nm,assumed,"recalled, rounded; taken equal to the radius of the oxide ion (ledger)",2026-12-24
+72,constants,ionic_radius_lithium,0.076,nm,document,"Shannon 1976, 6-coordinate effective radii, as listed in Wikipedia, Ionic radius (shannon1976)",2026-12-24
+73,constants,ionic_radius_sodium,0.102,nm,document,"Shannon 1976, 6-coordinate effective radii, as listed in Wikipedia, Ionic radius (shannon1976)",2026-12-24
+74,constants,ionic_radius_potassium,0.138,nm,document,"Shannon 1976, 6-coordinate effective radii, as listed in Wikipedia, Ionic radius (shannon1976)",2026-12-24
+75,constants,bond_na_n2,33.0,kJ/mol,document,"NIST Chemistry WebBook, ion clustering data of N2 (webbook)",2026-12-24
+76,constants,bond_na_h2o,87.9,kJ/mol,document,"NIST Chemistry WebBook, ion clustering data of H2O (webbook)",2026-12-24
+77,constants,framework_oxygen_radius,0.135,nm,document,"IZA Database of Zeolite Structures, help page (iza)",2026-12-24
+78,constants,silicon_oxygen_bond,0.161,nm,assumed,"recalled, rounded (ledger)",2026-12-24
+79,constants,lta_cell_edge,1.1919,nm,document,"IZA Database of Zeolite Structures, LTA (iza)",2026-12-24
+80,constants,lta_sodium_dry_cell_edge,1.22775,nm,document,"IZA Database of Zeolite Structures, file of Linde Type A dehydrated (iza)",2026-12-24
+81,constants,fau_cell_edge,2.4345,nm,document,"IZA Database of Zeolite Structures, FAU (iza)",2026-12-24
+82,constants,lix_cell_edge,2.46716,nm,document,"Forano et al. 1989, abstract (forano1989)",2026-12-24
+83,constants,lilsx_n2_per_cell_dry,17.4,1/cell,document,"Yang et al. 2001, DE-FG26-98FT40115, chapter 4 (yang2001)",2026-12-24
+84,constants,zeolite_n2_loading_1atm,1.29,mmol/g,document,"US 5,258,058, Table I, first row (coe1993)",2026-12-24
+85,constants,zeolite_n2_working_02_12atm,0.98,mmol/g,document,"US 5,258,058, Table I, first row (coe1993)",2026-12-24
+86,constants,lilsx_saturation,2.29,mmol/g,document,"Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)",2026-12-24
+87,constants,lilsx_n2_b0,6.6988e-07,1/kPa,document,"Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)",2026-12-24
+88,constants,lilsx_n2_heat,23638.76,J/mol,document,"Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)",2026-12-24
+89,constants,lilsx_o2_b0,2.8901e-06,1/kPa,document,"Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)",2026-12-24
+90,constants,lilsx_o2_heat,14071.54,J/mol,document,"Sun et al. 2023, Processes 11, 2485, Table 4 (sun2023)",2026-12-24
+91,constants,lilsx_second_heat_difference,10.46,kJ/mol,document,"Yang et al. 2001, DE-FG26-98FT40115, Table 1 on page 73 (yang2001)",2026-12-24
+92,constants,lilsx_heat_capacity,1.172,J/(g K),document,"Sun et al. 2023, Table 2 (sun2023)",2026-12-24
+93,constants,lilsx_bed_void,0.39,,document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+94,constants,lilsx_bed_void_fraction,0.39,,document,"Sun et al. 2023, Table 2 (sun2023)",2026-12-24
+95,constants,lilsx_pellet_void,0.33,,document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+96,constants,lilsx_pellet_void_fraction,0.33,,document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+97,constants,lilsx_bed_density,630.0,kg/m3,document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+98,constants,lilsx_pellet_density,1035.0,kg/m3,document,"Sun et al. 2023, Table 2 (sun2023)",2026-12-24
+99,constants,lilsx_tortuosity,3.0,,document,"Sun et al. 2023, Processes 11, 2485, Table 1 (sun2023)",2026-12-24
+100,constants,lilsx_pellet_conductivity,0.3,W/(m K),document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+101,constants,lilsx_macropore_radius,6.5e-08,m,document,"Mennitto 2021, thesis, Table 4.3, p. 140, quoting Brandani et al. (mennitto2021)",2026-12-24
+102,constants,lirelsx_effective_capacity,0.589,mmol/g,document,"US 6,436,173, Table 2 (jale2002)",2026-12-24
+103,constants,lirelsx_selectivity_1000,6.1,,document,"US 6,436,173, Table 2 (jale2002)",2026-12-24
+104,constants,lirelsx_selectivity_300,9.3,,document,"US 6,436,173, Table 2 (jale2002)",2026-12-24
+105,constants,alumina_heat_capacity,784.0,J/(kg K),document,"Shi et al. 2018, accepted manuscript, Table 4 (shi2018)",2026-12-24
+106,constants,alumina_bulk_density,870.0,kg/m3,document,"Shi et al. 2018, accepted manuscript, Table 4 (shi2018)",2026-12-24
+107,constants,alumina_water_heat,54000.0,J/mol,document,"Shi et al. 2018, accepted manuscript, Table 4 (shi2018)",2026-12-24
+108,constants,alumina_water_q1,5.483,mol/kg,document,"Shi et al. 2018, eq. 12 and Table 1 (shi2018)",2026-12-24
+109,constants,alumina_water_q2,16.87,mol/kg,document,"Shi et al. 2018, Table 1 (shi2018)",2026-12-24
+110,constants,alumina_water_k1,0.0016,1/K,document,"Shi et al. 2018, Table 1 (shi2018)",2026-12-24
+111,constants,alumina_water_k2,39.11,K,document,"Shi et al. 2018, Table 1 (shi2018)",2026-12-24
+112,constants,zeolite5a_water_a0,1.106e-08,mol/(kg kPa),document,"Knox 2016, Table 4.1, after Wang and LeVan 2009 (knox2016)",2026-12-24
+113,constants,zeolite5a_water_b0,4.714e-10,1/kPa,document,"Knox 2016, Table 4.1 (knox2016)",2026-12-24
+114,constants,zeolite5a_water_e,9955.0,K,document,"Knox 2016, Table 4.1 (knox2016)",2026-12-24
+115,constants,zeolite5a_water_t0,0.3548,,document,"Knox 2016, Table 4.1 (knox2016)",2026-12-24
+116,constants,zeolite5a_water_c,-51.14,K,document,"Knox 2016, Table 4.1 (knox2016)",2026-12-24
+117,constants,collins_feed_temperature_f,38.0,F,document,"US 3,973,931, description of Fig. 2 (collins1976)",2026-12-24
+118,constants,collins_cold_temperature_f,-64.0,F,document,"US 3,973,931, description of Fig. 2 (collins1976)",2026-12-24
+119,constants,psa_pellet_density,1035.0,kg/m3,document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+120,constants,psa_pellet_porosity,0.33,,document,"Sun et al. 2023, Processes 11, 2485, Table 2 (sun2023)",2026-12-24
+121,constants,psa_bed_porosity,0.39,,document,"Sun et al. 2023, Processes 11, 2485, Table 2 and Fig. 2 (sun2023)",2026-12-24
+122,constants,psa_tortuosity,3.0,,document,"Sun et al. 2023, Processes 11, 2485, Table 1 (sun2023)",2026-12-24
+123,constants,psa_pellet_diameter,0.0016,m,assumed,chosen for teaching,2026-12-24
+124,constants,psa_pore_radius,1.5e-07,m,assumed,"typical size, recalled; no source opened",2026-12-24
+125,constants,psa_peclet,2.0,,document,"Zhang et al. 2024, Processes 12, 1015, Eq. 2, limit of high velocity (zhang2024)",2026-12-24
+126,constants,psa_diffusivity,2.05e-05,m2/s,assumed,recalled; no source opened,2026-12-24
+127,constants,psa_viscosity,1.84e-05,Pa s,assumed,recalled; no source opened,2026-12-24
+128,constants,psa_bed_conductivity,0.3,W/(m K),assumed,"value of the solid, Sun et al. 2023, Table 2, used for the bed",2026-12-24
+129,constants,heat_capacity_n2,29.12,J/(mol K),assumed,recalled; no source opened,2026-12-24
+130,constants,heat_capacity_o2,29.38,J/(mol K),assumed,recalled; no source opened,2026-12-24
+131,constants,heat_capacity_ar,20.79,J/(mol K),computed,5/2 of the gas constant,2026-12-24
+132,constants,psa_compressor_efficiency,0.65,,assumed,chosen for teaching,2026-12-24
+133,constants,airway_water_pressure,47.0,mmHg,document,"MSD Manual, Professional, table of the alveolar gas equation (msdalveolar)",2026-12-24
+134,constants,respiratory_quotient,0.8,,document,"MSD Manual, Professional, table of the alveolar gas equation (msdalveolar)",2026-12-24
+135,constants,alveolar_co2_pressure,40.0,mmHg,document,"Univ. of Colorado, Oxygenation and oxygen therapy, Table V (cuoxygen)",2026-12-24
+136,constants,haemoglobin_p50,26.8,mmHg,document,"Dash and Bassingthwaighte 2010, text after eq 1 (dash2010)",2026-12-24
+137,constants,haemoglobin_hill_exponent,2.7,,document,"Dash and Bassingthwaighte 2010, text after eq 1 (dash2010)",2026-12-24
+138,constants,haemoglobin_capacity,1.34,mL/g,document,"Univ. of Colorado, Oxygenation and oxygen therapy (cuoxygen)",2026-12-24
+139,constants,haemoglobin_molar_mass,64500,g/mol,assumed,"recalled, not opened (chapter 1)",2026-12-24
+140,constants,blood_oxygen_solubility,0.003,mL/(dL mmHg),document,"Univ. of Colorado, Oxygenation and oxygen therapy (cuoxygen)",2026-12-24
+141,constants,purity_supplied_oxygen,0.995,,document,99.5 %: BOC oxygen factsheet (boc2022),2026-12-24
+142,constants,purity_psa_93,0.93,,document,93 % plus or minus 3: WHO 2020 (who2020psa),2026-12-24
+143,constants,oxygen93_co_limit,5.0,ppm,document,"The International Pharmacopoeia, Medicinal Oxygen, QAS/20.867/Rev6, p. 2-3 (who2022oxygen)",2026-12-24
+144,constants,oxygen93_co2_limit,300.0,ppm,document,"The International Pharmacopoeia, Medicinal Oxygen, QAS/20.867/Rev6, p. 2-3 (who2022oxygen)",2026-12-24
+145,constants,oxygen93_water_limit,67.0,ppm,document,"The International Pharmacopoeia, Medicinal Oxygen, QAS/20.867/Rev6, p. 2-3 (who2022oxygen)",2026-12-24
+146,constants,oxygen_enriched_limit,0.235,,document,"29 CFR 1910.146(b) (osha146); AIGA 060/22, 3.2.11 (aiga060)",2026-12-24
+147,constants,oxygen_deficient_limit,0.195,,document,"29 CFR 1910.146(b) (osha146); AIGA 060/22, 3.2.10 (aiga060)",2026-12-24
+148,constants,oxygen_alarm_high,0.235,,document,"AIGA 005/10, section 8.2 (aiga005)",2026-12-24
+149,constants,oxygen_alarm_low,0.195,,document,"AIGA 005/10, section 8.2 (aiga005)",2026-12-24
+150,constants,oxygen_clean_limit,220.0,mg/m2,document,"AIGA 012/19, section 9.1 (aiga012)",2026-12-24
+151,constants,hdpe_heat_of_combustion,46500.0,J/g,document,"NASA NSS 1740.15 (1996), Table B-6, p. B-21 (nss1996)",2026-12-24
+152,constants,hdpe_oxygen_index,0.175,,document,"NASA NSS 1740.15 (1996), Table B-6, p. B-21 (nss1996)",2026-12-24
+153,constants,aluminium_heat_of_combustion,7425.0,cal/g,document,"NASA NSS 1740.15 (1996), Table B-4, p. B-17 (nss1996)",2026-12-24
+154,constants,iron_heat_of_combustion,1765.0,cal/g,document,"NASA NSS 1740.15 (1996), Table B-4, p. B-17 (nss1996)",2026-12-24
+155,constants,copper_heat_of_combustion,585.0,cal/g,document,"NASA NSS 1740.15 (1996), Table B-4, p. B-17 (nss1996)",2026-12-24
+156,constants,bond_energy_CC,345.0,kJ/mol,document,"OpenStax Chemistry 2e, Table 7.2 (openstaxchem)",2026-12-24
+157,constants,bond_energy_CH,415.0,kJ/mol,document,"OpenStax Chemistry 2e, table of bond energies, section 7.5 (openstaxchem)",2026-12-24
+158,constants,bond_energy_OH,464.0,kJ/mol,document,"OpenStax Chemistry 2e, table of bond energies, section 7.5 (openstaxchem)",2026-12-24
+159,constants,bond_energy_OO_double,498.0,kJ/mol,document,"OpenStax Chemistry 2e, table of bond energies, section 7.5 (openstaxchem)",2026-12-24
+160,constants,bond_energy_CO_in_CO2,804.0,kJ/mol,computed,"GRI-Mech 3.0 enthalpies of C(gas), O and CO2 (gri30): (716.7 + 498.3 + 393.5)/2",2026-12-24
+161,constants,noise_exposure_limit,85.0,dBA,document,OSHA noise standards page (oshanoise),2026-12-24
+162,constants,tnt_specific_energy,4449576.0,J/kg,document,"Jefferson Lab ES&H Manual, Pressure Systems Supplement Part 6, 6.1.4.2 (jlab2015)",2026-12-24
+163,constants,blast_scaled_distance,19.835,m/kg^(1/3),document,"Jefferson Lab ES&H Manual, Pressure Systems Supplement Part 6, 6.1.5 (jlab2015)",2026-12-24
+164,constants,oxygen_molar_susceptibility,4.292e-08,m3/mol,document,"NIST record and abstract of Moldover, May, Schmidt 2008 (moldover2008)",2026-12-24
+165,constants,susceptibility_o2_cgs,3449.0,1e-6 cm3/mol,document,"Manning et al. 1999, Table 1, quoting Lide 1992 (manning1999)",2026-12-24
+166,constants,susceptibility_n2_cgs,-12.0,1e-6 cm3/mol,document,"Manning et al. 1999, Table 1, quoting Lide 1992 (manning1999)",2026-12-24
+167,constants,susceptibility_ar_cgs,-19.6,1e-6 cm3/mol,document,"Manning et al. 1999, Table 1, quoting Lide 1992 (manning1999)",2026-12-24
+168,constants,paramagnetic_cross_argon,-0.23,% O2,document,"M&C PMA 05 manual, cross-sensitivity table (mcpma05)",2026-12-24
+169,constants,galvanic_life,900000.0,% h,document,Maxtec OM-25ME manual (maxtecom25),2026-12-24
+170,constants,galvanic_life_typical,2.0,a,document,Maxtec OM-25ME manual (maxtecom25),2026-12-24
+171,constants,pt100_a,0.0039083,1/C,document,"maker's technical reference to IEC 751, Politecnico di Torino copy (iec751note)",2026-12-24
+172,constants,pt100_b,-5.775e-07,1/C2,document,"maker's technical reference to IEC 751, Politecnico di Torino copy (iec751note)",2026-12-24
+173,constants,patent_o2_1,93.5,%,document,US 6960246 (fujimoto2005),2026-12-24
+174,constants,patent_ar_1,6.4,%,document,US 6960246 (fujimoto2005),2026-12-24
+175,constants,patent_o2_2,94.0,%,document,US 6960246 (fujimoto2005),2026-12-24
+176,constants,patent_ar_2,5.2,%,document,US 6960246 (fujimoto2005),2026-12-24
+177,constants,patent_ar_3,5.4,%,document,US 6960246 (fujimoto2005),2026-12-24
+178,constants,cagi_cpi75_flow,342.7,ft3/min,document,"CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)",2026-12-24
+179,constants,cagi_cpi75_pressure,125.0,psi,document,"CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)",2026-12-24
+180,constants,cagi_cpi75_power,63.5,kW,document,"CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)",2026-12-24
+181,constants,cagi_cpi75_efficiency,0.8106,,document,"CAGI data sheet, Chicago Pneumatic CPI 75 - 125 psi, 12/19/2024 (cp2024cpi75)",2026-12-24
+182,constants,steel_pipe_roughness,4.5e-05,m,document,"Bentley HAMMER CONNECT help, table of roughness heights (bentley_roughness)",2026-12-24
+183,constants,new_copper_tube_roughness,1.5e-06,m,assumed,"recalled, not opened (chapter 1)",2026-12-24
+184,constants,fluidization_margin,0.7,,document,"EP 0 846 489 A1, Table 1, cases 1 to 3 (ep846489)",2026-12-24
+185,constants,fat_steel_young,210000.0,MPa,document,"Whyte, out-of-round pipe page (whyteoval)",2026-12-24
+186,constants,fat_steel_poisson,0.3,,document,"Whyte, out-of-round pipe page (whyteoval)",2026-12-24
+187,constants,fat_steel_yield,235.0,MPa,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+188,constants,fat_test_factor_ps,1.43,,document,"Directive 2014/68/EU, Annex I (ped2014), 7.4",2026-12-24
+189,constants,fat_test_factor_loading,1.25,,document,"Directive 2014/68/EU, Annex I (ped2014), 7.4",2026-12-24
+190,constants,fat_ped_yield_fraction,0.6666667,,document,"Directive 2014/68/EU, Annex I (ped2014), 7.1.2",2026-12-24
+191,constants,fat_water_bulk_modulus,2180000000.0,Pa,document,Engineering ToolBox table (etbbulk),2026-12-24
+192,constants,fat_sound_steel,5890.0,m/s,document,"Olympus NDT technical notes 2006, table (olympus2006)",2026-12-24
+193,constants,fat_sound_acrylic,2730.0,m/s,document,"Olympus NDT technical notes 2006, table (olympus2006)",2026-12-24
+194,constants,fat_copper_resistivity,0.0175,ohm mm2/m,assumed,"recalled, not opened (chapter 36)",2026-12-24
+195,constants,cylinder_water_volume,50.0,L,assumed,"common size, chosen for teaching (chapter 2)",2026-12-24
+196,constants,cylinder_tare_mass,60.0,kg,assumed,chosen for teaching (chapter 2),2026-12-24
+197,constants,cylinder_price_delivered,10.0,USD,assumed,"upper figure of a well organised supply in PATH 2021 (path2021business), taken as a base value",2026-12-24
+198,constants,cylinder_own_price,200.0,USD,assumed,chosen for teaching (chapter 2),2026-12-24
+199,constants,lox_price_per_68m3,5.5,USD,document,"PATH and CHAI 2021, Business models in respiratory care, p. 3 (path2021business)",2026-12-24
+200,constants,truck_cost_20t_500km,945.0,USD,document,"CAREC CPMM annual report 2022, Table A6, TFI3 road (carec2022)",2026-12-24
+201,constants,lox_haul_distance,370.0,km,assumed,"rounded value for Mashhad to Herat, not measured (chapter 2)",2026-12-24
+202,constants,lox_tank_rent,24000.0,USD/yr,assumed,rent up to 40 % a year and tank cost 10 000 to 100 000 USD: PATH 2021 (path2021vie); 60 000 chosen,2026-12-24
+203,constants,psa_capital_per_capacity,6000.0,USD/(Nm3/h),assumed,"between the two public values of PATH 2021: 3300 and 6600 (path2021psa, path2021business)",2026-12-24
+204,constants,psa_maintenance_share,0.06,1/yr,document,5 to 7 %: Manhas et al. 2024 (manhas2024); middle value,2026-12-24
+205,constants,psa_rule_specific_energy,1.2,kWh/Nm3,document,"PATH and CHAI 2021, PSA and VSA plant (path2021psa)",2026-12-24
+206,constants,psa_life,10.0,yr,document,minimum life span 10 years: PATH and CHAI 2021 (path2021psa),2026-12-24
+207,constants,electricity_price_afn,12.0,AFN/kWh,document,"Pajhwok, 21 January 2024 (pajhwok2024)",2026-12-24
+208,constants,diesel_price_afn,71.0,AFN/L,document,"GlobalPetrolPrices.com, diesel prices, Afghanistan (gpp2026)",2026-12-24
+209,constants,diesel_price_usd,1.068,USD/L,document,"GlobalPetrolPrices.com, diesel prices, Afghanistan (gpp2026)",2026-12-24
+210,constants,generator_diesel_flow_100kw,5.8,gal/h,document,"Generator Source, approximate diesel fuel consumption chart (generatorsource)",2026-12-24
+211,constants,grid_outage_share,0.1,,assumed,chosen for teaching (chapter 2),2026-12-24
+212,constants,operators_annual_cost,12000.0,USD/yr,assumed,chosen for teaching (chapter 2); equal staff for the three sources as in Manhas et al. 2024,2026-12-24
+213,constants,reserve_hours,48.0,h,assumed,chosen for teaching; chapter 23 sets the real value from the risk,2026-12-24
+214,constants,psa_outage_share_ch02,0.03,,assumed,chosen for teaching (chapter 2),2026-12-24
+215,constants,real_discount_rate,0.08,1/yr,assumed,chosen for teaching (chapter 2); 3 to 15 % is tested,2026-12-24
+216,constants,cycle_n2_pressure_high,5.0,atm,assumed,chosen for teaching (A-001),2026-12-24
+217,constants,cycle_n2_pressure_low,0.8,atm,assumed,chosen for teaching (A-001),2026-12-24
+218,constants,cell_reference_volume,100.0,cm3,assumed,chosen for teaching (A-002),2026-12-24
+219,constants,cell_free_volume,50.0,cm3,assumed,chosen for teaching (A-002),2026-12-24
+220,constants,cell_sample_mass,2.0,g,assumed,chosen for teaching (A-002),2026-12-24
+221,constants,adsorption_step_time,30.0,s,assumed,chosen for teaching (A-003),2026-12-24
+222,constants,app_a_vessel_volume,0.5,m3,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+223,constants,app_a_pressure_start,6.0,bar,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+224,constants,app_a_pressure_read,5.0,bar,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+225,constants,app_a_pressure_target,3.0,bar,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+226,constants,app_a_time_read,10.0,min,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+227,constants,app_a_pressure_uncertainty,0.02,bar,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+228,constants,app_a_time_uncertainty,0.1,min,assumed,"chosen for teaching (appendix A, small test vessel)",2026-12-24
+229,constants,offer_a_volume_flow,12.0,m3/h,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+230,constants,offer_a_gauge_pressure,5.0,bar,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+231,constants,offer_a_temperature,35.0,C,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+232,constants,offer_b_volume_flow,60.0,m3/h,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+233,constants,offer_b_temperature,20.0,C,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+234,constants,offer_c_normal_flow,54.0,Nm3/h,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+235,constants,offer_purity,0.93,,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+236,constants,offer_flow_rel_uncertainty,0.02,,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+237,constants,offer_pressure_uncertainty,0.1,bar,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+238,constants,offer_temperature_uncertainty,2.0,K,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+239,constants,offer_purity_uncertainty,0.005,,assumed,"chosen for teaching (chapter 4, three offers)",2026-12-24
+240,constants,sample_compressor_dry_air,10.0,mol/s,assumed,chosen for teaching (sample compressor of chapter 5; not a value of the project),2026-12-24
+241,constants,sample_compressor_inlet_pressure,1.0,bar,assumed,chosen for teaching (sample compressor of chapter 5; not a value of the project),2026-12-24
+242,constants,sample_compressor_outlet_pressure,8.0,bar,assumed,chosen for teaching (sample compressor of chapter 5; not a value of the project),2026-12-24
+243,constants,sample_compressor_inlet_temperature,35.0,C,assumed,chosen for teaching (sample compressor of chapter 5; not a value of the project),2026-12-24
+244,constants,sample_compressor_inlet_humidity,0.65,,assumed,chosen for teaching (sample compressor of chapter 5; not a value of the project),2026-12-24
+245,constants,sample_compressor_efficiency,0.75,,assumed,chosen for teaching (sample compressor of chapter 5; not a value of the project),2026-12-24
+246,constants,example_flow_feed,10.0,mol/s,assumed,"chosen for teaching, chapter 6",2026-12-24
+247,constants,example_flow_pressure,6.0,bar,assumed,"chosen for teaching, chapter 6",2026-12-24
+248,constants,example_flow_temperature,300.0,K,assumed,"chosen for teaching, chapter 6",2026-12-24
+249,constants,example_flow_bed_mass,180.0,kg,assumed,"chosen for teaching, chapter 6",2026-12-24
+250,constants,example_flow_bead_diameter,0.0016,m,assumed,"chosen for teaching, chapter 6",2026-12-24
+251,constants,tank_volume,2.0,m3,assumed,chosen for teaching (chapter 7),2026-12-24
+252,constants,tank_actual_flow,10.0,m3/h,assumed,chosen for teaching (chapter 7),2026-12-24
+253,constants,example_bed_void,0.4,,assumed,chosen for teaching (chapter 7),2026-12-24
+254,constants,example_bed_density,630.0,kg/m3,document,"Sun et al. 2023, Table 2: 625 to 630 kg/m3 (sun2023)",2026-12-24
+255,constants,example_ldf_rate,10.0,1/s,assumed,chosen for teaching (chapter 7),2026-12-24
+256,constants,example_feed_n2_pressure,0.5,atm,assumed,chosen for teaching (chapter 7),2026-12-24
+257,constants,example_gas_viscosity,1.8e-05,Pa s,assumed,chosen for teaching (chapter 7),2026-12-24
+258,constants,front_bed_length,1.0,m,assumed,chosen for teaching (chapter 7),2026-12-24
+259,constants,front_interstitial_velocity,0.1,m/s,assumed,chosen for teaching (chapter 7),2026-12-24
+260,constants,front_bead_diameter,0.0017,m,assumed,chosen for teaching (chapter 7),2026-12-24
+261,constants,front_molecular_diffusivity,2e-05,m2/s,assumed,chosen for teaching (chapter 7),2026-12-24
+262,constants,wet_water_20c_7bar,0.0036,,assumed,"saturation pressure 2.34 kPa, recalled, divided by 648 kPa (ledger)",2026-12-24
+263,constants,dried_air_water,2e-05,,assumed,chosen for teaching (ledger),2026-12-24
+264,constants,sample_column_length,1.0,m,assumed,chosen for teaching (test column of chapter 12; not a value of the project),2026-12-24
+265,constants,sample_column_velocity,0.2,m/s,assumed,chosen for teaching (test column of chapter 12; not a value of the project),2026-12-24
+266,constants,sample_column_pellet,0.0016,m,assumed,chosen for teaching (test column of chapter 12; not a value of the project),2026-12-24
+267,constants,sample_column_ldf_rate,0.9,1/s,assumed,chosen for teaching (test column of chapter 12; not a value of the project),2026-12-24
+268,constants,test_column_ldf_rate,0.7,1/s,assumed,rounded from companion/ch12/bed_waves.py (relation of chapter 11),2026-12-24
+269,constants,sample_column_limit,0.01,,assumed,chosen for teaching (test column of chapter 12; not a value of the project),2026-12-24
+270,constants,ch14_high_pressure,6.0,bar,assumed,chosen for teaching (chapter 14),2026-12-24
+271,constants,ch14_low_pressure,1.0,bar,assumed,chosen for teaching (chapter 14),2026-12-24
+272,constants,ch14_purge,0.16,mol/kg,assumed,chosen from the purge sweep in companion/ch14/cycle_lessons.py,2026-12-24
+273,constants,fat_skid_volume,2.4,m3,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+274,constants,fat_leak_gauge,7.0,bar,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+275,constants,fat_leak_t1,12.0,C,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+276,constants,fat_leak_t2,24.0,C,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+277,constants,fat_leak_atm1,0.92,bar,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+278,constants,fat_leak_atm2,0.914,bar,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+279,constants,fat_leak_hours,12.0,h,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+280,constants,fat_u_pressure,0.005,bar,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+281,constants,fat_u_temperature,0.5,K,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+282,constants,fat_vessel_diameter,1000.0,mm,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+283,constants,fat_vessel_wall,8.0,mm,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+284,constants,fat_vessel_volume,1.9,m3,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+285,constants,fat_vessel_ps,10.0,bar,assumed,"chosen for teaching (chapter 36, small example of its own)",2026-12-24
+286,constants,ch26_tank_volume,3.0,m3,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+287,constants,ch26_tank_high,6.0,bar,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+288,constants,ch26_tank_on,5.5,bar,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+289,constants,ch26_tank_temperature,298.15,K,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+290,constants,ch26_regulator_drop,0.3,bar,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+291,constants,ch26_plant_flow,45.0,Nm3/h,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+292,constants,ch26_product_fraction,0.55,,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+293,constants,ch26_half_cycle,43.0,s,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+294,constants,ch26_starts_allowed,4.0,1/h,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+295,constants,ch26_booster_flow,15.0,Nm3/h,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+296,constants,ch26_booster_efficiency,0.6,,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+297,constants,ch26_stage_efficiency,0.8,,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+298,constants,ch26_cooler_temperature,313.15,K,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+299,constants,ch26_fill_pressure,150.0,bar,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+300,constants,ch26_residual_pressure,10.0,bar,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+301,constants,ch26_cylinder_steel_heat,461.0,J/(kg K),assumed,"value seen in search results only (matmatch), page not opened",2026-12-25
+302,constants,ch26_h_inside,100.0,W/(m2 K),assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+303,constants,ch26_h_outside,10.0,W/(m2 K),assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+304,constants,ch26_area_inside,0.9,m2,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+305,constants,ch26_area_outside,1.05,m2,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+306,constants,ch26_reserve_hours,24.0,h,assumed,"chosen for teaching (chapter 26, vendor's example)",2026-12-25
+307,constants,ch26_changeover_pressure,14.0,bar,document,"HTM 02-01 Part A 2026, par. 5.14 and Table 13 (nhs2026htm0201a)",2026-12-25
+308,constants,ch26_line_pressure,4.0,bar,document,"HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)",2026-12-25
+309,constants,ch26_alarm_pressure,3.8,bar,document,"HTM 02-01 Part A 2026, par. 6.104 (nhs2026htm0201a)",2026-12-25
+310,constants,ch26_bank_cylinders,10.0,,document,"HTM 02-01 Part A 2026, par. 5.30 (nhs2026htm0201a)",2026-12-25
+311,constants,ch26_ringed_limit,170.0,C,document,"EIGA Doc 10/17, High oxygen temperature protection (eiga10)",2026-12-25
+312,constants,ch26_dry_oxygen,10.0,ppm,document,"EIGA Doc 10/17, scope and oxygen purity (eiga10)",2026-12-25
+313,constants,asm_bed_conductivity,0.2,W/(m K),assumed,chosen between 0.13 and 0.3 (chapter 34); the granule itself has 0.3 in Sun et al. 2023,2026-12-25
+314,constants,asm_bed_height,1.5,m,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+315,constants,asm_bag_mass,25.0,kg,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+316,constants,asm_bags_ordered,30.0,,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+317,constants,asm_bags_loaded,28.0,,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+318,constants,asm_pellet_diameter,0.0016,m,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+319,constants,asm_pellet_density,1033.0,kg/m3,computed,from the bed density and void fraction of Sun et al. 2023 (sun2023),2026-12-25
+320,constants,asm_plate_stroke,0.03,m,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+321,constants,asm_spring_load,6000.0,N,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+322,constants,asm_blowdown_drop,15000.0,Pa,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+323,constants,asm_oil_limit,220.0,mg/m2,document,"AIGA 012/19, section 9.1 (aiga012)",2026-12-25
+324,constants,asm_dry_air_flow,60.0,m3/h,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+325,constants,asm_dry_dew_point,-40.0,C,document,"AIGA 012/19, definition of oil-free air or nitrogen (aiga012)",2026-12-25
+326,constants,asm_water_left,1.0,kg,assumed,chosen for teaching (chapter 34 example vessel; not a value of the project),2026-12-25
+327,constants,diffusion_air_water_a,1.87e-06,atm cm2/(s K^s),document,"Marrero and Mason 1972, Table 13, p. 35 (marrero1972)",2026-12-25
+328,constants,diffusion_air_water_s,2.072,,document,"Marrero and Mason 1972, Table 13, p. 35 (marrero1972)",2026-12-25
+329,constants,zeolite13x_water_capacity,0.265,kg/kg,document,"BASF 13X data sheet, typical properties (basf13x)",2026-12-25
+330,constants,zeolite13x_water_delivered,0.01,kg/kg,document,"BASF 13X data sheet, typical properties (basf13x)",2026-12-25
+331,constants,packing_loose,0.55,,document,"Desmond and Weeks 2009, introduction (desmond2009)",2026-12-25
+332,constants,packing_close,0.64,,document,"Desmond and Weeks 2009, introduction (desmond2009)",2026-12-25
+333,constants,internals_ring_width,50.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+334,constants,internals_ring_thickness,12.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+335,constants,internals_ring_height,100.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+336,constants,internals_beam_height,80.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+337,constants,internals_beam_width,10.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+338,constants,internals_beam_gap,250.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+339,constants,internals_plate,8.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+340,constants,internals_plate_gap,10.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+341,constants,internals_hole,10.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+342,constants,internals_pitch,14.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+343,constants,internals_alumina,150.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+344,constants,internals_zeolite,1450.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+345,constants,internals_balls,100.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+346,constants,internals_ball_density,1400.0,kg/m3,assumed,"chosen for teaching, chapter 32",2026-12-25
+347,constants,internals_dp_design,20.0,kPa,assumed,"chosen for teaching, chapter 32",2026-12-25
+348,constants,internals_feed,28.0,mol/s,assumed,"chosen for teaching, chapter 32",2026-12-25
+349,constants,internals_blowdown,100.0,mol/s,assumed,"chosen for teaching, chapter 32",2026-12-25
+350,constants,internals_blowdown_pressure,5.5,bar,assumed,"chosen for teaching, chapter 32",2026-12-25
+351,constants,internals_bead_min,1.2,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+352,constants,internals_nozzle_bore,98.3,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+353,constants,internals_contraction,0.62,,assumed,"chosen for teaching, chapter 32",2026-12-25
+354,constants,internals_deflector,250.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+355,constants,internals_deflector_height,60.0,mm,assumed,"chosen for teaching, chapter 32",2026-12-25
+356,constants,internals_ovality,0.01,,assumed,"chosen for teaching, chapter 32",2026-12-25
+357,constants,internals_steel_density,7850.0,kg/m3,assumed,"chosen for teaching, chapter 32",2026-12-25
+358,constants,screen18_opening,1.06,mm,document,"Robinson Wire Cloth, mesh specifications (robinsonwire)",2026-12-25
+359,constants,screen18_wire,0.355,mm,document,"Robinson Wire Cloth, mesh specifications (robinsonwire)",2026-12-25
+360,constants,screen_loss_c1,10.76,,document,"Azizi 2019, eq. 12 (azizi2019)",2026-12-25
+361,constants,screen_loss_c2,0.4537,,document,"Azizi 2019, eq. 12 (azizi2019)",2026-12-25
+362,constants,screen_loss_n,0.8213,,document,"Azizi 2019, eq. 12 (azizi2019)",2026-12-25
+363,constants,janssen_mu,0.5,,document,arXiv 1308.5833 (janssen2013),2026-12-25
+364,constants,janssen_k,0.75,,document,arXiv 1308.5833 (janssen2013),2026-12-25
+365,constants,weld_shell_wall,10.0,mm,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+366,constants,weld_ring_thickness,40.0,mm,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+367,constants,weld_start_temperature,20.0,C,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+368,constants,weld_speed_small,2.9,mm/s,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+369,constants,weld_speed_large,2.6,mm/s,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+370,constants,weld_steel_c,0.2,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+371,constants,weld_steel_si,0.3,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+372,constants,weld_steel_mn,1.1,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+373,constants,weld_steel_cr,0.05,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+374,constants,weld_steel_ni,0.05,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+375,constants,weld_steel_mo,0.02,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+376,constants,weld_steel_cu,0.1,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+377,constants,weld_steel_v,0.003,%,assumed,"chosen for teaching (chapter 33, small example of its own)",2026-12-25
+378,constants,weld_hydrogen,5.0,ml/100g,document,Dillinger help of the welding calculator (dillingerweld),2026-12-25
+379,constants,weld_efficiency_smaw,0.8,,document,Dillinger help of the welding calculator (dillingerweld); same in EN 1011-1 according to TWI,2026-12-25
+380,constants,weld_current_small,130.0,A,document,Hobart Soft-Arc 7018-1 data sheet (hobart7018),2026-12-25
+381,constants,weld_voltage_small,26.5,V,document,Hobart Soft-Arc 7018-1 data sheet (hobart7018),2026-12-25
+382,constants,weld_deposit_small,1.18,kg/h,document,Hobart Soft-Arc 7018-1 data sheet (hobart7018),2026-12-25
+383,constants,weld_current_large,170.0,A,document,Hobart Soft-Arc 7018-1 data sheet (hobart7018),2026-12-25
+384,constants,weld_voltage_large,28.0,V,document,Hobart Soft-Arc 7018-1 data sheet (hobart7018),2026-12-25
+385,constants,weld_deposit_large,1.77,kg/h,document,Hobart Soft-Arc 7018-1 data sheet (hobart7018),2026-12-25
+386,constants,weld_melting_energy,10.0,J/mm3,assumed,"recalled, not opened (chapter 33)",2026-12-25
+387,constants,weld_steel_expansion,1.22e-05,1/K,document,"Yang et al. 2020, Table 1 (yang2020)",2026-12-25
+388,constants,weld_steel_heat,478.0,J/(kg K),document,"Yang et al. 2020, Table 1 (yang2020)",2026-12-25
+389,constants,weld_steel_density_200,7770.0,kg/m3,document,"Yang et al. 2020, Table 1 (yang2020)",2026-12-25
+390,constants,weld_steel_density_20,7810.0,kg/m3,document,"Yang et al. 2020, Table 1 (yang2020)",2026-12-25
+391,constants,weld_steel_modulus,206000.0,MPa,document,"NIST Technical Note 1907, eq. 4.1 (nisttn1907)",2026-12-25
+392,constants,weld_steel_yield,260.0,MPa,document,SSAB product page (ssab516),2026-12-25
+393,constants,weld_hydrogen_d0,0.12,cm2/s,document,"Kohira et al. 1974, abstract (kohira1974)",2026-12-25
+394,constants,weld_hydrogen_ea,7800.0,cal/mol,document,"Kohira et al. 1974, abstract (kohira1974)",2026-12-25
+395,constants,weld_iron_attenuation_200kev,0.146,cm2/g,document,NIST XCOM tables (nistxray),2026-12-25
+396,constants,weld_hardness_limit,380.0,HV10,document,Dillinger help of the welding calculator (dillingerweld),2026-12-25
+397,constants,weld_hardness_scatter,28.0,HV,document,Nicholas and Abson 2008 (nicholas2008),2026-12-25
+398,constants,weld_t85_max,25.0,s,document,Dillinger help of the welding calculator (dillingerweld),2026-12-25
+399,constants,weld_interpass_project,110.0,C,assumed,"appendix D, eq-app-d-interpass (118 C for 25 s), rounded down",2026-12-25
+400,constants,nax_heat_capacity,0.96,J/(g K),document,"Jaschik et al. 2020, Data in Brief 30, 105638, section 2.1 (jaschik2020)",2026-12-25
+401,constants,vessel31_design_pressure,1.0,MPa,assumed,chosen for teaching (Ch 31),2026-12-25
+402,constants,vessel31_corrosion_allowance,1.0,mm,assumed,chosen for teaching (Ch 31),2026-12-25
+403,constants,vessel31_joint_efficiency,0.85,,document,"Directive 2014/68/EU, Annex I, 7.2 (ped2014)",2026-12-25
+404,constants,vessel31_yield,260,MPa,document,SSAB product page A516 Grade 70: 38 ksi (ssab516),2026-12-25
+405,constants,vessel31_tensile,485,MPa,document,SSAB product page A516 Grade 70: 70 ksi (ssab516),2026-12-25
+406,constants,vessel31_allowable_stress,138,MPa,assumed,"ASME BPVC II-D recalled, not opened; below the limit of 173 MPa of Directive 2014/68/EU, 7.1.2",2026-12-25
+407,constants,vessel31_pipe_allowable_stress,118,MPa,assumed,"ASME BPVC II-D recalled, not opened",2026-12-25
+408,constants,vessel31_life_years,10,year,document,"WHO 2020, point 1 (who2020psa)",2026-12-25
+409,constants,vessel31_port_outer_diameter,168.3,mm,assumed,"standard pipe size, recalled",2026-12-25
+410,constants,vessel31_port_wall,10.97,mm,assumed,"standard pipe size, recalled",2026-12-25
+411,constants,vessel31_port_wall_thin,7.11,mm,assumed,"standard pipe size, recalled",2026-12-25
+412,constants,vessel31_ovality,3.0,mm,assumed,chosen for teaching (Ch 31),2026-12-25
+413,constants,vessel31_upsets_per_year,52,1/year,assumed,chosen for teaching (Ch 31),2026-12-25
+414,constants,vessel31_balls_nozzles_mass,110,kg,assumed,estimate for teaching (Ch 31),2026-12-25
+415,constants,vessel31_quake_acceleration,0.4,,assumed,chosen for teaching (Ch 31),2026-12-25
+416,constants,vessel31_centre_height,1.5,m,assumed,chosen for teaching (Ch 31),2026-12-25
+417,constants,vessel31_compressor_margin,1.25,,assumed,chosen for teaching (Ch 31),2026-12-25
+418,constants,vessel31_relief_coefficient,0.7,,assumed,chosen for teaching (Ch 31),2026-12-25
+419,constants,vessel31_site_pressure,90000,Pa,assumed,rounded for Ch 31,2026-12-25
+420,constants,vessel31_toughness,100,MPa sqrt(m),assumed,"recalled, not measured",2026-12-25
+421,constants,vessel31_ss_herat,0.62,,document,"USGS Open-File Report 2007-1137, table 2 (boyd2007), as read by Ch 37",2026-12-25
+422,constants,vessel31_ss_kabul,1.13,,document,"USGS Open-File Report 2007-1137, table 2 (boyd2007), as read by Ch 37",2026-12-25
+423,constants,vessel31_soil_herat,1.3,,assumed,chosen for teaching (Ch 37); no soil report of the site,2026-12-25
+424,constants,vessel31_soil_kabul,1.05,,assumed,chosen for teaching (Ch 37); no soil report of the site,2026-12-25
+425,constants,vessel31_relief_temperature,313.15,K,assumed,chosen for teaching (Ch 31),2026-12-25
+426,constants,ch18_lobe_factor,0.75,,assumed,"chosen for teaching (chapter 18); gives 0.63 and 0.52 against isentropic work, near the 0.73 and 0.55 of US 5,415,683",2026-12-25
+427,constants,ch18_delivery_pressure,5.0,bar,assumed,4 bar gauge; within the 400 to 500 kPa of PATH 2021 (path2021psa),2026-12-25
+428,constants,ch18_booster_efficiency,0.6,,assumed,same value as ch26_booster_efficiency,2026-12-25
+429,constants,ch18_electricity_price,0.19,USD/kWh,assumed,same teaching value as ledger A-117 (chapter 43),2026-12-25
+430,constants,ch18_backup_price,1.35,USD/Nm3,assumed,same teaching value as ledger A-117 (chapter 43),2026-12-25
+431,constants,ch18_machine_mtbf,4000.0,h,assumed,chosen for teaching (chapter 18),2026-12-25
+432,constants,ch18_capital_premium,0.15,,document,10 to 20 % premium of VSA over PSA: PATH and CHAI 2021 (path2021psa); middle value,2026-12-25
+433,constants,ch18_load_factor,0.5,,assumed,chosen for teaching (chapter 18),2026-12-25
+434,constants,ch18_fixed_service,3000.0,USD/yr,assumed,chosen for teaching (chapter 18),2026-12-25
+435,rules,rule_product_purity_min,0.9,,document,"WHO 2020, p. 1 and points 1 and 2 (who2020psa)",2026-12-24
+436,rules,rule_product_purity_nominal,0.93,,document,"WHO 2020, point 1 (who2020psa)",2026-12-24
+437,rules,rule_product_purity_max,0.96,,document,"WHO 2020, p. 1, both pharmacopoeias as quoted there (who2020psa)",2026-12-24
+438,rules,rule_product_purity_alarm_uk,0.94,,document,"HTM 02-01 Part A 2026, par. 6.122 (nhs2026htm0201a)",2026-12-24
+439,rules,rule_product_analyser_error,0.01,,document,"WHO 2020, point 2 (who2020psa)",2026-12-24
+440,rules,rule_product_dew_point,-46,C,document,"HTM 02-01 Part A 2026, table of gas quality, row Oxygen (PSA plant) (nhs2026htm0201a)",2026-12-24
+441,rules,rule_product_dew_point_measured,-79,C,document,"Sulc and Kos 2023, Table 2 (sulc2023)",2026-12-24
+442,rules,rule_delivery_pressure_min,300,kPa,document,"WHO 2020, point 2 (who2020psa)",2026-12-24
+443,rules,rule_delivery_pressure_max,600,kPa,document,"WHO 2020, point 2 (who2020psa)",2026-12-24
+444,rules,rule_delivery_pipeline_nominal,400,kPa,document,"HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)",2026-12-24
+445,rules,rule_delivery_pipeline_loss,0.05,,document,"HTM 02-01 Part A 2026, par. 4.7 and 4.47 (nhs2026htm0201a)",2026-12-24
+446,rules,rule_delivery_ward_test_flow,40,L/min,document,"HTM 02-01 Part A 2026, Table 2 (nhs2026htm0201a)",2026-12-24
+447,rules,rule_feed_air_compressor_pressure_min,750,kPa,document,"WHO 2020, point 2 (who2020psa)",2026-12-24
+448,rules,rule_feed_air_dryer_alarm,3,C,document,"WHO 2020, point 4 (who2020psa)",2026-12-24
+449,rules,rule_feed_air_generator_inlet_dew_point,3,C,document,"Inmatec PO series data sheets, note 5 (inmatec2025)",2026-12-24
+450,rules,rule_feed_air_air_factor,11.0,,document,Inmatec PO series data sheets (inmatec2025),2026-12-24
+451,rules,rule_feed_air_air_factor_second,11.0,,document,Ideal Makina IM-GO 120 data sheet (idealmakina2023),2026-12-24
+452,rules,rule_feed_air_recovery,0.4036,,computed,"companion/design/rules.py, from Inmatec data sheets",2026-12-24
+453,rules,rule_site_limits_temperature_min,10,C,document,"WHO 2020, point 8 (who2020psa)",2026-12-24
+454,rules,rule_site_limits_temperature_max,40,C,document,"WHO 2020, point 8 (who2020psa)",2026-12-24
+455,rules,rule_site_limits_elevation_who,1000,m,document,"WHO 2020, point 8 (who2020psa)",2026-12-24
+456,rules,rule_site_limits_elevation_path,2000,m,document,"PATH 2021, p. 1 (path2021psa)",2026-12-24
+457,rules,rule_energy_specific_typical,1.2,kWh/Nm3,document,"PATH 2021, p. 2 (path2021psa)",2026-12-24
+458,rules,rule_energy_specific_vsa,0.39,kWh/Nm3,document,"PATH 2021, p. 2 (path2021psa)",2026-12-24
+459,rules,rule_energy_small_unit_low,1450,kWh/t,document,"Gizicki and Banaszkiewicz 2020 as quoted by Sulc and Kos 2023, p. 223; original not opened (sulc2023)",2026-12-24
+460,rules,rule_energy_small_unit_high,1530,kWh/t,document,"Gizicki and Banaszkiewicz 2020 as quoted by Sulc and Kos 2023, p. 223; original not opened (sulc2023)",2026-12-24
+461,rules,rule_energy_small_unit_low_per_nm3,2.07,kWh/Nm3,computed,"companion/design/rules.py, from Sulc and Kos 2023",2026-12-24
+462,rules,rule_energy_small_unit_high_per_nm3,2.184,kWh/Nm3,computed,"companion/design/rules.py, from Sulc and Kos 2023",2026-12-24
+463,rules,rule_energy_compression_only,0.621,kWh/Nm3,document,"Sulc and Kos 2023, Table 5, set 8 (sulc2023)",2026-12-24
+464,rules,rule_compressor_overall_efficiency,0.76,,document,"Sulc and Kos 2023, p. 228 (sulc2023)",2026-12-24
+465,rules,rule_compressor_minimum_efficiency_300cfm,0.6923,,computed,"companion/design/rules.py, from 10 CFR 431.345 (cfr431345)",2026-12-24
+466,rules,rule_adsorbent_column_mass,8.69,kg,document,"Sulc and Kos 2023, p. 224 (sulc2023)",2026-12-24
+467,rules,rule_adsorbent_product_flow,1.7,kg/h,document,"Sulc and Kos 2023, Table 2, set 8 (sulc2023)",2026-12-24
+468,rules,rule_adsorbent_recovery,0.39,,document,"Sulc and Kos 2023, abstract and Table 5, set 8 (sulc2023)",2026-12-24
+469,rules,rule_adsorbent_per_flow,14.7,kg/(Nm3/h),computed,"companion/design/rules.py, from Sulc and Kos 2023",2026-12-24
+470,rules,rule_adsorbent_rapid_low,41,kg/(t/d),document,"TechConnect Briefs 2015, medical concentrator (techconnect2015)",2026-12-24
+471,rules,rule_valves_service_soft,1500000.0,cycles,document,"Valmet VMR009EN, 2022 (valmet2022)",2026-12-24
+472,rules,rule_valves_service_seat,3000000.0,cycles,document,"Valmet VMR009EN, 2022 (valmet2022)",2026-12-24
+473,rules,rule_valves_cycle_time,120,s,assumed,chosen for teaching,2026-12-24
+474,rules,rule_valves_hours_per_year,8760,h,assumed,chosen for teaching,2026-12-24
+475,rules,rule_valves_strokes_per_year,262800.0,1/year,computed,"companion/design/rules.py, from the assumed cycle",2026-12-24
+476,rules,rule_life_plant,10,year,document,"WHO 2020, point 1 (who2020psa)",2026-12-24
+477,project,demand_beds,200,,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+478,project,demand_occupancy,0.85,,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+479,project,demand_leak,0.05,,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+480,project,demand_growth_rate,0.02,1/year,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+481,project,demand_horizon,10,year,document,"WHO 2020 PSA specification, point 1 (who2020psa)",2026-12-24
+482,project,demand_base_average,19.06,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+483,project,demand_base_busiest_hour,23.12,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+484,project,demand_base_peak,26.18,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+485,project,demand_base_short_peak,37.36,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+486,project,demand_winter_average,20.49,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+487,project,demand_winter_busiest_hour,24.64,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+488,project,demand_winter_peak,27.81,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+489,project,demand_winter_short_peak,38.99,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+490,project,demand_design_average,24.98,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+491,project,demand_design_busiest_hour,30.03,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+492,project,demand_design_peak,33.54,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+493,project,demand_design_short_peak,44.72,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+494,project,demand_design_day_volume,599.6,Nm3/d,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+495,project,demand_design_profile,"[22.79, 22.27, 21.82, 21.46, 21.21, 21.09, 21.11, 21.27, 27.58, 27.98, 28.46, 28.98, 29.52, 30.03, 26.47, 26.83, 27.08, 27.2, 25.17, 25.01, 24.72, 24.33, 23.85, 23.32]",Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+496,project,demand_emergency_average,58.45,Nm3/h,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+497,project,demand_event_volume,2.795,Nm3,computed,companion/design/demand.py; illustrative model with assumed inputs,2026-12-24
+498,project,demand_event_duration,15,min,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+499,project,demand_outbreak_duration,14,d,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+500,project,demand_outbreak_patients,40,,assumed,chosen for teaching (companion/design/demand.py),2026-12-24
+501,project,site_herat_pressure_standard,90.093,kPa,computed,companion/design/outdoor.py,2026-12-24
+502,project,site_herat_pressure_measured,90.4383,kPa,computed,companion/design/outdoor.py,2026-12-24
+503,project,site_herat_temperature_mean,16.2083,C,computed,companion/design/outdoor.py,2026-12-24
+504,project,site_herat_temperature_hot,42,C,computed,companion/design/outdoor.py,2026-12-24
+505,project,site_herat_temperature_cold,-15,C,computed,companion/design/outdoor.py,2026-12-24
+506,project,site_herat_temperature_record_max,46.0,C,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+507,project,site_herat_temperature_record_min,-26.7,C,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+508,project,site_herat_water_pressure_hot,1.28,kPa,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+509,project,site_herat_humidity_hot,0.1561,,computed,companion/design/outdoor.py,2026-12-24
+510,project,site_herat_dew_point_hot,10.6457,C,computed,companion/design/outdoor.py,2026-12-24
+511,project,site_herat_temperature_wet,21.2,C,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+512,project,site_herat_water_pressure_wet,2.5126,kPa,computed,companion/design/outdoor.py,2026-12-24
+513,project,site_herat_free_air_hot,1.3163,m3/Nm3,computed,companion/design/outdoor.py,2026-12-24
+514,project,site_kabul_pressure_standard,81.5903,kPa,computed,companion/design/outdoor.py,2026-12-24
+515,project,site_kabul_pressure_measured,82.0042,kPa,computed,companion/design/outdoor.py,2026-12-24
+516,project,site_kabul_temperature_mean,12.05,C,computed,companion/design/outdoor.py,2026-12-24
+517,project,site_kabul_temperature_hot,35,C,computed,companion/design/outdoor.py,2026-12-24
+518,project,site_kabul_temperature_cold,-17,C,computed,companion/design/outdoor.py,2026-12-24
+519,project,site_kabul_temperature_record_max,37.7,C,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+520,project,site_kabul_temperature_record_min,-25.5,C,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+521,project,site_kabul_water_pressure_hot,1.08,kPa,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+522,project,site_kabul_humidity_hot,0.1923,,computed,companion/design/outdoor.py,2026-12-24
+523,project,site_kabul_dew_point_hot,8.1185,C,computed,companion/design/outdoor.py,2026-12-24
+524,project,site_kabul_temperature_wet,15.3,C,data,"WMO climate normals, NOAA tables (wmonormals)",2026-12-24
+525,project,site_kabul_water_pressure_wet,1.7351,kPa,computed,companion/design/outdoor.py,2026-12-24
+526,project,site_kabul_free_air_hot,1.4198,m3/Nm3,computed,companion/design/outdoor.py,2026-12-24
+527,project,train_count,2,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+528,project,train_beds,2,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+529,project,train_capacity,35.0,Nm3/h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+530,project,plant_capacity,70.0,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+531,project,plant_trains_needed,1,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+532,project,plant_beds,4,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+533,project,plant_load_average,0.714,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+534,project,plant_load_peak,0.958,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+535,project,plant_load_emergency,0.835,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+536,project,plant_event_tank_gas,2.43,Nm3,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+537,project,product_purity,0.93,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+538,project,recovery_design,0.45,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+539,project,recovery_estimate,0.45,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+540,project,recovery_simulated_project,0.605,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+541,project,recovery_factor_ageing,0.91,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+542,project,recovery_factor_model,0.921,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+543,project,recovery_factor_dead_gas,0.879,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+544,project,recovery_factor_dead_gas_bed,0.894,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+545,project,recovery_factor_dead_gas_filled,0.878,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+546,project,feed_flow,345.2,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+547,project,feed_flow_simulated,343.5,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+548,project,feed_product_simulated,34.8,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+549,project,feed_flow_molar,4.278,mol/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+550,project,feed_air_factor,9.86,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+551,project,feed_free_air_herat_hot,454,m3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+552,project,feed_pressure,6.0,bar,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+553,project,feed_temperature,25.0,C,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+554,project,bed_air_temperature_hot,43.25,C,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+555,project,feed_pressure_dew_point,3.0,C,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+556,project,vessel_inner_diameter,0.6,m,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+557,project,vessel_shell_length,1.5,m,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+558,project,vessel_volume,0.4807,m3,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+559,project,bed_height,1.2,m,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+560,project,bed_guard_height,0.15,m,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+561,project,bed_balls_height,0.15,m,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+562,project,bed_pellet_diameter,0.0016,m,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+563,project,bed_diameter_needed,0.595,m,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+564,project,bed_diameter_needed_site,0.599,m,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+565,project,bed_area,0.2827,m2,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+566,project,bed_zeolite_volume,0.3393,m3,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+567,project,bed_bulk_density,631.4,kg/m3,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+568,project,bed_zeolite_mass,214.2,kg,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+569,project,plant_zeolite_mass,857,kg,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+570,project,bed_size_factor,12.24,kg h/Nm3,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+571,project,bed_guard_mass,36.9,kg,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+572,project,bed_velocity_up_max,0.258,m/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+573,project,bed_velocity_down_max,0.633,m/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+574,project,bed_lift_velocity,0.376,m/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+575,project,bed_lift_ratio,0.686,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+576,project,bed_lift_ratio_full,0.654,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+577,project,bed_lift_ratio_one_stage,1.009,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+578,project,bed_lift_ratio_equalise,0.615,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+579,project,bed_pressure_drop,0.0102,bar,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+580,project,bed_pressure_drop_max,0.0414,bar,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+581,project,bed_nitrogen_needed,0.668,mol/kg,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+582,project,bed_nitrogen_swing,0.923,mol/kg,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+583,project,bed_nitrogen_used,0.724,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+584,project,cycle_pressurise_time,7.0,s,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+585,project,cycle_adsorb_time,32.0,s,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+586,project,cycle_equalise_time,4.0,s,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+587,project,cycle_half_time,43,s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+588,project,cycle_time,86,s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+589,project,cycles_per_year,366698,1/year,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+590,project,cycles_in_life,3666977,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+591,project,cycle_pressure_low,1.045,bar,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+592,project,cycle_pressure_high,5.931,bar,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+593,project,product_pressure_min,5.46,bar,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+594,project,product_pressure_min_herat,4.82,bar,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+595,project,equalise_valve_flow,7.63,mol/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+596,project,feed_valve_full_at,4.0,bar,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+597,project,feed_valve_start_flow,5.77,mol/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+598,project,feed_valve_full_flow,8.48,mol/s,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+599,project,balance_feed_n2,269.63,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+600,project,balance_feed_o2,72.33,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+601,project,balance_feed_ar,3.23,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+602,project,balance_product_n2,1.0,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+603,project,balance_product_o2,32.55,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+604,project,balance_product_ar,1.45,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+605,project,balance_waste_n2,268.63,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+606,project,balance_waste_o2,39.78,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+607,project,balance_waste_ar,1.77,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+608,project,balance_waste_flow,310.2,Nm3/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+609,project,balance_waste_o2_fraction,0.1283,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+610,project,water_intake_hot,4.0,kg/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+611,project,water_intake_wet,7.96,kg/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+612,project,water_to_beds,0.324,kg/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+613,project,water_condensate_hot,3.67,kg/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+614,project,water_condensate_wet,7.64,kg/h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+615,project,train_mtbf,2000.0,h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+616,project,train_mttr,48.0,h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+617,project,train_common_cause,0.1,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+618,project,train_planned_hours,100.0,h/year,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+619,project,grid_outage_fraction,0.05,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+620,project,generator_failure,0.02,,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+621,project,availability_one_train,0.9651,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+622,project,availability_generation,0.99568,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+623,project,outage_hours_generation,37.9,h/year,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+624,project,unavailability_common,0.00234,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+625,project,unavailability_double,0.00044,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+626,project,unavailability_planned,0.00054,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+627,project,unavailability_power,0.001,,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+628,project,backup_time_decide,2.0,h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+629,project,backup_time_deliver,10.0,h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+630,project,backup_time_delay,12.0,h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+631,project,backup_duration_required,24.0,h,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+632,project,backup_volume,720.0,Nm3,assumed,chosen for teaching (companion/design/process.py),2026-12-25
+633,project,backup_duration_day,28.8,h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+634,project,backup_duration_outbreak,12.3,h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+635,project,backup_duration_outbreak_one_train,30.7,h,computed,"companion/design/process.py; illustrative, with assumed inputs",2026-12-25
+636,project,compressor_suction_flow,510.0,m3/h,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+637,project,compressor_suction_needed,501,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+638,project,compressor_motor_power,55.0,kW,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+639,project,compressor_rated_gauge,7.5,bar,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+640,project,compressor_stages,1,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+641,project,compressor_intake_drop,0.015,bar,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+642,project,compressor_air_lost,0.03,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+643,project,compressor_flow_tolerance,0.05,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+644,project,compressor_cooler_approach,10.0,K,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+645,project,compressor_discharge_pressure,7.1,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+646,project,compressor_discharge_gauge,6.2,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+647,project,compressor_pressure_ratio,8.01,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+648,project,compressor_package_efficiency,0.736,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+649,project,compressor_power_duty,45.3,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+650,project,compressor_power_rated,53.8,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+651,project,compressor_shaft_power,49.4,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+652,project,compressor_motor_limit_herat,54.2,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+653,project,compressor_isentropic_temperature,298,C,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+654,project,compressor_two_stage_saving,0.148,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+655,project,compressor_delivery_cold,472,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+656,project,compressor_heat,45.3,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+657,project,compressor_idle_share,0.265,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+658,project,compressor_vsd_saving,2.45,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+659,project,compressor_condensate_wet,6.16,kg/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+660,project,compressor_condensate_hot,0.0,kg/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+661,project,dryer_plate,1200.0,m3/h,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+662,project,dryer_plate_needed,1110,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+663,project,dryer_plate_full_flow,1189,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+664,project,dryer_plate_room_air,1280,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+665,project,dryer_inlet_temperature,52,C,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+666,project,dryer_flow,387,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+667,project,dryer_factor,0.349,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+668,project,dryer_power,2.1,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+669,project,dryer_condensate_wet,1.47,kg/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+670,project,dryer_condensate_hot,3.67,kg/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+671,project,filter_coarse_grade,1.0,um,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+672,project,filter_fine_grade,0.01,um,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+673,project,filter_oil_limit,0.01,mg/m3,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+674,project,filter_oil_before,10.17,kg/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+675,project,filter_oil_after,0.034,kg/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+676,project,filter_loss_new,0.41,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+677,project,filter_loss_old,0.95,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+678,project,air_receiver_volume,6.0,m3,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+679,project,air_receiver_volume_needed,5.23,m3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+680,project,air_receiver_swing,0.26,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+681,project,air_receiver_feed_peak,2.03,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+682,project,air_receiver_load_cycle,100,s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+683,project,valve_count_train,10,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+684,project,valve_feed_kv_start,5.26,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+685,project,valve_feed_kv_full,7.73,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+686,project,valve_feed_kv_second,2.47,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+687,project,valve_waste_kv,60.0,m3/h,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+688,project,valve_silencer_kv,80.0,m3/h,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+689,project,valve_waste_path_kv,40.4,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+690,project,valve_waste_kv_simulated,18.6,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+691,project,valve_waste_time,11.6,s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+692,project,valve_product_kv,4.64,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+693,project,valve_purge_kv,0.309,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+694,project,valve_equalise_kv,6.96,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+695,project,valve_openings_once,366698,1/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+696,project,valve_openings_twice,733395,1/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+697,project,valve_openings_train,4400372,1/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+698,project,valve_service_years_once,4.09,year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+699,project,valve_service_years_twice,2.05,year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+700,project,instrument_air_flow,0.33,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+701,project,line_air_bore,0.053,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+702,project,line_feed_bore,0.053,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+703,project,line_waste_bore,0.065,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+704,project,line_vent_bore,0.154,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+705,project,line_equalise_bore,0.041,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+706,project,line_product_bore,0.021,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+707,project,line_air_velocity,7.6,m/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+708,project,line_air_drop,0.025,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+709,project,line_feed_velocity,16.3,m/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+710,project,line_feed_drop,0.057,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+711,project,line_equalise_velocity,23.9,m/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+712,project,line_equalise_drop,0.098,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+713,project,line_product_velocity,5.7,m/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+714,project,line_product_drop,0.011,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+715,project,line_product_peak_flow,1.2,mol/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+716,project,line_product_peak_pressure,5.6,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+717,project,line_product_peak_velocity,15.4,m/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+718,project,line_product_peak_drop,0.072,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+719,project,line_product_open_time,18.9,s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+720,project,line_product_velocity_limit,30.0,m/s,document,"AIGA 021 (aiga021), as read for chapter 25",2026-12-25
+721,project,line_product_bore_needed,0.015,m,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+722,project,line_vent_velocity,39,m/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+723,project,oxygen_buffer_volume,1.0,m3,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+724,project,oxygen_tank_volume,7.0,m3,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+725,project,oxygen_tank_count,2,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+726,project,oxygen_tank_volume_each,3.5,m3,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+727,project,oxygen_tank_bore,1.2,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+728,project,oxygen_tank_shell_length,2.69,m,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+729,project,oxygen_tank_wall_heat,5.0,W/(m2 K),assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+730,project,plant_restart_time,15.0,min,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+731,project,oxygen_tank_restart_gas,8.38,Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+732,project,oxygen_tank_volume_restart,6.13,m3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+733,project,oxygen_tank_volume_needed,1.78,m3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+734,project,oxygen_tank_start,7.0,bar,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+735,project,oxygen_tank_stop,8.0,bar,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+736,project,oxygen_tank_pressure_needed,5.4,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+737,project,oxygen_tank_gas,9.57,Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+738,project,oxygen_tank_event_pressure,6.59,bar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+739,project,oxygen_tank_time_peak,17.1,min,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+740,project,oxygen_tank_time_average,23.0,min,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+741,project,oxygen_tank_time_cooling,15.7,min,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+742,project,oxygen_tank_time_adiabatic,12.7,min,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+743,project,oxygen_tank_refill_time,37,min,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+744,project,grid_cut_count,100,1/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+745,project,reserve_calls,2.9,1/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+746,project,first_tank_volume,3.0,m3,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+747,project,first_tank_gas,4.1,Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+748,project,first_tank_time_peak,7.3,min,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+749,project,first_reserve_calls,102.9,1/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+750,project,oxygen_tank_starts,1.46,1/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+751,project,delivery_booster_motor,2.2,kW,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+752,project,delivery_booster_ratio,1.66,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+753,project,delivery_booster_power,1.03,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+754,project,delivery_booster_temperature,103,C,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+755,project,delivery_booster_energy,0.03,kWh/Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+756,project,filling_booster_flow,15.0,Nm3/h,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+757,project,filling_booster_stages,4,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+758,project,filling_booster_stages_needed,4,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+759,project,filling_booster_stage_ratio,2.15,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+760,project,filling_booster_temperature,136,C,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+761,project,filling_booster_energy,0.133,kWh/Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+762,project,filling_booster_power,2.76,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+763,project,filling_booster_motor,5.5,kW,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+764,project,motor_efficiency,0.957,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+765,project,motor_power_factor,0.83,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+766,project,motor_rated_current,100.0,A,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+767,project,motor_start_ratio,7.8,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+768,project,motor_start_current_direct,780,A,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+769,project,motor_start_current_star,260,A,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+770,project,motor_start_power_direct,540,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+771,project,motor_start_power_star,180,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+772,project,cable_section,35,mm2,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+773,project,cable_length,60.0,m,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+774,project,cable_drop_running,0.0147,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+775,project,cable_drop_start,0.0179,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+776,project,load_list,"[['compressor package', 53.85, 0.83, 1, 1], ['refrigerated dryer', 2.1, 0.75, 1, 1], ['delivery booster', 1.21, 0.8, 1, 1], ['filling booster', 3.18, 0.82, 1, 0], ['room fan', 1.79, 0.78, 1, 1], ['control and valves', 0.5, 0.95, 1, 1], ['lights and sockets', 1.5, 0.95, 1, 1]]",kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+777,project,load_connected,125.1,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+778,project,load_active,64.1,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+779,project,load_reactive,43.3,kvar,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+780,project,load_apparent,77.3,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+781,project,load_current,112,A,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+782,project,load_generator_active,60.9,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+783,project,load_generator_apparent,73.5,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+784,project,generator_limit_alternator,74,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+785,project,generator_limit_engine,91,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+786,project,generator_limit_engine_two_trains,182,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+787,project,generator_limit_start,108,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+788,project,generator_dip_allowed,0.25,,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+789,project,generator_reactance,0.2,,document,"data sheet of a 150 kVA set, p. 3, as read for chapter 29 (kohlerb165)",2026-12-25
+790,project,generator_dip,0.224,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+791,project,generator_load_share,0.729,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+792,project,generator_step_start,0.39,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+793,project,generator_step_load,0.473,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+794,project,first_generator_size,100,kVA,assumed,chosen for teaching (companion/design/equipment.py),2026-12-25
+795,project,first_generator_dip,0.265,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+796,project,generator_size,125,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+797,project,generator_size_two_trains,200,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+798,project,generator_engine_factor_herat,0.836,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+799,project,generator_fuel_flow,15.5,L/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+800,project,energy_specific_full,1.401,kWh/Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+801,project,energy_specific_design_day,1.613,kWh/Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+802,project,energy_specific_first_year,1.842,kWh/Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+803,project,energy_compressor_specific,1.199,kWh/Nm3,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+804,project,energy_year_first,308,MWh/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+805,project,energy_year_design,353,MWh/year,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+806,project,room_heat,64.1,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+807,project,room_duct_flow,2.88,m3/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+808,project,room_air_flow,1.07,m3/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+809,project,room_air_for_waste_leak,1423,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+810,project,room_air_for_product_leak,956,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+811,project,kabul_recovery_factor,1.0089,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+812,project,kabul_air_factor,0.9255,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+813,project,kabul_train_product,33.2,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+814,project,kabul_train_product_mean,36.3,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+815,project,kabul_beds_product,36.3,Nm3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+816,project,kabul_suction_needed,537,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+817,project,kabul_power_factor,0.956,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+818,project,kabul_compressor_power_rated,54.1,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+819,project,kabul_compressor_shaft_power,49.7,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+820,project,kabul_motor_limit,53.3,kW,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+821,project,kabul_dryer_plate_needed,717,m3/h,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+822,project,kabul_generator_limit_engine,101,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+823,project,kabul_generator_limit_engine_larger,106,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+824,project,kabul_generator_dip,0.224,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+825,project,kabul_generator_load_share,0.81,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+826,project,kabul_generator_step_load,0.523,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+827,project,kabul_generator_size,125,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+828,project,kabul_generator_size_two_trains,250,kVA,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+829,project,kabul_engine_factor,0.722,,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+830,project,kabul_room_duct_flow,2.99,m3/s,computed,"companion/design/equipment.py; illustrative, with assumed inputs",2026-12-25
+831,project,pipeline_set_pressure,4.2,bar,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+832,project,pipeline_regulator_drop,0.3,bar,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+833,project,pipeline_outlet_pressure_min,3.7,bar,document,"HTM 02-01 Part A 2026, par. 4.55, as read for chapters 26 and 30 (nhs2026htm0201a)",2026-12-25
+834,project,pipeline_loss_allowed,0.2,bar,document,"HTM 02-01 Part A 2026, par. 4.7, as read for chapters 26 and 30 (nhs2026htm0201a)",2026-12-25
+835,project,pipeline_loss_gradient,67.8,Pa/m,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+836,project,pipeline_drop_length,1035,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+837,project,pipeline_drop_count,207,,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+838,project,pipeline_m1_length,120,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+839,project,pipeline_m2_length,45,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+840,project,pipeline_m3_length,45,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+841,project,pipeline_m4_length,60,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+842,project,pipeline_m5_length,110,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+843,project,pipeline_m1_size,42,mm,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+844,project,pipeline_m2_size,35,mm,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+845,project,pipeline_m3_size,35,mm,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+846,project,pipeline_m4_size,35,mm,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+847,project,pipeline_m5_size,35,mm,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+848,project,pipeline_emergency_length,30,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+849,project,pipeline_theatres_length,30,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+850,project,pipeline_family_length,40,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+851,project,pipeline_wards_length,40,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+852,project,pipeline_high_dependency_length,25,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+853,project,pipeline_intensive_care_length,25,m,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+854,project,pipeline_emergency_size,22,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+855,project,pipeline_theatres_size,22,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+856,project,pipeline_family_size,22,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+857,project,pipeline_wards_size,28,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+858,project,pipeline_high_dependency_size,22,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+859,project,pipeline_intensive_care_size,35,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+860,project,pipeline_emergency_flow,83,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+861,project,pipeline_theatres_flow,115,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+862,project,pipeline_family_flow,43,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+863,project,pipeline_wards_flow,140,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+864,project,pipeline_high_dependency_flow,122,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+865,project,pipeline_intensive_care_flow,731,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+866,project,pipeline_flow_first,977,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+867,project,pipeline_flow_design,1191,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+868,project,pipeline_flow_design_nm3h,66.6,Nm3/h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+869,project,pipeline_flow_outbreak,1442,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+870,project,pipeline_supply_flow,1488,L/min,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+871,project,pipeline_supply_bore_needed,34.9,mm,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+872,project,pipeline_loss_normal,0.038,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+873,project,pipeline_loss_first,0.072,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+874,project,pipeline_loss_design,0.102,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+875,project,pipeline_loss_outbreak,0.153,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+876,project,pipeline_outlet_pressure_plant,3.95,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+877,project,pipeline_outlet_pressure_backup,3.73,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+878,project,pipeline_outlet_pressure_outbreak,3.68,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+879,project,pipeline_volume,447,L,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+880,project,pipeline_hold_time,11.1,s,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+881,project,pipeline_tank_pressure_needed,5.4,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+882,project,pipeline_tank_pressure_margin,-0.58,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+883,project,pipeline_set_fallback,3.62,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+884,project,pipeline_outlet_pressure_fallback,3.37,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+885,project,changeover_set_pressure,3.98,bar,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+886,project,changeover_set_min,3.952,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+887,project,changeover_set_max,4.0,bar,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+888,project,changeover_droop,0.1,bar,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+889,project,changeover_valve_loss,0.05,bar,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+890,project,changeover_gap,0.1,bar,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+891,project,changeover_time,4.9,s,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+892,project,manifold_bank_size,10,,document,"HTM 02-01 Part A 2026, par. 5.30, as read for chapters 26 and 30 (nhs2026htm0201a)",2026-12-25
+893,project,manifold_bank_count,4,,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+894,project,manifold_connected_time,4.0,h,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+895,project,manifold_store_temperature,20.0,C,assumed,chosen for teaching (companion/design/hospital.py),2026-12-25
+896,project,manifold_cylinder_gas,6.712,Nm3,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+897,project,manifold_cylinder_gas_cold,6.618,Nm3,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+898,project,manifold_cylinder_count,108,,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+899,project,manifold_cylinders_connected,40,,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+900,project,manifold_cylinders_stored,68,,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+901,project,manifold_gas_total,724.9,Nm3,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+902,project,manifold_bank_gas,67.1,Nm3,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+903,project,manifold_bank_time_day,2.69,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+904,project,manifold_bank_time_outbreak,1.15,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+905,project,manifold_connected_time_day,10.7,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+906,project,manifold_connected_time_outbreak,4.6,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+907,project,manifold_total_time_day,29.0,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+908,project,manifold_total_time_outbreak,12.4,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+909,project,manifold_total_time_outbreak_one_train,30.9,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+910,project,manifold_refill_time,72,h,computed,"companion/design/hospital.py; illustrative, with assumed inputs",2026-12-25
+911,project,vessel_design_pressure,10.0,bar,assumed,chosen for teaching (Ch 31),2026-12-25
+912,project,vessel_temperature_max,90.0,C,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+913,project,vessel_temperature_min,-30.0,C,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+914,project,vessel_material,SA-516 grade 70,,assumed,chosen for teaching; strengths from ssab516,2026-12-25
+915,project,vessel_corrosion_allowance,1.0,mm,assumed,chosen for teaching (Ch 31),2026-12-25
+916,project,vessel_joint_efficiency,0.85,,document,"Directive 2014/68/EU, Annex I, 7.2 (ped2014)",2026-12-25
+917,project,vessel_yield,260,MPa,document,SSAB product page A516 Grade 70: 38 ksi (ssab516),2026-12-25
+918,project,vessel_tensile,485,MPa,document,SSAB product page A516 Grade 70: 70 ksi (ssab516),2026-12-25
+919,project,vessel_allowable_stress,138,MPa,assumed,"ASME BPVC II-D recalled, not opened; below the limit of 173 MPa of Directive 2014/68/EU, 7.1.2",2026-12-25
+920,project,vessel_pipe_allowable_stress,118,MPa,assumed,"ASME BPVC II-D recalled, not opened",2026-12-25
+921,project,vessel_wall,8.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+922,project,vessel_wall_needed,2.579,mm,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+923,project,vessel_head_needed,2.568,mm,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+924,project,vessel_head_plate,10.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+925,project,vessel_head_edge,40.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+926,project,vessel_insert_wall,12.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+927,project,vessel_insert_size,360.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+928,project,vessel_port_outer_diameter,168.3,mm,assumed,"standard pipe size, recalled",2026-12-25
+929,project,vessel_port_wall,10.97,mm,assumed,"standard pipe size, recalled",2026-12-25
+930,project,vessel_port_height,300.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+931,project,vessel_nozzle_outer_diameter,114.3,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+932,project,vessel_nozzle_wall,8.56,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+933,project,vessel_nozzle_count,3,,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+934,project,vessel_skirt_wall,6.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+935,project,vessel_base_height,750.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+936,project,vessel_anchor_bolts,8,,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+937,project,vessel_strainer_length,130.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+938,project,vessel_strainer_length_top,80.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+939,project,vessel_ball_low,13.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+940,project,vessel_ball_top,6.0,mm,assumed,chosen for teaching (companion/design/vessel.py),2026-12-25
+941,project,vessel_shell_blank,1910.1,mm,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+942,project,vessel_head_blank,782,mm,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+943,project,vessel_mawp_shell,26.9,bar,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+944,project,vessel_mawp_head,27.2,bar,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+945,project,vessel_test_pressure,14.3,bar,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+946,project,vessel_test_stress,55.1,MPa,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+947,project,vessel_test_of_yield,0.212,,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+948,project,vessel_crown_area_ratio,3.08,,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+949,project,vessel_port_area_ratio,5.07,,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+950,project,vessel_pressure_range,4.886,bar,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+951,project,vessel_pressure_range_herat,5.1,bar,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+952,project,vessel_cycles_design,3666977,,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+953,project,vessel_hoop_range,21.25,MPa,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+954,project,vessel_life_crown,28.0,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+955,project,vessel_life_crown_herat,22.7,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+956,project,vessel_life_port,85,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+957,project,vessel_life_insert,46,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+958,project,vessel_life_seams,47,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+959,project,vessel_life_closing,74,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+960,project,vessel_life_skirt,182,year,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+961,project,vessel_bed_load,32.1,kPa,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+962,project,vessel_bed_load_force,9.09,kN,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+963,project,vessel_bed_drop_down,13.2,kPa,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+964,project,vessel_strainer_open_ratio,2.05,,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+965,project,vessel_strainer_open_ratio_top,1.07,,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+966,project,vessel_nozzle_velocity_blowdown,33.9,m/s,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+967,project,vessel_nozzle_velocity_equalise,33.2,m/s,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+968,project,vessel_ball_mass,138.5,kg,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+969,project,vessel_ball_mass_poured,124.7,kg,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+970,project,vessel_top_free_volume,9.9,L,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+971,project,vessel_zeolite_space,1350,mm,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+972,project,vessel_mass_steel,372,kg,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+973,project,vessel_mass_operating,761,kg,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+974,project,vessel_mass_test,852,kg,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+975,project,vessel_centre_height,1340,mm,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+976,project,vessel_overturning_moment,4.0,kN m,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+977,project,vessel_skirt_stress,3.91,MPa,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+978,project,vessel_anchor_pull,1.92,kN,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+979,project,vessel_anchor_pull_herat,3.5,kN,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+980,project,vessel_weld_metal,4.46,kg,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+981,project,vessel_weld_length_pressure,8.98,m,computed,"companion/design/vessel.py; illustrative, with assumed inputs",2026-12-25
+982,project,cost_study_years,10,year,assumed,PATH 2021 (path2021psa): 10 years is the least life; value of chapter 2 (data/constants.yml),2026-12-25
+983,project,cost_discount_rate,0.08,1/year,assumed,chosen for teaching; value of chapter 2 (data/constants.yml),2026-12-25
+984,project,cost_plant_price_per_capacity,6000.0,USD/(Nm3/h),assumed,"PATH 2021 gives 3300 and 6600 (path2021psa, path2021business); value of chapter 2 (data/constants.yml)",2026-12-25
+985,project,cost_maintenance_share,0.06,1/year,assumed,5 to 7 % in Manhas et al. 2024 (manhas2024); value of chapter 2 (data/constants.yml),2026-12-25
+986,project,cost_zeolite_price,15.0,USD/kg,assumed,"chosen for teaching (companion/design/cost.py); no public price could be opened, 5 to 30 is tested",2026-12-25
+987,project,cost_zeolite_life,5,year,assumed,chosen for teaching (companion/design/cost.py); no public value read,2026-12-25
+988,project,cost_zeolite_charge,12853,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+989,project,cost_electricity_grid,0.1805,USD/kWh,assumed,"12 AFN/kWh, a trader in a press report, Herat, January 2024 (pajhwok2024), rate of exchange from gpp2026; value of chapter 2 (data/constants.yml)",2026-12-25
+990,project,cost_electricity_diesel,0.3126,USD/kWh,assumed,gpp2026 and generatorsource; value of chapter 2 (data/constants.yml),2026-12-25
+991,project,cost_electricity_mean,0.1871,USD/kWh,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+992,project,cost_cylinder_price,10.0,USD,assumed,PATH 2021: below 10 in an optimised system (path2021business); value of chapter 2 (data/constants.yml),2026-12-25
+993,project,cost_cylinder_steel,200.0,USD,assumed,chosen for teaching; value of chapter 2 (data/constants.yml),2026-12-25
+994,project,cost_cylinder_gas,1.49,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+995,project,cost_liquid_price,0.8532,USD/Nm3,assumed,"PATH 2021: below 5.50 per 6.8 m3 (path2021business), read as gas at 15 C; value of chapter 2 (data/constants.yml)",2026-12-25
+996,project,cost_liquid_distance,370.0,km,assumed,chosen for teaching; value of chapter 2 (data/constants.yml),2026-12-25
+997,project,cost_liquid_road_km,1.89,USD/km,assumed,"CAREC 2022, 945 for 500 km (carec2022); value of chapter 2 (data/constants.yml)",2026-12-25
+998,project,cost_liquid_road,0.0998,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+999,project,cost_liquid_tank_rent,24000.0,USD/year,assumed,"PATH 2021, up to 40 % of the tank price a year (path2021vie); value of chapter 2 (data/constants.yml)",2026-12-25
+1000,project,cost_operators,12000.0,USD/year,assumed,chosen for teaching; value of chapter 2 (data/constants.yml),2026-12-25
+1001,project,cost_oxygen_first_year,155301,Nm3/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1002,project,cost_oxygen_last_year,185599,Nm3/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1003,project,cost_oxygen_discounted,1126888,Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1004,project,cost_annuity_factor,6.7101,year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1005,project,cost_common_operators,80521,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1006,project,cost_common_reserve,21600,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1007,project,cost_plant_first_year_maintenance,25200,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1008,project,cost_plant_first_year_electricity,57303,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1009,project,cost_plant_first_year_stops,1005,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1010,project,cost_plant_first_year,95509,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1011,project,cost_plant_present_price,420000,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1012,project,cost_plant_present_zeolite,8747,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1013,project,cost_plant_present_maintenance,169094,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1014,project,cost_plant_present_electricity,399365,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1015,project,cost_plant_present_stops,7296,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1016,project,cost_plant_lcc,1106623,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1017,project,cost_plant_equal_year,164919,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1018,project,cost_plant_unit,0.982,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1019,project,cost_cylinder_first_year_gas,232537,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1020,project,cost_cylinder_first_year,244537,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1021,project,cost_cylinder_present_gas,1687326,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1022,project,cost_cylinder_lcc,1789447,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1023,project,cost_cylinder_equal_year,266680,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1024,project,cost_cylinder_unit,1.588,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1025,project,cost_liquid_first_year_rent,24000,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1026,project,cost_liquid_first_year_gas,133175,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1027,project,cost_liquid_first_year_road,15582,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1028,project,cost_liquid_first_year,184757,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1029,project,cost_liquid_present_rent,161042,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1030,project,cost_liquid_present_gas,966337,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1031,project,cost_liquid_present_road,113064,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1032,project,cost_liquid_lcc,1342565,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1033,project,cost_liquid_equal_year,200082,USD/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1034,project,cost_liquid_unit,1.191,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1035,project,cost_liquid_unit_delivered,1.091,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1036,project,cost_saving_cylinder,682824,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1037,project,cost_payback_cylinder,3.2,year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1038,project,cost_return_cylinder,0.358,1/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1039,project,cost_even_flow_cylinder,10.28,Nm3/h,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1040,project,cost_even_plant_price_cylinder,12955,USD/(Nm3/h),computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1041,project,cost_even_electricity_cylinder,0.517,USD/kWh,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1042,project,cost_even_cylinder_price,5.94,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1043,project,cost_saving_liquid,235942,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1044,project,cost_saving_liquid_delivered,122877,USD,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1045,project,cost_payback_liquid,5.8,year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1046,project,cost_return_liquid,0.187,1/year,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1047,project,cost_even_flow_liquid,13.92,Nm3/h,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1048,project,cost_even_plant_price_liquid,8403,USD/(Nm3/h),computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1049,project,cost_even_electricity_liquid,0.297,USD/kWh,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1050,project,cost_even_liquid_price,0.645,USD/Nm3,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25
+1051,project,cost_even_flow_cylinder_liquid,5.46,Nm3/h,computed,"companion/design/cost.py; illustrative, with assumed prices",2026-12-25

@@ -1,0 +1,17 @@
+% Chapter 34, map: ten lessons: order, surface, moisture, bed, gas, release.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=26mm, minimum height=13mm}]
+  \node[blk]  (a) at (124mm,0) {ترتیب کارها};
+  \node[blkA] (b) at (93mm,0)  {سطح آلودگی};
+  \node[blkA] (c) at (62mm,0)  {آبکشی};
+  \node[blkA] (d) at (31mm,0)  {خشک کردن};
+  \node[blkD] (e) at (0,0)     {رطوبت و\\جاذب};
+  \node[blkB] (f) at (0,-24mm)    {چگالی\\توده‌ای};
+  \node[blkB] (g) at (31mm,-24mm) {نشست بستر\\و فنرها};
+  \node[blkC] (h) at (62mm,-24mm) {شست‌وشو با\\نیتروژن};
+  \node[blkC] (i) at (93mm,-24mm) {فشار مخزن\\بسته};
+  \node[blkWarn] (j) at (124mm,-24mm){بستن یا\\نبستن؟};
+  \foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i,i/j}{\draw[flow] (\u)--(\v);}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,12 @@
+% Chapter 4, lesson f: one mole per second stated at three conditions; area of each square = volume in one hour.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  % side = sqrt(volume) * 4.3 mm : 80.69 -> 38.63 ; 86.60 -> 40.02 ; 15.34 -> 16.84
+  \newcommand{\Sq}[4]{\begin{scope}[shift={(#1,0)}]\draw[#4, line width=1pt, fill=#4!14] (0,0) rectangle (#2,#2); #3\end{scope}}
+  \Sq{92mm}{38.63mm}{\node[align=center] at (19.3mm,19.3mm) {$80.7\ \mathrm{m^3/h}$};\node[align=center, anchor=north] at (19.3mm,-2mm) {$0$ درجه، ۱ اتمسفر\\(شرایط مرجع این کتاب)};}{c1}
+  \Sq{44mm}{40.02mm}{\node[align=center] at (20mm,20mm) {$86.6\ \mathrm{m^3/h}$};\node[align=center, anchor=north] at (20mm,-2mm) {$20$ درجه، ۱ اتمسفر};}{c2}
+  \Sq{16mm}{16.84mm}{\node[align=center] at (8.4mm,8.4mm) {$15.3$\\$\mathrm{m^3/h}$};\node[align=center, anchor=north] at (8.4mm,-2mm) {$35$ درجه،\\۵ بار نسبی};}{c4}
+  \node[font=\small\bfseries] at (74mm,47mm) {هر سه: ۱ مول در ثانیه};
+\end{tikzpicture}}
+\end{document}

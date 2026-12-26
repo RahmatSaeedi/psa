@@ -1,0 +1,34 @@
+{
+  "oil_heat_of_combustion_net": {
+    "value": 43.3632,
+    "unit": "kJ/g",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "CH2 chain, water as vapour",
+    "source": "companion/ch03/fire.py"
+  },
+  "trapped_gas_temperature_150bar": {
+    "value": 806.0955,
+    "unit": "C",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "oxygen from 1 atm and 20 C to 150 bar gauge, no heat loss, cp(T)",
+    "source": "companion/ch03/fire.py"
+  },
+  "trapped_gas_temperature_5bar": {
+    "value": 207.2191,
+    "unit": "C",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "same, to 5 bar gauge",
+    "source": "companion/ch03/fire.py"
+  },
+  "room_leak_limit_per_ventilation": {
+    "value": 0.0367,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "leak of 93 % oxygen that gives 23.5 %, per unit of ventilation flow",
+    "source": "companion/ch03/fire.py"
+  }
+}

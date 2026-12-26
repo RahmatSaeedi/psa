@@ -1,0 +1,26 @@
+{
+  "column_breakthrough_hot": {
+    "value": 24.004,
+    "unit": "s",
+    "note": "test column of chapter 12 with heat, simulator, 240 cells, outlet N2 1 mol per cent",
+    "tag": "computed",
+    "source": "companion/ch16/column16.py",
+    "retrieved": "2026-12-25"
+  },
+  "column_breakthrough_regenerated": {
+    "value": 12.314,
+    "unit": "s",
+    "note": "same column after regeneration to 0.8 atm N2, purge with 200 mol O2/m2 and filling with O2; outlet N2 1 mol per cent",
+    "tag": "computed",
+    "source": "companion/ch16/column16.py",
+    "retrieved": "2026-12-25"
+  },
+  "column_temperature_rise": {
+    "value": 23.164,
+    "unit": "K",
+    "note": "warmest cell of the clean test column, no heat to the wall",
+    "tag": "computed",
+    "source": "companion/ch16/column16.py",
+    "retrieved": "2026-12-25"
+  }
+}

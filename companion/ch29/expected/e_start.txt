@@ -1,0 +1,26 @@
+start: 780 A, 540 kVA; star 180 kVA, 260 A; soft starter 3 In 208 kVA
+direct               torque at rest 3.30 Tn; empty 0.25600000000000017;
+    loaded 0.3020000000000002
+star                 torque at rest 1.10 Tn; empty 0.8570000000000007;
+    loaded None
+soft 3 In            torque at rest 0.49 Tn; empty 2.6569999999998184;
+    loaded None
+star, voltage 80 %   torque at rest 0.70 Tn; empty 1.5009999999999455;
+    loaded None
+loaded compressor stays at: star 0.924, star with 83 % voltage 0.706, 80 %
+    0.62
+mean surplus torque direct 3.21, star 0.96 Tn; times by formula 0.25, 0.85 s
+J 1.933, w0 157.1; kinetic energy 23847 J
+to 95 %: mean star torque 1.12, unloaded compressor 0.16 Tn
+rotor R/X at rest 0.106, magnetising current 46.9 A (estimate from the
+    plate)
+  change-over to delta at slip 0.0500: 357 A = 3.6 In, 248 kVA, generator
+    for the dip 126 kVA
+  change-over to delta at slip 0.0300: 231 A = 2.3 In, 160 kVA, generator
+    for the dip 82 kVA
+  change-over to delta at slip 0.0113: 100 A = 1.0 In, 69 kVA, generator for
+    the dip 35 kVA
+star, unloaded: the shaft settles at 0.990 of the field speed
+voltage 5.3 % lower: torque x 0.896
+grid 250 kVA transformer, 4 %: short-circuit 6250 kVA, dip direct 8.0 %
+unbalance 2 %: opposite current 15.6 % of rated

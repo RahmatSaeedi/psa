@@ -1,0 +1,21 @@
+% Chapter 10, lesson a: the same molecules in one half and in the whole box.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}[shift={(70mm,0)}]
+    \fill[cFill] (24mm,0) rectangle (48mm,24mm);
+    \draw[cInkB, line width=0.8pt] (0,0) rectangle (48mm,24mm);\draw[cInkB, line width=1.2pt] (24mm,0)--(24mm,24mm);
+    \fill[c1] (31.0mm,4.5mm) circle (1mm);\fill[c1] (27.8mm,10.1mm) circle (1mm);\fill[c1] (43.9mm,17.7mm) circle (1mm);\fill[c1] (41.0mm,6.7mm) circle (1mm);\fill[c1] (36.7mm,7.8mm) circle (1mm);\fill[c1] (30.6mm,20.1mm) circle (1mm);\fill[c1] (32.4mm,14.4mm) circle (1mm);\fill[c1] (38.0mm,15.3mm) circle (1mm);\fill[c1] (35.5mm,4.2mm) circle (1mm);\fill[c1] (43.8mm,13.4mm) circle (1mm);
+    \node[font=\footnotesize] at (12mm,12mm) {خلأ};
+    \node[anchor=south, font=\small\bfseries] at (24mm,26mm) {دیواره بسته};
+    \node[anchor=north, align=center] at (24mm,-2mm) {هر مولکول: حجم $V$\\ده مولکول: $\Omega$ وضعیت};
+  \end{scope}
+  \draw[flow] (66mm,12mm)--(52mm,12mm);
+  \begin{scope}
+    \fill[cFill] (0,0) rectangle (48mm,24mm);
+    \draw[cInkB, line width=0.8pt] (0,0) rectangle (48mm,24mm);\fill[c1] (40.4mm,18.6mm) circle (1mm);\fill[c1] (24.4mm,10.4mm) circle (1mm);\fill[c1] (28.3mm,10.7mm) circle (1mm);\fill[c1] (9.4mm,8.3mm) circle (1mm);\fill[c1] (37.4mm,3.3mm) circle (1mm);\fill[c1] (4.5mm,14.4mm) circle (1mm);\fill[c1] (14.6mm,12.7mm) circle (1mm);\fill[c1] (45.4mm,6.2mm) circle (1mm);\fill[c1] (20.3mm,6.4mm) circle (1mm);\fill[c1] (17.8mm,16.7mm) circle (1mm);
+    \node[anchor=south, font=\small\bfseries] at (24mm,26mm) {دیواره برداشته‌شده};
+    \node[anchor=north, align=center] at (24mm,-2mm) {هر مولکول: حجم $2V$\\ده مولکول: $2^{10}\,\Omega=1024\,\Omega$ وضعیت};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

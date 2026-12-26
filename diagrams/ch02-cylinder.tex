@@ -1,0 +1,20 @@
+% Chapter 2: lesson b, content of a 50 L cylinder at 20 C, real and ideal gas (NIST)
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=74mm, xmin=0, xmax=215, ymin=0, ymax=10.8,
+      xtick={0,10,50,100,150,200}, ytick={0,2,4,6,8,10},
+      xlabel={فشار مطلق درون سیلندر (بار)}, ylabel={اکسیژن درون سیلندر ($\mathrm{Nm^3}$)}]
+    \addplot[s2] table[col sep=comma, x=p, y=ideal] {data/ch02-cylinder.csv};
+    \addplot[s1] table[col sep=comma, x=p, y=real] {data/ch02-cylinder.csv};
+    \draw[cRule, line width=0.6pt, densely dashed] (axis cs:150,0)--(axis cs:150,7.367)--(axis cs:40,7.367);
+    \draw[cRule, line width=0.6pt, densely dashed] (axis cs:10,0.463)--(axis cs:52,0.463);
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(10,0.463) (150,7.367)};
+    \draw[dimline] (axis cs:44,0.463)--(axis cs:44,7.367);
+    \node[anchor=east] at (axis cs:42,4.6) {$6.90$};
+    \node[anchor=east, note] at (axis cs:42,5.6) {مقدار قابل مصرف};
+    \node[anchor=south east] at (axis cs:182,9.1) {اکسیژن واقعی};
+    \node[anchor=north west] at (axis cs:172,7.9) {گاز کامل};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

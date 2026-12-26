@@ -1,0 +1,7 @@
+cell / cage edge: LTA 3.8284, FAU 7.9663
+cage edge from LTA: 0.3113 nm; FAU cell from it 2.480 nm
+  database 2.4345: +1.9 %; Li-X 2.46716: +0.5 %
+T atoms per nm3: LTA 14.2, Li-X 12.8
+  void against quartz (27 per nm3): 0.48, 0.53
+with the real dry sodium form of A 1.22775: FAU 2.555 nm, +3.5 % of Li-X
+T-O-T angle from the cage edge, bond 0.161: 150 deg

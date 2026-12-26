@@ -1,0 +1,14 @@
+% Chapter 16, lesson g: error against the number of cells
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmode=log, ymode=log, width=120mm, height=70mm, xmin=7, xmax=150, ymin=0.0008, ymax=0.12,
+      xtick={8,16,32,64,128}, xticklabels={8,16,32,64,128}, ytick={0.001,0.01,0.1}, minor tick style={draw=none},
+      xlabel={تعداد سلول، $N$}, ylabel={میانگین خطا}]
+    \addplot[s2, mark=square*, mark options={solid}] table[col sep=comma, x=n, y=up] {data/ch16-order.csv};
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=n, y=lim] {data/ch16-order.csv};
+    \addplot[sLimit] coordinates {(16,0.09) (128,0.01125)};
+    \legend{روش بالادست,با شیب محدودشده,شیب مرتبه اول}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

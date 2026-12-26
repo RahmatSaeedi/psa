@@ -1,0 +1,15 @@
+% Chapter 11, lesson a: 160 free flights of one molecule (computed, seeded).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[width=128mm, height=100mm, axis equal image, hide axis, clip=false, xmin=-6, xmax=26, ymin=-19, ymax=3]
+    \addplot[color=c1, line width=0.6pt] table[col sep=comma, x=x, y=y] {data/ch11-walk.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(0,0) (16.53,-13.361)};
+    \draw[flow, draw=c2, line width=1.1pt] (axis cs:0,0)--(axis cs:16.3,-13.17);
+    \node[anchor=south] at (axis cs:0,0.8) {آغاز};
+    \node[anchor=west] at (axis cs:17,-13.4) {پایان};
+    \node[anchor=west, align=right] at (axis cs:14.5,-3) {طول همه پروازها: $157$\\فاصله آغاز تا پایان: $21$};
+    \node[anchor=west, text=cInkB, font=\footnotesize] at (axis cs:14.5,-5.4) {(یکا: مسیر آزاد میانگین)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

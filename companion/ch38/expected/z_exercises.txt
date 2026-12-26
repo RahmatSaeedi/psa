@@ -1,0 +1,14 @@
+alarm: 6.6 s
+reserve: 12.8 min
+trials for 2 %: 149; p after 15: 18 %
+end value of 91.0 92.2 92.8: 93.4 and 43 min
+  then 108 min to 0.05
+length: 4.5 h
+two recoveries: ratio 1.47, mean 0.416 u 0.0072
+correction: 0.9330 1.0274 0.9839 x 46 = 43.4
+decision 41.2 u 0.4 limit 42: upper 41.86 reject
+decision 41.6 u 0.4: upper 42.26 undecided
+needed flow for u 0.6: 43.76
+dip 0.5 m3, 60 Nm3/h, 10 s, 20 C: 0.36 bar
+MTBF after 200 h: 67 h
+u of e psi / y: 2.12 %

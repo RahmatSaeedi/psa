@@ -1,0 +1,50 @@
+{
+  "purge_returned_share": {
+    "value": 0.4698,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "purge / gas leaving the product end; 6 to 1 bar, 23 C, 30 stages, equilibrium, 93 % O2",
+    "source": "companion/ch14/cycle_lessons.py"
+  },
+  "net_product": {
+    "value": 0.1806,
+    "unit": "mol/kg",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "net product per kg in one bed and per cycle; 6 to 1 bar, 23 C, 30 stages, equilibrium, 93 % O2",
+    "source": "companion/ch14/cycle_lessons.py"
+  },
+  "recovery": {
+    "value": 0.4883,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "oxygen recovery, no equalisation; 6 to 1 bar, 23 C, 30 stages, equilibrium, 93 % O2",
+    "source": "companion/ch14/cycle_lessons.py"
+  },
+  "purge_volume_ratio": {
+    "value": 0.5849,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "purge volume at P_L / air volume at P_H; 6 to 1 bar, 23 C, 30 stages, equilibrium, 93 % O2",
+    "source": "companion/ch14/cycle_lessons.py"
+  },
+  "ideal_recovery_complete_purge": {
+    "value": 0.1983,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "straight isotherms, complete purge, product filling, 6 to 1 bar",
+    "source": "companion/ch14/cycle_lessons.py"
+  },
+  "lowest_ratio_complete_purge": {
+    "value": 4.5685,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-25",
+    "note": "pressure ratio below which a complete purge leaves no product",
+    "source": "companion/ch14/cycle_lessons.py"
+  }
+}

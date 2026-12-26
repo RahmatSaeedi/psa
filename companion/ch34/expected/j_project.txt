@@ -1,0 +1,21 @@
+diameter 0.6 m, zeolite 1.2 m, 214.2 kg, 631.4 kg/m3, section 0.2827 m2
+inner surface 3.61 m2; oil at the limit 0.79 g
+mass at the loose density 594.2: 201.6 kg, missing 12.6 kg
+sink from 594.2 to 631.4: 71 mm; from 631.4 to close packing 56 mm
+open in a wind of 1 m/s along the diameter 0.6 m until 0.1 % water: k 4.65e-03
+    m/s, 3.9 h
+balls: density 1400 kg/m3, volume 0.0990 m3, 138.5 kg; alumina 150 mm, 36.9 kg
+space for the zeolite 1350 mm; 214.2 kg fill 1275 mm at 594.2 kg/m3 and 1331
+    mm at the loose limit 569 kg/m3 (pellet 1035 kg/m3)
+upper head: strainer 80 mm, balls level 70 mm above the tangent line, free
+    9.92 L of 28.3 L; balls poured 124.7 kg: below 39.6, on top 85.1 kg; 10 mm
+    of level 4.0 kg
+strainer: phi 0.2597, side of N2 over bore 1.07; gas in the tube 0.633 x
+    0.2827 / 0.005398 = 33.2 m/s
+after a sink of 71 mm: 20.0 L more, free 30 L; gas lost per half cycle 2.36
+    mol, product lost 1.18 of 18.65 mol = 6.3 %; train 35 -> 32.8 Nm3/h,
+    design peak 33.54
+after a sink of 56.2 mm, bed filled to the design density: 15.9 L more;
+    product lost 0.94 mol = 5.0 %; train 35 -> 33.2 Nm3/h
+largest upward pressure loss 4140 Pa: force 1170 N, weight of the zeolite 2101
+    N, hold-down force needed -930 N

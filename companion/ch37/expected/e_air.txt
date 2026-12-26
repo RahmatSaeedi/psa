@@ -1,0 +1,13 @@
+molar volume 0.02909 m3/mol; rise 5 K: 6.00 m3/s = 21589 m3/h = 180 1/h
+duct 27 kW, 20 K: 1.35 m3/s = 4857 m3/h; room 3 kW, 5 K: 0.600 m3/s = 2159
+    m3/h
+Kabul/Herat at 35 and 42 C: 1.080
+no air: 21.0 K/min in 120 m3 (4126 mol), closed; 15.0 K/min in a room with
+    leaks (constant pressure)
+grille for 1.95 m3/s, K 2.5, 25 Pa: 0.43 m2; for the room stream 0.60 m3/s
+    alone 0.13 m2
+stack, two louvers of 0.5 m2, 2.5 m, 3 kW: 0.276 m3/s, rise 10.9 K; 30 kW:
+    rise 50 K
+cooling air taken from the room: 3 kW warms 1.35 m3/s by 2.2 K; to cool that
+    stream from 42 to 35 C 9.4 kW
+720 m3/h with 30 kW: rise 150 K

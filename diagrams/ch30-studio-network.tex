@@ -1,0 +1,26 @@
+% Chapter 30, design studio: the network of the 80-bed hospital, data only (no answers).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=18mm] (p) at (0,0) {دو خط\\تولید؟};
+  \node[blkB, minimum width=18mm] (t) at (30mm,0) {مخزن\\محصول؟};
+  \node[blk, minimum width=18mm] (r) at (60mm,0) {تنظیم‌کننده\\$4.20\ \mathrm{bar}$};
+  \node[circle, fill=cInk, inner sep=1.6pt] (j1) at (92mm,0) {};
+  \node[circle, fill=cInk, inner sep=1.6pt] (j2) at (120mm,0) {};
+  \node[note, anchor=south] at (92mm,0.8mm) {گره $1$};
+  \node[note, anchor=south] at (120mm,0.8mm) {گره $2$};
+  \draw[flow] (p)--(t); \draw[flow] (t)--(r);
+  \draw[line width=2.2pt, c1] (r.east)--(j1);
+  \draw[line width=1.9pt, c1] (j1)--(j2);
+  \node[note, anchor=south] at (81mm,5mm) {لوله اصلی\\$70\ \mathrm m$};
+  \node[note, anchor=south] at (106mm,5mm) {بالارو\\$50\ \mathrm m$};
+  \node[blk, minimum width=30mm] (a) at (84mm,-24mm) {اتاق عمل، ریکاوری،\\اورژانس، مادر و کودک};
+  \node[blk, minimum width=18mm] (b) at (113mm,-24mm) {داخلی و\\جراحی};
+  \node[blkB, minimum width=18mm] (c) at (138mm,-24mm) {مراقبت\\ویژه};
+  \draw[flow] (j1)--(j1|-a.north); \draw[flow] (j2)--(j2|-b.north);
+  \draw[line width=1.6pt, c1] (j2)--(138mm,0); \draw[flow, c1] (138mm,0)--(c.north);
+  \node[note, anchor=west] at (139mm,-9mm) {$25\ \mathrm m$};
+  \node[blk, minimum width=26mm] (s) at (45mm,-24mm) {سیلندرها،\\تنظیم‌کننده دوم};
+  \draw[flow] (s.north)--(45mm,-13mm)--(73mm,-13mm)--(73mm,-0.6mm);
+\end{tikzpicture}}
+\end{document}

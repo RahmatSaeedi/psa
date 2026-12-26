@@ -1,0 +1,18 @@
+% Chapter 4, lesson k: oxygen in the three offers with intervals of two standard uncertainties.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=120mm, height=58mm, xmin=0.58, xmax=0.80, ymin=0.3, ymax=3.7, xtick={0.60,0.65,0.70,0.75}, ytick={1,2,3},
+      yticklabels={پیشنهاد پ,پیشنهاد ب,پیشنهاد الف}, yticklabel style={text=cInk, font=\small}, ymajorgrids=false, xmajorgrids=true,
+      xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2, /pgf/number format/fixed zerofill},
+      xlabel={دبی اکسیژن (مول در ثانیه)}]
+    \addplot[only marks, mark=*, mark size=2.6pt, color=c1, error bars/.cd, x dir=both, x explicit, error bar style={line width=1.1pt, color=c1}]
+       table[col sep=comma, x=n, y=k, x error=u2] {data/ch04-offers.csv};
+    \node[anchor=south] at (axis cs:0.7276,3.1) {$0.728$};
+    \node[anchor=south] at (axis cs:0.6444,2.1) {$0.644$};
+    \node[anchor=south, align=center] at (axis cs:0.6407,1.1) {حداکثر $0.641$};
+    \addplot[only marks, mark=o, mark size=2.6pt, color=c5] coordinates {(0.6050,3)};
+    \node[anchor=south west, note] at (axis cs:0.583,3.12) {اگر «۵ بار» مطلق بود: $0.605$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

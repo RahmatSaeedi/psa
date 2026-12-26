@@ -1,0 +1,10 @@
+nitrogen removed at 400 L/min and 93 %: 1376 L/min; air 1776 L/min
+purity 0.95:    389 L/min, oxygen   370
+purity 0.93:    400 L/min, oxygen   372
+purity 0.90:    417 L/min, oxygen   376
+purity 0.85:    450 L/min, oxygen   382
+purity 0.82:    472 L/min, oxygen   387
+purity 0.50:    992 L/min, oxygen   496
+product 480 L/min: purity 0.810; 440 L/min: 0.864
+air with an oxygen recovery of 0.40: 4440 L/min
+smallest flow of the model (95.7 %): 386 L/min; at 270 it gives 1.277

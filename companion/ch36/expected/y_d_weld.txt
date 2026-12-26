@@ -1,0 +1,5 @@
+heat input 0.52; t8/5 thick 2.68, thin 3.92 s; hardness 386 HV
+transition 10.8 mm; finite plate, factor 0.9: 3.2 s
+least heat for 5.5 s: wall 10: 0.69, wall 8.95: 0.62 kJ/mm
+speed for 0.70 kJ/mm: 3.71 mm/s
+3 of 30, 3 bad: missed 0.720; n for 5 %: 19: 0.0406 (0.0542 with one less)

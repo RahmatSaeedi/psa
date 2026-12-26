@@ -1,0 +1,25 @@
+site pressure 0.9009 bar; lowest tank pressure 5.2009 bar
+full        96.70 mol = 2.167 Nm3: 3.88 min at peak, 5.21 at mean
+low         36.19 mol = 0.811 Nm3: 1.45 min at peak, 1.95 at mean
+full big   200.53 mol = 4.495 Nm3: 8.04 min at peak, 10.80 at mean
+low big     75.05 mol = 1.682 Nm3: 3.01 min at peak, 4.04 at mean
+vendor: 3 x 6 = 18 m3 / 33.54 = 32.2 min
+tank holds 726.1 mol = 16.28 Nm3; usable share 0.1332, at start 0.0498
+unit check: RT/VN per bar: 1 m3 bar = 0.9042 Nm3
+worst phase of the bed cycle takes 0.066 bar = 19 s
+until the alarm pressure (0.2 bar more): 4.85 min
+short event 44.72 Nm3/h: from 6.0 bar 2.91 min, from 5.5 bar 1.09 min
+from 5.5 bar less the swing, 5.4335 bar: isothermal 68 s, adiabatic 48.7 s
+    (657.6 mol, part 0.0308)
+start pressure for a start of 5 min: 6.23 bar
+discharge hA       0 W/K: 2.83 min, gas -11.9 K
+discharge hA      60 W/K: 3.08 min, gas -9.1 K
+discharge hA   10000 W/K: 3.87 min, gas -0.1 K
+adiabatic: 1-(P2/P1)^(1/1.4) = 0.0970 of the gas; isothermal 0.1332
+  tank  3 m3 at  6 bar:   3.9 min
+  tank 10 m3 at  6 bar:  12.9 min
+  tank  3 m3 at  8 bar:  13.6 min
+  tank 10 m3 at  8 bar:  45.3 min
+  tank  3 m3 at 10 bar:  23.3 min
+  tank 10 m3 at 10 bar:  77.6 min
+tank for 1 h at mean demand: 34.6 m3

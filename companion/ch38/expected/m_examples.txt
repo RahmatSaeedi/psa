@@ -1,0 +1,6 @@
+1: factors 0.7836 1.0152; flow 47.7 Nm3/h
+   power factor 0.9202; energy 1.100 -> 1.272 kWh/Nm3
+2: e 1.3095, u(power) 0.41 %, u(e) 0.65 % = 0.0085
+   upper 1.323, limit 1.35; largest u(e) 1.88 %, of the flowmeter 1.83 %
+3: trials for 10 %: 29; length for 0.3 % with s 2 %, theta 8 min: 11.9 h
+   total u with a 1 % meter: 1.04 %

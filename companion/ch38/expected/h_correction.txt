@@ -1,0 +1,19 @@
+recovery +0.304 % per K of the feed (simulator)
+product  -3.22 % per point of purity (simulator)
+day 1: read 44.8 Nm3/h; factors 0.8994 1.0396 1.0129 = 0.9471
+  %: meter 1.44, purity 1.13, spread 0.19
+     inlet 0.11, recovery 2.29, slope 0.37
+  flow   42.43  u 1.26 (2.96 %)
+  energy 1.284  u 0.039; power factor 0.9975, read 1.219
+day 2: read 43.5 Nm3/h; factors 0.9775 1.0061 1.0032 = 0.9867
+  %: meter 0.50, purity 0.48, spread 0.38
+     inlet 0.10, recovery 0.35, slope 0.09
+  flow   42.92  u 0.38 (0.88 %)
+  energy 1.267  u 0.014; power factor 0.9996, read 1.251
+steps of day 1: 44.8 40.29 41.89 42.43
+slope of purity, % per point: purity -1.08, recovery -1.89, air -0.26
+recovery gained: 25-35 C 2.91 %, 35-45 C 1.83 %
+10 % less air at 35 C: feed 0.900, recovery 0.6220 -> 0.6247 (+0.44 %)
+left out, day 2: 0.1 kPa 0.11 %; 3 points of humidity 0.16 kPa,
+  0.18 %; with both the total is 0.89 %
+outlet 10 % lower on the hot day: power 0.934 (held 0.9975), energy 1.202

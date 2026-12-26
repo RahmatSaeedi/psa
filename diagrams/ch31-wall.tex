@@ -1,0 +1,20 @@
+% Chapter 31, lesson d: what each part of the wall is for (1 mm = 9 mm on paper).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, x=11mm, y=1mm]
+  \draw[draw=c1, fill=c1!18] (0,16) rectangle (2.58,30);
+  \draw[draw=c2, fill=c2!18] (2.58,16) rectangle (3.58,30);
+  \draw[draw=c3, fill=c3!18] (3.58,16) rectangle (5,30);
+  \node at (1.29,23) {$2.58$}; \node at (3.08,23) {$1$}; \node at (4.29,23) {$1.42$};
+  \node[anchor=west] at (5.2,23) {ورق پیشنهادی: ۵ میلی‌متر};
+  \draw[draw=c1, fill=c1!18] (0,-6) rectangle (2.58,8);
+  \draw[draw=c2, fill=c2!18] (2.58,-6) rectangle (3.58,8);
+  \draw[draw=c4, fill=c4!14] (3.58,-6) rectangle (8,8);
+  \node at (1.29,1) {$2.58$}; \node at (3.08,1) {$1$}; \node at (5.8,1) {$4.42$};
+  \node[anchor=west] at (8.2,1) {ورق نهایی: ۸ میلی‌متر};
+  \node[note, anchor=south] at (1.0,31) {برای فشار\\طراحی};
+  \node[note, anchor=south] at (3.08,31) {برای\\خوردگی};
+  \node[note, anchor=south] at (5.0,31) {تا ضخامت\\ورق بازار};
+  \node[note, anchor=north] at (5.8,-7) {برای خستگی};
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 15, lesson c: feed air per mole of product against recovery.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=66mm, xmin=0.1, xmax=1.02, ymin=0, ymax=30,
+      xtick={0.2,0.4,0.6,0.8,1}, ytick={0,5,10,15,20,25,30}, xlabel={بازیابی}, ylabel={مول خوراک برای هر مول محصول}]
+    \addplot[s1] table[col sep=comma, x=psi, y=feed] {data/ch15-feed.csv};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(0.2,22.198) (0.3,14.799) (0.4,11.099) (0.8,5.55) (0.9,4.933)};
+    \draw[dimline, draw=c2, line width=0.8pt] (axis cs:0.3,22.198)--(axis cs:0.3,14.799);
+    \draw[cRule] (axis cs:0.2,22.198)--(axis cs:0.31,22.198);
+    \node[anchor=west] at (axis cs:0.31,18.7) {از $0.2$ به $0.3$: کاهش $7.4$ مول};
+    \node[anchor=south] at (axis cs:0.85,6.2) {از $0.8$ به $0.9$: کاهش $0.6$ مول};
+    \addplot[sLimit] coordinates {(0.1,4.44) (1.02,4.44)};
+    \node[anchor=north east] at (axis cs:0.7,4.2) {کمترین خوراک ممکن: $4.44$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

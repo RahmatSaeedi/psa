@@ -1,0 +1,26 @@
+{
+  "seal_replacement_age": {
+    "value": 12,
+    "unit": "month",
+    "note": "planned replacement of main-valve seals, example plant of Ch 41",
+    "tag": "computed",
+    "source": "companion/ch41/upkeep.py (assumed inputs)",
+    "retrieved": "2026-12-24"
+  },
+  "seal_failures_per_year": {
+    "value": 0.4038,
+    "unit": "1/year",
+    "note": "unplanned seal failures of 4 main valves with planned replacement at 12 months",
+    "tag": "computed",
+    "source": "companion/ch41/upkeep.py (assumed inputs)",
+    "retrieved": "2026-12-24"
+  },
+  "compressor_power_per_bar": {
+    "value": 0.0801,
+    "unit": "1/bar",
+    "note": "relative rise of isentropic power per bar at 8 bar absolute",
+    "tag": "computed",
+    "source": "companion/ch41/upkeep.py (assumed inputs)",
+    "retrieved": "2026-12-24"
+  }
+}

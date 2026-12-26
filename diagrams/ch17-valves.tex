@@ -1,0 +1,24 @@
+% Chapter 17: the two beds, the valves and the tank; open valves of the first half cycle in blue.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+  bed/.style={draw=cInkB, line width=0.8pt, rounded corners=3mm, fill=c1!12, minimum width=17mm, minimum height=44mm, align=center}]
+  % valve: two triangles; #1 colour
+  \newcommand{\valve}[3]{\begin{scope}[shift={(#1)}, rotate=#2]
+     \draw[#3, line width=0.8pt, fill=#3!25] (-2.6mm,-1.8mm)--(-2.6mm,1.8mm)--(2.6mm,-1.8mm)--(2.6mm,1.8mm)--cycle;\end{scope}}
+  \node[bed, fill=c1!22] (A) at (0,0) {بستر\\الف}; \node[bed, fill=c2!12] (B) at (52mm,0) {بستر\\ب};
+  % bottom: feed and waste
+  \draw[flow, draw=c1] (-34mm,-32mm)--(0,-32mm)--(0,-22mm); \valve{-14mm,-32mm}{0}{c1}
+  \node[anchor=south, align=center] at (-29mm,-30mm) {هوا\\۶ بار};
+  \draw[flow, draw=c1] (52mm,-22mm)--(52mm,-32mm)--(86mm,-32mm); \valve{66mm,-32mm}{0}{c1}
+  \node[anchor=south, align=center] at (81mm,-30mm) {پسماند\\۱ بار};
+  \node[note] at (-14mm,-38mm) {شیر خوراک}; \node[note] at (66mm,-38mm) {شیر پسماند};
+  % top: link and product
+  \draw[flow, draw=c1] (0,22mm)--(0,30mm)--(52mm,30mm)--(52mm,22mm); \valve{26mm,30mm}{0}{c1}
+  \node[note] at (26mm,24mm) {شیر شست‌وشو\\و هم‌فشارسازی};
+  \draw[flow, draw=c1] (0,30mm)--(0,46mm)--(56mm,46mm); \valve{26mm,46mm}{0}{c1}
+  \node[note] at (26mm,52mm) {شیر یک‌طرفه محصول};
+  \node[blkC, minimum width=26mm, minimum height=14mm] (T) at (70mm,46mm) {مخزن محصول};
+  \draw[flow] (T.east)--++(15mm,0) node[right, align=center] {دبی ثابت\\$\dot n_P$};
+\end{tikzpicture}}
+\end{document}

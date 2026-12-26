@@ -1,0 +1,28 @@
+rho 0.3948, ln(1/rho) 0.9295
+mean isothermal work/RT, from P0 to 0.4: 0.3938, held at 0.4: 0.9295, share
+      0.4236
+isentropic: 0.4279 and 1.0646
+r 1.100: isentropic/RT 0.0966 lobe/RT 0.1000 ratio 0.9662 x 0.75 = 0.725
+r 1.580: isentropic/RT 0.4887 lobe/RT 0.5800 ratio 0.8425 x 0.75 = 0.632
+r 2.026: isentropic/RT 0.7826 lobe/RT 1.0265 ratio 0.7624 x 0.75 = 0.572
+r 2.533: isentropic/RT 1.0646 lobe/RT 1.5331 ratio 0.6944 x 0.75 = 0.521
+r 3.377: isentropic/RT 1.4556 lobe/RT 2.3775 ratio 0.6122 x 0.75 = 0.459
+r 4.000: isentropic/RT 1.7010 lobe/RT 3.0000 ratio 0.5670 x 0.75 = 0.425
+r 6.400: isentropic/RT 2.4485 lobe/RT 5.4000 ratio 0.4534 x 0.75 = 0.340
+lobe, r 2.03: warmer by 87 K
+lobe, r 2.53: warmer by 131 K
+lobe, r 3.38: warmer by 203 K
+mean isentropic work/RT, following 0.741 / 1.065
+per Nm3/h product: PSA air 8.16 m3/h; VPSA air 6.09, pump at 0.4 bar 12.67
+      m3/h
+  for 20 Nm3/h: 163, 122, 253 m3/h
+  w feed 906, booster 4052, pump 3042 or 989 J/mol; 0.3281 mol/s of O2 is one
+      short ton a day
+patent case 1: feed 8.375, waste 7.264 mol/mol O2; kW/TPD feed 3.41 booster
+      1.92 pump 4.29 to 13.18
+   sum 9.62 to 18.51, printed 11.8; = 0.401 kWh/Nm3 of 90 % gas
+  w feed 817, booster 4153, pump 1887 or 722 J/mol; 0.3281 mol/s of O2 is one
+      short ton a day
+patent case 3: feed 9.742, waste 8.631 mol/mol O2; kW/TPD feed 3.58 booster
+      1.97 pump 3.72 to 9.72
+   sum 9.26 to 15.26, printed 11.0; = 0.374 kWh/Nm3 of 90 % gas

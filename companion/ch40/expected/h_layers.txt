@@ -1,0 +1,15 @@
+one monitor 0.0250; two independent 0.000625 (product of means), 0.000833 
+    (true mean)
+with beta 0.1: independent 0.000675 + shared 0.0025 = 0.00318; ratio 7.9 
+    instead of 30
+test takes 2 h = 2.283e-04 yr: best interval 0.0956 yr = 35 days, sum 0.00478
+example 3 layers: 0.1 x 0.1 x 0.1 x 0.01 = 1.0e-05
+needed: target 1e-5 with nu0 0.1 and valve 0.01, operator 0.1: 1.0e-03; t_p 
+    for 0.001 at 0.05: 0.040 yr
+individual risk, first design: presence 1 h/day 1.10e-06, present for repair 
+    2.65e-05
+separate circuits 3.10e-06; final design 7.75e-07
+presence 1 h/day: separate 1.29e-07, final 3.23e-08
+enriched, alarm works, person called in: 1.24e-04; with automatic isolation 
+    that fails 1 time in 100: 1.24e-06; with the unwarned part 2.01e-06
+vessels: 3 x 2e-6 to 6e-6 = 6e-06 to 1.8e-05 1/yr; present 1 h/day: 7.50e-07

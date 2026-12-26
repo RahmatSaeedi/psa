@@ -1,0 +1,16 @@
+% Appendix C: seven sheets, one datum
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=33mm, minimum height=14mm}]
+  \node[blkA] (g) at (58mm,0)  {برگه ۱: چیدمان کلی\\خط مبنا، ارتفاع‌ها، جهت‌ها};
+  \node[blk]  (s) at (116mm,-27mm) {برگه ۲\\بدنه و عدسی};
+  \node[blk]  (n) at (77mm,-27mm) {برگه ۳\\نازل و فلنج};
+  \node[blk]  (b) at (38mm,-27mm) {برگه ۴\\بستر و صافی‌ها};
+  \node[blk]  (k) at (-1mm,-27mm) {برگه ۵\\پایه استوانه‌ای};
+  \node[blkB] (w) at (77mm,-54mm) {برگه ۶\\نقشه جوش};
+  \node[blkD] (p) at (38mm,-54mm) {برگه ۷\\پلاک مشخصات};
+  \foreach \x in {s,n,b,k} \draw[flow] (g.south)--++(0,-6mm)-|(\x.north);
+  \draw[flow] (n)--(w); \draw[flow] (w)--(p);
+  \foreach \x in {s,b,k} \draw[cInk, line width=0.7pt] (\x.south)--++(0,-6mm)-|(77mm,-41mm);
+\end{tikzpicture}}
+\end{document}

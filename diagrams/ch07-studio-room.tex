@@ -1,0 +1,18 @@
+% Chapter 7, design studio of Part 1: oxygen in the two rooms after the fan has stopped, leak 4 m3/h.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=68mm, xmin=0, xmax=240, ymin=20.5, ymax=27,
+      xtick={0,60,120,180,240}, ytick={21,22,23,24,25,26,27},
+      xlabel={زمان از توقف هواکش (دقیقه)}, ylabel={درصد اکسیژن در اتاق}]
+    \addplot[s5] table[col sep=comma, x=t, y=basement] {data/ch07-studio.csv};
+    \addplot[s3] table[col sep=comma, x=t, y=yard] {data/ch07-studio.csv};
+    \draw[sLimit] (axis cs:0,23.5)--(axis cs:240,23.5);
+    \node[anchor=south east] at (axis cs:240,23.5) {حد هشدار: $23.5$ درصد};
+    \node[anchor=south east] at (axis cs:150,25.8) {زیرزمین};
+    \node[anchor=south east] at (axis cs:240,21.4) {ساختمان حیاط};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(62.7,23.5)};
+    \node[anchor=north west] at (axis cs:64,23.45) {$63$ دقیقه};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

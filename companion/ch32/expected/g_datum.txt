@@ -1,0 +1,6 @@
+plate tilted 6 mm over the diameter: angle 0.34 deg; bed depth +-3 of 1600;
+    velocity +-0.115 %
+flatness class F 3 mm, E 1.5 mm; smallest bead 1.2 mm
+tape: gap 3 mm, may lose 0.3 of its free thickness: at least 10 mm free;
+    pressed 7 to 10 mm; H2 chain: g 41.6 +-9.8, least 31.8 mm
+vessel leaning 1 in 500 over 3 m: 6 mm

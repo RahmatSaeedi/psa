@@ -1,0 +1,22 @@
+% Chapter 19, lesson e: impact force against drop height, band for E = 0.5 to 10 GPa.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=5, ymin=0, ymax=11,
+      xlabel={ارتفاع سقوط آزاد (متر)}, ylabel={نیروی برخورد (نیوتن)}, ytick={0,2,4,6,8,10}]
+    \addplot[name path=hi, draw=none, forget plot] table[col sep=comma, x=h, y=high] {data/ch19-impact.csv};
+    \addplot[name path=lo, draw=none, forget plot] table[col sep=comma, x=h, y=low] {data/ch19-impact.csv};
+    \addplot[c1!14] fill between[of=hi and lo];
+    \addplot[s1] table[col sep=comma, x=h, y=F] {data/ch19-impact.csv};
+    \draw[sLimit] (axis cs:0,4.45)--(axis cs:5,4.45);
+    \draw[s5] (axis cs:1,0)--(axis cs:1,9);
+    \node[anchor=south, align=center] at (axis cs:1.15,9) {حد سازنده: ۱ متر};
+    \node[note, anchor=north east] at (axis cs:5,4.4) {میانگین استحکام: ۴٫۴ نیوتن};
+    \node[anchor=south east] at (axis cs:4.1,5.25) {$E=2$ گیگاپاسکال};
+    \node[note, anchor=north] at (axis cs:3.8,9.0) {۱۰ گیگاپاسکال};
+    \node[note, anchor=north] at (axis cs:3.8,2.85) {۰٫۵ گیگاپاسکال};
+    \draw[draw=cInkB, line width=0.5pt] (axis cs:0,0.0337)--(axis cs:5,0.0337);
+    \node[note, anchor=south west] at (axis cs:1.05,0.1) {بار ایستا: ۰٫۰۳ نیوتن (روی محور)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

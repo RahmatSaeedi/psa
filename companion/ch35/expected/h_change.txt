@@ -1,0 +1,15 @@
+t = 60 s: cycle 120 s, 240000 cycles/yr, vessel 2.4 million = 10.0 yr, front
+   0.80 L
+   O2 lost 0.550, recovery 0.450; valve, 0.5 million strokes = 25.0 months
+   product flow -0.0 %, line pressure swing -0.0 %
+t = 54 s: cycle 108 s, 266667 cycles/yr, vessel 2.4 million = 9.0 yr, front
+   0.72 L
+   O2 lost 0.572, recovery 0.428; valve, 0.5 million strokes = 22.5 months
+   product flow -4.9 %, line pressure swing -14.4 %
+t = 48 s: cycle 96 s, 300000 cycles/yr, vessel 2.4 million = 8.0 yr, front
+   0.64 L
+   O2 lost 0.600, recovery 0.400; valve, 0.5 million strokes = 20.0 months
+   product flow -11.1 %, line pressure swing -28.9 %
+swing at 60 s, 10 % of 40 Nm3/h stored in 1 m3 at 40 C: 0.077 bar
+other motor and 1500 dollar discount: C 426.6, B 426.8 thousand dollar
+8-digit hexadecimal check value: 2^32 = 4294967296, chance 2.33e-10

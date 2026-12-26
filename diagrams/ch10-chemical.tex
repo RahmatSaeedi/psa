@@ -1,0 +1,18 @@
+% Chapter 10, lesson b: chemical potential of an ideal gas against its partial pressure, 303 K.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0, xmax=5.6, ymin=-4, ymax=5.4,
+      xtick={0,0.8,2,4}, xticklabels={0,0.8,2,4}, ytick={-4,-2,0,2,4},
+      xlabel={فشار جزئی نیتروژن (بار)}, ylabel={$\mu_N-\mu_N^{\circ}$ (کیلوژول بر مول)}]
+    \addplot[s1, domain=0.21:5.3, samples=160] {2.5193*ln(x)};
+    \draw[cRule, line width=0.6pt] (axis cs:0.8,-4)--(axis cs:0.8,-0.562) (axis cs:4,-4)--(axis cs:4,3.4925);
+    \draw[cRule, line width=0.6pt] (axis cs:0.8,-0.562)--(axis cs:5,-0.562) (axis cs:4,3.4925)--(axis cs:5,3.4925);
+    \addplot[only marks, mark=*, mark size=2.4pt, color=cInk] coordinates {(0.8,-0.562) (4,3.4925)};
+    \draw[dimline, draw=c2, line width=0.8pt] (axis cs:4.75,-0.562)--(axis cs:4.75,3.4925);
+    \node[anchor=west] at (axis cs:4.8,1.45) {$RT\ln 5=4.06$};
+    \node[anchor=south east] at (axis cs:3.9,3.6) {گاز خوراک};
+    \node[anchor=north west] at (axis cs:0.95,-0.75) {گاز پایان احیا};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

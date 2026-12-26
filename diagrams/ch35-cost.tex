@@ -1,0 +1,22 @@
+% Chapter 35: ten-year cost of bids A and B minus that of C, against the electricity price
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=122mm, height=74mm, xmin=0, xmax=0.13, ymin=-25, ymax=66,
+      xtick={0,0.02,0.04,0.06,0.08,0.10,0.12}, xticklabels={$0$,$0.02$,$0.04$,$0.06$,$0.08$,$0.10$,$0.12$},
+      ytick={-20,0,20,40,60},
+      xlabel={بهای برق (دلار بر کیلووات‌ساعت)}, ylabel={هزینه ده‌ساله منهای هزینه \mbox{$\mathrm{C}$} (هزار دلار)}]
+    \draw[cInkB, line width=0.8pt] (axis cs:0,0)--(axis cs:0.13,0);
+    \addplot[s2] table[col sep=comma, x=c, y=AC] {data/ch35-cost.csv};
+    \addplot[s1] table[col sep=comma, x=c, y=BC] {data/ch35-cost.csv};
+    \node[anchor=west] at (axis cs:0.1205,60.5) {$\mathrm{A}$};
+    \node[anchor=west] at (axis cs:0.1205,11) {$\mathrm{B}$};
+    \addplot[only marks, mark=*, mark size=2pt, color=cInk] coordinates {(0.0260,0) (0.0581,0)};
+    \node[anchor=south east] at (axis cs:0.0255,1) {$0.026$};
+    \node[anchor=north west] at (axis cs:0.0583,-1.5) {$0.058$};
+    \draw[sLimit] (axis cs:0.10,-25)--(axis cs:0.10,47.6);
+    \node[note, anchor=south west] at (axis cs:0.101,-23) {بهای مثال};
+    \node[note, anchor=south] at (axis cs:0.03,40) {بالای صفر: از \mbox{$\mathrm{C}$} گران‌تر};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Chapter 35: from the grid to the gas: which power is on the sheet
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \tikzset{b/.style={minimum width=22mm, minimum height=13mm}}
+  \draw[boundary] (17mm,-32mm) rectangle (103mm,14mm);
+  \node[note, anchor=south] at (60mm,14.5mm) {مرز مجموعه کمپرسور};
+  \node[blk, b]  (g) at (134mm,0) {شبکه برق};
+  \node[blkA, b] (m) at (74mm,0)  {موتور\\$\eta_m$};
+  \node[blkA, b] (c) at (33mm,0)  {کمپرسور};
+  \node[blkA, b] (f) at (74mm,-23mm) {فن خنک‌کن};
+  \node[blk, b] (o) at (-6mm,0) {هوای فشرده};
+  \draw[flow] (g)--node[above, pos=0.22, note]{$\dot W_{\mathrm{in}}$}(m);
+  \draw[flow] (m)--node[above, note]{$\dot W_s$}(c); \draw[flow] (c)--(o);
+  \draw[flow] (94mm,0)|-node[pos=0.75, above, note]{$\dot W_f$}(f);
+  \fill (94mm,0) circle (0.7mm);
+  \draw[flowinfo] (m.south)--node[left, note]{گرما}(74mm,-12.5mm);
+\end{tikzpicture}}
+\end{document}

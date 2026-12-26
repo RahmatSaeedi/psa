@@ -1,0 +1,19 @@
+% Chapter 3, lesson f: highest temperature of the trapped gas against the time of the pressure rise.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=74mm, xmode=log, xmin=0.01, xmax=33, ymin=0, ymax=880,
+      xtick={0.01,0.1,1,10}, xticklabels={0.01,0.1,1,10}, ytick={0,200,400,600,800},
+      xlabel={مدت افزایش فشار (ثانیه)، مقیاس لگاریتمی}, ylabel={بیشترین دمای گاز (درجه سلسیوس)}]
+    \addplot[s5] table[col sep=comma, x=t, y=high] {data/ch03-opening.csv};
+    \addplot[s1] table[col sep=comma, x=t, y=low] {data/ch03-opening.csv};
+    \draw[sLimit] (axis cs:0.01,225)--(axis cs:33,225);
+    \node[anchor=south east, align=center] at (axis cs:33,232) {پایین‌ترین دمای خوداشتعالی\\پلی‌اتیلن: $225$};
+    \node[anchor=west] at (axis cs:0.36,610) {تا $150$ بار نسبی};
+    \node[anchor=north west] at (axis cs:0.012,170) {تا $5$ بار نسبی};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c5] coordinates {(1,393) (10,95)};
+    \node[anchor=south west] at (axis cs:1.05,393) {$393$};
+    \node[anchor=south west] at (axis cs:10.4,95) {$95$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

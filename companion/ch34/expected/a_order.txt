@@ -1,0 +1,15 @@
+weld       d   48  ES     0  LS     0  float    0
+hydro      d    8  ES    48  LS    48  float    0
+clean      d   16  ES    56  LS    56  float    0
+dry        d    6  ES    72  LS    72  float    0
+inspect    d    4  ES    78  LS    78  float    0
+internals  d   24  ES     0  LS    58  float   58
+sample     d   30  ES     0  LS    60  float   60
+mount      d    8  ES    82  LS    82  float    0
+fill       d   10  ES    90  LS    90  float    0
+close      d    8  ES   100  LS   100  float    0
+purge      d    3  ES   108  LS   108  float    0
+total 111 h; cleanliness inspector 10 h late: 121 h; sample 10 h late: 111 h;
+    sample 60 h late: 111 h
+repeat from cleaning: clean, dry, inspect, mount, fill, close, purge: 55 h;
+    weld repair after filling, from hydro: 63 h

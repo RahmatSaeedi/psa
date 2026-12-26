@@ -1,0 +1,17 @@
+% Chapter 6, map: pipe, valve and bed, and the question each lesson adds.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=31mm, minimum height=13mm}]
+  \node[blkA] (a) at (114mm,0) {گران‌روی\\و جریان آرام};
+  \node[blkA] (b) at (76mm,0)  {جریان آشفته\\و ضریب اصطکاک};
+  \node[blkA] (c) at (38mm,0)  {ضریب افت\\و خط کامل};
+  \node[blkA] (d) at (0,0)     {گازی که\\در لوله منبسط می‌شود};
+  \node[blkD] (e) at (0,-24mm)    {بیشترین دبی\\یک گلوگاه};
+  \node[blkD] (f) at (38mm,-24mm) {ضریب جریان\\شیر};
+  \node[blkC] (g) at (76mm,-24mm) {افت فشار\\بستر};
+  \node[blkC] (h) at (114mm,-24mm){کوچک‌ترین قطر\\بستر};
+  \node[blkB] (i) at (114mm,-48mm){لحظه باز شدن\\شیر};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d); \draw[flow] (d)--(e);
+  \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h); \draw[flow] (h)--(i);
+\end{tikzpicture}}
+\end{document}

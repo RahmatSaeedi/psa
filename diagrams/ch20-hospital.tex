@@ -1,0 +1,18 @@
+% Chapter 20, lesson h: mean flow of each hour, ordinary and design day, and the design demand.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=126mm, height=72mm, xmin=0, xmax=24, ymin=0, ymax=38,
+      xtick={0,6,8,12,14,18,24}, ytick={0,10,20,30},
+      xlabel={ساعت شبانه‌روز}, ylabel={جریان ($\mathrm{Nm^3/h}$)}]
+    \addplot[s1, const plot] table[col sep=comma, x=hour, y=ordinary] {data/ch20-hospital.csv};
+    \addplot[s2, const plot] table[col sep=comma, x=hour, y=design] {data/ch20-hospital.csv};
+    \addplot[s5] coordinates {(0,33.54) (24,33.54)};
+    \node[anchor=south west] at (axis cs:0.3,33.6) {تقاضای مبنا: $33.5$};
+    \node[anchor=south west] at (axis cs:0.3,23.4) {روز مبنا: زمستان، سال دهم};
+    \node[anchor=north west] at (axis cs:0.3,15.6) {روز عادی سال اول};
+    \draw[dimline] (axis cs:13.5,30.1) -- (axis cs:13.5,33.4);
+    \node[anchor=west] at (axis cs:14.2,31.4) {$1.645\,s$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

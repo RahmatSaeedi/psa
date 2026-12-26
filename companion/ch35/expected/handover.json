@@ -1,0 +1,10 @@
+{
+  "value_of_one_kilowatt": {
+    "value": 5368,
+    "unit": "dollar/kW",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "present value of one kW of mean power in the example of chapter 35: 8000 h/yr, 0.10 dollar/kWh, 8 %, 10 yr",
+    "source": "companion/ch35/buying.py"
+  }
+}

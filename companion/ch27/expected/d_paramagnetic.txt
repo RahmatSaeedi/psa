@@ -1,0 +1,9 @@
+Curie, S = 1, 293.15 K: 4.2884e-08 m3/mol; measured 4.2920e-08; ratio 0.9992
+cgs 3449e-6 in SI: 4.3341e-08
+volume susceptibility of O2 at 1 atm, 20 C: 1.784e-06
+Curie: energy ratio mu_B B/(k T), B = 1 T, 293 K: 0.00229
+force on 3.35e-08 m3, B dB/dx = 50.0 T2/m: 2.38 micronewton
+argon: calculated -0.220 %, manual -0.23 %; product with 4.10 % Ar: -0.0090 
+    points
+span at 91.0 kPa, used at 90.0 kPa: 92.0 reads 90.99; at 81.5 kPa 82.40
+cell 1 K warmer, 1/T2: -0.68 %

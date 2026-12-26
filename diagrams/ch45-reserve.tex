@@ -1,0 +1,17 @@
+% Chapter 45: reserve. Numbers: companion/ch45/expected/chain.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=125mm, height=74mm, xmin=0, xmax=32, ymin=0, ymax=760, xtick={0,6,12,18,24,30},
+      xlabel={ساعت پس از توقف}, ylabel={گاز مانده در سیلندرها (\mbox{$\mathrm{Nm^3}$})}]
+    \addplot[s1] table[col sep=comma, x=hours, y=day] {data/ch45-reserve.csv};
+    \addplot[s2] table[col sep=comma, x=hours, y=surge] {data/ch45-reserve.csv};
+    \draw[sLimit] (axis cs:12,0) -- (axis cs:12,700);
+    \draw[sLimit] (axis cs:24,0) -- (axis cs:24,700);
+    \node[anchor=south, text=cInkB, align=center] at (axis cs:12,700) {سیلندر تازه،\\راه باز};
+    \node[anchor=south, text=cInkB, align=center] at (axis cs:24,700) {سیلندر تازه،\\راه بسته};
+    \node[anchor=west, text=cInk] at (axis cs:15,370) {روز زمستانی سال دهم};
+    \node[anchor=east, text=cInk] at (axis cs:7,250) {همه‌گیری};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,17 @@
+% Chapter 4, lesson g: 100 mol of dry air plus 2.86 mol of water vapour; the ratio of the dry gases does not change.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \newcommand{\Row}[6]{\begin{scope}[shift={(0,#1)}]
+     \fill[c2!45] (#2,0) rectangle ++(20.95mm,11mm); \fill[c1!22] (#2,0) ++(20.95mm,0) rectangle ++(79.05mm,11mm);
+     \draw[cInkB, line width=0.6pt] (#2,0) rectangle ++(100mm,11mm); \draw[cInkB, line width=0.4pt] (#2,0) ++(20.95mm,0)--++(0,11mm);
+     \node[align=center] at ([xshift=10.5mm]#2,5.5mm) {#3}; \node[align=center] at ([xshift=60mm]#2,5.5mm) {#4};
+     \node[anchor=west, align=center] at (107mm,5.5mm) {#5}; #6\end{scope}}
+  \Row{24mm}{0mm}{$20.95$}{نیتروژن و آرگون: $79.05$}{هوای خشک\\$100\ \mathrm{mol}$}{}
+  \Row{0mm}{0mm}{$20.95$}{نیتروژن و آرگون: $79.05$}{هوای اتاق\\$102.86\ \mathrm{mol}$}{%
+     \fill[c4!75] (100mm,0) rectangle (102.86mm,11mm); \draw[cInkB, line width=0.6pt] (100mm,0) rectangle (102.86mm,11mm);
+     \draw[cInkB, line width=0.4pt] (101.4mm,0)--(101.4mm,-5mm) node[anchor=north] {بخار آب: $2.86$};}
+  \node[anchor=south] at (10.5mm,36mm) {اکسیژن};
+  \node[anchor=north] at (30mm,-5mm) {$20.95/100=20.95\,\%$ خشک،\quad $20.95/102.86=20.37\,\%$ مرطوب};
+\end{tikzpicture}}
+\end{document}

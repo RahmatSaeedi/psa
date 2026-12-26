@@ -1,0 +1,16 @@
+Q max 0.946, lower working limit 0.707 kJ/mm
+90 A: speed 105 to 141 mm/min
+100 A: speed 117 to 156 mm/min
+110 A: speed 128 to 172 mm/min
+120 A: speed 140 to 187 mm/min
+130 A: speed 152 to 203 mm/min
+140 A: speed 163 to 219 mm/min
+corner 130 A, 120 mm/min: Q 1.196; 1.26 of the maximum
+one 3.2 mm electrode: 68 s at 126 A, at 120 A 71.4 s, 179 mm at 150 mm/min
+  shortest bead of one electrode at 90 A: 166.6 mm
+  shortest bead of one electrode at 120 A: 166.6 mm
+  shortest bead of one electrode at 140 A: 166.6 mm
+the same, electrode of 450 mm (85 s): 208 mm
+plate temperature for 25 s at Q 0.946: 118 C (cover), 138 C (0.9)
+exercise: Q 0.883, plate at 170 C: 26.1 s
+covering pass: t85 at 110 C 24.0 s; at 200 C 40.1 s

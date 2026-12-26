@@ -1,0 +1,39 @@
+% Appendix D, lesson a: the seams of the project vessel and the stress across each of them.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  % project vessel 1:18, seam marks of companion/design/vessel.py
+  \draw[draw=cInk, line width=0.9pt, fill=c1!7] (0,0)--(0,83mm) arc[start angle=180, end angle=0, x radius=17mm, y radius=8.5mm]--(34mm,0)
+      arc[start angle=0, end angle=-180, x radius=17mm, y radius=8.5mm]--cycle;
+  \draw[c2, line width=1.6pt] (0,2.2mm)--(34mm,2.2mm); \draw[c2, line width=1.6pt] (0,80.8mm)--(34mm,80.8mm);
+  \draw[c5, line width=1.8pt, dashed] (25mm,2.2mm)--(25mm,80.8mm);
+  \draw[draw=c3, line width=1.4pt, rounded corners=2.6mm, fill=white] (2.5mm,8mm) rectangle (20.5mm,26mm);
+  \draw[draw=c4, line width=1.4pt, fill=cFill] (11.5mm,17mm) circle (4.7mm);
+  \draw[draw=c4, line width=1.2pt, fill=cFill] (14mm,-8.3mm)--(14mm,-15mm)--(20mm,-15mm)--(20mm,-8.3mm);
+  \draw[draw=c4, line width=1.2pt, fill=cFill] (14mm,91.3mm)--(14mm,98mm)--(20mm,98mm)--(20mm,91.3mm);
+  \draw[cInkB, line width=0.4pt] (25mm,52mm)--(40mm,52mm) node[anchor=west] {$\mathrm{L1}$};
+  \draw[cInkB, line width=0.4pt] (34mm,2.2mm)--(40mm,2.2mm) node[anchor=west] {$\mathrm{C1}$};
+  \draw[cInkB, line width=0.4pt] (34mm,80.8mm)--(40mm,80.8mm) node[anchor=west] {$\mathrm{C2}$};
+  \draw[cInkB, line width=0.4pt] (20.5mm,22mm)--(40mm,22mm) node[anchor=west] {$\mathrm{P1}$};
+  \draw[cInkB, line width=0.4pt] (16.2mm,16mm)--(40mm,14mm) node[anchor=west] {$\mathrm{N3}$};
+  \draw[cInkB, line width=0.4pt] (20mm,-11mm)--(40mm,-11mm) node[anchor=west] {$\mathrm{N1}$};
+  \draw[cInkB, line width=0.4pt] (20mm,94mm)--(40mm,94mm) node[anchor=west] {$\mathrm{N2}$};
+  \draw[dimline] (-5mm,0)--(-5mm,83mm); \node[rotate=90, font=\footnotesize] at (-9mm,41mm) {$1500\ \mathrm{mm}$};
+  \draw[dimline] (0,-20mm)--(34mm,-20mm); \node[font=\footnotesize] at (17mm,-24mm) {$D=600\ \mathrm{mm}$};
+  % two elements of wall
+  \begin{scope}[shift={(74mm,50mm)}]
+    \draw[fill=cFill, draw=cInkB, line width=0.7pt] (0,0) rectangle (26mm,26mm);
+    \draw[c5, line width=1.8pt] (13mm,0)--(13mm,26mm);
+    \draw[flow, line width=1.3pt] (27mm,13mm)--(42mm,13mm); \draw[flow, line width=1.3pt] (-1mm,13mm)--(-16mm,13mm);
+    \node[font=\footnotesize] at (35mm,18mm) {$\sigma_\theta$};
+    \node[align=center] at (13mm,33mm) {درز طولی $\mathrm{L1}$\\ \mbox{$37.5\ \mathrm{MPa}$}};
+  \end{scope}
+  \begin{scope}[shift={(74mm,-6mm)}]
+    \draw[fill=cFill, draw=cInkB, line width=0.7pt] (0,0) rectangle (26mm,26mm);
+    \draw[c2, line width=1.8pt] (0,13mm)--(26mm,13mm);
+    \draw[flow, line width=0.8pt] (13mm,27mm)--(13mm,34.5mm); \draw[flow, line width=0.8pt] (13mm,-1mm)--(13mm,-8.5mm);
+    \node[font=\footnotesize] at (19mm,31mm) {$\sigma_z$};
+    \node[align=center, anchor=west] at (29mm,13mm) {درز محیطی $\mathrm{C1}$\\ \mbox{$18.75\ \mathrm{MPa}$}};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

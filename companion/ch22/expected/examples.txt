@@ -1,0 +1,21 @@
+Example 1: clinic, 12 Nm3/h, 93 %, psi 0.42, L 1.2, cycle 86
+F 126.80 Nm3/h = 1.5715 mol/s; A 0.10218; D 0.3607; chosen 0.36: mass 77.1,
+    gives 11.95
+Example 2: 0.80 m vessels at hand, psi 0.42
+product 59.0, air 624, mass 381; with 0.45 63.2
+Example 3: offer 50 Nm3/h with 300 Nm3/h of air, 2 x 120 kg
+psi 0.740; bed size factor 4.80; N2 2.886 mol/s; longest half cycle at swing
+    .923: 38.4 s, at 72 %: 27.8 s
+Exercises
+1 F 221.9 W 201.9 yW 0.1382 W_N 172.8 W_Ar 1.24
+2 psi of 8 Nm3/h from 30 of air: 1.18; smallest air 35.5
+3 product with psi .40, D .60: 31.6; D for 35: 0.631
+4 slope at the design 4.97
+5 u at 1.2 bar, 3.4e-5: 0.421, u_mf 0.448, ratio 0.94; C 2.53e-05
+6 x_top all lost 0.792, empty upper space: n 8.35 f 0.749
+7 L 1.6, full valve 6.67e-05: allowed above 5.84 bar; first step 4.53e-05:
+    above 3.03
+8 t_half for 214.2 kg at 60 %: 35.6 s
+9 psi of 29 from 350: 0.368; 32 from 345 0.412; 32 from 310 0.458
+10 psi needed for 35 and 30: 0.443, 0.380; bed 0.65: 36.2..41.8, mass 251;
+    bed 0.50: 24.7 and 33.6

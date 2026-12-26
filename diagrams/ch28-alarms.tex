@@ -1,0 +1,12 @@
+% Chapter 28: noisy reading near an alarm limit
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=130mm, height=70mm, xmin=0, xmax=120, ymin=89.4, ymax=91.6, ytick={89.5,90,90.5,91,91.5},
+     yticklabel style={/pgf/number format/fixed}, xlabel={زمان (ثانیه)}, ylabel={عدد سنجنده (درصد اکسیژن)}]
+    \addplot[color=c1, line width=0.6pt, mark=*, mark size=0.8pt] table[col sep=comma, x=t, y=y] {data/ch28-noise.csv};
+    \draw[s5] (axis cs:0,90)--(axis cs:120,90); \draw[sLimit] (axis cs:0,90.5)--(axis cs:120,90.5);
+    \node[anchor=west] at (axis cs:121,90) {حد هشدار}; \node[anchor=west] at (axis cs:121,90.5) {خلوص واقعی};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

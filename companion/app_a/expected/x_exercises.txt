@@ -1,0 +1,14 @@
+2: time to 2 bar 60.26 min; line 40
+3: 8 bar.. tau from 7.0 to 6.3 in 15: 142.4; to 5: 47.9 min
+4: trapezoid 0,20,40: 172.269, error +1.884
+5: LDF 0.1 1/s: 95 % after 30.0 s; share in 30 s 0.9502
+6: Newton at Re 1e4: 5.0000, 5.6833, 5.6898, 5.6898, 5.6898; f = 0.0309
+7: 35.238, 25.714, 21.905
+8: 3 bar and 1 bar, equal vessels a = 0.2: difference below 0.05 bar at 9.22 
+    min; step limit 5.0
+9: n for 0.02 from s 0.2: 100
+10: 6 failures a year, 2 months: none 0.3679, more than 2 0.0803
+11: 50 psi gauge at 1 atm: 4.461 bar abs; 120 ft3/min at 20 C, 1 atm = 203.9 
+    m3/h = 190.0 Nm3/h
+12: P 5.6 +- .02, 5.0+-.02 in 6 min: ln ratio 0.1133, u 0.00536, relative 4.73
+     %, tau 52.9 min

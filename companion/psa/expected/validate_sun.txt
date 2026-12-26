@@ -1,0 +1,49 @@
+Sun et al. 2023, Table 5: feed 16, product 1.2 L/min
+                 purity %  recovery %   P after eq.   T min..max
+experiment          92.6      31.4        169 kPa        -
+their model 1       96.3      34.7        (pellet pores only)
+their model 3       93.2      32.4        (+ film, mixing)   290..308 K
+this simulator      95.3      34.1        161 kPa      294..308 K
+  Ar in the product 4.2 %, highest pressure 248 kPa,
+  purge 17.6 % of the feed (moles)
+
+Fig. 2(b): purity against product flow (feed from the paper's
+purity and recovery; purge from the pressure)
+product  feed   purity %            difference   this Ar %
+ L/min   L/min  measured  computed
+  0.8     12.6    93.6     93.7        +0.1        4.2
+  1.0     14.7    93.3     95.4        +2.1        4.3
+  1.2     16.9    92.6     95.4        +2.8        4.3
+  1.4     18.4    91.8     95.2        +3.4        4.2
+  1.6     20.2    91.0     94.4        +3.4        4.2
+  1.8     21.7    89.5     93.4        +3.9        4.2
+  2.0     23.0    86.8     90.6        +3.8        4.0
+mean difference +2.8, largest +3.9 points
+
+What the first case depends on
+                        purity %  recovery %
+Pe = 2 (less mixing)     95.8     34.3
+Pe = 0.4 (more)          93.4     33.4
+no heat to the wall      95.7     34.2
+wall 150 W/(m2 K)        95.2     34.1
+feed 15 L/min            94.7     36.2
+feed 17 L/min            95.4     32.2
+
+Test of steadiness, each run
+limits: stored 5e-05 of the feed in a cycle; in ten
+half cycles 0.002 points of purity and 0.02 K
+run                    half cycles  stored   points    K      steady
+Table 5                   140     3.9e-05  0.0019  0.0103  True
+product 0.8               180     2.0e-05  0.0015  0.0037  True
+product 1.0               160     2.6e-05  0.0016  0.0047  True
+product 1.2               140     3.5e-05  0.0016  0.0087  True
+product 1.4               130     4.6e-05  0.0010  0.0115  True
+product 1.6               140     2.6e-05  0.0017  0.0073  True
+product 1.8               130     2.3e-05  0.0018  0.0085  True
+product 2.0               150     6.6e-06  0.0014  0.0022  True
+Pe = 2 (less mixing)      130     2.9e-05  0.0006  0.0157  True
+Pe = 0.4 (more)           170     5.7e-06  0.0012  0.0016  True
+no heat to the wall       610     1.9e-05  0.0001  0.0191  True
+wall 150 W/(m2 K)         120     9.5e-06  0.0013  0.0032  True
+feed 15 L/min             160     9.8e-06  0.0014  0.0052  True
+feed 17 L/min             140     3.5e-05  0.0016  0.0082  True

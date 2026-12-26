@@ -1,0 +1,15 @@
+% Chapter 14: composition of the gas while a closed stage loses pressure.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=122mm, height=70mm, xmin=0.8, xmax=6.3, ymin=0.75, ymax=1.03, x dir=reverse, axis y line*=left,
+      xtick={6,5,4,3,2,1}, ytick={0.8,0.9,1}, xlabel={فشار مطلق بستر (بار)؛ زمان از چپ به راست}, ylabel={کسر مولی نیتروژن در گاز بستر}]
+    \addplot[s1] table[col sep=comma, x=P, y=y] {data/ch14-blowdown.csv};
+    \addplot[s3] table[col sep=comma, x=P, y=ylin] {data/ch14-blowdown.csv};
+    \addplot[sLimit, domain=0.8:6.3] {0.7811};
+    \node[anchor=west] at (axis cs:2.75,0.855) {هم‌دمای لانگمویر}; \node[anchor=south east] at (axis cs:4.1,0.975) {هم‌دمای خطی};
+    \node[anchor=south, text=cInkB] at (axis cs:2,0.782) {هوا};
+    \addplot[only marks, mark=*, mark size=2pt, color=c1] coordinates {(6,0.7811) (1,0.989)};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

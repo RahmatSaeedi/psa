@@ -1,0 +1,910 @@
+en,fa,abbr,notes,first_chapter
+argon,آرگون,,,4
+purity,خلوص,,,4
+mole fraction,کسر مولی,,,4
+partial pressure,فشار جزئی,,,4
+absolute pressure,فشار مطلق,,,4
+gauge pressure,فشار نسبی,,above the atmosphere,4
+reference conditions,شرایط مرجع,,,4
+dry basis,مبنای خشک,,,4
+wet basis,مبنای مرطوب,,,4
+ideal gas,گاز کامل,,,4
+compressibility factor,ضریب تراکم‌پذیری,,,4
+molar flow rate,دبی مولی,,,4
+mass flow rate,دبی جرمی,,,4
+volumetric flow rate,دبی حجمی,,,4
+relative humidity,رطوبت نسبی,,,5
+dew point,نقطه شبنم,,,5
+pressure dew point,نقطه شبنم تحت فشار,,,5
+adiabatic compression,تراکم بی‌دررو,,,3
+isentropic efficiency,بازده آیزنتروپیک,,,5
+intercooling,خنک‌کاری میانی,,,5
+enthalpy,آنتالپی,,,5
+heat capacity,ظرفیت گرمایی,,,5
+oxygen enrichment,غنی‌شدن با اکسیژن,,,3
+ignition,اشتعال,,,3
+combustion,احتراق,,,3
+liquid oxygen,اکسیژن مایع,LOX,,2
+cylinder,سیلندر,,,1
+manifold,منیفولد,,,1
+terminal unit,خروجی دیواری,,,1
+backup supply,منبع پشتیبان,,,1
+Reynolds number,عدد رینولدز,,,6
+laminar flow,جریان آرام,,,6
+turbulent flow,جریان آشفته,,,6
+pressure drop,افت فشار,,,1
+friction factor,ضریب اصطکاک,,,6
+packed bed,بستر پرشده,,,6
+void fraction,کسر فضای خالی,,,6
+superficial velocity,سرعت ظاهری,,,6
+fluidization,سیال‌شدن بستر,,,6
+mass balance,موازنه جرم,,,7
+finite volume method,روش حجم محدود,,,7
+numerical diffusion,پخش عددی,,,7
+convergence,همگرایی,,,7
+adsorption,جذب سطحی,,not جذب alone,9
+desorption,واجذب,,not دفع,9
+adsorbent,جاذب,,,9
+adsorption site,جایگاه جذب,,,9
+equilibrium,تعادل,,,9
+equilibrium loading,بارگذاری تعادلی,,symbol q*,9
+Langmuir isotherm,هم‌دمای لانگمویر,,,9
+working capacity,ظرفیت کاری,,,9
+adsorbate,ماده جذب‌شده,,,9
+absorption,جذب,,,9
+selectivity,گزینش‌پذیری,,,9
+Henry's law constant,ثابت هنری,,,9
+zeolite,زئولیت,,,8
+framework,چارچوب,,,8
+cation,کاتیون,,,8
+ion exchange,تبادل یون,,,8
+quadrupole moment,گشتاور چهارقطبی,,,8
+van der Waals force,نیروی وان‌دروالس,,,8
+pore,حفره,,,8
+binder,چسباننده,,,8
+pellet,دانه,,,8
+extended Langmuir model,لانگمویر گسترده,,,9
+dual-site Langmuir model,لانگمویر دوجایگاهی,,,9
+extrapolation,برون‌یابی,,,9
+ideal adsorbed solution theory,نظریه محلول جذب‌شده ایدئال,IAST,,10
+heat of adsorption,گرمای جذب سطحی,,symbol Q,9
+isosteric heat,گرمای هم‌بار,,,10
+mass transfer,انتقال جرم,,,9
+film resistance,مقاومت لایه مرزی,,,11
+pore diffusion,پخش در حفره,,,11
+linear driving force,نیروی محرک خطی,LDF,,11
+axial dispersion,پراکندگی محوری,,,11
+breakthrough curve,منحنی رخنه,,,12
+mass transfer zone,ناحیه انتقال جرم,,,9
+adsorption bed,بستر جاذب,,hospital bed is always تخت,14
+pressure swing adsorption,جذب سطحی با نوسان فشار,PSA,,14
+vacuum pressure swing adsorption,جذب سطحی با نوسان فشار و خلأ,VPSA,,18
+cycle,چرخه,,,14
+regeneration,احیا,,,9
+purge,شست‌وشو,,,14
+pressure equalization,هم‌فشارسازی,,,14
+blowdown,تخلیه فشار,,,14
+repressurization,فشارگیری دوباره,,,14
+cyclic steady state,حالت پایای چرخه‌ای,CSS,,14
+feed gas,گاز خوراک,,,14
+product gas,گاز محصول,,,14
+waste gas,گاز پسماند,,,14
+recovery,بازیابی,,not بازده,15
+productivity,بهره‌وری,,,15
+specific energy,انرژی ویژه,,,15
+oxygen analyzer,سنجنده اکسیژن,,,27
+calibration,کالیبراسیون,,transliterated,27
+uncertainty,عدم قطعیت,,,4
+Langmuir constant,ثابت لانگمویر,,symbol b,9
+temperature swing of the bed,دامنه دما,,hot end minus cold end of one cycle,9
+excess loading,بارگذاری اضافی,,,9
+Boltzmann law,قانون بولتزمان,,,9
+mole,مول,,,4
+molar mass,جرم مولی,,symbol M,4
+mass fraction,کسر جرمی,,symbol w,4
+molar concentration,غلظت مولی,,symbol c,4
+molar volume,حجم مولی,,,4
+Dalton's law,قانون دالتون,,,4
+dimensional analysis,تحلیل ابعادی,,,4
+standard uncertainty,عدم قطعیت استاندارد,,,4
+significant figures,رقم‌های بامعنا,,,4
+P-F interval,فاصله آشکار شدن تا خرابی,,from the first visible sign to loss of function,41
+operator round,گشت بازدید,,,41
+baseline,مقدار مبنا,,value of an indicator when the plant was accepted,41
+fouling,گرفتگی,,of a filter or heat exchanger,41
+control chart,نمودار کنترل,,,35
+false alarm,هشدار نادرست,,,35
+average run length,میانگین زمان تا هشدار,ARL,counted in readings,41
+cumulative sum chart,نمودار جمع انباشته,CUSUM,,41
+hazard rate,نرخ خرابی لحظه‌ای,,failures per time among parts still working,41
+exponential distribution,توزیع نمایی,,,20
+Weibull distribution,توزیع ویبول,,shape β; scale t0,41
+characteristic life,عمر مشخصه,,age at which 63 per cent have failed,41
+censored data,داده سانسورشده,,part has not failed yet,41
+maximum likelihood,بیشینه درست‌نمایی,,,41
+preventive maintenance,نگه‌داری پیشگیرانه,,,41
+condition-based maintenance,نگه‌داری وضعیت‌محور,,,41
+Poisson distribution,توزیع پواسون,,,20
+lead time,زمان تأمین,,from order to part on the shelf,41
+permit to work,مجوز کار,,,41
+return to service,بازگرداندن به سرویس,,,41
+inspection and test plan,برنامه بازرسی و آزمون,ITP,,36
+hold point,نقطه توقف,,work stops until the inspection is signed,36
+witness point,نقطه حضور,,work may go on if the invited inspector does not come,36
+material traceability,ردیابی ماده,,from certificate to finished part,36
+out-of-roundness,ناگردی,,largest minus smallest diameter,31
+hydrostatic test,آزمون هیدرواستاتیک,,with water,31
+pneumatic test,آزمون با گاز,,,36
+pressure decay test,آزمون کاهش فشار,,افت فشار is pressure drop in flow,36
+leak rate,نرخ نشت,,,36
+random sampling,نمونه‌گیری تصادفی,,statistics; a gas sample is taken: نمونه‌برداری,36
+operating characteristic curve,منحنی مشخصه نمونه‌گیری,OC,,35
+probability of detection,احتمال آشکارسازی,POD,,36
+loop test,آزمون حلقه,,from sensor to screen,36
+nonconformity,عدم انطباق,,,36
+corrective action,اقدام اصلاحی,,removes the cause,36
+conformity evidence,مدرک انطباق,,,36
+factory acceptance test,آزمون پذیرش در کارخانه,FAT,,36
+sensor,حسگر,,,27
+transmitter,فرستنده سیگنال,,,27
+live zero,صفر زنده,,4 mA stands for the low end of the range,27
+measuring range,بازه اندازه‌گیری,,,27
+span,گستره,,high end minus low end of the range,27
+resistance thermometer,دماسنج مقاومتی,RTD,,27
+strain gauge,کرنش‌سنج,,,27
+orifice plate,صفحه روزنه‌دار,,,27
+discharge coefficient,ضریب تخلیه,,,27
+thermal mass flow meter,دبی‌سنج گرمایی,,,27
+paramagnetism,پارامغناطیس,,,27
+magnetic susceptibility,پذیرفتاری مغناطیسی,,,27
+cross-sensitivity,حساسیت متقاطع,,response to another gas,27
+zirconia cell,سلول زیرکونیا,,,27
+Nernst equation,رابطه نرنست,,,27
+galvanic cell,سلول گالوانی,,,27
+hygrometer,نم‌سنج,,,27
+frost point,نقطه برفک,,dew point over ice,5
+sampling line,خط نمونه‌برداری,,for a gas sample; not نمونه‌گیری (statistics),27
+transport delay,تأخیر انتقال,,,27
+time constant,ثابت زمانی,,,3
+response time,زمان پاسخ,,t90 unless stated,27
+calibration gas,گاز کالیبراسیون,,,27
+drift,رانش,,slow change of the reading at the same input,27
+systematic error,خطای سامانمند,,,27
+combined standard uncertainty,عدم قطعیت استاندارد مرکب,,,27
+expanded uncertainty,عدم قطعیت گسترده,,symbol U,27
+coverage factor,ضریب پوشش,,,27
+sensitivity coefficient,ضریب حساسیت,,slope of the result against one input,27
+control volume,حجم کنترل,,region with a chosen boundary,7
+accumulation,انباشت,,rate of change of the content,7
+conserved quantity,کمیت پایسته,,,7
+steady state,حالت پایا,,not پایدار,5
+energy balance,موازنه انرژی,,,7
+well-mixed tank,مخزن کاملاً آمیخته,,,7
+ordinary differential equation,معادله دیفرانسیل معمولی,ODE,,7
+partial differential equation,معادله دیفرانسیل جزئی,PDE,,7
+initial condition,شرط آغازین,,,7
+boundary condition,شرط مرزی,,,7
+flux,شار,,amount per area per time,7
+explicit method,روش صریح,,,7
+implicit method,روش ضمنی,,,7
+truncation error,خطای برش,,error of one step or one formula,7
+numerical stability,پایداری عددی,,,7
+method of lines,روش خط‌ها,,,7
+upwind scheme,روش بالادست,,,7
+Courant number,عدد کورانت,Co,,7
+flux limiter,محدودکننده شار,,,7
+stiff equation,معادله سخت,,fast and slow time scales together,7
+Newton's method,روش نیوتن,,,7
+tridiagonal system,دستگاه سه‌قطری,,,7
+mass closure error,خطای بسته شدن موازنه جرم,,,7
+state machine,ماشین حالت,,sequence logic,28
+programmable logic controller,کنترل‌کننده منطقی برنامه‌پذیر,PLC,,28
+interlock,اینترلاک,,transliterated; the usual word in the trade,28
+permissive,شرط اجازه,,condition checked before a start,28
+safety trip,قطع ایمنی,,automatic action that isolates or stops,28
+fail-safe,ایمن هنگام خرابی,,,28
+dead time,زمان مرده,,pure delay of a signal or process,28
+control loop,حلقه کنترل,,,28
+setpoint,مقدار تنظیم,,of a controller or an alarm; a regulator has فشار تنظیم,28
+controller gain,بهره کنترل‌کننده,,,28
+proportional-integral controller,کنترل‌کننده تناسبی-انتگرالی,PI,,28
+safety function,کارکرد ایمنی,,,28
+probability of failure on demand,احتمال خرابی هنگام نیاز,PFD,not the process flow diagram,23
+dangerous undetected failure,خرابی خطرناک پنهان,DU,,28
+proof test,آزمون دوره‌ای,,test that reveals hidden failures,28
+voting,رأی‌گیری,,k-out-of-n logic,28
+common-cause failure,خرابی با علت مشترک,CCF,,23
+spurious trip,قطع ایمنی نادرست,,trip without a real demand,28
+alarm,هشدار,,,28
+alarm deadband,فاصله بازگشت هشدار,,not پسماند (waste gas),28
+cause-and-effect matrix,ماتریس علت و اثر,,,28
+event log,ثبت رویداد,,,28
+time synchronization,هم‌زمان‌سازی ساعت‌ها,,,28
+design basis,مبنای طراحی,,,21
+requirement,الزام,,has a source and a test,21
+constraint,محدودیت,,the site or nature sets it,21
+assumption,فرض,,has an owner and a date for checking,21
+design margin,حاشیه طراحی,,factor for uncertainty only,21
+confidence level,سطح اطمینان,,,21
+lognormal distribution,توزیع لگ‌نرمال,,,21
+relative sensitivity,حساسیت نسبی,,symbol e_i,17
+design temperature,دمای طراحی,,,21
+technical regulation,مقررات فنی,,binding,21
+mandatory standard,استاندارد اجباری,,,21
+guidance,رهنمود,,not binding by itself,21
+pharmacopoeia,فارماکوپه,,,21
+scope of a standard,دامنه کاربرد استاندارد,,,21
+edition,ویرایش,,,21
+standards register,دفتر استانداردها,,,21
+verification,وارسی,,,21
+traceability matrix,ماتریس ردیابی الزامات,,not the traceability of a calibration,21
+performance-based specification,مشخصات عملکردی,,,35
+package input power,توان ورودی مجموعه,,,35
+present value,ارزش فعلی,,,2
+annuity factor,ضریب ارزش فعلی پرداخت‌های سالانه,,,35
+metrological traceability,قابلیت ردیابی اندازه‌گیری,,,35
+inspection certificate,گواهی بازرسی,,,35
+acceptance sampling,نمونه‌گیری پذیرش,,,35
+consumer's risk,خطر خریدار,,,35
+design review,بازبینی طراحی,,,35
+configuration control,کنترل پیکربندی,,,35
+change control,کنترل تغییر,,,35
+deviation,انحراف از مشخصات,,,35
+configuration baseline,پیکربندی مبنا,,the approved set of parts and settings; not a measured value,35
+basis of comparison,مبنای مقایسه,,,2
+unit cost,هزینه واحد,,cost per Nm3 of contained oxygen,2
+residual pressure,فشار باقی‌مانده,,pressure left in a returned cylinder,2
+heat leak,گرمای نفوذی,,,2
+boil-off,تبخیر طبیعی,,evaporation caused by the heat leak,2
+vacuum-insulated tank,مخزن با عایق خلأ,,,2
+vaporizer,تبخیرکن,,,2
+fixed cost,هزینه ثابت,,,2
+variable cost,هزینه متغیر,,,2
+break-even demand,تقاضای سربه‌سر,,,2
+discount rate,نرخ تنزیل,,real rate unless said otherwise,2
+capital recovery factor,ضریب بازیافت سرمایه,CRF,,2
+sensitivity analysis,تحلیل حساسیت,,,2
+switching value,مقدار تغییر تصمیم,,value of one input at which two options cost the same,2
+capacity factor,ضریب استفاده از ظرفیت,,mean output over installed capacity,2
+diffusion,پخش,,,11
+diffusion coefficient,ضریب پخش,,,11
+Fick's law,قانون فیک,,,11
+mean free path,مسیر آزاد میانگین,,,11
+Knudsen diffusion,پخش نودسن,,collisions with the pore wall,11
+macropore,حفره درشت,,pore between the crystals of a pellet,11
+tortuosity,پیچاپیچی,,symbol tau,11
+effective diffusivity,ضریب پخش مؤثر,,symbol D_e; per area of pellet,11
+storage ratio of the pellet,نسبت ذخیره,,symbol Lambda; moles in pores and on the surface per m3 of pellet over gas concentration,11
+uptake curve,منحنی بارگیری,,fraction of the equilibrium uptake against time,11
+mass transfer coefficient,ضریب انتقال جرم,,symbol k_f in m/s,11
+Sherwood number,عدد شروود,,symbol Sh,11
+Schmidt number,عدد اشمیت,,symbol Sc,11
+fuel,سوخت,,,3
+oxidizer,اکسیدکننده,,oxygen is the oxidizer and not the fuel,3
+bond energy,انرژی پیوند,,,3
+heat of combustion,گرمای احتراق,,,3
+adiabatic flame temperature,دمای شعله بی‌دررو,,,3
+thermal dissociation,تفکیک گرمایی,,,3
+oxygen index,شاخص اکسیژن,,,3
+activation energy,انرژی فعال‌سازی,,,3
+thermal runaway,فرار گرمایی,,,3
+autoignition temperature,دمای خوداشتعالی,,depends on the test and not only on the material,3
+kindling chain,زنجیره اشتعال,,,3
+burn ratio,نسبت سوختن,,heat of combustion over heat to melt,3
+threshold pressure,فشار آستانه احتراق,,,3
+contamination level,سطح آلودگی,,mass of oil per area in mg/m2,3
+product specification,مشخصات محصول,,,39
+impurity,ناخالصی,,,39
+assay,سنجش مقدار,,share of the main component,39
+penetration fraction,کسر عبوری,,share of the contaminant of the feed that reaches the product,39
+enrichment ratio,ضریب تغلیظ,,product over feed mole fraction,39
+detector tube,لوله آشکارساز,,,39
+normal distribution,توزیع نرمال,,,20
+specification limit,حد مشخصات,,,39
+acceptance limit,حد پذیرش,,,39
+guard band,حاشیه محافظ,,,39
+false acceptance,پذیرش نادرست,,,39
+false rejection,رد نادرست,,,39
+batch,سری ساخت,,of a product,39
+release,آزادسازی,,of a product to service,39
+off-specification product,محصول خارج از مشخصات,,,39
+quarantine,قرنطینه,,,39
+requalification,احراز کیفیت دوباره,,,39
+viscosity,گران‌روی,,not لزجت; symbol mu,6
+shear stress,تنش برشی,,,6
+loss coefficient,ضریب افت,,symbol K,6
+roughness,زبری,,height of the wall irregularities,6
+equivalent length,طول معادل,,,6
+speed of sound,سرعت صوت,,,6
+choked flow,جریان خفه,,,6
+critical pressure ratio,نسبت فشار بحرانی,,,6
+throat,گلوگاه,,smallest section of a flow path,6
+flow coefficient,ضریب جریان شیر,,symbol Kv,6
+expansion factor,ضریب انبساط,,symbol Y; valves,6
+interstitial velocity,سرعت میان‌دانه‌ای,,,6
+hydraulic diameter,قطر هیدرولیکی,,,6
+Ergun equation,رابطه ارگون,,,6
+minimum fluidization velocity,کمترین سرعت سیال‌شدن,,symbol u_mf,6
+first law of thermodynamics,قانون اول ترمودینامیک,,,5
+internal energy,انرژی درونی,,,5
+heat capacity ratio,نسبت ظرفیت‌های گرمایی,,,5
+reversible process,فرایند برگشت‌پذیر,,,5
+isothermal compression,تراکم هم‌دما,,,5
+flow work,کار جریان,,,5
+shaft work,کار محور,,,5
+throttling,اختناق,,pressure falls in a valve without shaft work,5
+specific power,توان ویژه,,shaft or input power divided by inlet volume flow,5
+vapor pressure,فشار بخار,,,5
+heat of vaporization,گرمای تبخیر,,,5
+condensation,چگالش,,,5
+condensate,آب چگالیده,,,5
+humidity ratio,نسبت رطوبت,,mol of vapor per mol of dry air in this book,5
+aftercooler,پس‌خنک‌کن,,,5
+derivative,مشتق,,,A
+partial derivative,مشتق جزئی,,,A
+exponential function,تابع نمایی,,,A
+natural logarithm,لگاریتم طبیعی,,,A
+integral,انتگرال,,,A
+trapezoidal rule,قاعده ذوزنقه,,,A
+differential equation,معادله دیفرانسیل,,,A
+Euler method,روش اویلر,,,A
+Taylor expansion,بسط تیلور,,,A
+linearization,خطی‌سازی,,,A
+matrix,ماتریس,,,A
+Gaussian elimination,حذف گاوسی,,,A
+tridiagonal matrix,ماتریس سه‌قطری,,,A
+eigenvalue,مقدار ویژه,,symbol kappa in Appendix A,A
+eigenvector,بردار ویژه,,,A
+variance,واریانس,,,20
+standard deviation,انحراف معیار,,symbol s,20
+probability density,چگالی احتمال,,,A
+failure rate,نرخ خرابی,,symbol lambda,23
+binomial distribution,توزیع دوجمله‌ای,,,20
+Monte Carlo method,روش مونت‌کارلو,,,43
+least squares,کمترین مربع‌ها,,,A
+dimension,بعد,,of a physical quantity,4
+alveolus,کیسه هوایی,,,1
+hemoglobin,هموگلوبین,,,1
+oxygen saturation,اشباع اکسیژن,,share of the sites of hemoglobin that are filled,1
+alveolar gas equation,معادله گاز کیسه هوایی,,,1
+Hill equation,معادله هیل,,,1
+respiratory quotient,ضریب تنفسی,,symbol r_Q in Ch 1,1
+hypoxemia,کمبود اکسیژن خون,,,1
+fraction of inspired oxygen,کسر اکسیژن هوای دمی,FiO2,,1
+flowmeter,فلومتر,,transliterated; at the bedside,1
+pressure regulator,تنظیم‌کننده فشار,,,1
+zone valve,شیر قطع بخش,,,1
+medical gas pipeline system,شبکه گاز پزشکی,MGPS,,1
+product quality,کیفیت محصول,,,1
+production capacity,ظرفیت تولید,,flow at a stated purity,1
+delivery pressure,فشار تحویل,,at the terminal unit while the flow passes,1
+reserve time,زمان ذخیره,,,1
+medical gas committee,کارگروه گاز پزشکی,,,1
+designation of a standard,شناسه استاندارد,,number with body part and year; the exact address of a text,G
+status of a standard,وضعیت استاندارد,,current; under revision or withdrawn,G
+amendment,اصلاحیه,,a published change that is read with the edition,G
+dated reference,ارجاع با تاریخ,,points to one edition only,G
+undated reference,ارجاع بی‌تاریخ,,points to the newest edition,G
+monograph,تک‌نگاشت,,the part of a pharmacopoeia about one product,G
+argon-limited ceiling,سقف خلوص,,oxygen fraction when all nitrogen is removed and argon stays,4
+stage code,کد مرحله,,number by which ISO shows the state of a document,G
+demand,تقاضا,,symbol V dot (t),20
+demand profile,نمودار تقاضا,,flow against time,20
+average flow,دبی میانگین,,flow rate; not جریان,20
+peak flow,اوج دبی,,always with its averaging window,20
+averaging window,بازه میانگین‌گیری,,,20
+load factor,ضریب بار,,average over peak,20
+Little's law,قانون لیتل,,,20
+exceedance level,سطح گذر,,flow or number exceeded with a stated probability,20
+central limit theorem,قضیه حد مرکزی,,,20
+diversity factor,ضریب ناهم‌زمانی,,sum of single peaks over the peak of the total,20
+coincidence factor,ضریب هم‌زمانی,,inverse of the diversity factor,20
+seasonal factor,عامل فصلی,,,20
+demand surge,جهش تقاضا,,,20
+screening estimate,برآورد اولیه,,,20
+design demand,تقاضای مبنا,,demand with window and season and year and probability stated,20
+bed size factor,ضریب اندازه بستر,BSF,kg adsorbent per tonne O2 per day,15
+flow-weighted mean,میانگین وزنی با دبی,,not the time mean,15
+auxiliary loads,بارهای کمکی,,,15
+purity-recovery trade-off,مبادله خلوص و بازیابی,,,15
+availability,دسترس‌پذیری,,,15
+entropy,آنتروپی,,not بی‌نظمی,10
+second law of thermodynamics,قانون دوم ترمودینامیک,,,10
+state function,تابع حالت,,,10
+Gibbs energy,انرژی گیبس,,symbol G,10
+chemical potential,پتانسیل شیمیایی,,symbol mu with the subscript of the gas,10
+reduced grand potential,پتانسیل بزرگ کاهیده,,symbol Phi; mol/kg,10
+spreading pressure,فشار گسترش,,older name of RT Phi per area,10
+reciprocity condition,شرط تقابل,,from the Gibbs adsorption isotherm,10
+Gibbs adsorption isotherm,رابطه جذب سطحی گیبس,,,10
+reference pressure,فشار مرجع,,pure gas pressure with the Phi of the mixture,10
+bulk density,چگالی توده‌ای,,mass of adsorbent per volume of bed; symbol rho_b,12
+local equilibrium,تعادل موضعی,,,12
+concentration wave,موج غلظت,,symbol w for its speed in Ch 12,12
+shock front,جبهه ناگهانی,,also شوک in Persian texts,12
+self-sharpening front,جبهه خودتیزشونده,,,12
+dispersive wave,موج گسترنده,,also simple wave,12
+constant pattern,الگوی ثابت,,front that moves without changing its shape,12
+separation factor,ضریب جدایی,,symbol r; r = 1/(1+b p_F) for Langmuir; not selectivity,12
+breakthrough time,زمان رخنه,,symbol t_b,12
+stoichiometric time,زمان استوکیومتری,,symbol t_st,12
+length of unused bed,طول بی‌استفاده بستر,LUB,,12
+usable capacity,ظرفیت قابل استفاده,,loading at breakthrough averaged over the bed,12
+kinetic diameter,قطر جنبشی,,,8
+sodalite cage,قفس سودالیت,,,8
+faujasite,فوجاسیت,FAU,,8
+unit cell,یاخته واحد,,,8
+dipole,دوقطبی,,,8
+dispersion force,نیروی پراکندگی,,not پراکندگی alone: that is dispersion in flow,8
+polarizability,قطبش‌پذیری,,symbol β; as a volume,8
+induction energy,انرژی القایی,,,8
+crystal,بلور,,,8
+hazard,منشأ خطر,,what can do harm; not خطر alone,40
+risk,خطر,,frequency times severity,40
+frequency (of an event),بسامد,,events per year; symbol nu,40
+individual risk,خطر فردی,,,40
+residual risk,خطر باقی‌مانده,,,40
+hazard and operability study,مطالعه خطر و قابلیت بهره‌برداری,HAZOP,,40
+hierarchy of controls,سلسله‌مراتب کنترل,,,40
+oxygen-enriched atmosphere,هوای غنی از اکسیژن,,above 23.5 %,40
+oxygen-deficient atmosphere,هوای کم‌اکسیژن,,below 19.5 %,40
+air changes per hour,تعویض هوا,,room volumes of fresh air per hour,40
+stored energy,انرژی ذخیره‌شده,,work of expansion to atmospheric pressure,40
+energy isolation,جداسازی از منبع انرژی,,,40
+lockout,قفل‌گذاری,,,40
+fault tree,درخت خطا,,,40
+minimal cut set,مجموعه برش کمینه,,,40
+layer of protection,لایه حفاظتی,,,40
+layer of protection analysis,تحلیل لایه‌های حفاظتی,LOPA,,40
+absolute loading,بارگذاری مطلق,,symbol q_abs,9
+Boltzmann constant,ثابت بولتزمان,,symbol k_B,9
+checksum,عدد وارسی,,,35
+quality system,سامانه کیفیت,,,35
+stress intensity factor,ضریب شدت تنش,,K = Y sigma sqrt(pi a),36
+fracture toughness,چقرمگی شکست,,critical value of the stress intensity factor,36
+safety demand,نیاز,,an event that the safety function must answer; not تقاضا (flow of gas),28
+watchdog timer,زمان‌سنج نگهبان,,separate device that trips when the program stops,28
+dumbbell,دمبل,,two nitrogen-filled spheres on a bar in a paramagnetic analyzer,27
+likelihood ratio,نسبت درست‌نمایی,,ratio of the probability densities of the same data under two hypotheses,41
+t distribution,توزیع تی,,spread of a mean or reading when s is itself estimated,A
+forward difference,تفاوت پیش‌رو,,numerical derivative from x and x+h,A
+central difference,تفاوت مرکزی,,numerical derivative from x-h and x+h,A
+severity,شدت,,amount of harm in one event; one factor of risk,40
+top event,رویداد نهایی,,fault tree,40
+basic event,رویداد پایه,,fault tree,40
+initiating event,رویداد آغازگر,,layer of protection analysis,40
+circuit breaker,کلید خودکار,,opens by itself at high current,29
+check valve,شیر یک‌طرفه,,lets gas pass in one direction only,25
+saturated,اشباع,,air whose vapor is in equilibrium with liquid water,5
+intercooler,خنک‌کن میانی,,,5
+screw compressor,کمپرسور پیچی,,,5
+degree of freedom (of a molecule),درجه آزادی,,,5
+activity coefficient,ضریب فعالیت,,symbol gamma with the subscript of the gas; 1 in an ideal solution,10
+real adsorbed solution theory,نظریه محلول جذب‌شده واقعی,RAST,,10
+nitrogen front,جبهه نیتروژن,,the mass transfer zone of nitrogen as seen at the bed outlet,11
+replacement rate,نرخ جایگزینی,,replacements per edition-year in one age band; 1/year,G
+oxygen concentrator,تغلیظ‌کننده اکسیژن,,device that enriches air in oxygen; ISO 80601-2-69 covers the one beside the patient,G
+Skarstrom cycle,چرخه اسکارستروم,,,14
+effluent,گاز خروجی,,all gas leaving the product end; product plus purge,14
+countercurrent,ناهم‌سو,,opposite to the feed,14
+cycle time,زمان چرخه,,,14
+step time,زمان مرحله,,,14
+inventory,موجودی,,moles held per kg: surface and voids,14
+equilibrium stage,سلول تعادلی,,مرحله is a step of the cycle,14
+purge fraction,کسر شست‌وشو,,purge / gas leaving the product end,14
+purge-to-feed ratio,نسبت حجمی شست‌وشو به خوراک,,actual volumes at their own pressures,14
+equilibrium separation,جداسازی تعادلی,,the final loadings of the two gases differ,8
+kinetic separation,جداسازی سینتیکی,,the uptake rates of the two gases differ,8
+Nusselt number,عدد ناسلت,,symbol Nu,11
+Prandtl number,عدد پرانتل,,symbol Pr,11
+apparent diffusivity,ضریب پخش ظاهری,,symbol D_app; effective diffusivity over the storage ratio,11
+uptake,بارگیری,,rise of the loading after the start of the step,11
+fractional uptake,کسر بارگیری,,symbol F,11
+nominal capacity,ظرفیت اسمی,,equilibrium loading with the feed; compare usable capacity,12
+concentration front,جبهه غلظت,,zone where the concentration changes from one value to another,7
+thermal wave,موج گرمایی,,symbol u_T for its speed in Ch 13,13
+cold spot,نقطه سرد,,lasting low temperature inside an adiabatic PSA bed,13
+adiabatic bed,بستر بی‌دررو,,bed with no heat exchange through its wall,13
+water front,جبهه آب,,,13
+guard layer,لایه محافظ,,layer at the feed end that keeps water out of the main adsorbent; also pretreatment layer or prelayer,13
+activated alumina,آلومینای فعال,,,13
+Toth isotherm,هم‌دمای توت,,,13
+capillary condensation,چگالش مویین,,,13
+overall heat transfer coefficient,ضریب کلی انتقال گرما,,symbol U; W/(m2 K),13
+decay length,طول افت,,symbol ell; distance over which a quantity falls by the factor e,13
+equal-volume rule,قاعده حجم برابر,,complete purge: actual purge volume at low pressure equals feed volume at high pressure,14
+as-found condition,وضع پیش از تنظیم,,error of an instrument before anyone adjusts it,F
+as-left condition,وضع پس از تنظیم,,error of an instrument after adjustment,F
+punch list,فهرست کارهای باز,,open work with owner and date,37
+mean time between failures,میانگین زمان کار میان دو خرابی,MTBF,up time per failure,23
+mean down time,میانگین زمان توقف,MDT,waiting plus repair; from failure to back in service,23
+failure mode and effects analysis,تحلیل حالت‌های خرابی و آثار آن‌ها,FMEA,,F
+risk priority number,عدد اولویت خطر,RPN,product of three scores,F
+ordinal scale,مقیاس ترتیبی,,only the order of the values has a meaning,F
+risk register,دفتر خطر,,,F
+performance test,آزمون عملکرد,,,38
+provenance of a value,منشأ عدد,,the program or document from which a value comes,H
+primary source,منبع دست اول,,the document of those who measured or decided,H
+secondary source,منبع دست دوم,,quotes another document,H
+internal consistency,سازگاری درونی,,agreement of the numbers inside one source,H
+quotation error,خطای نقل,,the cited source does not say what is claimed,H
+weighted mean,میانگین وزنی,,weights 1/u^2,H
+chi-squared,کای‌دو,,sum of squared deviations over squared uncertainties,H
+degrees of freedom (in statistics),درجه آزادی,,number of data minus number of fitted constants,H
+Birge ratio,نسبت برج,,root of chi-squared per degree of freedom,H
+persistent identifier,شناسه پایدار,,DOI for example; stays when the web address changes,H
+link rot,از کار افتادن پیوند,,the page is no longer at its address,H
+content drift,تغییر محتوای صفحه,,the address works but the text has changed,H
+life-cycle cost,هزینه چرخه عمر,LCC,,43
+study period,دوره بررسی,,same length for all options,43
+base date,تاریخ مبنا,,date to which all costs are discounted,43
+sunk cost,هزینه بازگشت‌ناپذیر,,already spent or committed,43
+cash flow,جریان نقدی,,payment or income of one year,43
+residual value,ارزش باقی‌مانده,,at the end of the study period,43
+equivalent annual cost,هزینه سالانه معادل,,,43
+inflation,تورم,,,43
+nominal rate,نرخ اسمی,,includes inflation,43
+real rate,نرخ واقعی,,after inflation is removed,43
+real exchange rate,نرخ ارز واقعی,,dollar goods measured in home goods,43
+levelized cost,هزینه هم‌ترازشده,,present value of cost over present value of output,43
+payback time,زمان بازگشت سرمایه,,,43
+net present value,ارزش فعلی خالص,NPV,,43
+internal rate of return,نرخ بازده داخلی,IRR,,43
+tornado chart,نمودار گردبادی,,,43
+propagation of uncertainty,انتشار عدم قطعیت,,,44
+covariance,کوواریانس,,mean of the product of two errors,38
+surrogate model,مدل جانشین,,simple formula fitted to runs of a simulator,44
+uniform distribution,توزیع یکنواخت,,,44
+triangular distribution,توزیع مثلثی,,,44
+log-uniform distribution,توزیع لگ‌یکنواخت,,,44
+variability,تغییرپذیری,,real change from day to day; not removed by a measurement,44
+lack-of-knowledge uncertainty,عدم قطعیت ناشی از کمبود دانش,,epistemic; removed by a measurement,44
+model error,خطای مدل,,difference between simulator and plant with the right inputs,44
+standard error,خطای استاندارد,,standard deviation of an estimate,44
+conditional mean,میانگین شرطی,,,44
+interaction of inputs,برهم‌کنش ورودی‌ها,,,44
+variance-based sensitivity analysis,تحلیل حساسیت واریانس‌محور,,,44
+first-order sensitivity index,شاخص حساسیت مرتبه اول,,symbol S_i with index,44
+total sensitivity index,شاخص حساسیت کل,,symbol T_i with index,44
+independent calculation check,محاسبه مستقل,,,44
+interface,مرز مشترک,,between the work of two groups,44
+interface review,بازبینی مرزهای مشترک,,,44
+guarantee,تضمین,,of a supplier,44
+decision record,سند تصمیم,,,44
+critical path,مسیر بحرانی,,longest chain of tasks; sets the total time,34
+float (schedule),شناوری زمانی,,delay of a task that does not delay the end,34
+rework,دوباره‌کاری,,,34
+non-volatile residue,باقی‌مانده نافرار,NVR,what is left after the solvent has evaporated,34
+solvent extraction test,آزمون استخراج با حلال,,,34
+capture fraction,کسر استخراج,,part of the oil that the solvent takes off the surface,34
+rinsing,آبکشی,,with water; شست‌وشو is purge,34
+retained liquid,مایع باقی‌مانده,,film and puddles left after draining,34
+wet-bulb temperature,دمای حباب تر,,,34
+residual water content,آب باقی‌مانده جاذب,,mass of water per mass of adsorbent as delivered,34
+solid fraction,کسر جامد,,1 minus void fraction,34
+random close packing,چینش تصادفی متراکم,,solid fraction near 0.64,34
+random loose packing,چینش تصادفی سست,,solid fraction near 0.55,34
+terminal velocity,سرعت حدی,,,34
+sock loading,پر کردن با لوله پارچه‌ای,,,34
+dense loading,پر کردن بارانی,,pellets rain over the whole section,34
+settling (of a bed),نشست بستر,,not نشت which is a leak,34
+hold-down plate,صفحه نگه‌دارنده,,pressed on the bed by springs,34
+flow purging,شست‌وشوی پیوسته,,through-flow at constant pressure,34
+pressure purging,شست‌وشو با نوسان فشار,,fill and vent cycles; not the PSA cycle,34
+blanket gas,گاز محافظ,,dry gas kept in a closed vessel,34
+product receiver,مخزن محصول,,tank of one train after the beds; smooths the cycling product flow; not مخزن تحویل,26
+usable inventory,موجودی قابل استفاده,,moles between the highest and the lowest useful pressure,26
+booster compressor,کمپرسور تقویت‌کننده,,raises product oxygen to cylinder pressure,26
+settled pressure,فشار پس از سرد شدن,,pressure of a filled cylinder back at the reference temperature,26
+changeover pressure,فشار تعویض,,cylinder pressure at which a manifold changes to the other bank,26
+virial equation,معادله ویریال,,Z as a power series in molar density,26
+filling manifold,منیفولد پر کردن,,,26
+anchor bolt,پیچ مهاری,,,37
+overturning,واژگونی,,,37
+center of mass,مرکز جرم,,,37
+seismic coefficient,ضریب زلزله,,horizontal design force over weight; symbol k_h,37
+effective embedment depth,عمق مؤثر مهار,,in structural concrete only; symbol h_ef,37
+screed,ملات کف‌سازی,,weak top layer on the slab,37
+concrete breakout cone,مخروط شکست بتن,,,37
+foundation pad,پی,,,37
+load eccentricity,خروج از مرکز,,moment over vertical force; symbol e,37
+sling,تسمه باربرداری,,,37
+load chart,جدول بار جرثقیل,,allowed mass against radius,37
+louver,دریچه هوا,,,37
+draft,کشش هوا,,flow caused by a density difference between two openings; stack effect,37
+gas jet,جت گاز,,,32
+entrainment,کشیده شدن هوا به درون جت,,,37
+sag,افتادگی,,deflection of a pipe between supports; symbol delta,37
+thermal expansion,انبساط گرمایی,,,37
+pipe guide,هدایت‌کننده لوله,,support that lets the pipe slide along its axis,37
+expansion offset,بازوی خم‌شونده,,,37
+cleaning force ratio,نسبت نیروی پاک‌کنندگی,,density times velocity squared; blowing over service,37
+cross-connection,اتصال اشتباه,,two gas systems joined or exchanged,30
+pre-startup review,بازبینی پیش از راه‌اندازی,,,37
+capture-recapture estimate,برآورد از دو فهرست,,also Lincoln-Petersen,37
+base metal,فلز پایه,,the plate or forging that is joined,33
+filler metal,فلز پرکننده,,from the electrode or wire,33
+arc welding,جوشکاری قوس,,,33
+shielded metal arc welding,جوشکاری قوس با الکترود روکش‌دار,SMAW,also MMA or process 111,33
+heat input,گرمای ورودی,,symbol H; per length of weld; efficiency included,33
+arc energy,انرژی قوس,,symbol H_a; per length of weld; efficiency not included,33
+thermal diffusivity,ضریب پخش گرما,,symbol a; conductivity over rho c,33
+cooling time,زمان سرد شدن,t8/5,from 800 to 500 C,33
+heat-affected zone,ناحیه متأثر از گرما,HAZ,,33
+austenite,آستنیت,,,33
+martensite,مارتنزیت,,,33
+hardenability,سختی‌پذیری,,not the same as hardness,33
+carbon equivalent,کربن معادل,CE,the IIW form; CET is the form of EN 1011-2,33
+hydrogen cracking,ترک هیدروژنی,,cold or delayed cracking,33
+preheat temperature,دمای پیش‌گرمایش,,symbol T_0,33
+interpass temperature,دمای میان‌پاسی,,,33
+residual stress,تنش پسماند,,,33
+welding distortion,اعوجاج جوش,,,33
+post-weld heat treatment,عملیات حرارتی پس از جوش,PWHT,,33
+butt weld,جوش لب‌به‌لب,,,33
+fillet weld,جوش گوشه,,,33
+weld pass,پاس جوش,,,33
+weld root,ریشه جوش,,,33
+weld throat,گلویی جوش,,smallest thickness of a fillet weld,33
+full penetration,نفوذ کامل,,,33
+joint efficiency,ضریب جوش,,symbol E,31
+welding procedure specification,دستورالعمل جوش,WPS,,33
+procedure qualification record,سابقه تأیید دستورالعمل,PQR,results of the test coupon,33
+essential variable,متغیر اساسی,,a change outside its range needs a new test,33
+welder performance qualification,تأیید صلاحیت جوشکار,WPQ,,33
+guided bend test,آزمون خمش هدایت‌شده,,,33
+nondestructive examination,آزمون غیرمخرب,NDE,also NDT,33
+radiographic examination,پرتونگاری,RT,,33
+ultrasonic examination,آزمون فراصوتی,UT,,33
+magnetic particle examination,آزمون ذرات مغناطیسی,MT,,33
+liquid penetrant examination,آزمون مایع نافذ,PT,,33
+lack of fusion,ذوب ناقص,,,33
+bed support,نگه‌دارنده بستر,,,32
+perforated plate,صفحه مشبک,,plate with a regular pattern of holes,32
+ligament efficiency,ضریب بند,,(pitch minus hole)/pitch; symbol eta_l,32
+bending moment,گشتاور خمشی,,,32
+section modulus,اساس مقطع,,,32
+wire mesh screen,توری سیمی,,,32
+open area fraction,کسر سطح باز,,symbol beta,32
+deflector plate,صفحه منحرف‌کننده,,,32
+dead volume,حجم مرده,,gas space of the vessel outside the bed,17
+hold-down,مهار بالایی بستر,,keeps the top of the bed from moving; the support below is نگه‌دارنده بستر,32
+orthographic projection,تصویر متعامد,,,32
+first-angle projection,روش فرجه اول,,,32
+third-angle projection,روش فرجه سوم,,,32
+section view,نمای برش‌خورده,,,32
+title block,جدول عنوان نقشه,,,32
+bill of material,فهرست قطعات و مواد,BOM,,32
+revision,ویرایش نقشه,,,32
+tolerance,رواداری,,allowed deviation from the nominal size,32
+tolerance chain,زنجیره رواداری,,,32
+datum,مبنای اندازه‌گذاری,,,32
+flatness,تختی,,,32
+weld leg,ساق جوش,,,32
+weld symbol,نماد جوش,,,32
+root sum of squares,ریشه مجموع مربع‌ها,RSS,,32
+pressure vessel,مخزن تحت فشار,,,31
+shell,بدنه استوانه‌ای,,cylindrical part of a vessel,31
+head,عدسی,,closed end of a vessel,31
+ellipsoidal head,عدسی بیضوی,,2:1 when the depth is a quarter of the diameter,31
+membrane stress,تنش غشایی,,mean stress through the wall,31
+hoop stress,تنش محیطی,,circumferential membrane stress,31
+longitudinal stress,تنش محوری,,along the axis of the vessel,31
+design pressure,فشار طراحی,,,31
+allowable stress,تنش مجاز,,symbol S,31
+yield strength,تنش تسلیم,,,31
+tensile strength,استحکام کششی,,,31
+corrosion allowance,اضافه ضخامت خوردگی,,symbol c_a,31
+maximum allowable working pressure,بیشترین فشار کاری مجاز,MAWP,,31
+nozzle,نازل,,pipe connection of a vessel,31
+stress concentration factor,ضریب تمرکز تنش,,,31
+area replacement,جبران سطح مقطع,,reinforcement of an opening,31
+fatigue,خستگی,,cracking by repeated load,31
+stress range,دامنه تنش,,largest minus smallest stress of one cycle,31
+S-N curve,منحنی تنش و عمر,,stress range against number of cycles,31
+detail category,رده خستگی,,stress range at 2 million cycles; written «رده ۷۱»,31
+Miner's rule,قاعده ماینر,,linear sum of damage,31
+fatigue damage,آسیب خستگی,,sum of n/N,31
+relief valve,شیر اطمینان,,,25
+skirt support,پایه استوانه‌ای,,,31
+production line,خط تولید,,train; one complete set that makes oxygen alone,23
+production plant,واحد تولید,,all lines and their shared parts,23
+Markov model,مدل مارکوف,,the next change depends only on the present state,23
+repair rate,نرخ تعمیر,,symbol r; never mu,23
+mean time to repair,میانگین زمان تعمیر,MTTR,repair work alone; without the waiting,23
+unavailability,دسترس‌ناپذیری,,1 - A_v,23
+availability block diagram,نمودار بلوکی دسترس‌پذیری,,not a piping drawing,23
+planned maintenance,نگه‌داری برنامه‌ریزی‌شده,,we choose the time,23
+redundancy,افزونگی,,more lines than needed; N+1,23
+k-out-of-n system,سامانه k از n,,works if at least k of n work,23
+beta factor,ضریب بتا,,share of failures with a common cause,23
+emergency generator,مولد اضطراری,,,23
+automatic transfer switch,کلید انتقال خودکار,ATS,,23
+process flow diagram,نمودار جریان فرایند,,flows and pressures between units; never written PFD here,E
+piping and instrumentation diagram,نمودار لوله‌کشی و ابزار دقیق,P&ID,every pipe; valve and instrument with its tag,E
+stream table,جدول جریان‌ها,,flow; composition; pressure and temperature of each stream,E
+tag,شناسه تجهیز,,the one name of an item in all documents,E
+position switch,کلید وضعیت,,reports a valve fully open or fully closed,E
+nominal size,اندازه نامی,DN,name of a pipe size; not its exact bore,E
+power factor,ضریب توان,,active over apparent power,29
+active power,توان واقعی,,mean power; symbol P_e; kW,29
+reactive power,توان واکنشی,,symbol Q_r; kvar,29
+apparent power,توان ظاهری,,symbol S_a; kVA,29
+vacuum swing adsorption,جذب سطحی با نوسان خلأ,VSA,adsorption near ambient pressure; regeneration under vacuum,18
+vacuum pump,پمپ خلأ,,,18
+Roots blower,دمنده روتس,,two-lobe machine without internal compression,18
+interface point,نقطه تحویل,,between plant package and pipeline,30
+test point,نقطه آزمون,,valved connection for measuring a source,30
+design flow,دبی طراحی,,of one pipe section; not the plant capacity,30
+ring main,لوله حلقوی,,pipe fed from both ends,30
+set pressure,فشار تنظیم,,of a regulator at almost no flow; also of a relief valve,26
+regulator droop,افت تنظیم‌کننده,,fall of outlet pressure with flow,26
+source alarm,هشدار منبع,,pressure at the source,30
+area alarm,هشدار بخش,,pressure after the zone valve,30
+gas-specific connection,اتصال ویژه گاز,,cannot be joined to another gas,30
+brazing,لحیم سخت,,joint with a filler that melts above 450 C,30
+shielding nitrogen,نیتروژن محافظ,,inside the pipe during brazing,30
+volume change,تعویض حجم,,purge gas divided by pipe volume,30
+integrated system test,آزمون یکپارچه,,source; pipeline; alarms and people together,30
+weld map,نقشه جوش,,drawing that gives every weld its own number,C
+weld metal,فلز جوش,,metal that was molten,33
+root face,پیشانی ریشه,,part of the plate edge that is not bevelled,D
+back gouging,شیارزنی پشت,,removal of the root from the second side down to sound metal,D
+geometric unsharpness,ناوضوحی هندسی,,blur of an edge caused by the size of the source,D
+free air delivery,هوای آزاد تحویلی,FAD,delivered air expressed at inlet pressure and temperature,24
+load/unload control,کنترل زیر بار و بی‌بار,,not بارگیری: that is uptake by the adsorbent,24
+unloaded power fraction,کسر توان بی‌باری,,power at zero flow over full power; symbol x_0,24
+variable-speed drive,محرک دور متغیر,VSD,,24
+air receiver,مخزن هوا,,vessel after the compressor; not the product receiver,24
+water separator,جداکننده آب,,,24
+level-operated drain,تخلیه‌کن سطحی,,opens at a set water level,24
+refrigerated dryer,خشک‌کن سرمایشی,,,24
+desiccant dryer,خشک‌کن با جاذب,,,24
+correction factor,ضریب تصحیح,,capacity at site conditions over rated capacity,24
+aerosol,آئروسل,,small drops or particles carried by a gas,24
+single-fiber efficiency,بازده تک‌لیف,,symbol E,24
+most penetrating particle size,پرنفوذترین اندازه,MPPS,,24
+coalescing filter,فیلتر انعقادی,,,24
+oil vapor,بخار روغن,,,24
+activated carbon,کربن فعال,,,24
+oil/water separator,جداکننده آب و روغن,,,24
+purity class,کلاس خلوص,,of ISO 8573-1; particles then water then oil,24
+crush strength,استحکام خردشدگی,,force that breaks one pellet between two plates; mean of a sample,19
+attrition,سایش دانه,,loss of small pieces from pellets that rub or strike,19
+fines,نرمه,,pieces much smaller than the pellet,19
+loss on ignition,افت سرخ شدن,LOI,share of mass lost at high temperature; mostly water,19
+effective working capacity,ظرفیت کاری مؤثر,,nitrogen capacity times one minus the oxygen loss ratio,19
+break-even price ratio,نسبت سربه‌سر قیمت,,price per kg of one adsorbent over another at equal life cost,19
+Janssen effect,اثر یانسن,,wall friction carries part of the weight of a granular bed,19
+Hertz contact,تماس هرتز,,elastic contact of curved bodies,19
+hydrothermal damage,آسیب آب‌گرمایی,,loss of crystal structure by hot steam,19
+drum breathing,تنفس بشکه,,air drawn in and pushed out as the drum cools and warms,19
+capacity margin,حاشیه ظرفیت,,product flow of the new bed over the flow needed,19
+general arrangement drawing,نقشه چیدمان کلی,,whole vessel with main heights and directions,C
+drawing scale,مقیاس نقشه,,length on paper to real length,C
+developed length,طول گسترده,,length of the flat plate before rolling,C
+neutral layer,لایه خنثی,,layer that keeps its length in bending,C
+edge misalignment,ناهم‌ترازی لبه‌ها,,offset between the middle surfaces of two plates at a butt weld; symbol e,C
+weld neck flange,فلنج گلودار,,,C
+bolt circle,دایره پیچ,,circle through the centers of the bolts,C
+gasket,واشر آب‌بندی,,,C
+overturning moment,گشتاور واژگونی,,,C
+nameplate,پلاک مشخصات,,,C
+commissioning,راه‌اندازی,,steps that turn an installed plant into a tested and documented one,38
+pre-commissioning,پیش‌راه‌اندازی,,checks before main power and pressure,38
+functional check,وارسی کارکرد,,a fault is made on purpose and the response compared with the expected one,38
+autocorrelation function,تابع خودهم‌بستگی,,,38
+correlation time,زمان هم‌بستگی,,time over which a deviation is remembered,38
+correlation coefficient,ضریب هم‌بستگی,,covariance divided by both standard deviations,38
+current transformer,ترانسفورماتور جریان,CT,,38
+correction to contract conditions,تصحیح به شرایط قرارداد,,,38
+decision rule,قاعده تصمیم,,what to do with a result and its uncertainty,38
+automatic changeover,تعویض خودکار منبع,,,38
+connected load,بار نصب‌شده,,,29
+operating load,بار کار,,kW and kVA in use at one time,29
+load list,فهرست بار,,,29
+root-mean-square value,مقدار مؤثر,rms,,29
+phase difference,اختلاف فاز,,symbol varphi,29
+three-phase system,سامانه سه‌فاز,,,29
+phase voltage,ولتاژ فاز,,phase to neutral,29
+line voltage,ولتاژ خط,,phase to phase,29
+induction motor,موتور القایی,,,29
+slip,لغزش,,symbol s_l,29
+voltage drop,افت ولتاژ,,steady; along a cable,29
+reactance,راکتانس,,,29
+starting current,جریان راه‌اندازی,,,29
+star-delta starting,راه‌اندازی ستاره-مثلث,,,29
+soft starter,راه‌انداز نرم,,,29
+derating,کاهش توان مجاز,,,29
+generator set,مولد دیزلی,,engine with its alternator,29
+alternator,آلترناتور,,the electrical machine of the set,29
+transient reactance,راکتانس گذرا,,symbol X'_d,29
+voltage dip,فروافت ولتاژ,,short fall at a start,29
+voltage unbalance,نامتعادلی ولتاژ,,,29
+uninterruptible power supply,منبع برق بی‌وقفه,UPS,,29
+protective conductor,هادی حفاظتی,PE,,29
+fault loop,حلقه خطا,,,29
+touch voltage,ولتاژ تماس,,,29
+residual-current device,کلید جریان باقی‌مانده,RCD,,29
+sound power level,تراز توان صدا,,symbol L_W,29
+sound pressure level,تراز فشار صدا,,symbol L_p,29
+site survey,بازدید محل,,,29
+actuator,عملگر,,turns a command into motion of a valve,25
+angle seat valve,شیر نشیمنگاهی مایل,,,25
+seat,نشیمنگاه,,ring on which the disc of a valve closes,25
+normally closed,بسته در حالت عادی,NC,closed when the control air is cut,25
+normally open,باز در حالت عادی,NO,open when the control air is cut,25
+sonic conductance,رسانایی صوتی,,choked molar flow over inlet pressure; symbol C_s,25
+leakage class,کلاس نشت,,,25
+silencer,صداگیر,,,25
+pilot valve,شیر پیلوت,,small solenoid valve that feeds the actuator,25
+B10 life,عمر B10,,cycles at which 10 per cent have failed; symbol N_10,25
+temperature profile,نیمرخ دما,,temperature along the bed at one moment,13
+forward gas,گاز رفت,,gas that flows toward the product end,13
+backward gas,گاز برگشت,,gas that flows toward the feed end,13
+Kelvin equation,معادله کلوین,,size of the pores filled with liquid at a given relative humidity,13
+state variable,متغیر حالت,,smallest set of numbers that fixes the state of a cell,16
+closure relation,رابطه کمکی,,gives u; D_ax and k from the state; not a balance,16
+semi-implicit method,روش نیم‌ضمنی,,coefficients from the start of the step; unknowns at its end,16
+observed order of accuracy,مرتبه مشاهده‌شده,,log2 of the ratio of errors on two grids,16
+mutation testing,آزمون با خطای عمدی,,a fault is put into the program to see which test fails,16
+design recovery,بازیابی طراحی,,recovery used to size the plant; below the simulated one,22
+used fraction,کسر استفاده‌شده,,real swing of the bed over the equilibrium swing; symbol chi,22
+validation,اعتبارسنجی,,comparison of a model with measurements for a stated use,17
+parameter estimation,برآورد پارامتر,,,17
+fixed point,نقطه ثابت,,state that one cycle leaves unchanged,17
+residual,باقی‌مانده,,change left when a trial solution is put into its equation,17
+identifiability,شناسایی‌پذیری,,,17
+base case,حالت پایه,,the inputs all other cases are compared with,B
+molar flux,شار مولی,,symbol j; moles per second and per m2 of ONE bed in the simulator,B
+discount factor,ضریب تنزیل,,present value of one unit paid in year t,43
+symptom,نشانه,,what the operator or the plant shows; not the cause,42
+internal leakage,نشت داخلی,,gas passing a closed valve,42
+fault signature,الگوی خرابی,,set of residuals that one fault makes,42
+fault masking,پوشاندن خرابی,,an adjustment hides the symptom and leaves the cause,42
+escalation,ارجاع به سطح بالاتر,,handing the decision to a higher level,42
+dead height,ارتفاع ازکارافتاده,,part of the bed that adsorbs no nitrogen,42
+compressor load fraction,کسر بار,,share of time under load,42
+buckling,کمانش,,sudden sideways bending of a slender part under compression,37
+undercut anchor,مهار زیربرش,,locks in a widened end of the hole; not an expansion anchor,37
+drain,راه آب,,fixed way out for condensate water,37
+odor test,آزمون بو,,no smell of solvent or detergent; required for medical gas,34
+cleaning for oxygen service,تمیزکاری اکسیژنی,,removal of oil and particles; no oxygen is used,34
+delivery booster,کمپرسور تحویل,,one-stage oxygen compressor between the beds and the common tank; not the cylinder booster,26
+rotor,روتور,,the turning part of a motor; carries the bars; the shaft is fixed in it,29
+weld toe,پای جوش,,line where the weld metal meets the plate surface,31
+reinforcing pad,حلقه تقویت,,plate welded around a nozzle,31
+meridional stress,تنش نصف‌النهاری,,along the line from the crown to the rim,31
+finite element analysis,تحلیل اجزای محدود,FEA,,31
+weld peaking,نوک‌تیزی درز,,angular distortion of a longitudinal seam; symbol w_0,31
+basis,مبنا,,quantity by which a value is divided; per volume of product or of oxygen or per mass,H
+evaluated data,داده ارزیابی‌شده,,several measurements compared by experts and one value recommended,H
+deposition rate,نرخ نشاندن فلز,,mass of weld metal per unit time; coating and spatter not included,D
+travel speed,سرعت پیشروی,,speed of the arc along the seam; symbol v_w,D
+root gap,فاصله ریشه,,distance between the two root faces,D
+slag,سرباره,,melted and frozen electrode covering; removed after each pass,33
+undercut,بریدگی کنار جوش,,groove melted into the base metal beside the weld and left empty,33
+ultrasonic probe,کاوه فراصوتی,,sends the sound pulse and receives its echo; angle from the normal of the surface,33
+ligament,بند,,strip of metal between two neighboring holes,32
+deflection,خیز,,displacement of a plate or beam under load; symbol w,32
+tangent line,خط مماس,,circle where the cylindrical shell ends and the curve of the head begins,32
+contraction coefficient,ضریب تنگ شدن,,narrowest area of the jet / area of the hole; symbol C_c,32
+head blank,گرده عدسی,,flat disc from which a head is formed,C
+quantile,چندک,,value below which a stated share of the samples lies,44
+model correction factor,ضریب تصحیح مدل,,plant recovery divided by simulated recovery; 1 = no model error,44
+index run,مسیر تعیین‌کننده,,path with the largest pressure loss; not مسیر بحرانی (schedule),30
+equilibrium swing,نوسان تعادلی,,adsorbed plus gas; symbol Delta n,22
+grid,شبکه,,the division of the bed into cells; not the gas network,16
+face conductance,رسانایی وجه,,flux through a face over the pressure difference,16
+splitting error,خطای حل پیاپی,,pressure and temperature are solved one after the other,16
+closed-bed test,آزمون بستر بسته,,pressure decay test on a bed full of zeolite,42
+delivery tank,مخزن تحویل,,the common oxygen tanks behind the delivery booster; not the buffer of one train,26
+source,منبع,,plant or liquid tank or cylinders that feed the pipeline,1
+aging,پیری,,slow loss of adsorbent capacity in service,19
+likelihood,درست‌نمایی,,probability of the observed data as a function of the parameter,21
+node,گره,,one point of a network,35
+gate,دروازه,,AND or OR junction of a fault tree,40
+precision,دقت,,inverse of the squared standard uncertainty,44
+occurrence,رخداد,,score of how often a failure mode happens; symbol O,F
+detection,کشف نشدن,,score of how likely a failure mode stays unseen; symbol D,F
+strainer,صافی,,perforated tube with mesh in a nozzle; a filter of air is فیلتر,C

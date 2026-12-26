@@ -1,0 +1,21 @@
+% Chapter 42, lesson i: purity and receiver pressure against the adsorption step.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=A, width=108mm, height=52mm, xmin=19, xmax=42, ymin=87, ymax=97,
+      ytick={88,90,92,94,96}, xticklabels={}, ylabel={خلوص (درصد)}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[col sep=comma, x=t, y=y] {data/ch42-time-good.csv};
+    \addplot[s2, mark=square*, mark options={solid}, mark size=1.4pt] table[col sep=comma, x=t, y=y] {data/ch42-time-leak.csv};
+    \draw[sLimit] (axis cs:30.2,87) -- (axis cs:30.2,97);
+    \node[note, text=cInk, anchor=west] at (axis cs:35.2,94.2) {سالم};
+    \node[note, text=cInk, anchor=east] at (axis cs:28.8,91.4) {نشت ۳٫۵ درصدی};
+  \end{axis}
+  \begin{axis}[bookplot, at={(A.south west)}, anchor=north west, yshift=-7mm, width=108mm, height=50mm, xmin=19, xmax=42, ymin=4, ymax=6.4,
+      ytick={4,4.5,5,5.5,6}, xlabel={زمان مرحله جذب سطحی (ثانیه)}, ylabel={فشار مخزن هوا (بار)}]
+    \addplot[s1, mark=*, mark size=1.4pt] table[col sep=comma, x=t, y=P] {data/ch42-time-good.csv};
+    \addplot[s2, mark=square*, mark options={solid}, mark size=1.4pt] table[col sep=comma, x=t, y=P] {data/ch42-time-leak.csv};
+    \draw[sLimit] (axis cs:30.2,4) -- (axis cs:30.2,6.4);
+    \node[note, anchor=west] at (axis cs:30.6,4.6) {کوتاه‌ترین مرحله برای\\کمپرسور واحد سالم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

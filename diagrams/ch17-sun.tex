@@ -1,0 +1,15 @@
+% Chapter 17: measured and computed purity of the small apparatus (companion/ch17/ch17_validation.py).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=118mm, height=70mm, xmin=0.7, xmax=2.1, ymin=85, ymax=98, xtick={0.8,1.0,1.2,1.4,1.6,1.8,2.0}, ytick={86,88,90,92,94,96},
+      xlabel={دبی محصول (لیتر در دقیقه)}, ylabel={خلوص اکسیژن (درصد)}]
+    \addplot[s1, mark=*, mark size=1.8pt] table[col sep=comma, x=qp, y=computed] {data/ch17-sun.csv};
+    \addplot[s2, mark=square*, mark size=1.8pt, mark options={solid}] table[col sep=comma, x=qp, y=measured] {data/ch17-sun.csv};
+    \addplot[s3, mark=triangle*, mark size=2pt, mark options={solid}] table[col sep=comma, x=qp, y=stated] {data/ch17-sun.csv};
+    \node[anchor=south west, align=right] at (axis cs:1.36,95.4) {شبیه‌ساز، خوراک از بازیابی}; \node[anchor=north east] at (axis cs:1.36,91.8) {اندازه‌گیری};
+    \draw[cMuted, line width=0.4pt] (axis cs:1.93,87.3)--(axis cs:1.72,86.4); \node[anchor=east] at (axis cs:1.72,86.4) {شبیه‌ساز، خوراک ۱۶ لیتر در دقیقه};
+    \draw[dimline] (axis cs:1.8,89.8)--(axis cs:1.8,93.2); \node[anchor=west, align=center] at (axis cs:1.88,93.4) {۴ واحد\\درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

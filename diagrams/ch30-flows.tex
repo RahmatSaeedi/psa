@@ -1,0 +1,23 @@
+% Chapter 30, lesson b: the example network and the design flow of every section.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \node[blkA, minimum width=16mm] (s) at (-8mm,0) {نقطه\\تحویل};
+  \foreach \x/\n in {40/1,66/2,92/3,122/4}{\node[circle, fill=cInk, inner sep=1.6pt] (j\n) at (\x mm,0) {};
+     \node[note, anchor=south] at (\x mm,0.8mm) {گره $\n$};}
+  \draw[line width=2.4pt, c1] (s.east)--(j1);
+  \draw[line width=2.1pt, c1] (j1)--(j2);
+  \draw[line width=2.0pt, c1] (j2)--(j3);
+  \draw[line width=1.7pt, c1] (j3)--(j4);
+  \node[anchor=south, font=\small\bfseries] at (18mm,6mm) {$977$}; \node[note, anchor=south] at (18mm,2mm) {$120\ \mathrm m$};
+  \node[anchor=south, font=\small\bfseries] at (53mm,10mm) {$837$}; \node[note, anchor=south] at (53mm,6mm) {$45\ \mathrm m$};
+  \node[anchor=south, font=\small\bfseries] at (79mm,10mm) {$815$}; \node[note, anchor=south] at (79mm,6mm) {$45\ \mathrm m$};
+  \node[anchor=south, font=\small\bfseries] at (107mm,10mm) {$700$}; \node[note, anchor=south] at (107mm,6mm) {$60\ \mathrm m$};
+  \node[blk, minimum width=23mm] (a) at (40mm,-24mm) {اتاق عمل،\\ریکاوری، اورژانس\\$94+68$};
+  \node[blk, minimum width=23mm] (b) at (66mm,-24mm) {نوزادان، کودکان،\\زایمان\\$35$};
+  \node[blk, minimum width=23mm] (c) at (92mm,-24mm) {داخلی،\\جراحی\\$115$};
+  \node[blkB, minimum width=23mm] (d) at (120mm,-24mm) {مراقبت ویژه $600$\\نیمه‌ویژه $100$};
+  \draw[flow] (j1)--(a); \draw[flow] (j2)--(b); \draw[flow] (j3)--(c); \draw[flow] (j4)--(j4|-d.north);
+  \node[note] at (70mm,-41mm) {همه جریان‌ها بر حسب لیتر بر دقیقه؛ جمع دبی‌های طراحی شاخه‌ها $1012$ است، نه $977$};
+\end{tikzpicture}}
+\end{document}

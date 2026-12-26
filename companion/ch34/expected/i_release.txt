@@ -1,0 +1,4 @@
+relative u: mass 0.0365 %, height 0.333 %, diameter 0.40 %; sum 0.522 %
+density 636.6 +- 6.6; first filling 594.2 +- 6.2 (k = 2)
+one bag missing changes the density by 3.3 %; height 50 mm
+scale of bags off by 1 %: 7.5 kg = 15 mm

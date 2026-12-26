@@ -1,0 +1,4 @@
+cp T1 = 8967.4 J/mol; shaft work 7276.5 J/mol; closed piston 5197.5 J/mol
+RT1 = 2562.1, RT2 = 4641.1, net flow work 2079.0 J/mol
+ratio 1.400;  kinetic energy at 20 m/s: 5.79 J/mol
+height 3 m: 0.85 J/mol

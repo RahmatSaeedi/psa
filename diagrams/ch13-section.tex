@@ -1,0 +1,20 @@
+% Chapter 13: moles and heat through one section of the bed in one cycle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \fill[c1!14] (0,0) rectangle (24mm,26mm);
+  \fill[c2!10] (24mm,0) rectangle (110mm,26mm);
+  \draw[cInkB, line width=0.8pt, rounded corners=1pt] (0,0) rectangle (110mm,26mm);
+  \draw[boundary] (64mm,-7mm)--(64mm,33mm); \node[anchor=south] at (64mm,33mm) {مقطع $z$};
+  \draw[flow, line width=1.8pt, draw=c2] (46mm,18.5mm)--(82mm,18.5mm);
+  \draw[flow, line width=1.5pt, draw=c1] (82mm,7.5mm)--(46mm,7.5mm);
+  \node[anchor=west] at (83mm,18.5mm) {$n_F,\ T_F$};
+  \node[anchor=west] at (83mm,7.5mm) {$n_B,\ T_B$};
+  \node[align=center, font=\footnotesize] at (12mm,13mm) {لایه\\محافظ};
+  \node[font=\footnotesize] at (35mm,13mm) {زئولیت};
+  \draw[flow, line width=1.8pt, draw=c2] (-24mm,18.5mm)--(-1mm,18.5mm); \node[anchor=south] at (-13mm,19.5mm) {خوراک};
+  \draw[flow, line width=1.5pt, draw=c1] (-1mm,7.5mm)--(-24mm,7.5mm); \node[anchor=north] at (-13mm,6.5mm) {پسماند};
+  \draw[flow, line width=0.7pt] (111mm,13mm)--(130mm,13mm); \node[anchor=south] at (121mm,14mm) {$n_P,\ T_P$};
+  \node[anchor=north] at (121mm,12mm) {محصول};
+\end{tikzpicture}}
+\end{document}

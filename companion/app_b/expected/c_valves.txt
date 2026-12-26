@@ -1,0 +1,8 @@
+valve      C mol/(s Pa m2)  throat mm  Kv m3/h   (one bed of 0.5 m, 298 K)
+C_feed      5.00e-05         12.4      5.37
+C_waste     1.20e-04         19.3     12.89
+C_product   3.00e-05          9.6      3.22
+C_purge     2.00e-06          2.5      0.21
+C_eq        6.00e-05         13.6      6.44
+Kv 40 passes 43.9 mol/s of air from 6 bar (chapter 6: 43.7)
+sqrt(MRT) 8.473; area 0.1963 m2

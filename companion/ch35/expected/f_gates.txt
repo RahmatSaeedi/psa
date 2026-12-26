@@ -1,0 +1,8 @@
+gate detection -> left of 100
+0.6 -> 40.0
+0.5 -> 20.0
+0.5 -> 10.0
+0.7 -> 3.0
+one gate 0.9 leaves 10; escape 0.030
+two reviewers 0.5 each: independent 0.25; 20 % seen by neither: 0.40
+n reviewers at 0.5 for 95 %: 4.32

@@ -1,0 +1,34 @@
+% Chapter 40, project section: what the booster, the two delivery tanks and the generator add.
+% Numbers: companion/ch40/expected/n_project.txt
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum width=21mm, minimum height=13mm},
+    hz/.style={font=\footnotesize, text=cInk, align=center, draw=c5, line width=0.5pt, rounded corners=2pt, fill=c5!6, inner sep=3pt}]
+  \draw[cInkB, line width=0.8pt, dashed] (33mm,-12mm) rectangle (143mm,17mm);
+  \node[anchor=north east, note] at (142mm,16.5mm) {اتاق دستگاه: هر خط تولید};
+  \node[blk]  (comp) at (129mm,0) {کمپرسور\\هوا};
+  \node[blkA] (beds) at (102mm,0) {دو بستر\\زئولیت};
+  \node[blkC] (buf)  at (75mm,0)  {مخزن محصول\\$1\ \mathrm{m^3}$};
+  \node[blkC] (boo)  at (48mm,0)  {کمپرسور\\تحویل};
+  \node[blkC] (t1)   at (6mm,9mm) {مخزن تحویل\\$3.5\ \mathrm{m^3}$};
+  \node[blkC] (t2)   at (6mm,-9mm) {مخزن تحویل\\$3.5\ \mathrm{m^3}$};
+  \draw[flow] (comp)--(beds); \draw[flow] (beds)--(buf); \draw[flow] (buf)--(boo);
+  \draw[cInk, line width=0.8pt] (boo.west)--(24mm,0);
+  \draw[flow] (24mm,0)|-(t1.east); \draw[flow] (24mm,0)|-(t2.east);
+  \draw[cInk, line width=0.8pt, fill=white] (31mm,-2.6mm)--(31mm,2.6mm)--(26mm,0)--cycle;
+  \draw[cInk, line width=0.8pt] (26mm,-2.6mm)--(26mm,2.6mm);
+  \draw[flow] (t1.west)--(-13mm,9mm); \draw[flow] (t2.west)--(-13mm,-9mm);
+  \node[anchor=east, align=center] at (-13mm,0) {به\\بیمارستان};
+  \node[anchor=south, note] at (26mm,18mm) {شیر یک‌طرفه};
+  \draw[cRule, line width=0.5pt] (28.5mm,18mm)--(28.5mm,3mm);
+  \node[hz] (h1) at (6mm,29mm)  {$27.6\ \mathrm{m^3}$ گاز و\\$3.2\ \mathrm{MJ}$ در هر مخزن};
+  \node[hz] (h2) at (48mm,29mm) {اکسیژن فشرده و گرم\\$103$ درجه: آتش};
+  \node[hz] (h3) at (88mm,29mm) {شکستن لوله: $5.6\ \mathrm{m^3}$\\اکسیژن در اتاق};
+  \draw[cRule, line width=0.5pt] (h1.south)--(t1.north) (h2.south)--(boo.north) (h3.south)--(buf.north);
+  \node[blkD] (gen) at (102mm,-30mm) {مولد\\دیزلی};
+  \draw[flow, draw=c4] (gen.north)--(102mm,-12mm);
+  \node[anchor=west] at (104mm,-17.5mm) {برق یک خط و هواکش};
+  \node[hz, anchor=east] (h4) at (84mm,-30mm) {دود اگزوز، سوخت\\راه افتادن خودکار هنگام تعمیر};
+  \draw[cRule, line width=0.5pt] (h4.east)--(gen.west);
+\end{tikzpicture}}
+\end{document}

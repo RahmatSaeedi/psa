@@ -1,0 +1,19 @@
+offer 1: U 0.10976 = 40.1 days, A_v 0.8902; net price 1.1030; 21210/yr; PV
+    181546
+offer 2: U 0.01351 = 4.9 days, A_v 0.9865; net price 1.1315; 2679/yr; PV 22930
+downtime, 1 - 2: 18531/yr, PV 158616; final 91280
+by the function: 91280
+one day less repair, offer 1: 420 USD/yr; one day of stop 529
+first day, T = 0: 529 USD/yr
+T   5 d: U 0.0135, 4.9 d/yr, difference -67913
+T  45 d: U 0.1098, 40.1 d/yr, difference 91280
+T  90 d: U 0.1978, 72.2 d/yr, difference 236915
+T 365 d: U 0.5000, 182.5 d/yr, difference 736775
+equal at repair time 21.07 d, U 0.0546
+  by hand: needed yearly cost 10546, U 0.05457, T 21.07
+cylinders a day at 20 Nm3/h: 65.0
+both 45 d: -72026; both 5 d: -67913
+one year: mean 40 d, sd without saturation 63.6 d; no stop 0.368; PV sd 78386
+    (root 2.326)
+simulated: mean 39.8 d/yr, sd 50.3 d; no stop at all 0.331; over 90 d 0.153;
+    PV mean 179138, sd 65071

@@ -1,0 +1,15 @@
+% Chapter 24, lesson h: oil vapour that air can hold, against temperature.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, ymode=log, width=122mm, height=74mm, xmin=0, xmax=58, ymin=0.02, ymax=200,
+      xtick={3,21,40,52}, ytick={0.1,1,10,100}, yticklabels={$0.1$,$1$,$10$,$100$},
+      xlabel={دما، $\mathrm{{}^\circ C}$}, ylabel={بخار روغن در حالت اشباع / مقدار آن در $21\,\mathrm{{}^\circ C}$}]
+    \addplot[s2] table[col sep=comma, x=t, y=r] {data/ch24-oil.csv};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c2] coordinates {(3,0.0476) (21,1) (52,86.2)};
+    \node[note, anchor=west] at (axis cs:4.5,0.045) {در تبخیرکن خشک‌کن};
+    \node[note, anchor=west] at (axis cs:22.5,0.85) {دمای آزمون فیلتر};
+    \node[note, anchor=east] at (axis cs:50.5,95) {پس از پس‌خنک‌کن، ظهر هرات};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,19 @@
+% Appendix A, lesson i: survival, and the number of failures.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=l, width=72mm, height=62mm, xmin=0, xmax=2, ymin=0, ymax=1.08,
+      xtick={0,0.5,1,1.5,2}, ytick={0,0.5,1}, xlabel={زمان (سال)}, ylabel={احتمال بی‌خرابی ماندن}]
+    \addplot[s1] table[col sep=comma, x=t, y=s] {data/app-a-survival.csv};
+    \draw[cInkB, densely dashed, line width=0.5pt] (axis cs:0,0.368)--(axis cs:0.5,0.368)--(axis cs:0.5,0);
+    \node[anchor=south west] at (axis cs:0.52,0.38) {میانگین زمان تا خرابی: $1/\lambda$};
+  \end{axis}
+  \begin{axis}[bookplot, at={(l.south east)}, xshift=20mm, width=72mm, height=62mm, ybar, bar width=2.6mm, xmin=-0.6, xmax=6.6,
+      ymin=0, ymax=0.7, xtick={0,1,2,3,4,5,6}, ytick={0,0.2,0.4,0.6}, yticklabel style={/pgf/number format/fixed},
+      xlabel={تعداد خرابی}, ylabel={احتمال}, legend style={at={(0.98,0.98)}, anchor=north east, legend columns=1}]
+    \addplot[draw=c1, fill=c1!75] table[col sep=comma, x=k, y=half, restrict x to domain=0:6] {data/app-a-poisson.csv};
+    \addplot[draw=c2, fill=c2!35] table[col sep=comma, x=k, y=two, restrict x to domain=0:6] {data/app-a-poisson.csv};
+    \legend{سه ماه, یک سال}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

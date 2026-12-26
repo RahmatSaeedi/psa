@@ -1,0 +1,42 @@
+{
+  "recovery_slope": {
+    "value": 0.00304,
+    "unit": "1/K",
+    "note": "relative change of recovery per K of feed",
+    "tag": "computed",
+    "source": "companion/ch38/commissioning.py",
+    "retrieved": "2026-12-25"
+  },
+  "product_slope": {
+    "value": -0.0322,
+    "unit": "1/point",
+    "note": "relative change of flow per point of purity",
+    "tag": "computed",
+    "source": "companion/ch38/commissioning.py",
+    "retrieved": "2026-12-25"
+  },
+  "settling_hours": {
+    "value": 12,
+    "unit": "h",
+    "note": "cold start to steady state, simulator",
+    "tag": "computed",
+    "source": "companion/ch38/commissioning.py",
+    "retrieved": "2026-12-25"
+  },
+  "accepted_flow": {
+    "value": 42.92,
+    "unit": "Nm3/h",
+    "note": "sample plant, contract conditions, second test",
+    "tag": "computed",
+    "source": "companion/ch38/commissioning.py",
+    "retrieved": "2026-12-25"
+  },
+  "accepted_energy": {
+    "value": 1.267,
+    "unit": "kWh/Nm3",
+    "note": "sample plant, contract conditions, second test",
+    "tag": "computed",
+    "source": "companion/ch38/commissioning.py",
+    "retrieved": "2026-12-25"
+  }
+}

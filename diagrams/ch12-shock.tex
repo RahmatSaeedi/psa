@@ -1,0 +1,18 @@
+% Chapter 12, lesson c: isotherm of N2 in O2 at 6.40 atm: two tangents and the chord.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=128mm, height=80mm, xmin=0, xmax=5.4, ymin=0, ymax=2.45,
+      xtick={0,1,2,3,4,5}, ytick={0,0.5,1,1.5,2}, yticklabel style={/pgf/number format/fixed},
+      xlabel={فشار جزئی نیتروژن (اتمسفر)}, ylabel={بارگذاری نیتروژن (میلی‌مول بر گرم)}]
+    \addplot[s1] table[col sep=comma, x=p, y=q] {data/ch12-isotherm.csv};
+    \addplot[sInk] coordinates {(0,0) (5,1.870)};
+    \addplot[s2] coordinates {(0,0) (1.4,2.0485)};
+    \addplot[s3] coordinates {(2.6,1.6345) (5.35,1.9035)};
+    \addplot[only marks, mark=*, mark size=2.1pt, color=c1] coordinates {(0,0) (5,1.870)};
+    \node[anchor=west, align=right] at (axis cs:1.42,2.3) {مماس در غلظت صفر: موج کند، $8.8\ \mathrm{mm/s}$};
+    \node[anchor=west, align=right] at (axis cs:2.35,0.72) {وتر: جبهه ناگهانی، $32.7\ \mathrm{mm/s}$};
+    \node[anchor=south east, align=right] at (axis cs:5.4,1.95) {مماس در خوراک: $108\ \mathrm{mm/s}$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+1: beta 0.1000 feed 5.0000 purge 0.5000 effluent 1.4850 fill 0.4500 net 0.5350
+     recovery 0.4888 formula 0.4888
+2: Kabul 0.8159 bar
+   sea: purge 0.4377, net 0.1077, recovery 0.1899
+   kabul abs: purge 0.3525, net 0.1786, recovery 0.3147
+   kabul gauge: purge 0.3525, net 0.1631, recovery 0.2972
+3: lambda .92: cycles to 1/1000 = 82.8, at 80 s 110 min
+ex: beta .1, y = .9 reached at ratio 1.277
+ex: loss .3: best k t 1.869; loss .6: 2.865
+Skarstrom 1960: returned 0.639; two equalisations: 4.33 2.67

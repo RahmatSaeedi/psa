@@ -1,0 +1,27 @@
+% Chapter 33: lesson f: uneven shrinkage through the thickness turns the plates.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{scope}
+    \begin{scope}[rotate around={5:(0,-10mm)}]
+      \fill[c1!14] (1mm,-10mm)--(34mm,-10mm)--(34mm,0)--(7mm,0)--cycle; \draw[cInkB, line width=0.7pt] (1mm,-10mm)--(34mm,-10mm)--(34mm,0)--(7mm,0)--cycle;
+    \end{scope}
+    \begin{scope}[rotate around={-5:(0,-10mm)}]
+      \fill[c1!14] (-1mm,-10mm)--(-34mm,-10mm)--(-34mm,0)--(-7mm,0)--cycle; \draw[cInkB, line width=0.7pt] (-1mm,-10mm)--(-34mm,-10mm)--(-34mm,0)--(-7mm,0)--cycle;
+    \end{scope}
+    \fill[c2!45] (-1mm,-10mm)--(1mm,-10mm)--(6.1mm,0.6mm)--(0,1.8mm)--(-6.1mm,0.6mm)--cycle;
+    \draw[sLimit] (0,-10mm)--(36mm,-10mm);
+    \node[anchor=west] at (36mm,-8.5mm) {$\beta/2$};
+    \draw[flow, draw=c5] (16mm,8mm)--(7mm,8mm); \draw[flow, draw=c5] (-16mm,8mm)--(-7mm,8mm);
+    \node[anchor=south, align=center] at (0,9mm) {انقباض زیاد در بالای شیار};
+    \node[anchor=north, align=center] at (0,-13mm) {انقباض کم در ریشه\\ شیار یک‌طرفه: ورق‌ها می‌چرخند};
+  \end{scope}
+  \begin{scope}[shift={(88mm,0)}]
+    \foreach \s in {1,-1} {\fill[c1!14] (\s*34mm,-10mm)--(\s*4mm,-10mm)--(\s*1mm,-5mm)--(\s*4mm,0)--(\s*34mm,0)--cycle;
+      \draw[cInkB, line width=0.7pt] (\s*34mm,-10mm)--(\s*4mm,-10mm)--(\s*1mm,-5mm)--(\s*4mm,0)--(\s*34mm,0)--cycle;}
+    \fill[c2!45] (-4mm,0)--(-1mm,-5mm)--(-4mm,-10mm)--(0,-11.4mm)--(4mm,-10mm)--(1mm,-5mm)--(4mm,0)--(0,1.4mm)--cycle;
+    \node[anchor=south, align=center] at (0,9mm) {دو انقباض برابر};
+    \node[anchor=north, align=center] at (0,-13mm) {\\ شیار دوطرفه: دو چرخش یکدیگر را حذف می‌کنند};
+  \end{scope}
+\end{tikzpicture}}
+\end{document}

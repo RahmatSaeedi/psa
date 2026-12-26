@@ -1,0 +1,15 @@
+% Appendix B: recovery against the number of half cycles, three starts.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, xmin=0, xmax=600, ymin=57.5, ymax=64.5, xtick={30,100,200,300,400,500,600}, ytick={58,60,62,64},
+      xlabel={نیم‌چرخه‌های محاسبه‌شده}, ylabel={بازیابی (درصد)}, clip=true]
+    \addplot[s2] table[col sep=comma, x=n, y=recovery] {data/app-b-cold-plain.csv};
+    \addplot[s3] table[col sep=comma, x=n, y=recovery] {data/app-b-cold-leap.csv};
+    \addplot[s1] table[col sep=comma, x=n, y=recovery] {data/app-b-stored-plain.csv};
+    \addplot[sLimit, domain=90:600] {60.93};
+    \node[anchor=south east, font=\footnotesize, text=cInk] at (axis cs:598,60.0) {مقدار پایا: ۶۰٫۹};
+    \legend{آغاز از دمای یکنواخت{،} بدون پرش, آغاز از دمای یکنواخت{،} با پرش, آغاز از حالت ذخیره‌شده}
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

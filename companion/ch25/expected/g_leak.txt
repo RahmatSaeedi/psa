@@ -1,0 +1,12 @@
+waste valve 60.0: sonic 10.971 mol/(s bar), at 6 bar 65.8 mol/s
+class II: 0.32913 mol/s = 26.56 Nm3/h = 7.693 % of the feed
+class III: 0.06583 mol/s = 5.31 Nm3/h = 1.539 % of the feed
+class IV: 0.00658 mol/s = 0.53 Nm3/h = 0.154 % of the feed
+class VI, 2 in port, 0.45 mL/min: 3.12e-07 mol/s
+class III leak at 5 bar 0.05485 mol/s, capacity 24.49 mol/bar (with zeolite):
+    0.1344 bar/min
+class III leak at 5 bar 0.05485 mol/s, capacity 8.09 mol/bar (without
+    zeolite): 0.4067 bar/min
+measured 0.5 bar in 10 min at 5 bar: leak 0.0204 mol/s = 1.65 Nm3/h; if
+    zeolite is forgotten 0.54
+share of Kv: 3.72e-04

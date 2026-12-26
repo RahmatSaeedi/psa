@@ -1,0 +1,10 @@
+1: f 0.3935, G 10.522, M 315.66, c 29.33 mol/m3, q 1.1894 mol/kg
+2: p 0.907, extrapolated 46.43 s, error at 100 cells 1.83 s, cells for 0.2 s 
+    1148
+3: X 50.4, mean 66.0 s, spread 12.55 s, S 32.22, t 43.3 s, exact C there 
+    0.0252
+exercise: exact(1, 1) 0.6543
+cooling ahead of the front after 10 s: k calculated -0.13 K, equal k 0.4 0.00 
+    K, k_N 0.7 and k_O 0.3 0.00 K, k_N 0.3 and k_O 3 -0.07 K (240 cells); k 
+    calculated, 60 cells -0.41 K
+sign of the heat reversed in the energy balance: t(1 %) 31.59 s

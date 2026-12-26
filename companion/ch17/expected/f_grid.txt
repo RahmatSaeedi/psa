@@ -1,0 +1,5 @@
+cells (15, 30, 60): 2^p = 5.84, p = 2.55, limit 61.35 %
+cells (10, 20, 40): 2^p = 4.83, p = 2.27, limit 61.61 %
+largest step 0.1 s: recovery 59.399 %, product 2.0600
+largest step 0.05 s: recovery 59.331 %, product 2.0565
+largest step 0.025 s: recovery 59.152 %, product 2.0489

@@ -1,0 +1,35 @@
+first        37.98182
+a            35.39053
+c            34.69660
+steady       37.50000
+slope        -0.00571
+slope_u      0.01666
+bound        0.00693
+rep          0.02582
+urel         0.00946
+u            0.33107
+limit        35.00000
+accept       35.54456
+flow         34.25645
+chance       0.01236
+again        36.11677
+again_bound  0.00716
+back         5.33333
+upper        34.78944
+lower        33.72346
+peak         33.54000
+feed         327.69479
+psi          0.46710
+factor 0.93178; the display must show 37.56 for 35.0 Nm3/h
+feed air 345.2 Nm3/h x 510/501 x (0.9044 - 0.075)/(0.9044 - 0.015) = 327.7
+clean filter, always loaded: 351.4 Nm3/h; no idling left at 30.7 mbar
+needed at the design recovery: 0.453
+all 10 boxes filled, 2 % left empty: 0.817
+all 20 boxes filled, 2 % left empty: 0.668
+all 40 boxes filled, 2 % left empty: 0.446
+window from hour 0: slope -0.4429 +/- 0.0581, bound 7.87 %
+window from hour 1: slope -0.2714 +/- 0.0506, bound 5.42 %
+window from hour 2: slope -0.1829 +/- 0.0393, bound 3.87 %
+window from hour 3: slope -0.0943 +/- 0.0322, bound 2.44 %
+window from hour 4: slope -0.0343 +/- 0.0216, bound 1.26 %
+window from hour 5: slope -0.0057 +/- 0.0167, bound 0.69 %

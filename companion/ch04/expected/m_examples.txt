@@ -1,0 +1,20 @@
+tank 2 m3, 35 C, 5 -> 4 bar gauge: 78.06 mol; at 10 L/min (20 C): 11267 s = 
+    188 min; 20 patients 0.1386 mol/s, 9.4 min
+compressor 10 m3/min at 25 C, sea level: 6.812 mol/s of humid air; y_w 
+    0.01564; O2 1.405 mol/s; ratio to sea level 1.000
+compressor 10 m3/min at 25 C, Herat: 6.057 mol/s of humid air; y_w 0.01759; O2
+     1.247 mol/s; ratio to sea level 0.889
+compressor 10 m3/min at 25 C, Kabul: 5.486 mol/s of humid air; y_w 0.01943; O2
+     1.127 mol/s; ratio to sea level 0.805
+sample cylinder 1 L from 5 bar gauge to zero at 0.5 L/min: 9.87 min
+exercise, offer D (45 m3/h, 0.5 bar gauge, 25 C, 92 %): 61.6 Nm3/h, O2 0.7020 
+    mol/s, rel u 4.55 %, u 0.0319; A - D 0.0256, u 0.0376, ratio 0.7; without 
+    the pressure part u 0.0296
+exercise: 50 kg O2 = 35.0 Nm3; height of half pressure at 15 C: 5846 m
+exercise: 100 scm/h at 15 C = 1.175 mol/s = 94.8 Nm3/h
+exercise: 45 kg/h of 93 % product = 0.3880 mol/s = 31.3 Nm3/h
+exercise: density of O2 at 150 bar, 20 C: 210 kg/m3
+exercise: gauge 0.35 bar above in Kabul: 116.6 kPa
+exercise: O2 45 % in O2/N2 by mass: mole fraction 0.4172
+exercise: tank 3 m3 heated 20 -> 45 C from 6 bar gauge: 6.60 bar gauge
+exercise: wet reading 91.0 % with y_w 0.02: dry 92.86 %

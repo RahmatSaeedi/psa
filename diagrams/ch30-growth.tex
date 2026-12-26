@@ -1,0 +1,22 @@
+% Chapter 30, lesson p: loss of the project network against years of growth, and the limit.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=66mm, xmin=0, xmax=30, ymin=0, ymax=0.25,
+      xtick={0,5,10,15,20,25,30}, ytick={0,0.05,0.10,0.15,0.20,0.25},
+      yticklabel style={/pgf/number format/fixed, /pgf/number format/precision=2},
+      xlabel={سال پس از ساخت}, ylabel={افت فشار (بار)}]
+    \addplot[s1] table[col sep=comma, x=year, y=loss] {data/ch30-growth.csv};
+    \draw[dashed, color=c5, line width=0.7pt] (axis cs:0,0.15) -- (axis cs:30,0.15);
+    \draw[dashed, color=c5, line width=0.7pt] (axis cs:0,0.13) -- (axis cs:30,0.13);
+    \node[anchor=south west] at (axis cs:0.4,0.151) {تنظیم $4.00$ بار: حد $0.15$};
+    \node[anchor=north west] at (axis cs:0.4,0.1285) {تنظیم $3.98$ بار: حد $0.13$};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(0,0.072) (10,0.102)};
+    \addplot[only marks, mark=*, mark size=2.4pt, color=c5] coordinates {(16.6,0.13) (20.7,0.15)};
+    \node[anchor=north west] at (axis cs:0.4,0.068) {امروز: $0.072$};
+    \node[anchor=north west] at (axis cs:16.9,0.127) {سال ۱۷};
+    \node[anchor=north west] at (axis cs:10.2,0.100) {سال ۱۰: $0.102$};
+    \node[anchor=north west] at (axis cs:21,0.146) {سال ۲۱};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

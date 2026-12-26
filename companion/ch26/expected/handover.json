@@ -1,0 +1,42 @@
+{
+  "example_tank_minutes_full": {
+    "value": 3.88,
+    "unit": "min",
+    "note": "vendor's 3 m3 tank from 6.0 bar at the design peak",
+    "tag": "computed",
+    "source": "companion/ch26/results26.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_tank_minutes_worst": {
+    "value": 1.45,
+    "unit": "min",
+    "note": "the same from the pressure at which the plant starts",
+    "tag": "computed",
+    "source": "companion/ch26/results26.py",
+    "retrieved": "2026-12-25"
+  },
+  "example_pipeline_seconds": {
+    "value": 10.4,
+    "unit": "s",
+    "note": "example pipeline, 0.15 bar (3.95 to 3.80), design peak",
+    "tag": "computed",
+    "source": "companion/ch26/results26.py",
+    "retrieved": "2026-12-25"
+  },
+  "cylinder_usable_150_14": {
+    "value": 6.712,
+    "unit": "Nm3",
+    "note": "50 L cylinder, 150 to 14 bar absolute, 20 C, real gas",
+    "tag": "computed",
+    "source": "companion/ch26/results26.py",
+    "retrieved": "2026-12-25"
+  },
+  "booster_energy": {
+    "value": 0.148,
+    "unit": "kWh/Nm3",
+    "note": "mean over filling 10 to 150 bar from 5.5 bar, 4 stages, assumed efficiency",
+    "tag": "computed",
+    "source": "companion/ch26/results26.py",
+    "retrieved": "2026-12-25"
+  }
+}

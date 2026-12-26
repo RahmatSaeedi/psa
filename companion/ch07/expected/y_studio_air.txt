@@ -1,0 +1,11 @@
+F = 345.3 Nm3/h = 4.280 mol/s dry; F/P = 9.87
+p_s(42 C) = 8.201 kPa; p_w = 1.312; omega = 0.0148
+wet 4.343 mol/s; suction 455 m3/h
+ratio 8.324; bracket 0.8321; compressor 47.3 kW
+heat 55.3 kW; air density 0.996 kg/m3
+cooling air 5.53 m3/s = 19908 m3/h = 44 x suction
+check: 1.35 kWh/Nm3 in Herat, 1.15 at 20 C and 1.013 bar (40.2 kW)
+  42 C at 1.013 bar: 1.25
+with the other equipment: 1.58 in Herat, 1.38 at 20 C
+  over the guide 1.2: 0.96 to 1.32
+outlet pressure wrongly taken as 6.60 bar: 43.6 kW, -7.9%

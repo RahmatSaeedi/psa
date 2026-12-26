@@ -1,0 +1,20 @@
+virial constants 3.509e-05 -0.011684 -1.1033 6.6954e-10 2.8399e-08
+    3.8606e-05
+ -15 C: B  -26.73 cm3/mol, C    1359 cm6/mol2, rho 8.0040, Z 0.8731
+   0 C: B  -22.47 cm3/mol, C    1291 cm6/mol2, rho 7.3002, Z 0.9047
+  20 C: B  -17.61 cm3/mol, C    1216 cm6/mol2, rho 6.5693, Z 0.9368
+  35 C: B  -14.45 cm3/mol, C    1168 cm6/mol2, rho 6.1282, Z 0.9553
+  50 C: B  -11.63 cm3/mol, C    1127 cm6/mol2, rho 5.7532, Z 0.9704
+20 C, 150 bar: B rho -0.1157, C rho2 0.0525
+NIST 6.5735 mol/L: Z = 0.9362; ideal 6.1541 mol/L
+cylinder 50 L: 328.5 mol = 7.362 Nm3, ideal 307.7 mol
+at 10 bar 20.66 mol; at 14 bar 29.00 mol
+usable to 10 bar 6.899, to 14 bar 6.712 Nm3
+with one Z = 0.936: 6.679; ideal 6.253
+largest error of Z in the fit 0.0018 (192 points)
+closed cylinder at -15 C: 124.5 bar; ideal 132.1
+closed cylinder at   0 C: 135.5 bar; ideal 139.8
+closed cylinder at  15 C: 146.4 bar; ideal 147.4
+closed cylinder at  35 C: 160.8 bar; ideal 157.7
+closed cylinder at  50 C: 171.6 bar; ideal 165.4
+closed cylinder at  65 C: 182.3 bar; ideal 173.0

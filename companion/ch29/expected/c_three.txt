@@ -1,0 +1,3 @@
+line voltage of 230 V phases: 398.4 V; peak 325 V
+I = 57.47/(1.732 x 0.4 x 0.83) = 99.94 A, label 100.0 A
+speed: slip 0.0113; torque from output 354.2 N m, label 354

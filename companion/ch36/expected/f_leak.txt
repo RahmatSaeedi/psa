@@ -1,0 +1,12 @@
+n1 801.73, n2 768.77, lost 32.96 mol = 738.8 NL
+share 4.111 %; corrected fall 0.3256 bar; rate 61.56 NL/h
+tight skid would read 7.339 bar gauge after 12 h
+without the barometer: 60.5 NL/h
+no temperature correction: 1.13 NL/h
+1 K at constant n: 27.8 mbar
+flow in Pa m3/s at 0 C: 1.733; NL per mole 22.4140
+night case 24 to 12 C, tight: gauge 6.674
+limit 1 % in 12 h: 15.0 NL/h; in 1 h: 180; in 24 h: 7.5
+10 % in 24 h, same volume: 75 NL/h
+laminar 8 to 6 bar abs outlet 0.92: 0.5681
+cabinet with 1000 L/h fresh air: +4.58 points O2

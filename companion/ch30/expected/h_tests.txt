@@ -1,0 +1,10 @@
+test 1000 kPa gauge: absolute 1090.09 kPa; dP/dT 3719 Pa/K; 0.2 kPa = 53.8
+    mK
+leak for 0.2 kPa in 2 h, 378 L: 0.373 L/h
+tight pipe cooled 0.5 K: falls 1.859 kPa; looks like 3.47 L/h
+HTM example 14 bar gauge, 13 to 17 C: 14.210 bar gauge
+u(P) 50 Pa, u(T) 0.05 K: smallest visible leak times hours 2.03 L
+u(P) 50 Pa, u(T) 0.5 K: smallest visible leak times hours 19.64 L
+purge 0 to 0.90 with 0.93: 3.434 volumes; free gas at 4.0 bar gauge 6283 L
+shield gas 0.209 to 0.001: 5.34 volumes; 28 mm, 20 m: 10.8 L, at 10 L/min
+    5.8 min

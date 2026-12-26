@@ -1,0 +1,15 @@
+% Chapter 36, lesson j: a number becomes evidence only with its six parts; the way back after a nonconformity.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=31mm, minimum height=12mm}]
+  \node[blkA] (r) at (124mm,0) {نتیجه آزمون};
+  \node[blk]  (m) at (84mm,0) {هویت قطعه، الزام،\\روش، ابزار، شرایط، امضا};
+  \node[blkD] (e) at (42mm,0) {مقایسه با الزام};
+  \node[blkC] (ok) at (0,0) {مدرک انطباق};
+  \node[blkWarn] (n) at (42mm,-27mm) {عدم انطباق:\\جدا کردن و ثبت};
+  \node[blk] (c) at (84mm,-27mm) {اصلاح و\\اقدام اصلاحی};
+  \node[blk] (t) at (124mm,-27mm) {تکرار همه آزمون‌های\\وابسته به تغییر};
+  \draw[flow] (r)--(m); \draw[flow] (m)--(e); \draw[flow] (e)-- node[above, align=center, font=\scriptsize] {برآورده\\شده} (ok);
+  \draw[flow] (e)-- node[left] {برآورده نشده} (n); \draw[flow] (n)--(c); \draw[flow] (c)--(t); \draw[flow] (t)--(r);
+\end{tikzpicture}}
+\end{document}

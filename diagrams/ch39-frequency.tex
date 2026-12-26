@@ -1,0 +1,16 @@
+% Chapter 39, lesson g: a two-hour event between two monthly samples; event length not to scale.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \foreach \x in {30,72}{ \fill[c5!30] (\x mm,-4mm) rectangle (\x mm+4mm,30mm); }
+  \node[anchor=south, align=center] at (53mm,31mm) {کار مولد برق: هر بار ۲ ساعت};
+  \draw[flowinfo] (48mm,31.5mm)--(35mm,27mm); \draw[flowinfo] (58mm,31.5mm)--(71mm,27mm);
+  \draw[flow] (0,18mm)--(112mm,18mm); \draw[flow] (0,0)--(112mm,0);
+  \foreach \x in {3,103}{ \fill[c1] (\x mm,18mm) circle (1.6mm); }
+  \foreach \x in {3,5,...,105}{ \fill[c3] (\x mm,0) circle (0.7mm); }
+  \node[anchor=west, align=center] at (114mm,18mm) {نمونه ماهانه};
+  \node[anchor=west, align=center] at (114mm,0) {پایش پیوسته};
+  \node[note, anchor=north] at (53mm,16mm) {هیچ نمونه‌ای در این دو بازه نیست};
+  \node[note, anchor=north] at (53mm,-5mm) {زمان (بدون مقیاس)};
+\end{tikzpicture}}
+\end{document}

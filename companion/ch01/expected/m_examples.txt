@@ -1,0 +1,17 @@
+example 1: K = 3.333e-05, limit 109.5 L/min, 90 L/min: 3.83 bar
+example 2: F sea 0.354, P 33.61 kPa, F Kabul 0.4462, same volume: inhaled
+    24.16 reference L/min, flow 7.94 L/min; if 30 reference L/min are inhaled:
+    9.86 L/min
+example 3: need 54000 L, one cylinder 6661 L, 8.11 cylinders; both banks 18
+exercise 2: F 0.325, at 40 L/min inhaled 0.282
+exercise 3: Kabul alveolar, F 0.30: 15.9 kPa, S 0.983
+exercise 5: other 60: 114.3 L/min; pressure at 114: 3.70
+exercise 6: 430 L/min purity 0.880
+exercise 7: tank for 10 min at 270: 1189 L
+self-test: tank 5 to 4.7 bar 3.3 min; no ward 1, half flow 224; Herat dry air
+    O2 18.9 kPa
+exercise 6: capacity at 90 %: 417; exercise 3 inspired 22.60
+densities O2: 1.330, 6.844 kg/m3
+exponent of the standard atmosphere 5.256
+exercise 4: leak 6 L/min per year 3154 m3; cylinders 473
+pure oxygen, exact 89.7, short 88.4 kPa

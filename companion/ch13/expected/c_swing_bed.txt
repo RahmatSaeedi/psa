@@ -1,0 +1,66 @@
+64 cells; steps (3.0, 3.0, 24.0, 3.0, 3.0, 24.0) s; feed 17.0 and purge 4.4 
+      mol/(m2 s); P 6.403, 3.7 and 1 atm; lambda 2.0 W/(m K); rate 2.0 1/s
+largest change of T in the last cycle: 1.8e-05 K
+case none: layer 0.0 m, 4U/D = 0 W/(m3 K)
+  per cycle and m2: feed 679.2, back 631.7, product 47.50 mol
+  O2+Ar in product 0.989, recovery 0.316, N2 balance error -0.00 % of feed
+  waste leaves at 15.13 C, product at 127.64 C
+  inlet: delta 7.867 K, nB/nP 13.300
+  start of the zeolite: forward 23.00 C, back 15.13 C, delta 7.867 K
+  forward gas 26.90 C at z = 15.0 cm, delta 8.302 K, nB/nP 12.512; law with 
+      product temperature 23.76 C, with conduction 26.91 C; from the inlet 
+      23.76 C
+  coldest at end of regeneration 9.20 C at z = 0.9 cm; there 23.85 C at end of
+       adsorption; largest swing 18.43 K
+  N2 working loading of the zeolite 0.597 mol/kg; loaded N2 0.91, N2+O2 1.04 
+      mol/kg
+  actual volume through the feed end: feed 2.886, waste 11.174 m3/m2; at one 
+      pressure: 2.578 at P_H, 14.944 at P_L
+case layer: layer 0.15 m, 4U/D = 0 W/(m3 K)
+  per cycle and m2: feed 651.7, back 596.9, product 54.75 mol
+  O2+Ar in product 0.988, recovery 0.379, N2 balance error -0.00 % of feed
+  waste leaves at 21.74 C, product at 36.70 C
+  inlet: delta 1.256 K, nB/nP 10.903
+  start of the zeolite: forward -12.03 C, back -15.53 C, delta 3.504 K
+  forward gas -11.44 C at z = 15.0 cm, delta 4.521 K, nB/nP 10.676; law with 
+      product temperature -11.57 C, with conduction -11.44 C; from the inlet 
+      -11.57 C
+  coldest at end of regeneration -19.06 C at z = 4.7 cm; there -11.10 C at end
+       of adsorption; largest swing 17.69 K
+  N2 working loading of the zeolite 0.487 mol/kg; loaded N2 1.85, N2+O2 1.99 
+      mol/kg
+  actual volume through the feed end: feed 2.754, waste 11.252 m3/m2; at one 
+      pressure: 2.473 at P_H, 14.445 at P_L
+case d100: layer 0.15 m, 4U/D = 20 W/(m3 K)
+  per cycle and m2: feed 666.6, back 632.4, product 34.24 mol
+  O2+Ar in product 0.999, recovery 0.234, N2 balance error -0.00 % of feed
+  waste leaves at 21.35 C, product at 76.16 C
+  inlet: delta 1.651 K, nB/nP 18.468
+  start of the zeolite: forward -15.63 C, back -18.73 C, delta 3.101 K
+  forward gas -12.79 C at z = 15.0 cm, delta 4.357 K, nB/nP 18.073; law with 
+      product temperature -2.58 C, with conduction -0.51 C; from the inlet 
+      -25.24 C
+  coldest at end of regeneration -22.14 C at z = 2.8 cm; there -14.61 C at end
+       of adsorption; largest swing 22.78 K
+  N2 working loading of the zeolite 0.524 mol/kg; loaded N2 1.54, N2+O2 1.70 
+      mol/kg
+  actual volume through the feed end: feed 2.825, waste 11.600 m3/m2; at one 
+      pressure: 2.530 at P_H, 15.282 at P_L
+case d20: layer 0.15 m, 4U/D = 100 W/(m3 K)
+  per cycle and m2: feed 708.1, back 693.6, product 14.54 mol
+  O2+Ar in product 1.000, recovery 0.094, N2 balance error -0.00 % of feed
+  waste leaves at 21.18 C, product at 68.98 C
+  inlet: delta 1.817 K, nB/nP 47.687
+  start of the zeolite: forward -14.68 C, back -17.48 C, delta 2.802 K
+  forward gas -3.04 C at z = 15.0 cm, delta 5.301 K, nB/nP 46.298; law with 
+      product temperature -176.45 C, with conduction -156.57 C; from the inlet
+       -135.75 C
+  coldest at end of regeneration -20.71 C at z = 0.9 cm; there -13.15 C at end
+       of adsorption; largest swing 22.31 K
+  N2 working loading of the zeolite 0.590 mol/kg; loaded N2 1.20, N2+O2 1.43 
+      mol/kg
+  actual volume through the feed end: feed 3.025, waste 12.276 m3/m2; at one 
+      pressure: 2.687 at P_H, 16.752 at P_L
+bed of the first case with no heat of adsorption, feed 27.0 mol/(m2 s):
+  feed 1026, product 124.6 mol/m2 per cycle, O2+Ar 0.993, recovery 0.550, N2 
+      working loading 0.914

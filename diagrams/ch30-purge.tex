@@ -1,0 +1,18 @@
+% Chapter 30, lesson g: oxygen at the end of a pipe that was full of nitrogen.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, width=124mm, height=70mm, xmin=0, xmax=6, ymin=0, ymax=1.08,
+      xtick={0,1,...,6}, ytick={0,0.2,0.4,0.6,0.8,0.9}, yticklabel style={/pgf/number format/fixed},
+      xlabel={تعداد تعویض حجم ($n$)}, ylabel={کسر مولی اکسیژن}]
+    \addplot[s2] table[col sep=comma, x=n, y=plug] {data/ch30-purge.csv};
+    \addplot[s1] table[col sep=comma, x=n, y=mixed] {data/ch30-purge.csv};
+    \addplot[sLimit] coordinates {(0,0.90) (6,0.90)};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=cInk] coordinates {(3.434,0.90)};
+    \node[anchor=north west] at (axis cs:3.45,0.89) {$n=3.4$};
+    \node[anchor=west] at (axis cs:1.05,0.25) {بدون اختلاط};
+    \node[anchor=west] at (axis cs:1.6,0.70) {اختلاط کامل};
+    \node[anchor=south east] at (axis cs:5.95,0.94) {گاز ورودی: $0.93$};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

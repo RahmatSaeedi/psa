@@ -1,0 +1,12 @@
+% Chapter 22, lesson i: what may be ordered now and what waits for a test
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small, blk/.append style={minimum height=14mm}]
+  \node[blkA, minimum width=30mm] (a) at (118mm,0) {برگه طراحی\\موقت};
+  \node[blkB, minimum width=34mm] (b) at (76mm,0)  {آزمون یک خط با \mbox{$351\ \mathrm{Nm^3/h}$} هوا:\\خلوص، دبی محصول، دبی هوا};
+  \node[blkC, minimum width=36mm] (c) at (28mm,17mm) {\mbox{$\psi\ge0.44$}\\ظرفیت \mbox{$35$} تأیید می‌شود};
+  \node[blkD, minimum width=36mm] (d) at (28mm,0) {\mbox{$0.38\le\psi<0.44$}\\ظرفیت کمتر نوشته می‌شود};
+  \node[blkWarn, minimum width=36mm] (e) at (28mm,-17mm) {\mbox{$\psi<0.38$}\\یافتن علت، سپس\\بستر بزرگ‌تر};
+  \draw[flow] (a)--(b); \draw[flow] (b.west) -- ++(-6mm,0) |- (c.east); \draw[flow] (b.west)--(d.east); \draw[flow] (b.west) -- ++(-6mm,0) |- (e.east);
+\end{tikzpicture}}
+\end{document}

@@ -1,0 +1,10 @@
+Herat summer noon: psat 7.375, p_w 1.475 kPa, w 0.01664 mol/mol, dew 12.8 C
+    RH 20.0 %, 13.4 g water per Nm3 dry
+Herat winter morning: psat 0.705, p_w 0.670 kPa, w 0.00749 mol/mol, dew 1.3 C
+    RH 95.0 %, 6.0 g water per Nm3 dry
+test hall: psat 5.618, p_w 3.651 kPa, w 0.03790 mol/mol, dew 27.4 C
+    RH 65.0 %, 30.5 g water per Nm3 dry
+same water, 45 C: psat 9.590, p_w 3.651 kPa, w 0.03790 mol/mol, dew 27.4 C
+    RH 38.1 %, 30.5 g water per Nm3 dry
+mole fraction at 35 C, 65 %: 0.0365; ln(p_w/0.61094) = 1.7879
+10 mol/s: water in 0.3790 mol/s = 24.6 kg/h

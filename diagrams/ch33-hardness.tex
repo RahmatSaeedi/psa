@@ -1,0 +1,15 @@
+% Chapter 33: lesson d: highest hardness against cooling time, two carbon contents.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, width=125mm, height=76mm, xmode=log, xmin=1, xmax=63, ymin=150, ymax=500, xtick={1,2,5,10,20,50},
+     xticklabels={1,2,5,10,20,50}, xlabel={زمان سرد شدن (ثانیه)}, ylabel={بیشترین سختی ($\mathrm{HV}$)}]
+    \addplot[s1] table[col sep=comma, x=t, y=hv] {data/ch33-hardness.csv};
+    \addplot[s2] table[col sep=comma, x=t, y=soft] {data/ch33-hardness.csv};
+    \draw[sLimit] (axis cs:1,380)--(axis cs:63,380); \node[anchor=south east] at (axis cs:63,382) {حد ۳۸۰};
+    \addplot[only marks, mark=*, mark size=2.2pt, color=c1] coordinates {(3.37,399) (9.24,298)};
+    \node[anchor=south west] at (axis cs:3.45,402) {حلقه}; \node[anchor=south west] at (axis cs:9.4,300) {بدنه};
+    \node[anchor=west] at (axis cs:17,262) {کربن ۰٫۲۰ درصد}; \node[anchor=east] at (axis cs:5,235) {کربن ۰٫۱۲ درصد};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

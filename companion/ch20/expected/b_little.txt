@@ -1,0 +1,4 @@
+65 per year x 3.5 d / 365 = 0.62
+high flow 172800 L, ventilator 55296 L, mean 114 m3; 21.6 L/min x 7.5 d = 
+    233 m3; ratio 2.05
+28 x 0.80 x 0.25 = 5.6

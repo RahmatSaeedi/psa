@@ -1,0 +1,8 @@
+   D     v       Re      f  total    q     dp     kW  energy  price  a year
+ 0.7 14.37   527195 0.0155  8.466 102.8  870.4   9.63    9337   7500   10101
+ 0.8 11.00   461296 0.0154  8.317  60.3  501.2   5.54    5377   9500    6344
+ 0.9  8.69   410041 0.0154  8.209  37.6  308.8   3.42    3313  12000    4535
+capital recovery factor 0.1019; cheapest 0.9 m
+wall fan: 0.664 kW, 644 USD a year
+air at the outlet fan 52 C: k = 1.0317, duct fan x 1.0481
+  duct fan +159 USD a year, wall fan +20

@@ -1,0 +1,16 @@
+% Chapter 34, lesson h: share of air left, flow purging and pressure purging at the same gas use.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \begin{axis}[bookplot, ymode=log, width=122mm, height=72mm, xmin=0, xmax=12.6, ymin=4e-4, ymax=1.4,
+     xtick={0,3,6,9,12}, ytick={0.001,0.01,0.1,1}, yticklabels={$0.001$,$0.01$,$0.1$,$1$},
+     xlabel={نیتروژن مصرف‌شده (تعداد حجم مخزن)}, ylabel={کسر باقی‌مانده هوا}]
+    \addplot[s1, restrict x to domain=0:7.6] table[col sep=comma, x=v, y=flow] {data/ch34-purge.csv};
+    \addplot[s2, mark=square*, mark options={solid}, mark size=2pt] coordinates {(0,1) (3,0.25) (6,0.0625) (9,0.015625) (12,0.00390625)};
+    \addplot[sLimit, domain=0:12.6] {0.01};
+    \node[anchor=south east] at (axis cs:12.5,0.05) {شست‌وشو با نوسان فشار، $r=4$};
+    \node[anchor=north east, align=right] at (axis cs:4.55,0.0066) {شست‌وشوی پیوسته،\\حالت آرمانی};
+    \node[anchor=south west] at (axis cs:0.1,0.0104) {هدف: یک‌صدم};
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

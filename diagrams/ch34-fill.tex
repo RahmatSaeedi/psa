@@ -1,0 +1,22 @@
+% Chapter 34, lesson f: sock loading (right) and rain loading (left).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small]
+  \foreach \x in {0mm,78mm}{ \draw[draw=cInkB, line width=1pt] (\x,0) -- (\x,50mm); \draw[draw=cInkB, line width=1pt] (\x+44mm,0) -- (\x+44mm,50mm);
+     \draw[draw=cInkB, line width=1pt, dash pattern=on 2pt off 1.5pt] (\x,0) -- (\x+44mm,0); }
+  % right: sock, cone
+  \fill[c2!25] (78mm,0) -- (78mm,6mm) -- (100mm,20mm) -- (122mm,6mm) -- (122mm,0) -- cycle;
+  \draw[draw=c2, line width=0.9pt] (78mm,6mm) -- (100mm,20mm) -- (122mm,6mm);
+  \draw[draw=cInkB, fill=c2!12, line width=0.7pt] (96mm,58mm) -- (96mm,24mm) -- (104mm,24mm) -- (104mm,58mm) -- cycle;
+  \foreach \p in {(98mm,22.4mm),(100mm,21.4mm),(102mm,22.6mm),(100mm,23.4mm),(94mm,17.6mm),(106mm,17.8mm)}{\fill[c2] \p circle (0.7mm);}
+  \draw[flow] (103mm,19.8mm) -- (112mm,13.8mm);
+  \node[anchor=north, align=center] at (100mm,-2mm) {لوله پارچه‌ای: دانه‌ها روی هم\\می‌ریزند و توده مخروطی می‌سازند};
+  % left: rain
+  \fill[c1!22] (0,0) rectangle (44mm,14mm); \draw[draw=c1, line width=0.9pt] (0,14mm) -- (44mm,14mm);
+  \draw[draw=cInkB, fill=c1!12, line width=0.7pt] (18mm,58mm) rectangle (26mm,48mm);
+  \draw[draw=cInkB, line width=1.2pt] (4mm,46mm) -- (40mm,46mm);
+  \foreach \p in {(6mm,40mm),(13mm,34mm),(21mm,41mm),(29mm,36mm),(37mm,40mm),(9mm,26mm),(17mm,21mm),(25mm,28mm),(33mm,22mm),(39mm,29mm),(4mm,18mm),(28mm,17mm)}{\fill[c1] \p circle (0.7mm);}
+  \foreach \x in {10mm,22mm,34mm}{\draw[flowinfo] (\x,32mm) -- (\x,24mm);}
+  \node[anchor=north, align=center] at (22mm,-2mm) {پر کردن بارانی: دانه‌ها جدا از هم\\بر همه سطح می‌افتند};
+\end{tikzpicture}}
+\end{document}

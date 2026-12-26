@@ -1,0 +1,20 @@
+% Chapter 27, summary: three readings before and after correction, with intervals (expanded uncertainty, k = 2, for the panel; limits of error for the others).
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[x=9.2mm, y=1mm, font=\small]
+  \draw[cRule, line width=0.6pt] (87,0)--(101.5,0);
+  \foreach \x in {88,90,92,94,96,98,100}{\draw[cRule] (\x,0)--(\x,-1.5); \node[anchor=north, text=cInkB] at (\x,-2) {$\x$};}
+  \node[anchor=north, text=cInkB] at (94.2,-8) {اکسیژن (درصد مولی، خشک)};
+  \draw[s5] (90,0)--(90,58); \node[anchor=south] at (90,58) {حد پایین $90$};
+  \draw[sLimit] (95.73,0)--(95.73,58); \node[anchor=south] at (95.73,58) {سقف با آرگون $95.7$};
+  \foreach \y/\r/\c/\u in {48/93.7/91.97/2.76, 30/100.3/92.01/1.17, 12/90.6/92.04/0.70}{
+    \draw[cInkB, line width=0.9pt, fill=white] (\r,\y) circle (1.3mm);
+    \draw[c1, line width=1.2pt] (\c-\u,\y-7)--(\c+\u,\y-7) (\c-\u,\y-8.5)--(\c-\u,\y-5.5) (\c+\u,\y-8.5)--(\c+\u,\y-5.5);
+    \fill[c1] (\c,\y-7) circle (1.2mm);}
+  \node[anchor=west, align=right] at (102,45) {دستی، گالوانی};
+  \node[anchor=west, align=right] at (102,27) {فراصوتی};
+  \node[anchor=west, align=right] at (102,9) {تابلو، پارامغناطیس};
+  \draw[cInkB, line width=0.9pt, fill=white] (91,-19) circle (1.3mm); \node[anchor=west] at (91.3,-19) {عدد نمایش‌داده‌شده};
+  \fill[c1] (96,-19) circle (1.2mm); \node[anchor=west] at (96.3,-19) {پس از تصحیح، با بازه خطا};
+\end{tikzpicture}}
+\end{document}

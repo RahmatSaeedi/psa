@@ -1,0 +1,20 @@
+% Chapter 19, lesson i: chain of traceability.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[font=\small, blk/.append style={minimum width=32mm, minimum height=14mm}]
+  \node[blkA] (a) at (126mm,0) {سری ساخت\\در کارخانه};
+  \node[blkB] (b) at (84mm,0)  {بشکه};
+  \node[blkB] (c) at (42mm,0)  {ورود به انبار};
+  \node[blkC] (d) at (0,0)     {بستر};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \node[note, anchor=north] at (126mm,-9mm) {گواهی با عدد:\\ظرفیت، آب، استحکام};
+  \node[note, anchor=north] at (84mm,-9mm) {شماره سری ساخت\\جرم هنگام بستن};
+  \node[note, anchor=north] at (42mm,-9mm) {جرم هنگام رسیدن\\افت سرخ شدن، دما};
+  \node[note, anchor=north] at (0,-9mm) {شماره مخزن و ارتفاع\\جرم ریخته‌شده، تاریخ};
+  \node[blkD, minimum width=40mm] (r) at (42mm,-36mm) {نمونه نگه‌داشته‌شده\\در ظرف دربسته};
+  \node[blkD, minimum width=32mm] (s) at (0,-36mm) {نمونه بستر\\سال‌ها بعد};
+  \draw[flow] (42mm,-20mm)--(r); \draw[flow] (0,-20mm)--(s);
+  \draw[dimline] (15.6mm,-46mm)--(22.4mm,-46mm);
+  \node[note, anchor=north] at (21mm,-47mm) {مقایسه در یک آزمایشگاه و یک روز};
+\end{tikzpicture}}
+\end{document}

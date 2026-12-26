@@ -1,0 +1,40 @@
+% Chapter 25, lesson a: two beds and eight valves, one half cycle.
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    vo/.pic={\draw[fill=c3!45, draw=cInk, line width=0.7pt] (-2.6mm,-1.8mm)--(-2.6mm,1.8mm)--(2.6mm,-1.8mm)--(2.6mm,1.8mm)--cycle;},
+    vc/.pic={\draw[fill=white, draw=cInkB, line width=0.7pt] (-2.6mm,-1.8mm)--(-2.6mm,1.8mm)--(2.6mm,-1.8mm)--(2.6mm,1.8mm)--cycle;},
+    pipe/.style={draw=cInkB, line width=0.7pt}, run/.style={draw=c1, line width=1.6pt}, wst/.style={draw=c2, line width=1.6pt}]
+  \foreach \x/\n in {0/A, 60/B} {
+    \draw[rounded corners=4mm, draw=cInk, fill=cFill, line width=0.8pt] (\x mm-9mm,0) rectangle (\x mm+9mm,36mm);
+  }
+  \node[align=center] at (0,18mm) {بستر A\\جذب سطحی\\۶ بار};
+  \node[align=center] at (60mm,18mm) {بستر B\\تخلیه و\\شست‌وشو};
+  % bottom
+  \draw[run] (0,0)--(0,-8mm)--(-12mm,-8mm)--(-12mm,-24mm)--(-22mm,-24mm);
+  \draw[pipe] (0,-8mm)--(12mm,-8mm)--(12mm,-34mm);
+  \draw[wst] (60mm,0)--(60mm,-8mm)--(72mm,-8mm)--(72mm,-34mm)--(82mm,-34mm);
+  \draw[pipe] (60mm,-8mm)--(48mm,-8mm)--(48mm,-24mm);
+  \draw[pipe] (-12mm,-24mm)--(48mm,-24mm);
+  \draw[pipe] (12mm,-34mm)--(72mm,-34mm);
+  \draw[flow, draw=c1] (-34mm,-24mm)--(-22mm,-24mm);
+  \draw[flow, draw=c2] (82mm,-34mm)--(94mm,-34mm);
+  \node[anchor=north] at (-26mm,-26mm) {هوای خوراک};
+  \node[anchor=north] at (86mm,-36mm) {پسماند، صداگیر};
+  \pic[rotate=90] at (-12mm,-16mm) {vo}; \pic[rotate=90] at (12mm,-16mm) {vc};
+  \pic[rotate=90] at (48mm,-16mm) {vc}; \pic[rotate=90] at (72mm,-16mm) {vo};
+  \node[anchor=east] at (-15mm,-16mm) {خوراک A}; \node[anchor=west] at (15mm,-16mm) {تخلیه A};
+  \node[anchor=east] at (45.5mm,-16mm) {خوراک B}; \node[anchor=west] at (75mm,-16mm) {تخلیه B};
+  % top
+  \draw[run] (0,36mm)--(0,72mm)--(30mm,72mm);
+  \draw[pipe] (60mm,36mm)--(60mm,72mm)--(30mm,72mm);
+  \draw[flow, draw=c1] (30mm,72mm)--(30mm,86mm);
+  \node[anchor=west] at (32mm,83mm) {محصول، به مخزن};
+  \draw[draw=c3, line width=1.4pt] (0,46mm)--(60mm,46mm);
+  \draw[pipe] (0,58mm)--(60mm,58mm);
+  \pic at (30mm,46mm) {vo}; \pic at (30mm,58mm) {vc};
+  \pic at (15mm,72mm) {vo}; \pic at (45mm,72mm) {vc};
+  \node[anchor=south] at (30mm,48mm) {شست‌وشو}; \node[anchor=south] at (30mm,60mm) {هم‌فشارسازی};
+  \node[anchor=south] at (13mm,74mm) {محصول A}; \node[anchor=south] at (47mm,74mm) {محصول B};
+\end{tikzpicture}}
+\end{document}

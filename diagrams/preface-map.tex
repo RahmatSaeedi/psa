@@ -1,0 +1,41 @@
+% Preface, map: how the six Parts depend on each other.
+% Source of the arrows: the prereqs of outline/chapters.yml, taken Part by Part.
+%   1 -> 2,3,4,5,6   2 -> 3   3 -> 4,5,6   4 -> 5,6   5 -> 6
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small,
+    prt/.style={blk, minimum width=68mm, minimum height=13.5mm},
+    bus/.style={line width=0.9pt, rounded corners=2pt},
+    tip/.style={-{Stealth[length=2.2mm]}},
+    lab/.style={note, text width=30mm, anchor=east}]
+
+  \node[prt, draw=c1, fill=c1!9]  (p1) at (0,0)      {\textbf{بخش ۱: مسئله و ابزارهای نخست}\\{\footnotesize گاز، گرما، جریان، موازنه؛ اکسیژن و آتش}};
+  \node[prt]                      (p2) at (0,-20mm)  {\textbf{بخش ۲: دانش جذب سطحی}\\{\footnotesize زئولیت چگونه نیتروژن را جذب می‌کند؟}};
+  \node[prt, draw=c2, fill=c2!9]  (p3) at (0,-40mm)  {\textbf{بخش ۳: چرخه و شبیه‌ساز}\\{\footnotesize چگونه پیوسته اکسیژن بگیریم؟}};
+  \node[prt, draw=c4, fill=c4!8]  (p4) at (0,-60mm)  {\textbf{بخش ۴: طراحی واحد تولید اکسیژن}\\{\footnotesize هر جزء چه اندازه‌ای داشته باشد؟}};
+  \node[prt]                      (p5) at (0,-80mm)  {\textbf{بخش ۵: مخزن، جوش و ساخت}\\{\footnotesize چگونه بسازیم و در کارخانه بیازماییم؟}};
+  \node[prt]                      (p6) at (0,-100mm) {\textbf{بخش ۶: نصب، آزمون و بهره‌برداری}\\{\footnotesize چگونه نصب کنیم، بسنجیم و نگه داریم؟}};
+
+  % the main order of reading
+  \foreach \a/\b in {p1/p2, p2/p3, p3/p4, p4/p5, p5/p6} \draw[flow] (\a) -- (\b);
+
+  % Part 1 is used directly in Parts 3 to 6
+  \draw[bus, draw=c1] ([yshift=0mm]p1.west) -- (-66mm,0) -- (-66mm,-104mm) -- ([yshift=-4mm]p6.west);
+  \foreach \y/\p in {-44mm/p3, -64mm/p4, -84mm/p5, -104mm/p6}
+    \draw[bus, tip, draw=c1] (-66mm,\y) -- ([yshift=-4mm]\p.west);
+  % Part 3 is used directly in Parts 5 and 6
+  \draw[bus, draw=c2, dash pattern=on 6pt off 2.5pt] (p3.west) -- (-56mm,-40mm) -- (-56mm,-100mm);
+  \foreach \y/\p in {-80mm/p5, -100mm/p6}
+    \draw[bus, tip, draw=c2, dash pattern=on 6pt off 2.5pt] (-56mm,\y) -- (\p.west);
+  % Part 4 is used directly in Part 6
+  \draw[bus, tip, draw=c4, dash pattern=on 1.4pt off 1.8pt] ([yshift=2mm]p4.west) -- (-46mm,-58mm) -- (-46mm,-96mm) -- ([yshift=4mm]p6.west);
+
+  % what is carried
+  \node[lab] at (-69mm,-20mm) {از بخش ۱:\\موازنه و جریان گاز،\\خطر آتش};
+  \node[lab] (l3) at (-69mm,-54mm) {از بخش ۳:\\شبیه‌ساز،\\ویژگی‌های جاذب};
+  \node[lab] (l4) at (-69mm,-88mm) {از بخش ۴:\\مبنای طراحی،\\ظرفیت و کنترل};
+  \draw[c2, line width=0.9pt, dash pattern=on 6pt off 2.5pt] ([yshift=1.5mm]l3.north west) -- ([yshift=1.5mm]l3.north east);
+  \draw[c4, line width=0.9pt, dash pattern=on 1.4pt off 1.8pt] ([yshift=1.5mm]l4.north west) -- ([yshift=1.5mm]l4.north east);
+  \draw[c1, line width=0.9pt] (-102mm,-11mm) -- (-69mm,-11mm);
+\end{tikzpicture}}
+\end{document}

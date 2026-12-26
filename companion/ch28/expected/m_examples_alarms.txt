@@ -1,0 +1,2 @@
+mean 90.9: p = 0.00135, one reading 116 per day
+three in a row 2.12e-04 per day

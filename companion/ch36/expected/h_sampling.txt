@@ -1,0 +1,18 @@
+N 40, bad 4: n = 4 misses all 0.6445; large lot 0.6561
+  n  1: 0.9000  large lot 0.9000
+  n  2: 0.8077  large lot 0.8100
+  n  8: 0.3935  large lot 0.4305
+  n 12: 0.2240  large lot 0.2824
+  n 20: 0.0530  large lot 0.1216
+  n 21: 0.0424  large lot 0.1094
+  n 28: 0.0054  large lot 0.0523
+n for 5 %: 21 of 40; bad 2: 31; bad 1: 38
+large lot, p 0.10: n = 28.43
+4 clean: share below 52.7 %; 59 clean: 4.95 %
+N 40, 4 clean: largest D with chance above 5 %: 20
+detection 0.7: miss 0.7481; n = 41.3
+detection 0.7, 40 welds, 4 bad: n = 29: 0.0553, 30: 0.0478
+4 clean of 40: 20 bad 0.0530, 21 bad 0.0424
+400 welds, 10 % = 40 checked: large lot 0.0148, exact 0.0117
+rule of three n = 60: 0.050, exact 0.0487
+exercise 100 welds 10 checked 5 bad: 0.5838; n: 45

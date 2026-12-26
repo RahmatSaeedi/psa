@@ -1,0 +1,22 @@
+valves of one train 10: combinations 1024, forbidden by the two rules 816
+project cycle 7 + 32 + 4 s per half, 86 s; gaps 4
+gaps of 0.75 s: 3.0 s = 3.5 % of the cycle
+capacity of one train 35 -> 33.82 Nm3/h; design peak 33.54
+  margin over the peak 1.46 -> 0.28 Nm3/h
+  longest gap that keeps the peak: 0.94 s
+  closing time (delay + travel) that this gap allows, opening delay 0: 0.89 s
+  delay of the waste valve 0.29 s; left for its travel 0.60 s,
+  with the sample closing time of 0.8 s: 0.51 s
+  offered valve, travel 1 s: gap 1.34 s, 32.95 Nm3/h
+gas passes a product valve 18.9 of 43 s
+feed valve full above 4 bar; ratio to the lift limit 0.69,
+  if fully open at once 1.01
+tank 7 m3 from 7 to 5.40 bar at 42 C: 17.1 min at the peak
+  one of the 2 vessels alone: 8.6 min
+  with cooling gas 15.7 min; restart 15 min
+  pressure that still covers the restart, gas kept warm: 6.80 bar
+  pressure after the short event: 6.59 bar
+gas of the tank at 7 bar 41.9 Nm3; time constant 72 min at one train
+  fall of purity in 17.2 s from 93 to 80 %: 0.052
+  90 % without isolation after 19 min
+generator 125 kVA carries one train; two trains need 200 kVA

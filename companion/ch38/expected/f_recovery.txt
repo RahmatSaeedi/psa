@@ -1,0 +1,6 @@
+from flows      0.4144  u 0.0104 (2.51 %)
+from fractions  0.4307  u 0.0100  slopes -5.02 -0.076
+difference      -0.0163  u 0.0145  ratio 1.13
+weighted mean   0.4229  u 0.0072
+product flowmeter 4 % low: psi_1 0.3978, ratio 2.32, shift alone 1.15
+  chance to pass 2 if the difference is random: 20 %

@@ -1,0 +1,4 @@
+two valves 1oo2: 0.00243; chain 0.01113; events 0.00668, 150 years
+one event in 100 years: test interval 0.2347 year = 2.8 months
+comparison finds 80 %: PFD 0.0310, 54 years
+1oo3 short form at 0.1: 0.000250, exact 0.000222

@@ -1,0 +1,17 @@
+% Chapter 22, lesson e: zeolite and recovery against the adsorption time
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \begin{axis}[bookplot, name=top, width=112mm, height=46mm, xmin=10, xmax=62, ymin=6, ymax=14,
+      xtick={12,18,25,33,45,60}, xticklabels={}, ytick={6,8,10,12,14}, ylabel={زئولیت برای محصول\\($\mathrm{kg/(Nm^3/h)}$)}, ylabel style={align=center}]
+    \addplot[s1, mark=*, mark options={solid}] table[col sep=comma, x=t, y=bsf] {data/ch22-time.csv};
+    \draw[sLimit] (axis cs:33,6) -- (axis cs:33,14);
+    \node[anchor=west] at (axis cs:33.6,13) {نیم‌چرخه انتخابی: $43$ ثانیه};
+  \end{axis}
+  \begin{axis}[bookplot, at={(top.below south west)}, anchor=north west, yshift=-3mm, width=112mm, height=46mm, xmin=10, xmax=62, ymin=50, ymax=62,
+      xtick={12,18,25,33,45,60}, ytick={50,54,58,62}, xlabel={زمان جذب سطحی (ثانیه)}, ylabel={بازیابی (درصد)}]
+    \addplot[s2, mark=square*, mark options={solid}] table[col sep=comma, x=t, y=psi] {data/ch22-time.csv};
+    \draw[sLimit] (axis cs:33,50) -- (axis cs:33,62);
+  \end{axis}
+\end{tikzpicture}}
+\end{document}

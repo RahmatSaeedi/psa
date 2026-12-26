@@ -1,0 +1,5 @@
+alarm expected after 10.2 s
+reserve at 30 and 40 Nm3/h: 13.6 and 10.2 min
+return of the product: 10.33 min
+without heat from the wall: factor 0.758 = 0.271/0.357, 10.3 min
+dip of a 0.8 m3 pipeline, 30 Nm3/h, 4 s: 0.046 bar

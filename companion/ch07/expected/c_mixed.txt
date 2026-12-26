@@ -1,0 +1,8 @@
+tau = 12.0 min; 93 % to 85 % at the inlet: 90 % after 5.64 min
+  t = 0.0 tau:  93.00 %, left 1.0000
+  t = 0.5 tau:  89.85 %, left 0.6065
+  t = 1.0 tau:  87.94 %, left 0.3679
+  t = 2.0 tau:  86.08 %, left 0.1353
+  t = 3.0 tau:  85.40 %, left 0.0498
+  t = 5.0 tau:  85.05 %, left 0.0067
+1 % left after 4.61 tau = 55.3 min

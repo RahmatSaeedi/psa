@@ -1,0 +1,26 @@
+% Chapter 2: lesson c, heat balance of the liquid tank
+\input{_preamble}
+\begin{document}
+\babelsublr{\begin{tikzpicture}[>=Stealth, font=\small]
+  \draw[cInkB, line width=0.9pt, fill=cFill, rounded corners=8pt] (0,0) rectangle (34mm,56mm);
+  \draw[cInkB, line width=0.9pt, fill=white, rounded corners=6pt] (5mm,5mm) rectangle (29mm,51mm);
+  \begin{scope}\clip[rounded corners=6pt] (5mm,5mm) rectangle (29mm,51mm);
+    \fill[c1!30] (5mm,5mm) rectangle (29mm,36mm);\draw[c1,line width=0.8pt] (5mm,36mm)--(29mm,36mm);\end{scope}
+  \draw[cInkB, line width=0.9pt, rounded corners=6pt] (5mm,5mm) rectangle (29mm,51mm);
+  \node at (17mm,43mm) {گاز}; \node[align=center] at (17mm,21mm) {مایع\\$-183\,^{\circ}\mathrm{C}$};
+  \draw[flow, draw=c5, line width=1.1pt] (-19mm,28mm)--(5mm,28mm);
+  \node[anchor=south, align=center] at (-19mm,30mm) {گرمای نفوذی $\dot Q$};
+  \draw[line width=0.8pt] (17mm,51mm)--(17mm,63mm)--(48mm,63mm);
+  \node[anchor=south, align=center] at (46mm,64mm) {تبخیر $\dot Q/h_{fg}$};
+  \node[blkD, minimum width=24mm] (v) at (61mm,-8mm) {تبخیرکن};
+  \draw[flow] (17mm,5mm)--(17mm,-8mm)--(v.west);
+  \node[blk, minimum width=24mm] (h) at (92mm,27mm) {شبکه\\بیمارستان};
+  \draw[flow] (48mm,63mm)-|(h.north);
+  \draw[flow] (v.east)-|(h.south);
+  \node[blkWarn, minimum width=24mm] (r) at (61mm,40mm) {شیر اطمینان};
+  \draw[flowinfo] (61mm,63mm)--(r.north);
+  \draw[flowinfo] (r.south)--(61mm,20mm);
+  \node[note, anchor=north] at (61mm,19mm) {هدررفت، اگر\\مصرف کم باشد};
+  \draw[cInkB, line width=0.4pt] (2.5mm,12mm)--(-10mm,6mm) node[anchor=north, align=center] {فضای خلأ\\و عایق};
+\end{tikzpicture}}
+\end{document}

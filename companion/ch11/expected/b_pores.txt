@@ -1,0 +1,9 @@
+Knudsen 2.050e-05 m2/s (diameter 130 nm); x 9/13 at 303 K 1.436e-05 (thesis 
+    1.44e-5)
+P 1.00 atm: Dm 2.060e-05; both 1.028e-05; De 1.130e-06; Dm/De 18.2
+P 6.40 atm: Dm 3.218e-06; both 2.781e-06; De 3.059e-07; Dm/De 10.5
+P 10.00 atm: Dm 2.060e-06; both 1.872e-06; De 2.060e-07; Dm/De 10.0
+1.5 bar, 300 K: Dm 1.423e-05; pore diffusivity/tau 2.81e-06 m2/s (patent 
+    table: 2.6e-6 to 3.2e-6 for untreated beads, 5.5e-6 best)
+De with tau 3.3: 2.781e-07; pore radius x2 3.282e-07, /2 2.694e-07
+oxygen standing still, y 0.125 to 0.781: flux x 1.78; wall left out x 2.11

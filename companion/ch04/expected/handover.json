@@ -1,0 +1,42 @@
+{
+  "oxygen_purity_ceiling_argon_kept": {
+    "value": 0.95732,
+    "unit": "",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "dry air; all N2 removed, O2 and Ar kept in the ratio of air",
+    "source": "companion/ch04/argon.py"
+  },
+  "normal_molar_volume": {
+    "value": 0.02241397,
+    "unit": "m3/mol",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "ideal gas at 0 C and 101.325 kPa",
+    "source": "companion/ch04/gas.py"
+  },
+  "normal_flow_per_molar_flow": {
+    "value": 80.6903,
+    "unit": "Nm3/h per mol/s",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "ideal gas, 0 C, 101.325 kPa",
+    "source": "companion/ch04/gas.py"
+  },
+  "atmospheric_pressure_herat": {
+    "value": 90093.0,
+    "unit": "Pa",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "standard atmosphere at the height of Herat",
+    "source": "companion/ch04/gas.py"
+  },
+  "atmospheric_pressure_kabul": {
+    "value": 81590.0,
+    "unit": "Pa",
+    "tag": "computed",
+    "retrieved": "2026-12-24",
+    "note": "standard atmosphere at the height of Kabul",
+    "source": "companion/ch04/gas.py"
+  }
+}

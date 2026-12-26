@@ -1,0 +1,10 @@
+film of 220 mg/m2, density 900 kg/m3: 0.24 um; heat 9.54 kJ/m2
+steel wall 3 mm: 0.90 K; polymer film 0.1 mm (2000 kg/m3, 1000 J/kg K): 48 K
+10 mg on 1 cm2: 100 g/m2 = 455 x limit; steel 1 mm: 1228 K
+hose 6 mm x 1 m: 188 cm2, limit 4.1 mg; 10 mg spread = 531 mg/m2
+oil in air 0.01 mg/m3, 500 m3/h, 8000 h: 40 g; 3 mg/m3: 12 kg
+oxygen 40 m3/h, 0.01 mg/m3, 8000 h: 3.2 g = 15 m2 of film at the limit
+tank 0.8 m x 2 m: area 6.03 m2, limit 1.33 g; oil pool 2 g on 20 cm2 = 1000 
+    g/m2
+O2 needed to burn 10 mg: 1.07 mmol; in the slug 1.18 mmol, in the full 1 m 
+    hose 175 mmol
