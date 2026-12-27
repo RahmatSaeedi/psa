@@ -9,7 +9,7 @@ description: "راهنمای مطالعه آفلاین: متن کامل کتاب
 
 # Three numbers. Raise it for EVERY Store submission; the first may not be 0.
 # (The Store owns the fourth number, so the tool always writes 0 there.)
-version: "1.0.0"
+version: "1.0.1"
 
 # File name of the program: Latin letters and digits only, unique per book.
 # Readers' notes are stored under this name: never change it after publishing.
